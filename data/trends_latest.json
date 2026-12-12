@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:05:49+00:00",
+  "updated": "2026-12-12T22:13:15+00:00",
   "items": [
     {
       "topic": "louisville vs kentucky",
@@ -16,6 +16,16 @@
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "como 1907 vs bologna fc standings",
+      "slug": "como-1907-vs-bologna-fc-standings",
+      "traffic": 3200,
+      "geos": [
+        "US",
+        "IN",
+        "GB"
       ]
     },
     {
@@ -52,11 +62,11 @@
       ]
     },
     {
-      "topic": "nice vs lens",
-      "slug": "nice-vs-lens",
+      "topic": "northwestern vs michigan",
+      "slug": "northwestern-vs-michigan",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
@@ -71,22 +81,6 @@
     {
       "topic": "seton hall basketball",
       "slug": "seton-hall-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "northwestern vs michigan",
-      "slug": "northwestern-vs-michigan",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rosario central - river plate",
-      "slug": "rosario-central-river-plate",
       "traffic": 1000,
       "geos": [
         "US"
@@ -125,32 +119,25 @@
       ]
     },
     {
-      "topic": "como 1907 vs bologna fc standings",
-      "slug": "como-1907-vs-bologna-fc-standings",
-      "traffic": 1000,
+      "topic": "grizzlies vs bucks",
+      "slug": "grizzlies-vs-bucks",
+      "traffic": 700,
       "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "bucks vs grizzlies",
-      "slug": "bucks-vs-grizzlies",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "csuf vs byu",
-      "slug": "csuf-vs-byu",
+      "topic": "clemson basketball",
+      "slug": "clemson-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "central vs river",
-      "slug": "central-vs-river",
+      "topic": "csuf vs byu",
+      "slug": "csuf-vs-byu",
       "traffic": 500,
       "geos": [
         "US"
@@ -173,33 +160,6 @@
       ]
     },
     {
-      "topic": "grizzlies vs bucks",
-      "slug": "grizzlies-vs-bucks",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "darwin blanch",
-      "slug": "darwin-blanch",
-      "traffic": 300,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "como",
-      "slug": "como",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
       "topic": "hollow knight silksong sea of sorrow",
       "slug": "hollow-knight-silksong-sea-of-sorrow",
       "traffic": 500,
@@ -213,6 +173,14 @@
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "canada-united states border",
+      "slug": "canada-united-states-border",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -246,6 +214,38 @@
       "geos": [
         "AU",
         "MY"
+      ]
+    },
+    {
+      "topic": "nice vs lens",
+      "slug": "nice-vs-lens",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "yassir zabiri",
+      "slug": "yassir-zabiri",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "robert downey jr",
+      "slug": "robert-downey-jr",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "colin farrell",
+      "slug": "colin-farrell",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
