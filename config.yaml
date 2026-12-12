@@ -3,12 +3,12 @@
 # =============================================================
 
 site:
-  name: "TheBuzzTrend"                       # your site name
+  name: "TheBuzzTrend"
   tagline: "What everyone is searching for, explained."
-  url: "https://example.com"               # Part B4: set to https://USERNAME.github.io ; Part D: switch to https://thebuzztrend.com
-  custom_domain: ""                        # Part D: set to thebuzztrend.com once DNS is live
-  author: "TheBuzzTrend Desk"                # byline shown on posts
-  contact_email: "you@example.com"
+  url: "https://buzztrend.github.io"
+  custom_domain: ""
+  author: "TheBuzzTrend Desk"
+  contact_email: "sdsblank@gmail.com"
   language: "en"
 
 # Countries to watch on Google Trends (2-letter codes)
