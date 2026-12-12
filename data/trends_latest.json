@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:03:58+00:00",
+  "updated": "2026-12-12T22:05:49+00:00",
   "items": [
     {
       "topic": "louisville vs kentucky",
@@ -10,18 +10,9 @@
       ]
     },
     {
-      "topic": "al-nassr vs al shabab fc standings",
-      "slug": "al-nassr-vs-al-shabab-fc-standings",
-      "traffic": 10500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
       "topic": "man city vs chelsea f.c. standings",
       "slug": "man-city-vs-chelsea-f-c-standings",
-      "traffic": 7000,
+      "traffic": 12000,
       "geos": [
         "SG",
         "MY"
@@ -66,6 +57,15 @@
       "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al shabab fc standings",
+      "slug": "al-nassr-vs-al-shabab-fc-standings",
+      "traffic": 2500,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -125,6 +125,14 @@
       ]
     },
     {
+      "topic": "como 1907 vs bologna fc standings",
+      "slug": "como-1907-vs-bologna-fc-standings",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "bucks vs grizzlies",
       "slug": "bucks-vs-grizzlies",
       "traffic": 1000,
@@ -149,14 +157,6 @@
       ]
     },
     {
-      "topic": "como 1907 vs bologna fc standings",
-      "slug": "como-1907-vs-bologna-fc-standings",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "fallon sherrock",
       "slug": "fallon-sherrock",
       "traffic": 500,
@@ -170,14 +170,6 @@
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "como vs bologna",
-      "slug": "como-vs-bologna",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -196,6 +188,15 @@
       "geos": [
         "US",
         "CA"
+      ]
+    },
+    {
+      "topic": "como",
+      "slug": "como",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "MY"
       ]
     },
     {
@@ -231,20 +232,20 @@
       ]
     },
     {
+      "topic": "como vs bologna",
+      "slug": "como-vs-bologna",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "betis vs racing santander",
       "slug": "betis-vs-racing-santander",
       "traffic": 300,
       "geos": [
         "AU",
         "MY"
-      ]
-    },
-    {
-      "topic": "como",
-      "slug": "como",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
