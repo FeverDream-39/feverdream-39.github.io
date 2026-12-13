@@ -1,7 +1,9 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/mike-evans/"
+  ],
   "daily": {
-    "2026-12-13": 14
+    "2026-12-13": 15
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

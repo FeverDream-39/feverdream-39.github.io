@@ -1,25 +1,9 @@
 {
-  "updated": "2026-12-13T22:01:25+00:00",
+  "updated": "2026-12-13T23:01:43+00:00",
   "items": [
     {
-      "topic": "paul martin",
-      "slug": "paul-martin",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfl standings tampa bay",
-      "slug": "nfl-standings-tampa-bay",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "panthers nfl standings",
-      "slug": "panthers-nfl-standings",
+      "topic": "mike evans",
+      "slug": "mike-evans",
       "traffic": 5000,
       "geos": [
         "US"
@@ -28,73 +12,39 @@
     {
       "topic": "palace vs man utd",
       "slug": "palace-vs-man-utd",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
-      "traffic": 2500,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "seahawks game today",
-      "slug": "seahawks-game-today",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alianza lima - universitario",
-      "slug": "alianza-lima-universitario",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "afc north",
-      "slug": "afc-north",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gian van veen",
-      "slug": "gian-van-veen",
+      "topic": "isaiah likely",
+      "slug": "isaiah-likely",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "chicago bears standings",
-      "slug": "chicago-bears-standings",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "fred warner",
-      "slug": "fred-warner",
-      "traffic": 500,
+      "topic": "club de fútbol cruz azul",
+      "slug": "club-de-futbol-cruz-azul",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "omarion hampton",
-      "slug": "omarion-hampton",
-      "traffic": 500,
+      "topic": "skattebo",
+      "slug": "skattebo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "natalie portman",
+      "slug": "natalie-portman",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -102,15 +52,7 @@
     {
       "topic": "real madrid vs osasuna",
       "slug": "real-madrid-vs-osasuna",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion f.c. vs everton f.c. standings",
-      "slug": "brighton-hove-albion-f-c-vs-everton-f-c-standings",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
@@ -118,96 +60,23 @@
     {
       "topic": "bangladesh vs south africa",
       "slug": "bangladesh-vs-south-africa",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "bernardo silva",
-      "slug": "bernardo-silva",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "holliday grainger",
-      "slug": "holliday-grainger",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "strike tv series",
-      "slug": "strike-tv-series",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "madrid vs osasuna",
-      "slug": "madrid-vs-osasuna",
+      "topic": "fc porto vs estrela amadora",
+      "slug": "fc-porto-vs-estrela-amadora",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "mitch marsh ipl retirement",
-      "slug": "mitch-marsh-ipl-retirement",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "hoffenheim vs bayern",
-      "slug": "hoffenheim-vs-bayern",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "deven thompkins",
-      "slug": "deven-thompkins",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "afc east",
-      "slug": "afc-east",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "where is the super bowl this year",
-      "slug": "where-is-the-super-bowl-this-year",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mu",
-      "slug": "mu",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "napoli vs milan",
-      "slug": "napoli-vs-milan",
-      "traffic": 500,
+      "topic": "kedudukan atlético madrid lwn valencia cf",
+      "slug": "kedudukan-atletico-madrid-lwn-valencia-cf",
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
@@ -215,33 +84,166 @@
     {
       "topic": "arda güler",
       "slug": "arda-guler",
-      "traffic": 200,
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "goldie hawn",
+      "slug": "goldie-hawn",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "blue jackets vs rangers",
+      "slug": "blue-jackets-vs-rangers",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mitch marsh ipl retirement",
+      "slug": "mitch-marsh-ipl-retirement",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pascal siakam",
+      "slug": "pascal-siakam",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mercy miller",
+      "slug": "mercy-miller",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "carlos espí",
+      "slug": "carlos-espi",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bernardo silva",
+      "slug": "bernardo-silva",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kylian mbappé",
-      "slug": "kylian-mbappe",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "emma paton",
-      "slug": "emma-paton",
-      "traffic": 200,
+      "topic": "tube strikes 2026",
+      "slug": "tube-strikes-2026",
+      "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "jude bellingham",
+      "slug": "jude-bellingham",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "水晶宫足球俱乐部 vs 曼联积分榜",
+      "slug": "vs",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "meteor shower 2026",
+      "slug": "meteor-shower-2026",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "rockets vs bulls",
+      "slug": "rockets-vs-bulls",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bulls vs rockets",
+      "slug": "bulls-vs-rockets",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "seahawks vs giants",
+      "slug": "seahawks-vs-giants",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "raiders vs chargers",
+      "slug": "raiders-vs-chargers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pacers vs pistons",
+      "slug": "pacers-vs-pistons",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bundesliga",
+      "slug": "bundesliga",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "porto vs estrela amadora",
+      "slug": "porto-vs-estrela-amadora",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "clavicular",
+      "slug": "clavicular",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
