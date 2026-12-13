@@ -1,126 +1,92 @@
 {
-  "updated": "2026-12-13T20:01:39+00:00",
+  "updated": "2026-12-13T21:01:33+00:00",
   "items": [
-    {
-      "topic": "kai widdrington",
-      "slug": "kai-widdrington",
-      "traffic": 50000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "real madrid - osasuna",
-      "slug": "real-madrid-osasuna",
-      "traffic": 22200,
-      "geos": [
-        "US",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "real madrid vs osasuna",
-      "slug": "real-madrid-vs-osasuna",
-      "traffic": 7200,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "raptors vs thunder",
-      "slug": "raptors-vs-thunder",
-      "traffic": 7000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
     {
       "topic": "palace vs man utd",
       "slug": "palace-vs-man-utd",
-      "traffic": 12000,
+      "traffic": 25000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
-      "traffic": 4000,
-      "geos": [
-        "US",
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "mr irrelevant",
-      "slug": "mr-irrelevant",
-      "traffic": 5000,
+      "topic": "nebraska volleyball",
+      "slug": "nebraska-volleyball",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "napoli vs milan",
-      "slug": "napoli-vs-milan",
-      "traffic": 2200,
+      "topic": "nebraska volleyball game today",
+      "slug": "nebraska-volleyball-game-today",
+      "traffic": 10000,
       "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "javokhir sindarov world chess champion",
-      "slug": "javokhir-sindarov-world-chess-champion",
-      "traffic": 2000,
+      "topic": "australian test cricket",
+      "slug": "australian-test-cricket",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "epic sports",
+      "slug": "epic-sports",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "napoli - milan",
-      "slug": "napoli-milan",
+      "topic": "shea lacey",
+      "slug": "shea-lacey",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "severe thunderstorm watch",
+      "slug": "severe-thunderstorm-watch",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "manu",
-      "slug": "manu",
+      "topic": "jumanji open world",
+      "slug": "jumanji-open-world",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "jean-philippe mateta",
-      "slug": "jean-philippe-mateta",
-      "traffic": 1200,
+      "topic": "real madrid vs osasuna",
+      "slug": "real-madrid-vs-osasuna",
+      "traffic": 2500,
       "geos": [
-        "IN",
-        "GB"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "florida lottery",
-      "slug": "florida-lottery",
+      "topic": "saquon barkley",
+      "slug": "saquon-barkley",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "usc vs texas tech",
-      "slug": "usc-vs-texas-tech",
+      "topic": "yegor sidorov",
+      "slug": "yegor-sidorov",
       "traffic": 1000,
       "geos": [
         "US"
@@ -135,51 +101,102 @@
       ]
     },
     {
-      "topic": "tabby strictly",
-      "slug": "tabby-strictly",
-      "traffic": 1000,
+      "topic": "usa vs jamaica",
+      "slug": "usa-vs-jamaica",
+      "traffic": 700,
       "geos": [
-        "GB"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "austin ekeler",
-      "slug": "austin-ekeler",
+      "topic": "whitney lauenstein",
+      "slug": "whitney-lauenstein",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ol vs marseille",
-      "slug": "ol-vs-marseille",
+      "topic": "jonah coleman",
+      "slug": "jonah-coleman",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sunderland vs nottm forest",
-      "slug": "sunderland-vs-nottm-forest",
+      "topic": "bangladesh vs south africa",
+      "slug": "bangladesh-vs-south-africa",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
+      "topic": "desert vipers vs gulf giants",
+      "slug": "desert-vipers-vs-gulf-giants",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jean-philippe mateta",
+      "slug": "jean-philippe-mateta",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "49ers vs rams",
+      "slug": "49ers-vs-rams",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bundesliga",
+      "slug": "bundesliga",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rams vs 49ers",
+      "slug": "rams-vs-49ers",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "solar battery rebate",
-      "slug": "solar-battery-rebate",
+      "topic": "giants vs seahawks",
+      "slug": "giants-vs-seahawks",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "chargers vs raiders",
+      "slug": "chargers-vs-raiders",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -199,59 +216,35 @@
       ]
     },
     {
-      "topic": "robbery",
-      "slug": "robbery",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "al golden",
-      "slug": "al-golden",
+      "topic": "zach ertz",
+      "slug": "zach-ertz",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "madden 27",
-      "slug": "madden-27",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hoffenheim vs bayern munich standings",
-      "slug": "hoffenheim-vs-bayern-munich-standings",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "aditya roy kapoor",
-      "slug": "aditya-roy-kapoor",
+      "topic": "rma",
+      "slug": "rma",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "trisha krishnan",
-      "slug": "trisha-krishnan",
+      "topic": "nets vs celtics",
+      "slug": "nets-vs-celtics",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "fenerbahçe vs trabzonspor standings",
-      "slug": "fenerbahce-vs-trabzonspor-standings",
+      "topic": "raiders vs chargers",
+      "slug": "raiders-vs-chargers",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
