@@ -1,251 +1,247 @@
 {
-  "updated": "2026-12-12T22:13:15+00:00",
+  "updated": "2026-12-13T08:09:22+00:00",
   "items": [
     {
-      "topic": "louisville vs kentucky",
-      "slug": "louisville-vs-kentucky",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man city vs chelsea f.c. standings",
-      "slug": "man-city-vs-chelsea-f-c-standings",
-      "traffic": 12000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "como 1907 vs bologna fc standings",
-      "slug": "como-1907-vs-bologna-fc-standings",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "málaga cf vs fc barcelona standings",
-      "slug": "malaga-cf-vs-fc-barcelona-standings",
-      "traffic": 5200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "man city vs chelsea",
-      "slug": "man-city-vs-chelsea",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "army navy halftime show",
-      "slug": "army-navy-halftime-show",
+      "topic": "ind बनाम sl",
+      "slug": "ind-sl",
       "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "central florida weather forecast",
-      "slug": "central-florida-weather-forecast",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "northwestern vs michigan",
-      "slug": "northwestern-vs-michigan",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al shabab fc standings",
-      "slug": "al-nassr-vs-al-shabab-fc-standings",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "seton hall basketball",
-      "slug": "seton-hall-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore news",
-      "slug": "singapore-news",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "málaga vs barcelona",
-      "slug": "malaga-vs-barcelona",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "south africa vs bangladesh",
-      "slug": "south-africa-vs-bangladesh",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bengaluru weather",
-      "slug": "bengaluru-weather",
-      "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "grizzlies vs bucks",
-      "slug": "grizzlies-vs-bucks",
+      "topic": "loan",
+      "slug": "loan",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "liam wilson boxing",
+      "slug": "liam-wilson-boxing",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "donald trump jacky liang",
+      "slug": "donald-trump-jacky-liang",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "snl tonight cold open",
+      "slug": "snl-tonight-cold-open",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miles teller",
+      "slug": "miles-teller",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "insurance",
+      "slug": "insurance",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "emmerdale emmerdale",
+      "slug": "emmerdale-emmerdale",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "jamie newton survivor guatemala",
+      "slug": "jamie-newton-survivor-guatemala",
       "traffic": 700,
       "geos": [
-        "AU",
-        "GB"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "clemson basketball",
-      "slug": "clemson-basketball",
+      "topic": "australian retirement savings boost 2027",
+      "slug": "australian-retirement-savings-boost-2027",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "james krause",
+      "slug": "james-krause",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "csuf vs byu",
-      "slug": "csuf-vs-byu",
+      "topic": "singapore airlines amsterdam istanbul diversion",
+      "slug": "singapore-airlines-amsterdam-istanbul-diversion",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "డిసెంబర్ 13",
+      "slug": "13",
       "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "utv",
+      "slug": "utv",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "pengerusi perikatan nasional",
+      "slug": "pengerusi-perikatan-nasional",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "snake",
+      "slug": "snake",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ana airlines",
+      "slug": "ana-airlines",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "court order",
+      "slug": "court-order",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "denzel washington",
+      "slug": "denzel-washington",
+      "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fallon sherrock",
-      "slug": "fallon-sherrock",
+      "topic": "kimi antonelli",
+      "slug": "kimi-antonelli",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "honolulu marathon",
+      "slug": "honolulu-marathon",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "qistina khaled",
+      "slug": "qistina-khaled",
       "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "education",
+      "slug": "education",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arvind krishna",
+      "slug": "arvind-krishna",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team players",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
+      "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bruce willis",
-      "slug": "bruce-willis",
-      "traffic": 500,
+      "topic": "liang jie cai",
+      "slug": "liang-jie-cai",
+      "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hollow knight silksong sea of sorrow",
-      "slug": "hollow-knight-silksong-sea-of-sorrow",
-      "traffic": 500,
+      "topic": "vancouver weather",
+      "slug": "vancouver-weather",
+      "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "psg vs paris fc",
-      "slug": "psg-vs-paris-fc",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "canada-united states border",
-      "slug": "canada-united-states-border",
+      "topic": "fusion nucléaire",
+      "slug": "fusion-nucleaire",
       "traffic": 200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pat kelsey",
-      "slug": "pat-kelsey",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "punch monkeys",
-      "slug": "punch-monkeys",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "como vs bologna",
-      "slug": "como-vs-bologna",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "betis vs racing santander",
-      "slug": "betis-vs-racing-santander",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nice vs lens",
-      "slug": "nice-vs-lens",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "yassir zabiri",
-      "slug": "yassir-zabiri",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "robert downey jr",
-      "slug": "robert-downey-jr",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "colin farrell",
-      "slug": "colin-farrell",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "CA"
       ]
     }
   ]
