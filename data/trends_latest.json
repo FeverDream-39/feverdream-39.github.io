@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T08:09:22+00:00",
+  "updated": "2026-12-13T08:13:34+00:00",
   "items": [
     {
-      "topic": "ind बनाम sl",
-      "slug": "ind-sl",
-      "traffic": 2000,
+      "topic": "icc",
+      "slug": "icc",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
@@ -68,14 +68,6 @@
       ]
     },
     {
-      "topic": "emmerdale emmerdale",
-      "slug": "emmerdale-emmerdale",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "fraud",
       "slug": "fraud",
       "traffic": 2000,
@@ -101,8 +93,8 @@
       ]
     },
     {
-      "topic": "james krause",
-      "slug": "james-krause",
+      "topic": "pediatrician",
+      "slug": "pediatrician",
       "traffic": 500,
       "geos": [
         "US"
@@ -197,27 +189,44 @@
       ]
     },
     {
+      "topic": "severance",
+      "slug": "severance",
+      "traffic": 200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "cb",
+      "slug": "cb",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cricket match",
+      "slug": "cricket-match",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "udaipur news",
+      "slug": "udaipur-news",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "education",
       "slug": "education",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "arvind krishna",
-      "slug": "arvind-krishna",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -229,19 +238,11 @@
       ]
     },
     {
-      "topic": "vancouver weather",
-      "slug": "vancouver-weather",
+      "topic": "daisy may cooper",
+      "slug": "daisy-may-cooper",
       "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fusion nucléaire",
-      "slug": "fusion-nucleaire",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]
