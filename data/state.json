@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/coventry-vs-aston-villa/",
+    "https://feverdream-39.github.io/fenerbahce-vs-trabzonspor/"
+  ],
   "daily": {
-    "2026-12-13": 10
+    "2026-12-13": 12
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
