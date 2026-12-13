@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/stock-market-today/",
+    "https://feverdream-39.github.io/rangers-v-hibs/"
+  ],
   "daily": {
-    "2026-12-13": 6
+    "2026-12-13": 8
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T10:01:34+00:00",
+  "updated": "2026-12-13T11:01:30+00:00",
   "items": [
     {
       "topic": "hael husaini",
       "slug": "hael-husaini",
-      "traffic": 11000,
+      "traffic": 22000,
       "geos": [
         "SG",
         "MY"
@@ -13,81 +13,40 @@
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
+      "traffic": 15000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "crictime",
+      "slug": "crictime",
       "traffic": 10000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "loan",
-      "slug": "loan",
-      "traffic": 5500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "district",
-      "slug": "district",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "margot robbie",
-      "slug": "margot-robbie",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rc lens",
-      "slug": "rc-lens",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore airlines amsterdam istanbul diversion",
-      "slug": "singapore-airlines-amsterdam-istanbul-diversion",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "13 दिसंबर",
-      "slug": "13",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "angela rayner",
-      "slug": "angela-rayner",
-      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jamie newton survivor guatemala",
-      "slug": "jamie-newton-survivor-guatemala",
-      "traffic": 1000,
+      "topic": "big bash league bbl",
+      "slug": "big-bash-league-bbl",
+      "traffic": 5000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "latest news",
-      "slug": "latest-news",
-      "traffic": 500,
+      "topic": "loan",
+      "slug": "loan",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "stock market today",
+      "slug": "stock-market-today",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -95,9 +54,57 @@
     {
       "topic": "dayang nurfaizah",
       "slug": "dayang-nurfaizah",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "slug": "immigration",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "rangers v hibs",
+      "slug": "rangers-v-hibs",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "live cricket streaming",
+      "slug": "live-cricket-streaming",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "spurs vs",
+      "slug": "spurs-vs",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "taxes",
+      "slug": "taxes",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -109,139 +116,133 @@
       ]
     },
     {
-      "topic": "utv",
-      "slug": "utv",
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "mumbai city vs east bengal",
+      "slug": "mumbai-city-vs-east-bengal",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "john leguizamo",
+      "slug": "john-leguizamo",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "parlimen",
+      "slug": "parlimen",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "vancouver weather",
-      "slug": "vancouver-weather",
-      "traffic": 500,
+      "topic": "virat kohli",
+      "slug": "virat-kohli",
+      "traffic": 300,
       "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "patsy ramsey",
-      "slug": "patsy-ramsey",
+      "topic": "lazio vs roma",
+      "slug": "lazio-vs-roma",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rivals",
+      "slug": "rivals",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "eric fok",
-      "slug": "eric-fok",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "fire safety",
-      "slug": "fire-safety",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "alec baldwin",
-      "slug": "alec-baldwin",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "parlimen",
-      "slug": "parlimen",
+      "topic": "utv",
+      "slug": "utv",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "pelaburan",
-      "slug": "pelaburan",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bjp",
-      "slug": "bjp",
+      "topic": "list a cricket",
+      "slug": "list-a-cricket",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "international border tunnel samba",
-      "slug": "international-border-tunnel-samba",
+      "topic": "mi emirates vs dubai capitals",
+      "slug": "mi-emirates-vs-dubai-capitals",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vijay gatlewar",
-      "slug": "vijay-gatlewar",
+      "topic": "gary kirsten",
+      "slug": "gary-kirsten",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ind vs zim",
-      "slug": "ind-vs-zim",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ondas aston martin f1 partnership",
-      "slug": "ondas-aston-martin-f1-partnership",
+      "topic": "desert island discs today",
+      "slug": "desert-island-discs-today",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "daycare",
-      "slug": "daycare",
+      "topic": "rangers game today",
+      "slug": "rangers-game-today",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "pride and prejudice adaptation backlash",
-      "slug": "pride-and-prejudice-adaptation-backlash",
+      "topic": "monkey",
+      "slug": "monkey",
       "traffic": 200,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "trnsmt festival",
-      "slug": "trnsmt-festival",
+      "topic": "vancouver airport",
+      "slug": "vancouver-airport",
       "traffic": 200,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "singer",
-      "slug": "singer",
+      "topic": "george clooney",
+      "slug": "george-clooney",
       "traffic": 200,
       "geos": [
-        "GB"
+        "AU"
       ]
     }
   ]
