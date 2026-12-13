@@ -1,12 +1,29 @@
 {
-  "updated": "2026-12-13T19:01:27+00:00",
+  "updated": "2026-12-13T20:01:39+00:00",
   "items": [
     {
-      "topic": "palace vs man utd",
-      "slug": "palace-vs-man-utd",
-      "traffic": 32000,
+      "topic": "kai widdrington",
+      "slug": "kai-widdrington",
+      "traffic": 50000,
       "geos": [
-        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "real madrid - osasuna",
+      "slug": "real-madrid-osasuna",
+      "traffic": 22200,
+      "geos": [
+        "US",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "real madrid vs osasuna",
+      "slug": "real-madrid-vs-osasuna",
+      "traffic": 7200,
+      "geos": [
         "CA",
         "AU",
         "SG",
@@ -14,74 +31,96 @@
       ]
     },
     {
-      "topic": "hoffenheim vs bayern munich standings",
-      "slug": "hoffenheim-vs-bayern-munich-standings",
-      "traffic": 4500,
+      "topic": "raptors vs thunder",
+      "slug": "raptors-vs-thunder",
+      "traffic": 7000,
       "geos": [
-        "IN",
-        "GB",
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "palace vs man utd",
+      "slug": "palace-vs-man-utd",
+      "traffic": 12000,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "kyle mccord",
-      "slug": "kyle-mccord",
+      "topic": "bangladesh vs south africa",
+      "slug": "bangladesh-vs-south-africa",
+      "traffic": 4000,
+      "geos": [
+        "US",
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "mr irrelevant",
+      "slug": "mr-irrelevant",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arsenal f.c. vs afc bournemouth standings",
-      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
-      "traffic": 10000,
+      "topic": "napoli vs milan",
+      "slug": "napoli-vs-milan",
+      "traffic": 2200,
       "geos": [
-        "SG"
+        "IN",
+        "CA",
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "cbs",
-      "slug": "cbs",
+      "topic": "javokhir sindarov world chess champion",
+      "slug": "javokhir-sindarov-world-chess-champion",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "posiciones de hoffenheim contra bayern",
-      "slug": "posiciones-de-hoffenheim-contra-bayern",
+      "topic": "napoli - milan",
+      "slug": "napoli-milan",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "manu",
+      "slug": "manu",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jean-philippe mateta",
+      "slug": "jean-philippe-mateta",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "florida lottery",
+      "slug": "florida-lottery",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pat bryant",
-      "slug": "pat-bryant",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "beats",
-      "slug": "beats",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dallas cowboys game today",
-      "slug": "dallas-cowboys-game-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lamar jackson",
-      "slug": "lamar-jackson",
+      "topic": "usc vs texas tech",
+      "slug": "usc-vs-texas-tech",
       "traffic": 1000,
       "geos": [
         "US"
@@ -96,119 +135,59 @@
       ]
     },
     {
-      "topic": "sunderland a.f.c. vs nottingham forest standings",
-      "slug": "sunderland-a-f-c-vs-nottingham-forest-standings",
-      "traffic": 2000,
+      "topic": "tabby strictly",
+      "slug": "tabby-strictly",
+      "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion f.c. vs everton f.c. standings",
-      "slug": "brighton-hove-albion-f-c-vs-everton-f-c-standings",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "lee majors",
-      "slug": "lee-majors",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "raheim sanders",
-      "slug": "raheim-sanders",
-      "traffic": 700,
-      "geos": [
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "hoffenheim vs bayern",
-      "slug": "hoffenheim-vs-bayern",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "chase brown",
-      "slug": "chase-brown",
+      "topic": "austin ekeler",
+      "slug": "austin-ekeler",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jared goff",
-      "slug": "jared-goff",
+      "topic": "ol vs marseille",
+      "slug": "ol-vs-marseille",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
+      "topic": "sunderland vs nottm forest",
+      "slug": "sunderland-vs-nottm-forest",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "bigg boss 20 winner",
-      "slug": "bigg-boss-20-winner",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "will ferrell",
-      "slug": "will-ferrell",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "阿仙奴 vs 伯恩茅斯足球俱乐部积分榜",
-      "slug": "vs",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bengals",
-      "slug": "bengals",
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "football scores",
-      "slug": "football-scores",
+      "topic": "solar battery rebate",
+      "slug": "solar-battery-rebate",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "vista",
-      "slug": "vista",
-      "traffic": 300,
+      "topic": "hoffenheim vs bayern",
+      "slug": "hoffenheim-vs-bayern",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -228,24 +207,48 @@
       ]
     },
     {
-      "topic": "steve spagnuolo",
-      "slug": "steve-spagnuolo",
+      "topic": "al golden",
+      "slug": "al-golden",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "paytm",
-      "slug": "paytm",
+      "topic": "madden 27",
+      "slug": "madden-27",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "aditya roy kapoor",
+      "slug": "aditya-roy-kapoor",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "werder vs leverkusen",
-      "slug": "werder-vs-leverkusen",
+      "topic": "trisha krishnan",
+      "slug": "trisha-krishnan",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "fenerbahçe vs trabzonspor standings",
+      "slug": "fenerbahce-vs-trabzonspor-standings",
       "traffic": 200,
       "geos": [
         "IN"
