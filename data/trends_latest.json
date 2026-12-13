@@ -1,81 +1,114 @@
 {
-  "updated": "2026-12-13T18:01:31+00:00",
+  "updated": "2026-12-13T19:01:27+00:00",
   "items": [
     {
-      "topic": "terremoto",
-      "slug": "terremoto",
-      "traffic": 5000,
+      "topic": "palace vs man utd",
+      "slug": "palace-vs-man-utd",
+      "traffic": 32000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "taylor swift",
-      "slug": "taylor-swift",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
-      "traffic": 6000,
-      "geos": [
+        "IN",
+        "CA",
+        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "panthers game today",
-      "slug": "panthers-game-today",
+      "topic": "hoffenheim vs bayern munich standings",
+      "slug": "hoffenheim-vs-bayern-munich-standings",
+      "traffic": 4500,
+      "geos": [
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kyle mccord",
+      "slug": "kyle-mccord",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. vs afc bournemouth standings",
+      "slug": "arsenal-f-c-vs-afc-bournemouth-standings",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cbs",
+      "slug": "cbs",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sunderland vs nottm forest",
-      "slug": "sunderland-vs-nottm-forest",
-      "traffic": 2000,
+      "topic": "posiciones de hoffenheim contra bayern",
+      "slug": "posiciones-de-hoffenheim-contra-bayern",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "pat bryant",
+      "slug": "pat-bryant",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "beats",
+      "slug": "beats",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dallas cowboys game today",
+      "slug": "dallas-cowboys-game-today",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lamar jackson",
+      "slug": "lamar-jackson",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "coventry vs aston villa",
       "slug": "coventry-vs-aston-villa",
-      "traffic": 1500,
+      "traffic": 2000,
       "geos": [
-        "AU",
         "SG"
       ]
     },
     {
-      "topic": "hoffenheim vs bayern",
-      "slug": "hoffenheim-vs-bayern",
-      "traffic": 1300,
+      "topic": "sunderland a.f.c. vs nottingham forest standings",
+      "slug": "sunderland-a-f-c-vs-nottingham-forest-standings",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "bundesliga",
-      "slug": "bundesliga",
-      "traffic": 1000,
+      "topic": "brighton & hove albion f.c. vs everton f.c. standings",
+      "slug": "brighton-hove-albion-f-c-vs-everton-f-c-standings",
+      "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "real sociedad vs getafe",
-      "slug": "real-sociedad-vs-getafe",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
@@ -88,8 +121,17 @@
       ]
     },
     {
-      "topic": "inter vs torino",
-      "slug": "inter-vs-torino",
+      "topic": "raheim sanders",
+      "slug": "raheim-sanders",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "hoffenheim vs bayern",
+      "slug": "hoffenheim-vs-bayern",
       "traffic": 700,
       "geos": [
         "AU",
@@ -97,81 +139,40 @@
       ]
     },
     {
-      "topic": "deportivo de la coruna vs athletic bilbao",
-      "slug": "deportivo-de-la-coruna-vs-athletic-bilbao",
+      "topic": "chase brown",
+      "slug": "chase-brown",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bo bassett",
-      "slug": "bo-bassett",
+      "topic": "jared goff",
+      "slug": "jared-goff",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wcu vs virginia",
-      "slug": "wcu-vs-virginia",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jason williams volleyball",
-      "slug": "jason-williams-volleyball",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ji ye eun",
-      "slug": "ji-ye-eun",
+      "topic": "bangladesh vs south africa",
+      "slug": "bangladesh-vs-south-africa",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "fenerbahçe vs trabzonspor",
-      "slug": "fenerbahce-vs-trabzonspor",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "avengers doomsday movie",
-      "slug": "avengers-doomsday-movie",
+      "topic": "bigg boss 20 winner",
+      "slug": "bigg-boss-20-winner",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nicolas jackson",
-      "slug": "nicolas-jackson",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cunha",
-      "slug": "cunha",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bengals vs chiefs",
-      "slug": "bengals-vs-chiefs",
+      "topic": "will ferrell",
+      "slug": "will-ferrell",
       "traffic": 500,
       "geos": [
         "GB"
@@ -186,35 +187,36 @@
       ]
     },
     {
-      "topic": "titans vs lions",
-      "slug": "titans-vs-lions",
+      "topic": "bengals",
+      "slug": "bengals",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "broncos vs jets",
-      "slug": "broncos-vs-jets",
+      "topic": "football scores",
+      "slug": "football-scores",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "colts vs eagles",
-      "slug": "colts-vs-eagles",
-      "traffic": 500,
+      "topic": "vista",
+      "slug": "vista",
+      "traffic": 300,
       "geos": [
-        "CA"
+        "IN",
+        "MY"
       ]
     },
     {
-      "topic": "buccaneers vs ravens",
-      "slug": "buccaneers-vs-ravens",
+      "topic": "inter vs torino",
+      "slug": "inter-vs-torino",
       "traffic": 500,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
@@ -226,27 +228,27 @@
       ]
     },
     {
-      "topic": "kentucky volleyball",
-      "slug": "kentucky-volleyball",
+      "topic": "steve spagnuolo",
+      "slug": "steve-spagnuolo",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "randy moss",
-      "slug": "randy-moss",
+      "topic": "paytm",
+      "slug": "paytm",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "mt st mary's vs maryland",
-      "slug": "mt-st-mary-s-vs-maryland",
+      "topic": "werder vs leverkusen",
+      "slug": "werder-vs-leverkusen",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     }
   ]
