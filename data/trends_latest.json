@@ -1,38 +1,21 @@
 {
-  "updated": "2026-12-13T14:01:31+00:00",
+  "updated": "2026-12-13T15:01:29+00:00",
   "items": [
+    {
+      "topic": "hibernian vs rangers",
+      "slug": "hibernian-vs-rangers",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "arsenal vs bournemouth",
       "slug": "arsenal-vs-bournemouth",
-      "traffic": 31000,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "brighton vs everton",
-      "slug": "brighton-vs-everton",
-      "traffic": 5900,
+      "traffic": 7000,
       "geos": [
         "AU",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "inter vs torino",
-      "slug": "inter-vs-torino",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "IN",
-        "GB",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -44,16 +27,82 @@
       ]
     },
     {
-      "topic": "arnold schwarzenegger",
-      "slug": "arnold-schwarzenegger",
+      "topic": "inter vs torino",
+      "slug": "inter-vs-torino",
+      "traffic": 1900,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "brighton vs everton",
+      "slug": "brighton-vs-everton",
       "traffic": 2000,
+      "geos": [
+        "CA",
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "deportivo vs athletic",
+      "slug": "deportivo-vs-athletic",
+      "traffic": 1400,
+      "geos": [
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nationwide statement",
+      "slug": "nationwide-statement",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sunderland vs nottm forest",
+      "slug": "sunderland-vs-nottm-forest",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "atlético vs valencia",
+      "slug": "atletico-vs-valencia",
+      "traffic": 1500,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "deportivo - athletic",
+      "slug": "deportivo-athletic",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "atletico madrid",
-      "slug": "atletico-madrid",
+      "topic": "new york jets",
+      "slug": "new-york-jets",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jessica lange",
+      "slug": "jessica-lange",
       "traffic": 1000,
       "geos": [
         "US"
@@ -68,193 +117,141 @@
       ]
     },
     {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 600,
+      "topic": "dv vs gg",
+      "slug": "dv-vs-gg",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA",
-        "AU",
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "mariah carey",
-      "slug": "mariah-carey",
+      "topic": "james hill",
+      "slug": "james-hill",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "atlético vs valencia",
-      "slug": "atletico-vs-valencia",
+      "topic": "hearts vs motherwell",
+      "slug": "hearts-vs-motherwell",
       "traffic": 1000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sunderland vs nottm forest",
-      "slug": "sunderland-vs-nottm-forest",
-      "traffic": 900,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "porter airlines strike notice",
-      "slug": "porter-airlines-strike-notice",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "toronto weather",
-      "slug": "toronto-weather",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "geminids",
-      "slug": "geminids",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "george",
-      "slug": "george",
-      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "eric fok narana erdyneeva wedding",
-      "slug": "eric-fok-narana-erdyneeva-wedding",
+      "topic": "nationwide fraudulent texts festive season",
+      "slug": "nationwide-fraudulent-texts-festive-season",
       "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "emergency landing",
-      "slug": "emergency-landing",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "russia kaliningrad",
-      "slug": "russia-kaliningrad",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
       "topic": "lee majors",
       "slug": "lee-majors",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "prison",
-      "slug": "prison",
-      "traffic": 200,
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 700,
       "geos": [
-        "US"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "inter - torino",
-      "slug": "inter-torino",
-      "traffic": 200,
+      "topic": "mainz vs freiburg",
+      "slug": "mainz-vs-freiburg",
+      "traffic": 400,
       "geos": [
-        "US"
+        "US",
+        "IN"
       ]
     },
     {
-      "topic": "rosalia",
-      "slug": "rosalia",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arsenal f.c. lwn afc bournemouth",
-      "slug": "arsenal-f-c-lwn-afc-bournemouth",
+      "topic": "putin goals for nato",
+      "slug": "putin-goals-for-nato",
       "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tzolis",
+      "slug": "tzolis",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tragedi",
+      "slug": "tragedi",
+      "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "groningen vs feyenoord",
-      "slug": "groningen-vs-feyenoord",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "16",
-      "slug": "16",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "birmingham city vs liverpool",
-      "slug": "birmingham-city-vs-liverpool",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "west ham vs aston villa",
-      "slug": "west-ham-vs-aston-villa",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "openai mathematics",
-      "slug": "openai-mathematics",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "roma fc",
-      "slug": "roma-fc",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "david reinbacher",
-      "slug": "david-reinbacher",
-      "traffic": 200,
+      "topic": "snow storm",
+      "slug": "snow-storm",
+      "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "rahm emanuel",
+      "slug": "rahm-emanuel",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "maggie gyllenhaal",
+      "slug": "maggie-gyllenhaal",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mikie sherrill",
+      "slug": "mikie-sherrill",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "usmnt",
+      "slug": "usmnt",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "saddam hussein",
+      "slug": "saddam-hussein",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "press information bureau",
+      "slug": "press-information-bureau",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
