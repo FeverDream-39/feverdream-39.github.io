@@ -1,167 +1,167 @@
 {
-  "updated": "2026-12-13T23:01:43+00:00",
+  "updated": "2026-12-13T23:52:50+00:00",
   "items": [
     {
-      "topic": "mike evans",
-      "slug": "mike-evans",
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 22000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ncaa volleyball bracket",
+      "slug": "ncaa-volleyball-bracket",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "palace vs man utd",
-      "slug": "palace-vs-man-utd",
-      "traffic": 10000,
+      "topic": "fc porto vs estrela amadora standings",
+      "slug": "fc-porto-vs-estrela-amadora-standings",
+      "traffic": 1200,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "isaiah likely",
-      "slug": "isaiah-likely",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "club de fútbol cruz azul",
-      "slug": "club-de-futbol-cruz-azul",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "skattebo",
-      "slug": "skattebo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "natalie portman",
-      "slug": "natalie-portman",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "real madrid vs osasuna",
-      "slug": "real-madrid-vs-osasuna",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bangladesh vs south africa",
-      "slug": "bangladesh-vs-south-africa",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "fc porto vs estrela amadora",
-      "slug": "fc-porto-vs-estrela-amadora",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kedudukan atlético madrid lwn valencia cf",
-      "slug": "kedudukan-atletico-madrid-lwn-valencia-cf",
-      "traffic": 2000,
-      "geos": [
+        "GB",
         "MY"
       ]
     },
     {
-      "topic": "arda güler",
-      "slug": "arda-guler",
-      "traffic": 700,
+      "topic": "ducks vs maple leafs",
+      "slug": "ducks-vs-maple-leafs",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "goldie hawn",
-      "slug": "goldie-hawn",
-      "traffic": 600,
+      "topic": "stefano utoikamanu",
+      "slug": "stefano-utoikamanu",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nrl news",
+      "slug": "nrl-news",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bulls vs rockets",
+      "slug": "bulls-vs-rockets",
+      "traffic": 1200,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "blue jackets vs rangers",
-      "slug": "blue-jackets-vs-rangers",
+      "topic": "jaxon smith njigba",
+      "slug": "jaxon-smith-njigba",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jsn",
+      "slug": "jsn",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "santa fe - bucaramanga",
+      "slug": "santa-fe-bucaramanga",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "clippers vs spurs",
+      "slug": "clippers-vs-spurs",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "mitch marsh ipl retirement",
-      "slug": "mitch-marsh-ipl-retirement",
+      "topic": "angelina jolie",
+      "slug": "angelina-jolie",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "pascal siakam",
-      "slug": "pascal-siakam",
+      "topic": "tutu atwell",
+      "slug": "tutu-atwell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mercy miller",
-      "slug": "mercy-miller",
+      "topic": "kayvon thibodeaux",
+      "slug": "kayvon-thibodeaux",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "carlos espí",
-      "slug": "carlos-espi",
-      "traffic": 400,
+      "topic": "clippers - spurs",
+      "slug": "clippers-spurs",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "bernardo silva",
-      "slug": "bernardo-silva",
+      "topic": "oregon vs oregon state",
+      "slug": "oregon-vs-oregon-state",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "temperature",
+      "slug": "temperature",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tube strikes 2026",
-      "slug": "tube-strikes-2026",
+      "topic": "carlos espí",
+      "slug": "carlos-espi",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "microsoft",
+      "slug": "microsoft",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jude bellingham",
-      "slug": "jude-bellingham",
-      "traffic": 500,
+      "topic": "the six million dollar man",
+      "slug": "the-six-million-dollar-man",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -173,77 +173,77 @@
       ]
     },
     {
-      "topic": "meteor shower 2026",
-      "slug": "meteor-shower-2026",
+      "topic": "packers",
+      "slug": "packers",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rockets vs bulls",
-      "slug": "rockets-vs-bulls",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bulls vs rockets",
-      "slug": "bulls-vs-rockets",
+      "topic": "spurs vs clippers",
+      "slug": "spurs-vs-clippers",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "seahawks vs giants",
-      "slug": "seahawks-vs-giants",
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "raiders vs chargers",
-      "slug": "raiders-vs-chargers",
+      "topic": "hospital",
+      "slug": "hospital",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "pacers vs pistons",
-      "slug": "pacers-vs-pistons",
+      "topic": "fox",
+      "slug": "fox",
       "traffic": 300,
       "geos": [
-        "AU",
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "bundesliga",
-      "slug": "bundesliga",
-      "traffic": 500,
+      "topic": "nc state vs unc",
+      "slug": "nc-state-vs-unc",
+      "traffic": 200,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "porto vs estrela amadora",
-      "slug": "porto-vs-estrela-amadora",
-      "traffic": 300,
+      "topic": "college volleyball",
+      "slug": "college-volleyball",
+      "traffic": 200,
       "geos": [
-        "AU",
+        "US"
+      ]
+    },
+    {
+      "topic": "klasemen crystal palace vs manchester united f.c.",
+      "slug": "klasemen-crystal-palace-vs-manchester-united-f-c",
+      "traffic": 500,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "clavicular",
-      "slug": "clavicular",
-      "traffic": 200,
+      "topic": "usa vs jamaica",
+      "slug": "usa-vs-jamaica",
+      "traffic": 300,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     }
   ]
