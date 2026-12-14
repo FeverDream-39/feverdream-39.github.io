@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:01:40+00:00",
+  "updated": "2026-12-14T14:01:37+00:00",
   "items": [
     {
       "topic": "kim min-su",
@@ -18,27 +18,28 @@
       ]
     },
     {
-      "topic": "taylor swift 37th birthday wish",
-      "slug": "taylor-swift-37th-birthday-wish",
-      "traffic": 20000,
+      "topic": "kerala blasters vs punjab",
+      "slug": "kerala-blasters-vs-punjab",
+      "traffic": 20200,
       "geos": [
-        "US"
+        "IN",
+        "GB"
       ]
     },
     {
-      "topic": "john cena classic",
-      "slug": "john-cena-classic",
+      "topic": "eamonn holmes service belfast",
+      "slug": "eamonn-holmes-service-belfast",
       "traffic": 5000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "delivery",
-      "slug": "delivery",
-      "traffic": 10000,
+      "topic": "meteor shower melbourne",
+      "slug": "meteor-shower-melbourne",
+      "traffic": 5000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
@@ -51,88 +52,91 @@
       ]
     },
     {
-      "topic": "hyderabad cricket team vs haryana cricket team",
-      "slug": "hyderabad-cricket-team-vs-haryana-cricket-team",
+      "topic": "u17 fifa world cup",
+      "slug": "u17-fifa-world-cup",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "eamonn holmes service belfast",
-      "slug": "eamonn-holmes-service-belfast",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "meteor shower melbourne",
-      "slug": "meteor-shower-melbourne",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "the weather channel",
-      "slug": "the-weather-channel",
+      "topic": "elizabeth holmes",
+      "slug": "elizabeth-holmes",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fighter jets vs houthi drones",
-      "slug": "fighter-jets-vs-houthi-drones",
+      "topic": "waymo empty robotaxi miles",
+      "slug": "waymo-empty-robotaxi-miles",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "court",
-      "slug": "court",
-      "traffic": 500,
+      "topic": "stock",
+      "slug": "stock",
+      "traffic": 700,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dear jackpot result",
-      "slug": "dear-jackpot-result",
-      "traffic": 500,
-      "geos": [
+        "US",
         "IN"
       ]
     },
     {
       "topic": "state pension",
       "slug": "state-pension",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "m25",
-      "slug": "m25",
-      "traffic": 500,
+      "topic": "canada india trade deal immigration",
+      "slug": "canada-india-trade-deal-immigration",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "new look christmas orders halted",
-      "slug": "new-look-christmas-orders-halted",
-      "traffic": 500,
+      "topic": "li auto l8 suv",
+      "slug": "li-auto-l8-suv",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "george russell",
-      "slug": "george-russell",
+      "topic": "who killed jonbenét",
+      "slug": "who-killed-jonbenet",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kim chiu",
+      "slug": "kim-chiu",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "john stones",
+      "slug": "john-stones",
       "traffic": 500,
       "geos": [
         "GB"
@@ -147,40 +151,33 @@
       ]
     },
     {
-      "topic": "kuala terengganu",
-      "slug": "kuala-terengganu",
+      "topic": "persib vs pss",
+      "slug": "persib-vs-pss",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "clima",
-      "slug": "clima",
-      "traffic": 500,
+      "topic": "zaid ibrahim ma63 sellout remarks",
+      "slug": "zaid-ibrahim-ma63-sellout-remarks",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "playstation plus",
-      "slug": "playstation-plus",
-      "traffic": 500,
+      "topic": "youlin chen",
+      "slug": "youlin-chen",
+      "traffic": 400,
       "geos": [
-        "CA"
+        "CA",
+        "SG"
       ]
     },
     {
-      "topic": "nvidia",
-      "slug": "nvidia",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "robert pattinson",
-      "slug": "robert-pattinson",
+      "topic": "canada pension plan",
+      "slug": "canada-pension-plan",
       "traffic": 500,
       "geos": [
         "CA"
@@ -195,51 +192,59 @@
       ]
     },
     {
-      "topic": "who killed jonbenét",
-      "slug": "who-killed-jonbenet",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "electric vehicle",
-      "slug": "electric-vehicle",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "lee lam thye",
-      "slug": "lee-lam-thye",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "youlin chen",
-      "slug": "youlin-chen",
+      "topic": "arabella stanton",
+      "slug": "arabella-stanton",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lisa cook",
-      "slug": "lisa-cook",
+      "topic": "ufc 336 fight card",
+      "slug": "ufc-336-fight-card",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "gma deals and steals today",
+      "slug": "gma-deals-and-steals-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "angel reese",
+      "slug": "angel-reese",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "carre otis",
+      "slug": "carre-otis",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the walking dead: daryl dixon",
+      "slug": "the-walking-dead-daryl-dixon",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "accountant",
+      "slug": "accountant",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
