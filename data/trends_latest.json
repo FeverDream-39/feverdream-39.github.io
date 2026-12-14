@@ -1,85 +1,87 @@
 {
-  "updated": "2026-12-14T19:01:47+00:00",
+  "updated": "2026-12-14T20:01:54+00:00",
   "items": [
     {
-      "topic": "christian barmore",
-      "slug": "christian-barmore",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "oracle stock",
-      "slug": "oracle-stock",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sabres vs senators",
-      "slug": "sabres-vs-senators",
-      "traffic": 4000,
+      "topic": "hull vs spurs",
+      "slug": "hull-vs-spurs",
+      "traffic": 9700,
       "geos": [
         "US",
-        "CA"
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "commander banned cards",
-      "slug": "commander-banned-cards",
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
+      "traffic": 3400,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
       "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "lanorris sellers",
-      "slug": "lanorris-sellers",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ap top 25 basketball",
-      "slug": "ap-top-25-basketball",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ilt20",
-      "slug": "ilt20",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "microsoft outages",
-      "slug": "microsoft-outages",
-      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ap poll basketball",
-      "slug": "ap-poll-basketball",
-      "traffic": 1000,
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "espanyol vs celta",
+      "slug": "espanyol-vs-celta",
+      "traffic": 1400,
+      "geos": [
+        "US",
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "blake miller",
+      "slug": "blake-miller",
+      "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "rcd espanyol - celta de vigo",
+      "slug": "rcd-espanyol-celta-de-vigo",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "microsoft",
+      "slug": "microsoft",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "benfica vs braga",
+      "slug": "benfica-vs-braga",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "GB"
       ]
     },
     {
@@ -92,8 +94,16 @@
       ]
     },
     {
-      "topic": "tommy robinson court",
-      "slug": "tommy-robinson-court",
+      "topic": "justin timberlake documentary 2026",
+      "slug": "justin-timberlake-documentary-2026",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "harry potter tv series",
+      "slug": "harry-potter-tv-series",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -108,33 +118,42 @@
       ]
     },
     {
-      "topic": "besiktas",
-      "slug": "besiktas",
-      "traffic": 600,
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 800,
       "geos": [
-        "CA",
-        "GB"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "the hunt for gollum",
-      "slug": "the-hunt-for-gollum",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "hunger games prequel dropped theaters",
-      "slug": "hunger-games-prequel-dropped-theaters",
+      "topic": "ryan williams",
+      "slug": "ryan-williams",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "josh holloway tracker season 4",
-      "slug": "josh-holloway-tracker-season-4",
+      "topic": "gta 6 ps5 discount",
+      "slug": "gta-6-ps5-discount",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bud dupree",
+      "slug": "bud-dupree",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "skydive",
+      "slug": "skydive",
       "traffic": 500,
       "geos": [
         "US"
@@ -157,6 +176,14 @@
       ]
     },
     {
+      "topic": "temp",
+      "slug": "temp",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "nissan skyline 2027",
       "slug": "nissan-skyline-2027",
       "traffic": 1000,
@@ -165,44 +192,19 @@
       ]
     },
     {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "robert pattinson",
-      "slug": "robert-pattinson",
+      "topic": "canadian airports luggage tag taskforce",
+      "slug": "canadian-airports-luggage-tag-taskforce",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "pippa middleton",
-      "slug": "pippa-middleton",
+      "topic": "sparta prague",
+      "slug": "sparta-prague",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "flowing fists release date",
-      "slug": "flowing-fists-release-date",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "meteor",
-      "slug": "meteor",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -214,32 +216,40 @@
       ]
     },
     {
-      "topic": "ipl auction",
-      "slug": "ipl-auction",
+      "topic": "varanasi rajamouli",
+      "slug": "varanasi-rajamouli",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "owais yaqoob vs rizwan ali",
-      "slug": "owais-yaqoob-vs-rizwan-ali",
+      "topic": "srinagar temperature",
+      "slug": "srinagar-temperature",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "efl cup",
-      "slug": "efl-cup",
+      "topic": "rich knighton",
+      "slug": "rich-knighton",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "toty vote fc 27",
-      "slug": "toty-vote-fc-27",
+      "topic": "zaire",
+      "slug": "zaire",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "team of the year",
+      "slug": "team-of-the-year",
       "traffic": 200,
       "geos": [
         "GB"
