@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-14T02:01:39+00:00",
+  "updated": "2026-12-14T03:01:39+00:00",
   "items": [
-    {
-      "topic": "météo pour demain",
-      "slug": "meteo-pour-demain",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "pat cummins",
       "slug": "pat-cummins",
@@ -26,33 +18,17 @@
       ]
     },
     {
-      "topic": "coles supermarkets",
-      "slug": "coles-supermarkets",
+      "topic": "leafs score",
+      "slug": "leafs-score",
       "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "hailee steinfeld",
-      "slug": "hailee-steinfeld",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 1700,
+      "traffic": 2000,
       "geos": [
         "GB",
         "SG",
@@ -60,114 +36,9 @@
       ]
     },
     {
-      "topic": "indonesia vs cambodia",
-      "slug": "indonesia-vs-cambodia",
+      "topic": "luis romo",
+      "slug": "luis-romo",
       "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "maple leafs score",
-      "slug": "maple-leafs-score",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "porter airlines strike update",
-      "slug": "porter-airlines-strike-update",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "météo demain",
-      "slug": "meteo-demain",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "waymo",
-      "slug": "waymo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "playstation plus",
-      "slug": "playstation-plus",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "principal outage",
-      "slug": "principal-outage",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "microsoft azure outage",
-      "slug": "microsoft-azure-outage",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "guadalajara - cruz azul",
-      "slug": "guadalajara-cruz-azul",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "origin subsidiary 1bill data breach",
-      "slug": "origin-subsidiary-1bill-data-breach",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "greg rousseau",
-      "slug": "greg-rousseau",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kevin zeitler",
-      "slug": "kevin-zeitler",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "terrel bernard",
-      "slug": "terrel-bernard",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snow storm",
-      "slug": "snow-storm",
-      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -175,74 +46,205 @@
     {
       "topic": "packers vs bills",
       "slug": "packers-vs-bills",
-      "traffic": 500,
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
-      "slug": "western-illinois-leathernecks-men-s-basketball-vs-iowa-hawkeyes-men-s",
-      "traffic": 200,
+      "topic": "microsoft azure outage",
+      "slug": "microsoft-azure-outage",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "israel protests",
+      "slug": "israel-protests",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jj watt",
+      "slug": "jj-watt",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "julia roberts",
-      "slug": "julia-roberts",
-      "traffic": 200,
+      "topic": "spurs game tonight",
+      "slug": "spurs-game-tonight",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "lilibet charlotte fast runners",
-      "slug": "lilibet-charlotte-fast-runners",
-      "traffic": 200,
+      "topic": "avery johnson",
+      "slug": "avery-johnson",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "ben gvir",
-      "slug": "ben-gvir",
-      "traffic": 200,
+      "topic": "icon siam",
+      "slug": "icon-siam",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "serica energy",
-      "slug": "serica-energy",
-      "traffic": 200,
+      "topic": "microsoft outage",
+      "slug": "microsoft-outage",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
+      ]
+    },
+    {
+      "topic": "justin langer test cricket criticism",
+      "slug": "justin-langer-test-cricket-criticism",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "victor wembanyama",
+      "slug": "victor-wembanyama",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "carter bryant",
+      "slug": "carter-bryant",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spurs score",
+      "slug": "spurs-score",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "diego campillo",
+      "slug": "diego-campillo",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hilary duff",
+      "slug": "hilary-duff",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jer vs nam",
+      "slug": "jer-vs-nam",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "gavin mckenna",
+      "slug": "gavin-mckenna",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bills vs packers",
+      "slug": "bills-vs-packers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "trevor gleeson",
+      "slug": "trevor-gleeson",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "guadalajara vs cruz azul",
+      "slug": "guadalajara-vs-cruz-azul",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "SG"
       ]
     },
     {
       "topic": "multiple citizenship",
       "slug": "multiple-citizenship",
-      "traffic": 200,
+      "traffic": 400,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "tales of the abyss remake",
-      "slug": "tales-of-the-abyss-remake",
+      "topic": "nicolas ibañez",
+      "slug": "nicolas-ibanez",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "josh jacobs",
-      "slug": "josh-jacobs",
+      "topic": "roberto alvarado",
+      "slug": "roberto-alvarado",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "tobias harris",
+      "slug": "tobias-harris",
+      "traffic": 200,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "nepal vs canada",
+      "slug": "nepal-vs-canada",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
