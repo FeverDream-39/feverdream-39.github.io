@@ -1,63 +1,82 @@
 {
-  "updated": "2026-12-14T18:01:35+00:00",
+  "updated": "2026-12-14T19:01:47+00:00",
   "items": [
     {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 21000,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 3400,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "the hunt for gollum",
-      "slug": "the-hunt-for-gollum",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "usc trojans men's basketball vs texas tech red raiders men's basketball",
-      "slug": "usc-trojans-men-s-basketball-vs-texas-tech-red-raiders-men-s-basketbal",
+      "topic": "christian barmore",
+      "slug": "christian-barmore",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dax",
-      "slug": "dax",
+      "topic": "oracle stock",
+      "slug": "oracle-stock",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sabres vs senators",
+      "slug": "sabres-vs-senators",
+      "traffic": 4000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "commander banned cards",
+      "slug": "commander-banned-cards",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lanorris sellers",
+      "slug": "lanorris-sellers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ap top 25 basketball",
+      "slug": "ap-top-25-basketball",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ilt20",
+      "slug": "ilt20",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
+      "topic": "microsoft outages",
+      "slug": "microsoft-outages",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "atalanta - genoa",
-      "slug": "atalanta-genoa",
+      "topic": "ap poll basketball",
+      "slug": "ap-poll-basketball",
       "traffic": 1000,
       "geos": [
         "US"
@@ -73,11 +92,11 @@
       ]
     },
     {
-      "topic": "finn allen",
-      "slug": "finn-allen",
+      "topic": "tommy robinson court",
+      "slug": "tommy-robinson-court",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -89,56 +108,33 @@
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cheese",
-      "slug": "cheese",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "li auto l8 suv",
-      "slug": "li-auto-l8-suv",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "mayor of kingstown",
-      "slug": "mayor-of-kingstown",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "besiktas",
       "slug": "besiktas",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "the hunt for gollum",
+      "slug": "the-hunt-for-gollum",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hunger games prequel dropped theaters",
+      "slug": "hunger-games-prequel-dropped-theaters",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "teslarati",
-      "slug": "teslarati",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "burger king snoopy beanie",
-      "slug": "burger-king-snoopy-beanie",
+      "topic": "josh holloway tracker season 4",
+      "slug": "josh-holloway-tracker-season-4",
       "traffic": 500,
       "geos": [
         "US"
@@ -161,59 +157,20 @@
       ]
     },
     {
-      "topic": "ios 27.3 release date",
-      "slug": "ios-27-3-release-date",
-      "traffic": 500,
+      "topic": "nissan skyline 2027",
+      "slug": "nissan-skyline-2027",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "karim janat",
-      "slug": "karim-janat",
-      "traffic": 500,
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 600,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mtg commander banned",
-      "slug": "mtg-commander-banned",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "racing post",
-      "slug": "racing-post",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cammy devlin",
-      "slug": "cammy-devlin",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nico raskin",
-      "slug": "nico-raskin",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "islamophobia",
-      "slug": "islamophobia",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "AU",
+        "MY"
       ]
     },
     {
@@ -225,16 +182,16 @@
       ]
     },
     {
-      "topic": "ben affleck",
-      "slug": "ben-affleck",
-      "traffic": 500,
+      "topic": "pippa middleton",
+      "slug": "pippa-middleton",
+      "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "presumed innocent",
-      "slug": "presumed-innocent",
+      "topic": "flowing fists release date",
+      "slug": "flowing-fists-release-date",
       "traffic": 200,
       "geos": [
         "US"
@@ -246,6 +203,46 @@
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "mnrb holdings bhd",
+      "slug": "mnrb-holdings-bhd",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ipl auction",
+      "slug": "ipl-auction",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "owais yaqoob vs rizwan ali",
+      "slug": "owais-yaqoob-vs-rizwan-ali",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "efl cup",
+      "slug": "efl-cup",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "toty vote fc 27",
+      "slug": "toty-vote-fc-27",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
