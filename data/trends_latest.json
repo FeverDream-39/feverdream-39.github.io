@@ -1,58 +1,49 @@
 {
-  "updated": "2026-12-14T01:01:32+00:00",
+  "updated": "2026-12-14T02:01:39+00:00",
   "items": [
     {
-      "topic": "john ramsey now",
-      "slug": "john-ramsey-now",
+      "topic": "météo pour demain",
+      "slug": "meteo-pour-demain",
       "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "real madrid vs osasuna standings",
-      "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 7000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "49ers standings",
-      "slug": "49ers-standings",
-      "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "woolworths update",
-      "slug": "woolworths-update",
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs ac milan",
+      "slug": "ssc-napoli-vs-ac-milan",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "coles supermarkets",
+      "slug": "coles-supermarkets",
       "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "packers schedule",
-      "slug": "packers-schedule",
-      "traffic": 2000,
+      "topic": "real madrid vs osasuna standings",
+      "slug": "real-madrid-vs-osasuna-standings",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "taylor sheridan",
-      "slug": "taylor-sheridan",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "matthew stafford",
-      "slug": "matthew-stafford",
+      "topic": "hailee steinfeld",
+      "slug": "hailee-steinfeld",
       "traffic": 2000,
       "geos": [
         "US"
@@ -61,41 +52,65 @@
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 1100,
+      "traffic": 1700,
       "geos": [
-        "IN",
         "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ssc napoli vs ac milan",
-      "slug": "ssc-napoli-vs-ac-milan",
+      "topic": "indonesia vs cambodia",
+      "slug": "indonesia-vs-cambodia",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
+      "topic": "maple leafs score",
+      "slug": "maple-leafs-score",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "christian watson",
-      "slug": "christian-watson",
+      "topic": "porter airlines strike update",
+      "slug": "porter-airlines-strike-update",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "météo demain",
+      "slug": "meteo-demain",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "waymo",
+      "slug": "waymo",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "duke women's soccer",
-      "slug": "duke-women-s-soccer",
+      "topic": "playstation plus",
+      "slug": "playstation-plus",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "principal outage",
+      "slug": "principal-outage",
       "traffic": 1000,
       "geos": [
         "US"
@@ -110,140 +125,124 @@
       ]
     },
     {
-      "topic": "green bay packers",
-      "slug": "green-bay-packers",
+      "topic": "guadalajara - cruz azul",
+      "slug": "guadalajara-cruz-azul",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "origin subsidiary 1bill data breach",
+      "slug": "origin-subsidiary-1bill-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "greg rousseau",
+      "slug": "greg-rousseau",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kevin zeitler",
+      "slug": "kevin-zeitler",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "terrel bernard",
+      "slug": "terrel-bernard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "snow storm",
+      "slug": "snow-storm",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "packers vs bills",
       "slug": "packers-vs-bills",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "dj moore",
-      "slug": "dj-moore",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "49ers record",
-      "slug": "49ers-record",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hawker centre",
-      "slug": "hawker-centre",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "today temperature",
-      "slug": "today-temperature",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ssc napoli vs ac milan standings",
-      "slug": "ssc-napoli-vs-ac-milan-standings",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "the six million dollar man",
-      "slug": "the-six-million-dollar-man",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "morgan rielly",
-      "slug": "morgan-rielly",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "leo carlsson",
-      "slug": "leo-carlsson",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "reese witherspoon",
-      "slug": "reese-witherspoon",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "demolition",
-      "slug": "demolition",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fc porto vs estrela amadora standings",
-      "slug": "fc-porto-vs-estrela-amadora-standings",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "tarkov servers",
-      "slug": "tarkov-servers",
+      "topic": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
+      "slug": "western-illinois-leathernecks-men-s-basketball-vs-iowa-hawkeyes-men-s",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bad day cameron diaz",
-      "slug": "bad-day-cameron-diaz",
+      "topic": "julia roberts",
+      "slug": "julia-roberts",
       "traffic": 200,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "lilibet charlotte fast runners",
+      "slug": "lilibet-charlotte-fast-runners",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ben gvir",
+      "slug": "ben-gvir",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "serica energy",
+      "slug": "serica-energy",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "multiple citizenship",
+      "slug": "multiple-citizenship",
+      "traffic": 200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "tales of the abyss remake",
+      "slug": "tales-of-the-abyss-remake",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "josh jacobs",
+      "slug": "josh-jacobs",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]

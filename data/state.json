@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/pat-cummins/",
+    "https://feverdream-39.github.io/real-madrid-vs-osasuna-standings/"
+  ],
   "daily": {
-    "2026-12-14": 0
+    "2026-12-14": 2
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
