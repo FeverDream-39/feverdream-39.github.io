@@ -1,143 +1,83 @@
 {
-  "updated": "2026-12-14T17:01:37+00:00",
+  "updated": "2026-12-14T18:01:35+00:00",
   "items": [
     {
-      "topic": "ten commandments",
-      "slug": "ten-commandments",
-      "traffic": 20000,
+      "topic": "who killed jonbenet",
+      "slug": "who-killed-jonbenet",
+      "traffic": 21000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "geminid meteor shower",
-      "slug": "geminid-meteor-shower",
-      "traffic": 5000,
-      "geos": [
+        "US",
         "AU"
       ]
     },
     {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 3000,
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 3400,
       "geos": [
-        "AU",
-        "SG"
+        "US",
+        "IN",
+        "CA",
+        "MY"
       ]
     },
     {
-      "topic": "olivia ponton",
-      "slug": "olivia-ponton",
-      "traffic": 2000,
+      "topic": "the hunt for gollum",
+      "slug": "the-hunt-for-gollum",
+      "traffic": 3200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tampa international airport",
-      "slug": "tampa-international-airport",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "medicaid work requirements",
-      "slug": "medicaid-work-requirements",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mtg commander update",
-      "slug": "mtg-commander-update",
-      "traffic": 2200,
-      "geos": [
+        "US",
         "CA",
         "GB"
       ]
     },
     {
-      "topic": "ferrari f1 fred vasseur",
-      "slug": "ferrari-f1-fred-vasseur",
+      "topic": "usc trojans men's basketball vs texas tech red raiders men's basketball",
+      "slug": "usc-trojans-men-s-basketball-vs-texas-tech-red-raiders-men-s-basketbal",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dax",
+      "slug": "dax",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "gaziantep vs beşiktaş",
-      "slug": "gaziantep-vs-besiktas",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "eskimo curlew",
-      "slug": "eskimo-curlew",
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "chess",
-      "slug": "chess",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather chicago",
-      "slug": "weather-chicago",
+      "topic": "atalanta - genoa",
+      "slug": "atalanta-genoa",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mtg news",
-      "slug": "mtg-news",
-      "traffic": 1000,
+      "topic": "youlin chen",
+      "slug": "youlin-chen",
+      "traffic": 1200,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "india women vs england women",
-      "slug": "india-women-vs-england-women",
+      "topic": "finn allen",
+      "slug": "finn-allen",
       "traffic": 1000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "g20 summit",
-      "slug": "g20-summit",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chloe watson trial",
-      "slug": "chloe-watson-trial",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "covid variant perijove",
-      "slug": "covid-variant-perijove",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -149,8 +89,16 @@
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cheese",
+      "slug": "cheese",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -165,33 +113,32 @@
       ]
     },
     {
-      "topic": "who killed jonbenét",
-      "slug": "who-killed-jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "sacred heart basketball",
-      "slug": "sacred-heart-basketball",
+      "topic": "mayor of kingstown",
+      "slug": "mayor-of-kingstown",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kenny smith",
-      "slug": "kenny-smith",
+      "topic": "besiktas",
+      "slug": "besiktas",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "teslarati",
+      "slug": "teslarati",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "burger king snoopy beanie",
+      "slug": "burger-king-snoopy-beanie",
       "traffic": 500,
       "geos": [
         "US"
@@ -214,12 +161,11 @@
       ]
     },
     {
-      "topic": "youlin chen",
-      "slug": "youlin-chen",
-      "traffic": 700,
+      "topic": "ios 27.3 release date",
+      "slug": "ios-27-3-release-date",
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
@@ -231,19 +177,75 @@
       ]
     },
     {
-      "topic": "rachel riley",
-      "slug": "rachel-riley",
+      "topic": "mtg commander banned",
+      "slug": "mtg-commander-banned",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "state pension christmas payment dates",
-      "slug": "state-pension-christmas-payment-dates",
+      "topic": "racing post",
+      "slug": "racing-post",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "cammy devlin",
+      "slug": "cammy-devlin",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nico raskin",
+      "slug": "nico-raskin",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "islamophobia",
+      "slug": "islamophobia",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "robert pattinson",
+      "slug": "robert-pattinson",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ben affleck",
+      "slug": "ben-affleck",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "presumed innocent",
+      "slug": "presumed-innocent",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "meteor",
+      "slug": "meteor",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
