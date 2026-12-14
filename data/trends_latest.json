@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-14T14:01:37+00:00",
+  "updated": "2026-12-14T14:24:59+00:00",
   "items": [
-    {
-      "topic": "kim min-su",
-      "slug": "kim-min-su",
-      "traffic": 100000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "facebook instagram outage",
       "slug": "facebook-instagram-outage",
@@ -18,12 +10,11 @@
       ]
     },
     {
-      "topic": "kerala blasters vs punjab",
-      "slug": "kerala-blasters-vs-punjab",
-      "traffic": 20200,
+      "topic": "facebook whatsapp outage",
+      "slug": "facebook-whatsapp-outage",
+      "traffic": 50000,
       "geos": [
-        "IN",
-        "GB"
+        "MY"
       ]
     },
     {
@@ -45,18 +36,9 @@
     {
       "topic": "fred vasseur",
       "slug": "fred-vasseur",
-      "traffic": 3000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "u17 fifa world cup",
-      "slug": "u17-fifa-world-cup",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
@@ -68,20 +50,11 @@
       ]
     },
     {
-      "topic": "waymo empty robotaxi miles",
-      "slug": "waymo-empty-robotaxi-miles",
+      "topic": "mtg commander update",
+      "slug": "mtg-commander-update",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "stock",
-      "slug": "stock",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "IN"
       ]
     },
     {
@@ -93,11 +66,13 @@
       ]
     },
     {
-      "topic": "canada india trade deal immigration",
-      "slug": "canada-india-trade-deal-immigration",
-      "traffic": 1000,
+      "topic": "kim chiu",
+      "slug": "kim-chiu",
+      "traffic": 500,
       "geos": [
-        "CA"
+        "US",
+        "CA",
+        "AU"
       ]
     },
     {
@@ -117,13 +92,27 @@
       ]
     },
     {
-      "topic": "kim chiu",
-      "slug": "kim-chiu",
-      "traffic": 400,
+      "topic": "politics",
+      "slug": "politics",
+      "traffic": 500,
       "geos": [
-        "US",
-        "CA",
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "carre otis",
+      "slug": "carre-otis",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -135,44 +124,45 @@
       ]
     },
     {
-      "topic": "john stones",
-      "slug": "john-stones",
+      "topic": "youlin chen",
+      "slug": "youlin-chen",
+      "traffic": 500,
+      "geos": [
+        "CA",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "gate 2027",
+      "slug": "gate-2027",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "adkr vs dc",
+      "slug": "adkr-vs-dc",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "drumsheds london",
+      "slug": "drumsheds-london",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "persib bandung vs pss",
-      "slug": "persib-bandung-vs-pss",
-      "traffic": 1000,
+      "topic": "john stones",
+      "slug": "john-stones",
+      "traffic": 500,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "persib vs pss",
-      "slug": "persib-vs-pss",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "zaid ibrahim ma63 sellout remarks",
-      "slug": "zaid-ibrahim-ma63-sellout-remarks",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "youlin chen",
-      "slug": "youlin-chen",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "SG"
+        "GB"
       ]
     },
     {
@@ -184,6 +174,14 @@
       ]
     },
     {
+      "topic": "robert pattinson",
+      "slug": "robert-pattinson",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "ben affleck",
       "slug": "ben-affleck",
       "traffic": 500,
@@ -192,8 +190,8 @@
       ]
     },
     {
-      "topic": "arabella stanton",
-      "slug": "arabella-stanton",
+      "topic": "xbox gta 6 achievement bans",
+      "slug": "xbox-gta-6-achievement-bans",
       "traffic": 200,
       "geos": [
         "US"
@@ -208,6 +206,22 @@
       ]
     },
     {
+      "topic": "arabella stanton",
+      "slug": "arabella-stanton",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stock",
+      "slug": "stock",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "gma deals and steals today",
       "slug": "gma-deals-and-steals-today",
       "traffic": 200,
@@ -216,27 +230,11 @@
       ]
     },
     {
-      "topic": "angel reese",
-      "slug": "angel-reese",
-      "traffic": 200,
+      "topic": "meteor shower malaysia",
+      "slug": "meteor-shower-malaysia",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "carre otis",
-      "slug": "carre-otis",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the walking dead: daryl dixon",
-      "slug": "the-walking-dead-daryl-dixon",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
