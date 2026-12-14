@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/green-bay-packers-standings/",
+    "https://feverdream-39.github.io/tube-strikes/"
+  ],
   "daily": {
-    "2026-12-14": 4
+    "2026-12-14": 6
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

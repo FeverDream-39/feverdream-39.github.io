@@ -1,21 +1,12 @@
 {
-  "updated": "2026-12-14T07:01:34+00:00",
+  "updated": "2026-12-14T08:01:41+00:00",
   "items": [
     {
-      "topic": "is instagram down",
-      "slug": "is-instagram-down",
-      "traffic": 70000,
+      "topic": "instagram down",
+      "slug": "instagram-down",
+      "traffic": 50000,
       "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kolkata",
-      "slug": "kolkata",
-      "traffic": 20000,
-      "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
@@ -27,27 +18,11 @@
       ]
     },
     {
-      "topic": "flood warning toronto",
-      "slug": "flood-warning-toronto",
+      "topic": "toronto flood warning",
+      "slug": "toronto-flood-warning",
       "traffic": 10000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "new orleans pelicans vs sacramento kings",
-      "slug": "new-orleans-pelicans-vs-sacramento-kings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trump news",
-      "slug": "trump-news",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -59,44 +34,44 @@
       ]
     },
     {
-      "topic": "buffalo bills standings",
-      "slug": "buffalo-bills-standings",
+      "topic": "green bay packers standings",
+      "slug": "green-bay-packers-standings",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "icon siam",
-      "slug": "icon-siam",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "tarkov maintenance",
-      "slug": "tarkov-maintenance",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "indigo",
       "slug": "indigo",
-      "traffic": 3000,
+      "traffic": 4000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "cambodia national cricket team vs indonesia national cricket team match scorecard",
-      "slug": "cambodia-national-cricket-team-vs-indonesia-national-cricket-team-matc",
+      "topic": "clat result 2027",
+      "slug": "clat-result-2027",
       "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "bbc licence fee non payment decriminalisation",
+      "slug": "bbc-licence-fee-non-payment-decriminalisation",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tube strikes",
+      "slug": "tube-strikes",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -108,11 +83,27 @@
       ]
     },
     {
+      "topic": "ukraine",
+      "slug": "ukraine",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "sydney weather",
       "slug": "sydney-weather",
       "traffic": 2000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "codex",
+      "slug": "codex",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -124,65 +115,24 @@
       ]
     },
     {
-      "topic": "willer ditta",
-      "slug": "willer-ditta",
+      "topic": "cancer horoscope today",
+      "slug": "cancer-horoscope-today",
       "traffic": 1000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "telegram",
-      "slug": "telegram",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "helikopter",
-      "slug": "helikopter",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "canada vs nepal",
-      "slug": "canada-vs-nepal",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
+      "topic": "canada india trade deal",
+      "slug": "canada-india-trade-deal",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "tick bite meat allergy australia",
-      "slug": "tick-bite-meat-allergy-australia",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael crosby cfmeu royal commission",
-      "slug": "michael-crosby-cfmeu-royal-commission",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "instagram crash",
-      "slug": "instagram-crash",
+      "topic": "mariah carey",
+      "slug": "mariah-carey",
       "traffic": 500,
       "geos": [
         "US"
@@ -197,44 +147,51 @@
       ]
     },
     {
-      "topic": "cancer horoscope today",
-      "slug": "cancer-horoscope-today",
+      "topic": "latest ott releases",
+      "slug": "latest-ott-releases",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "wealth",
-      "slug": "wealth",
+      "topic": "ipo",
+      "slug": "ipo",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "bhuvneshwar kumar",
-      "slug": "bhuvneshwar-kumar",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tube strikes",
-      "slug": "tube-strikes",
+      "topic": "joanne young",
+      "slug": "joanne-young",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kings vs pelicans",
-      "slug": "kings-vs-pelicans",
-      "traffic": 400,
+      "topic": "playstation free single player game",
+      "slug": "playstation-free-single-player-game",
+      "traffic": 500,
       "geos": [
-        "GB",
-        "SG"
+        "GB"
+      ]
+    },
+    {
+      "topic": "rockstar games",
+      "slug": "rockstar-games",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "east coast rail line",
+      "slug": "east-coast-rail-line",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -243,6 +200,46 @@
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "dale steyn glenn maxwell bbl",
+      "slug": "dale-steyn-glenn-maxwell-bbl",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sydney metro",
+      "slug": "sydney-metro",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "angelina jolie",
+      "slug": "angelina-jolie",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "xqc",
+      "slug": "xqc",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cruz azul campeonatos",
+      "slug": "cruz-azul-campeonatos",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
