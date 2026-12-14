@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-14T15:01:41+00:00",
+  "updated": "2026-12-14T16:01:36+00:00",
   "items": [
-    {
-      "topic": "toronto weather flooding",
-      "slug": "toronto-weather-flooding",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "facebook whatsapp outage",
       "slug": "facebook-whatsapp-outage",
@@ -18,8 +10,16 @@
       ]
     },
     {
-      "topic": "meteor shower melbourne",
-      "slug": "meteor-shower-melbourne",
+      "topic": "clat 2027 provisional allotment list",
+      "slug": "clat-2027-provisional-allotment-list",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "geminid meteor shower",
+      "slug": "geminid-meteor-shower",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -35,43 +35,35 @@
       ]
     },
     {
-      "topic": "jamey johnson cancelled tour dates",
-      "slug": "jamey-johnson-cancelled-tour-dates",
+      "topic": "chess",
+      "slug": "chess",
       "traffic": 2000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "regina king",
-      "slug": "regina-king",
+      "topic": "medicaid work requirements",
+      "slug": "medicaid-work-requirements",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "politics",
-      "slug": "politics",
+      "topic": "monica crowley",
+      "slug": "monica-crowley",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dc vs adkr",
-      "slug": "dc-vs-adkr",
-      "traffic": 1000,
+      "topic": "persib vs pss sleman standings",
+      "slug": "persib-vs-pss-sleman-standings",
+      "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "drumsheds closing",
-      "slug": "drumsheds-closing",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -91,32 +83,16 @@
       ]
     },
     {
-      "topic": "sophia bush",
-      "slug": "sophia-bush",
+      "topic": "tampa international airport",
+      "slug": "tampa-international-airport",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ba stock",
-      "slug": "ba-stock",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "xbox gta 6 achievement bans",
-      "slug": "xbox-gta-6-achievement-bans",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ufc 336 fight card",
-      "slug": "ufc-336-fight-card",
+      "topic": "australia",
+      "slug": "australia",
       "traffic": 500,
       "geos": [
         "US"
@@ -141,31 +117,55 @@
     {
       "topic": "youlin chen",
       "slug": "youlin-chen",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "gate",
-      "slug": "gate",
+      "topic": "india us trade deal",
+      "slug": "india-us-trade-deal",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "abu dhabi knight riders vs dubai capitals match scorecard",
-      "slug": "abu-dhabi-knight-riders-vs-dubai-capitals-match-scorecard",
+      "topic": "realme 17 ultra",
+      "slug": "realme-17-ultra",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "arsenal transfer news",
-      "slug": "arsenal-transfer-news",
+      "topic": "covid variant perijove",
+      "slug": "covid-variant-perijove",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "russia holiday truce ukraine warning",
+      "slug": "russia-holiday-truce-ukraine-warning",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fa trophy draw",
+      "slug": "fa-trophy-draw",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "new look cyber attack",
+      "slug": "new-look-cyber-attack",
       "traffic": 500,
       "geos": [
         "GB"
@@ -180,16 +180,17 @@
       ]
     },
     {
-      "topic": "trump iran war",
-      "slug": "trump-iran-war",
-      "traffic": 500,
+      "topic": "cai",
+      "slug": "cai",
+      "traffic": 400,
       "geos": [
-        "CA"
+        "IN",
+        "MY"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "g20 countries",
+      "slug": "g20-countries",
       "traffic": 500,
       "geos": [
         "CA"
@@ -212,35 +213,35 @@
       ]
     },
     {
-      "topic": "sls stock",
-      "slug": "sls-stock",
+      "topic": "butch jones",
+      "slug": "butch-jones",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "philippe laffont",
-      "slug": "philippe-laffont",
+      "topic": "orcl",
+      "slug": "orcl",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arabella stanton",
-      "slug": "arabella-stanton",
+      "topic": "ps5 pro",
+      "slug": "ps5-pro",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mnrb holdings bhd",
-      "slug": "mnrb-holdings-bhd",
-      "traffic": 500,
+      "topic": "netflix stock",
+      "slug": "netflix-stock",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     }
   ]
