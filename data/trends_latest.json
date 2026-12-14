@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T10:01:39+00:00",
+  "updated": "2026-12-14T11:01:35+00:00",
   "items": [
     {
       "topic": "instagram outages",
@@ -10,32 +10,19 @@
       ]
     },
     {
-      "topic": "whatsapp down",
-      "slug": "whatsapp-down",
+      "topic": "whatsapp outage",
+      "slug": "whatsapp-outage",
       "traffic": 20000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "fred vasseur",
-      "slug": "fred-vasseur",
-      "traffic": 3600,
-      "geos": [
-        "US",
-        "IN",
-        "AU",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "toronto flood warning",
-      "slug": "toronto-flood-warning",
+      "topic": "kerala lottery result today live",
+      "slug": "kerala-lottery-result-today-live",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -47,27 +34,62 @@
       ]
     },
     {
-      "topic": "russian cyber attack",
-      "slug": "russian-cyber-attack",
+      "topic": "weather near me",
+      "slug": "weather-near-me",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fred vasseur",
+      "slug": "fred-vasseur",
+      "traffic": 3100,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "porter airlines strike",
+      "slug": "porter-airlines-strike",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "delivery",
+      "slug": "delivery",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "glazer ownership of manchester united",
+      "slug": "glazer-ownership-of-manchester-united",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "when will australian heatwave break",
-      "slug": "when-will-australian-heatwave-break",
-      "traffic": 2000,
+      "topic": "miles teller",
+      "slug": "miles-teller",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "delivery",
-      "slug": "delivery",
-      "traffic": 2000,
+      "topic": "ben affleck jennifer garner samuel",
+      "slug": "ben-affleck-jennifer-garner-samuel",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -76,16 +98,6 @@
       "traffic": 2000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 900,
-      "geos": [
-        "AU",
-        "GB",
-        "MY"
       ]
     },
     {
@@ -98,6 +110,31 @@
       ]
     },
     {
+      "topic": "jamie carragher",
+      "slug": "jamie-carragher",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "manchester city financial breaches appeal",
+      "slug": "manchester-city-financial-breaches-appeal",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
       "topic": "india canada trade deal immigration",
       "slug": "india-canada-trade-deal-immigration",
       "traffic": 1000,
@@ -106,147 +143,107 @@
       ]
     },
     {
-      "topic": "covid symptoms",
-      "slug": "covid-symptoms",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "florida state seminoles football",
-      "slug": "florida-state-seminoles-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malaysia east coast rail link",
-      "slug": "malaysia-east-coast-rail-link",
+      "topic": "battlestate escape from tarkov downtime",
+      "slug": "battlestate-escape-from-tarkov-downtime",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
       "topic": "meteor shower melbourne",
       "slug": "meteor-shower-melbourne",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "drowning",
-      "slug": "drowning",
+      "topic": "weather radar",
+      "slug": "weather-radar",
       "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nbis",
-      "slug": "nbis",
-      "traffic": 200,
-      "geos": [
         "US"
       ]
     },
     {
-      "topic": "lbj",
-      "slug": "lbj",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "st louis weather",
-      "slug": "st-louis-weather",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new york weather",
-      "slug": "new-york-weather",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bantuan",
-      "slug": "bantuan",
+      "topic": "sensex moneycontrol",
+      "slug": "sensex-moneycontrol",
       "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bank negara malaysia",
-      "slug": "bank-negara-malaysia",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "rufc vs bengaluru united",
-      "slug": "rufc-vs-bengaluru-united",
-      "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "diane parish",
-      "slug": "diane-parish",
-      "traffic": 200,
+      "topic": "howard foster",
+      "slug": "howard-foster",
+      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "daisy ridley",
-      "slug": "daisy-ridley",
-      "traffic": 200,
+      "topic": "vancouver weather",
+      "slug": "vancouver-weather",
+      "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "man utd pochettino january transfers",
-      "slug": "man-utd-pochettino-january-transfers",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
       "topic": "vancouver traffic",
       "slug": "vancouver-traffic",
-      "traffic": 200,
+      "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "toronto parking",
-      "slug": "toronto-parking",
+      "topic": "electric vehicle",
+      "slug": "electric-vehicle",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "lee lam thye",
+      "slug": "lee-lam-thye",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nasa artemis",
+      "slug": "nasa-artemis",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "pemecatan",
+      "slug": "pemecatan",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "theft",
+      "slug": "theft",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
