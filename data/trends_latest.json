@@ -1,47 +1,29 @@
 {
-  "updated": "2026-12-14T06:01:40+00:00",
+  "updated": "2026-12-14T07:01:34+00:00",
   "items": [
-    {
-      "topic": "bills nfl standings",
-      "slug": "bills-nfl-standings",
-      "traffic": 200000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfl standings packers",
-      "slug": "nfl-standings-packers",
-      "traffic": 50000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "is instagram down",
       "slug": "is-instagram-down",
-      "traffic": 30000,
+      "traffic": 70000,
       "geos": [
         "CA",
         "GB"
       ]
     },
     {
-      "topic": "whatsapp down",
-      "slug": "whatsapp-down",
-      "traffic": 40000,
+      "topic": "kolkata",
+      "slug": "kolkata",
+      "traffic": 20000,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "telegram",
-      "slug": "telegram",
-      "traffic": 6000,
+      "topic": "whatsapp down",
+      "slug": "whatsapp-down",
+      "traffic": 20000,
       "geos": [
-        "IN",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -53,11 +35,35 @@
       ]
     },
     {
-      "topic": "lakeside",
-      "slug": "lakeside",
+      "topic": "new orleans pelicans vs sacramento kings",
+      "slug": "new-orleans-pelicans-vs-sacramento-kings",
       "traffic": 5000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trump news",
+      "slug": "trump-news",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lakeside",
+      "slug": "lakeside",
+      "traffic": 10000,
+      "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "buffalo bills standings",
+      "slug": "buffalo-bills-standings",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -69,20 +75,36 @@
       ]
     },
     {
-      "topic": "trump news",
-      "slug": "trump-news",
+      "topic": "tarkov maintenance",
+      "slug": "tarkov-maintenance",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "microsoft",
-      "slug": "microsoft",
-      "traffic": 2000,
+      "topic": "indigo",
+      "slug": "indigo",
+      "traffic": 3000,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "cambodia national cricket team vs indonesia national cricket team match scorecard",
+      "slug": "cambodia-national-cricket-team-vs-indonesia-national-cricket-team-matc",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pochettino january transfer demand ratcliffe",
+      "slug": "pochettino-january-transfer-demand-ratcliffe",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -102,14 +124,6 @@
       ]
     },
     {
-      "topic": "new orleans pelicans vs sacramento kings",
-      "slug": "new-orleans-pelicans-vs-sacramento-kings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "willer ditta",
       "slug": "willer-ditta",
       "traffic": 1000,
@@ -118,36 +132,60 @@
       ]
     },
     {
-      "topic": "gm",
-      "slug": "gm",
-      "traffic": 1000,
+      "topic": "telegram",
+      "slug": "telegram",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "net",
-      "slug": "net",
-      "traffic": 1000,
+      "topic": "helikopter",
+      "slug": "helikopter",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "al jazeera live",
-      "slug": "al-jazeera-live",
+      "topic": "canada vs nepal",
+      "slug": "canada-vs-nepal",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ukraine",
+      "slug": "ukraine",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "canada vs nepal",
-      "slug": "canada-vs-nepal",
-      "traffic": 600,
+      "topic": "tick bite meat allergy australia",
+      "slug": "tick-bite-meat-allergy-australia",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "GB"
+        "AU"
+      ]
+    },
+    {
+      "topic": "michael crosby cfmeu royal commission",
+      "slug": "michael-crosby-cfmeu-royal-commission",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "instagram crash",
+      "slug": "instagram-crash",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -159,19 +197,44 @@
       ]
     },
     {
-      "topic": "nehal wadhera",
-      "slug": "nehal-wadhera",
+      "topic": "cancer horoscope today",
+      "slug": "cancer-horoscope-today",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "helikopter",
-      "slug": "helikopter",
-      "traffic": 1000,
+      "topic": "wealth",
+      "slug": "wealth",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "bhuvneshwar kumar",
+      "slug": "bhuvneshwar-kumar",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "tube strikes",
+      "slug": "tube-strikes",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kings vs pelicans",
+      "slug": "kings-vs-pelicans",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "SG"
       ]
     },
     {
@@ -180,71 +243,6 @@
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "hailee steinfeld",
-      "slug": "hailee-steinfeld",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "florida weather forecast",
-      "slug": "florida-weather-forecast",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tick bite meat allergy australia",
-      "slug": "tick-bite-meat-allergy-australia",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael crosby cfmeu royal commission",
-      "slug": "michael-crosby-cfmeu-royal-commission",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "has instagram been hacked",
-      "slug": "has-instagram-been-hacked",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kings vs pelicans",
-      "slug": "kings-vs-pelicans",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "internet outage",
-      "slug": "internet-outage",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jakobi meyers",
-      "slug": "jakobi-meyers",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     }
   ]
