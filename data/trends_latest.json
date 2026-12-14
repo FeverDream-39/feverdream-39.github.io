@@ -1,175 +1,160 @@
 {
-  "updated": "2026-12-14T00:01:35+00:00",
+  "updated": "2026-12-14T01:01:32+00:00",
   "items": [
+    {
+      "topic": "john ramsey now",
+      "slug": "john-ramsey-now",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "real madrid vs osasuna standings",
       "slug": "real-madrid-vs-osasuna-standings",
-      "traffic": 22000,
+      "traffic": 7000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ducks vs maple leafs",
-      "slug": "ducks-vs-maple-leafs",
+      "topic": "49ers standings",
+      "slug": "49ers-standings",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "jsn",
-      "slug": "jsn",
-      "traffic": 2100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "jaxon smith njigba",
-      "slug": "jaxon-smith-njigba",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stefano utoikamanu",
-      "slug": "stefano-utoikamanu",
-      "traffic": 2000,
+      "topic": "woolworths update",
+      "slug": "woolworths-update",
+      "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "josh jacobs",
-      "slug": "josh-jacobs",
-      "traffic": 1000,
+      "topic": "packers schedule",
+      "slug": "packers-schedule",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rob reiner",
-      "slug": "rob-reiner",
-      "traffic": 1000,
+      "topic": "taylor sheridan",
+      "slug": "taylor-sheridan",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "santa fe - bucaramanga",
-      "slug": "santa-fe-bucaramanga",
-      "traffic": 1000,
+      "topic": "matthew stafford",
+      "slug": "matthew-stafford",
+      "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "indigo",
-      "slug": "indigo",
-      "traffic": 1000,
-      "geos": [
-        "IN"
       ]
     },
     {
       "topic": "spurs vs clippers",
       "slug": "spurs-vs-clippers",
-      "traffic": 700,
+      "traffic": 1100,
       "geos": [
-        "AU",
+        "IN",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ssc napoli vs ac milan",
+      "slug": "ssc-napoli-vs-ac-milan",
+      "traffic": 2000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "clippers vs spurs",
-      "slug": "clippers-vs-spurs",
-      "traffic": 1000,
+      "topic": "winter storm warning",
+      "slug": "winter-storm-warning",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "angelina jolie",
-      "slug": "angelina-jolie",
+      "topic": "christian watson",
+      "slug": "christian-watson",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "hospital",
-      "slug": "hospital",
+      "topic": "duke women's soccer",
+      "slug": "duke-women-s-soccer",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "microsoft azure outage",
+      "slug": "microsoft-azure-outage",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "green bay packers",
+      "slug": "green-bay-packers",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "super bowl 2026",
-      "slug": "super-bowl-2026",
+      "topic": "dj moore",
+      "slug": "dj-moore",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nc state vs unc",
-      "slug": "nc-state-vs-unc",
+      "topic": "49ers record",
+      "slug": "49ers-record",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clippers - spurs",
-      "slug": "clippers-spurs",
-      "traffic": 500,
+      "topic": "hawker centre",
+      "slug": "hawker-centre",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "tutu atwell",
-      "slug": "tutu-atwell",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "temperature",
-      "slug": "temperature",
+      "topic": "today temperature",
+      "slug": "today-temperature",
       "traffic": 500,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "carlos espí",
-      "slug": "carlos-espi",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arda güler",
-      "slug": "arda-guler",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "microsoft",
-      "slug": "microsoft",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -189,57 +174,73 @@
       ]
     },
     {
-      "topic": "水晶宫足球俱乐部 vs 曼联积分榜",
-      "slug": "vs",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "klasemen crystal palace vs manchester united f.c.",
-      "slug": "klasemen-crystal-palace-vs-manchester-united-f-c",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "usa vs jamaica",
-      "slug": "usa-vs-jamaica",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "packers",
-      "slug": "packers",
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
+      "topic": "morgan rielly",
+      "slug": "morgan-rielly",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "leo carlsson",
+      "slug": "leo-carlsson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "reese witherspoon",
+      "slug": "reese-witherspoon",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "hawker centre",
-      "slug": "hawker-centre",
+      "topic": "demolition",
+      "slug": "demolition",
       "traffic": 500,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "jackson smith njigba",
-      "slug": "jackson-smith-njigba",
+      "topic": "fc porto vs estrela amadora standings",
+      "slug": "fc-porto-vs-estrela-amadora-standings",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "tarkov servers",
+      "slug": "tarkov-servers",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bad day cameron diaz",
+      "slug": "bad-day-cameron-diaz",
       "traffic": 200,
       "geos": [
         "US"
