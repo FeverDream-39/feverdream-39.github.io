@@ -1,54 +1,52 @@
 {
-  "updated": "2026-12-14T03:01:39+00:00",
+  "updated": "2026-12-14T04:01:33+00:00",
   "items": [
     {
-      "topic": "pat cummins",
-      "slug": "pat-cummins",
+      "topic": "la mansion vip",
+      "slug": "la-mansion-vip",
       "traffic": 10000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "ssc napoli vs ac milan",
-      "slug": "ssc-napoli-vs-ac-milan",
+      "topic": "bills schedule",
+      "slug": "bills-schedule",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "leafs score",
-      "slug": "leafs-score",
+      "topic": "icon siam",
+      "slug": "icon-siam",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "spurs vs clippers",
-      "slug": "spurs-vs-clippers",
-      "traffic": 2000,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "luis romo",
-      "slug": "luis-romo",
+      "topic": "scarlett johansson",
+      "slug": "scarlett-johansson",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "packers vs bills",
-      "slug": "packers-vs-bills",
+      "topic": "trump g20 summit",
+      "slug": "trump-g20-summit",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "josé castillo",
+      "slug": "jose-castillo",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -60,149 +58,93 @@
       ]
     },
     {
-      "topic": "israel protests",
-      "slug": "israel-protests",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jj watt",
-      "slug": "jj-watt",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spurs game tonight",
-      "slug": "spurs-game-tonight",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "avery johnson",
-      "slug": "avery-johnson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "icon siam",
-      "slug": "icon-siam",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "microsoft outage",
       "slug": "microsoft-outage",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "justin langer test cricket criticism",
-      "slug": "justin-langer-test-cricket-criticism",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "victor wembanyama",
-      "slug": "victor-wembanyama",
-      "traffic": 700,
+      "traffic": 1200,
       "geos": [
         "CA",
         "AU"
       ]
     },
     {
-      "topic": "carter bryant",
-      "slug": "carter-bryant",
+      "topic": "bcci",
+      "slug": "bcci",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "packers vs bills",
+      "slug": "packers-vs-bills",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "canada vs nepal",
+      "slug": "canada-vs-nepal",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "trevor gleeson",
+      "slug": "trevor-gleeson",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nepal vs canada",
+      "slug": "nepal-vs-canada",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "santiago sandoval",
+      "slug": "santiago-sandoval",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "spurs score",
-      "slug": "spurs-score",
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "diego campillo",
-      "slug": "diego-campillo",
+      "topic": "school closings",
+      "slug": "school-closings",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hilary duff",
-      "slug": "hilary-duff",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jer vs nam",
-      "slug": "jer-vs-nam",
+      "topic": "mohit malhotra",
+      "slug": "mohit-malhotra",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "ker vs asm",
+      "slug": "ker-vs-asm",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "gavin mckenna",
-      "slug": "gavin-mckenna",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bills vs packers",
-      "slug": "bills-vs-packers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "trevor gleeson",
-      "slug": "trevor-gleeson",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "guadalajara vs cruz azul",
-      "slug": "guadalajara-vs-cruz-azul",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "SG"
+        "IN"
       ]
     },
     {
@@ -215,24 +157,40 @@
       ]
     },
     {
-      "topic": "nicolas ibañez",
-      "slug": "nicolas-ibanez",
+      "topic": "spurs vs clippers",
+      "slug": "spurs-vs-clippers",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "appendix",
+      "slug": "appendix",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "roberto alvarado",
-      "slug": "roberto-alvarado",
+      "topic": "connor mcgovern",
+      "slug": "connor-mcgovern",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tobias harris",
-      "slug": "tobias-harris",
+      "topic": "ferry",
+      "slug": "ferry",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "michael porter jr.",
+      "slug": "michael-porter-jr",
       "traffic": 200,
       "geos": [
         "CA",
@@ -240,11 +198,51 @@
       ]
     },
     {
-      "topic": "nepal vs canada",
-      "slug": "nepal-vs-canada",
+      "topic": "child",
+      "slug": "child",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "canada",
+      "slug": "canada",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "manchester weather",
+      "slug": "manchester-weather",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "florida weather forecast",
+      "slug": "florida-weather-forecast",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "brayden point",
+      "slug": "brayden-point",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "k'gari name change consultation",
+      "slug": "k-gari-name-change-consultation",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
