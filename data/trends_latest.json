@@ -1,17 +1,25 @@
 {
-  "updated": "2026-12-14T08:01:41+00:00",
+  "updated": "2026-12-14T09:01:47+00:00",
   "items": [
     {
-      "topic": "instagram down",
-      "slug": "instagram-down",
-      "traffic": 50000,
+      "topic": "norwich",
+      "slug": "norwich",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
       "topic": "whatsapp down",
       "slug": "whatsapp-down",
+      "traffic": 20000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lakeside",
+      "slug": "lakeside",
       "traffic": 20000,
       "geos": [
         "SG"
@@ -26,19 +34,11 @@
       ]
     },
     {
-      "topic": "lakeside",
-      "slug": "lakeside",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "green bay packers standings",
-      "slug": "green-bay-packers-standings",
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
       "traffic": 5000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -51,91 +51,52 @@
       ]
     },
     {
-      "topic": "clat result 2027",
-      "slug": "clat-result-2027",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bbc licence fee non payment decriminalisation",
-      "slug": "bbc-licence-fee-non-payment-decriminalisation",
-      "traffic": 2000,
+      "topic": "russia",
+      "slug": "russia",
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tube strikes",
-      "slug": "tube-strikes",
-      "traffic": 2000,
+      "topic": "china earthquake today",
+      "slug": "china-earthquake-today",
+      "traffic": 700,
       "geos": [
-        "GB"
+        "GB",
+        "SG"
       ]
     },
     {
-      "topic": "pochettino january transfer demand ratcliffe",
-      "slug": "pochettino-january-transfer-demand-ratcliffe",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
-      "traffic": 2000,
+      "topic": "when will australian heatwave break",
+      "slug": "when-will-australian-heatwave-break",
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 2000,
+      "topic": "nick riewoldt sarah abo channel 7",
+      "slug": "nick-riewoldt-sarah-abo-channel-7",
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "codex",
-      "slug": "codex",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kick",
-      "slug": "kick",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cancer horoscope today",
-      "slug": "cancer-horoscope-today",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "canada india trade deal",
-      "slug": "canada-india-trade-deal",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mariah carey",
-      "slug": "mariah-carey",
+      "topic": "golf course near me",
+      "slug": "golf-course-near-me",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "delivery",
+      "slug": "delivery",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -147,51 +108,44 @@
       ]
     },
     {
-      "topic": "latest ott releases",
-      "slug": "latest-ott-releases",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ipo",
-      "slug": "ipo",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "joanne young",
-      "slug": "joanne-young",
+      "topic": "killer whales cardigan bay",
+      "slug": "killer-whales-cardigan-bay",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "playstation free single player game",
-      "slug": "playstation-free-single-player-game",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rockstar games",
-      "slug": "rockstar-games",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "east coast rail line",
-      "slug": "east-coast-rail-line",
+      "topic": "malaysia east coast rail link",
+      "slug": "malaysia-east-coast-rail-link",
       "traffic": 1000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "former bnm manager dismissal appeal",
+      "slug": "former-bnm-manager-dismissal-appeal",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "agensi kawalan dan perlindungan sempadan malaysia",
+      "slug": "agensi-kawalan-dan-perlindungan-sempadan-malaysia",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "nissan skyline",
+      "slug": "nissan-skyline",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "AU"
       ]
     },
     {
@@ -203,43 +157,91 @@
       ]
     },
     {
-      "topic": "dale steyn glenn maxwell bbl",
-      "slug": "dale-steyn-glenn-maxwell-bbl",
+      "topic": "drowning",
+      "slug": "drowning",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sydney metro",
-      "slug": "sydney-metro",
+      "topic": "bondi terror attack",
+      "slug": "bondi-terror-attack",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "angelina jolie",
-      "slug": "angelina-jolie",
+      "topic": "perez hilton",
+      "slug": "perez-hilton",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "xqc",
-      "slug": "xqc",
+      "topic": "seattle airport",
+      "slug": "seattle-airport",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cruz azul campeonatos",
-      "slug": "cruz-azul-campeonatos",
+      "topic": "lauren sánchez bezos",
+      "slug": "lauren-sanchez-bezos",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "jaylen clark",
+      "slug": "jaylen-clark",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cloud gaming",
+      "slug": "cloud-gaming",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malik nabers injury",
+      "slug": "malik-nabers-injury",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bank negara malaysia",
+      "slug": "bank-negara-malaysia",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ragut",
+      "slug": "ragut",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "prithvi shaw",
+      "slug": "prithvi-shaw",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
