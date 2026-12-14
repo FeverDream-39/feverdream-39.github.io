@@ -1,20 +1,12 @@
 {
-  "updated": "2026-12-14T16:01:36+00:00",
+  "updated": "2026-12-14T17:01:37+00:00",
   "items": [
     {
-      "topic": "facebook whatsapp outage",
-      "slug": "facebook-whatsapp-outage",
-      "traffic": 50000,
+      "topic": "ten commandments",
+      "slug": "ten-commandments",
+      "traffic": 20000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "clat 2027 provisional allotment list",
-      "slug": "clat-2027-provisional-allotment-list",
-      "traffic": 10000,
-      "geos": [
-        "IN"
+        "US"
       ]
     },
     {
@@ -35,6 +27,64 @@
       ]
     },
     {
+      "topic": "olivia ponton",
+      "slug": "olivia-ponton",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tampa international airport",
+      "slug": "tampa-international-airport",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "medicaid work requirements",
+      "slug": "medicaid-work-requirements",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mtg commander update",
+      "slug": "mtg-commander-update",
+      "traffic": 2200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ferrari f1 fred vasseur",
+      "slug": "ferrari-f1-fred-vasseur",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gaziantep vs beşiktaş",
+      "slug": "gaziantep-vs-besiktas",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "eskimo curlew",
+      "slug": "eskimo-curlew",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "chess",
       "slug": "chess",
       "traffic": 2000,
@@ -43,19 +93,51 @@
       ]
     },
     {
-      "topic": "medicaid work requirements",
-      "slug": "medicaid-work-requirements",
+      "topic": "weather chicago",
+      "slug": "weather-chicago",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "monica crowley",
-      "slug": "monica-crowley",
+      "topic": "mtg news",
+      "slug": "mtg-news",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "india women vs england women",
+      "slug": "india-women-vs-england-women",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "g20 summit",
+      "slug": "g20-summit",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "chloe watson trial",
+      "slug": "chloe-watson-trial",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "covid variant perijove",
+      "slug": "covid-variant-perijove",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -64,6 +146,14 @@
       "traffic": 2000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -83,16 +173,25 @@
       ]
     },
     {
-      "topic": "tampa international airport",
-      "slug": "tampa-international-airport",
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "sacred heart basketball",
+      "slug": "sacred-heart-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "australia",
-      "slug": "australia",
+      "topic": "kenny smith",
+      "slug": "kenny-smith",
       "traffic": 500,
       "geos": [
         "US"
@@ -124,124 +223,27 @@
       ]
     },
     {
-      "topic": "india us trade deal",
-      "slug": "india-us-trade-deal",
+      "topic": "karim janat",
+      "slug": "karim-janat",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "realme 17 ultra",
-      "slug": "realme-17-ultra",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "covid variant perijove",
-      "slug": "covid-variant-perijove",
+      "topic": "rachel riley",
+      "slug": "rachel-riley",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "russia holiday truce ukraine warning",
-      "slug": "russia-holiday-truce-ukraine-warning",
+      "topic": "state pension christmas payment dates",
+      "slug": "state-pension-christmas-payment-dates",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "fa trophy draw",
-      "slug": "fa-trophy-draw",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new look cyber attack",
-      "slug": "new-look-cyber-attack",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sindiket",
-      "slug": "sindiket",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "cai",
-      "slug": "cai",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "g20 countries",
-      "slug": "g20-countries",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "robert pattinson",
-      "slug": "robert-pattinson",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ben affleck",
-      "slug": "ben-affleck",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "butch jones",
-      "slug": "butch-jones",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "orcl",
-      "slug": "orcl",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ps5 pro",
-      "slug": "ps5-pro",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "netflix stock",
-      "slug": "netflix-stock",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     }
   ]
