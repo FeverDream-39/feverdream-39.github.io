@@ -1,87 +1,105 @@
 {
-  "updated": "2026-12-14T20:01:54+00:00",
+  "updated": "2026-12-14T21:01:44+00:00",
   "items": [
     {
-      "topic": "hull vs spurs",
-      "slug": "hull-vs-spurs",
-      "traffic": 9700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 3400,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "darts tonight",
-      "slug": "darts-tonight",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "espanyol vs celta",
-      "slug": "espanyol-vs-celta",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "blake miller",
-      "slug": "blake-miller",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rcd espanyol - celta de vigo",
-      "slug": "rcd-espanyol-celta-de-vigo",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "microsoft",
-      "slug": "microsoft",
-      "traffic": 2000,
+      "topic": "facebook instagram whatsapp outages",
+      "slug": "facebook-instagram-whatsapp-outages",
+      "traffic": 50000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "benfica vs braga",
-      "slug": "benfica-vs-braga",
-      "traffic": 700,
+      "topic": "juventus",
+      "slug": "juventus",
+      "traffic": 2200,
       "geos": [
         "US",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "benfica vs braga",
+      "slug": "benfica-vs-braga",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "an",
+      "slug": "an",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jamie ohara",
+      "slug": "jamie-ohara",
+      "traffic": 2000,
+      "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "espanyol vs celta",
+      "slug": "espanyol-vs-celta",
+      "traffic": 1500,
+      "geos": [
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "hull vs spurs",
+      "slug": "hull-vs-spurs",
+      "traffic": 2500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "benfica - braga",
+      "slug": "benfica-braga",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chatgpt skydive",
+      "slug": "chatgpt-skydive",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ryan williams",
+      "slug": "ryan-williams",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gta 6 ps5 discount",
+      "slug": "gta-6-ps5-discount",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "blake miller",
+      "slug": "blake-miller",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -94,66 +112,32 @@
       ]
     },
     {
-      "topic": "justin timberlake documentary 2026",
-      "slug": "justin-timberlake-documentary-2026",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "persib vs pss sleman standings",
-      "slug": "persib-vs-pss-sleman-standings",
+      "topic": "klasemen persib bandung vs pss sleman",
+      "slug": "klasemen-persib-bandung-vs-pss-sleman",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 800,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ryan williams",
-      "slug": "ryan-williams",
+      "topic": "beyoncé",
+      "slug": "beyonce",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gta 6 ps5 discount",
-      "slug": "gta-6-ps5-discount",
+      "topic": "kate middleton christmas appearance compliment",
+      "slug": "kate-middleton-christmas-appearance-compliment",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bud dupree",
-      "slug": "bud-dupree",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "skydive",
-      "slug": "skydive",
+      "topic": "payroll",
+      "slug": "payroll",
       "traffic": 500,
       "geos": [
         "US"
@@ -168,91 +152,101 @@
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "temp",
-      "slug": "temp",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nissan skyline 2027",
-      "slug": "nissan-skyline-2027",
+      "topic": "varanasi rajamouli",
+      "slug": "varanasi-rajamouli",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "spurs game",
+      "slug": "spurs-game",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "who killed jonbenet",
+      "slug": "who-killed-jonbenet",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "talksport",
+      "slug": "talksport",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "does denise die in eastenders",
+      "slug": "does-denise-die-in-eastenders",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "spurs",
+      "slug": "spurs",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "canadian airports luggage tag taskforce",
-      "slug": "canadian-airports-luggage-tag-taskforce",
+      "topic": "atalanta vs genoa",
+      "slug": "atalanta-vs-genoa",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "hull city",
+      "slug": "hull-city",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "openai",
+      "slug": "openai",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sparta prague",
-      "slug": "sparta-prague",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mnrb holdings bhd",
-      "slug": "mnrb-holdings-bhd",
+      "topic": "snow ontario",
+      "slug": "snow-ontario",
       "traffic": 500,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "varanasi rajamouli",
-      "slug": "varanasi-rajamouli",
-      "traffic": 200,
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "srinagar temperature",
-      "slug": "srinagar-temperature",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rich knighton",
-      "slug": "rich-knighton",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "zaire",
-      "slug": "zaire",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "team of the year",
-      "slug": "team-of-the-year",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "SG"
       ]
     }
   ]
