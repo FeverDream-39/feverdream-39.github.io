@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-14T14:24:59+00:00",
+  "updated": "2026-12-14T15:01:41+00:00",
   "items": [
     {
-      "topic": "facebook instagram outage",
-      "slug": "facebook-instagram-outage",
+      "topic": "toronto weather flooding",
+      "slug": "toronto-weather-flooding",
       "traffic": 50000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -15,14 +15,6 @@
       "traffic": 50000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "eamonn holmes service belfast",
-      "slug": "eamonn-holmes-service-belfast",
-      "traffic": 5000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -36,43 +28,50 @@
     {
       "topic": "fred vasseur",
       "slug": "fred-vasseur",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "jamey johnson cancelled tour dates",
+      "slug": "jamey-johnson-cancelled-tour-dates",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "elizabeth holmes",
-      "slug": "elizabeth-holmes",
+      "topic": "regina king",
+      "slug": "regina-king",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mtg commander update",
-      "slug": "mtg-commander-update",
+      "topic": "politics",
+      "slug": "politics",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "state pension",
-      "slug": "state-pension",
+      "topic": "dc vs adkr",
+      "slug": "dc-vs-adkr",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "drumsheds closing",
+      "slug": "drumsheds-closing",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "kim chiu",
-      "slug": "kim-chiu",
-      "traffic": 500,
-      "geos": [
-        "US",
-        "CA",
-        "AU"
       ]
     },
     {
@@ -92,16 +91,32 @@
       ]
     },
     {
-      "topic": "politics",
-      "slug": "politics",
+      "topic": "sophia bush",
+      "slug": "sophia-bush",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "carre otis",
-      "slug": "carre-otis",
+      "topic": "ba stock",
+      "slug": "ba-stock",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "xbox gta 6 achievement bans",
+      "slug": "xbox-gta-6-achievement-bans",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ufc 336 fight card",
+      "slug": "ufc-336-fight-card",
       "traffic": 500,
       "geos": [
         "US"
@@ -126,48 +141,55 @@
     {
       "topic": "youlin chen",
       "slug": "youlin-chen",
-      "traffic": 500,
+      "traffic": 600,
       "geos": [
-        "CA",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "gate 2027",
-      "slug": "gate-2027",
+      "topic": "gate",
+      "slug": "gate",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "adkr vs dc",
-      "slug": "adkr-vs-dc",
+      "topic": "abu dhabi knight riders vs dubai capitals match scorecard",
+      "slug": "abu-dhabi-knight-riders-vs-dubai-capitals-match-scorecard",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "drumsheds london",
-      "slug": "drumsheds-london",
+      "topic": "arsenal transfer news",
+      "slug": "arsenal-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "john stones",
-      "slug": "john-stones",
-      "traffic": 500,
+      "topic": "sindiket",
+      "slug": "sindiket",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "canada pension plan",
-      "slug": "canada-pension-plan",
+      "topic": "trump iran war",
+      "slug": "trump-iran-war",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 500,
       "geos": [
         "CA"
@@ -190,16 +212,16 @@
       ]
     },
     {
-      "topic": "xbox gta 6 achievement bans",
-      "slug": "xbox-gta-6-achievement-bans",
+      "topic": "sls stock",
+      "slug": "sls-stock",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ufc 336 fight card",
-      "slug": "ufc-336-fight-card",
+      "topic": "philippe laffont",
+      "slug": "philippe-laffont",
       "traffic": 200,
       "geos": [
         "US"
@@ -214,32 +236,8 @@
       ]
     },
     {
-      "topic": "stock",
-      "slug": "stock",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gma deals and steals today",
-      "slug": "gma-deals-and-steals-today",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "meteor shower malaysia",
-      "slug": "meteor-shower-malaysia",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "accountant",
-      "slug": "accountant",
+      "topic": "mnrb holdings bhd",
+      "slug": "mnrb-holdings-bhd",
       "traffic": 500,
       "geos": [
         "MY"
