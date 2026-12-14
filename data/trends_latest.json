@@ -1,13 +1,47 @@
 {
-  "updated": "2026-12-14T05:01:32+00:00",
+  "updated": "2026-12-14T06:01:40+00:00",
   "items": [
+    {
+      "topic": "bills nfl standings",
+      "slug": "bills-nfl-standings",
+      "traffic": 200000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl standings packers",
+      "slug": "nfl-standings-packers",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "is instagram down",
       "slug": "is-instagram-down",
-      "traffic": 15000,
+      "traffic": 30000,
       "geos": [
         "CA",
-        "AU"
+        "GB"
+      ]
+    },
+    {
+      "topic": "whatsapp down",
+      "slug": "whatsapp-down",
+      "traffic": 40000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "telegram",
+      "slug": "telegram",
+      "traffic": 6000,
+      "geos": [
+        "IN",
+        "MY"
       ]
     },
     {
@@ -19,20 +53,11 @@
       ]
     },
     {
-      "topic": "whatsapp down",
-      "slug": "whatsapp-down",
-      "traffic": 7000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ipo gmp",
-      "slug": "ipo-gmp",
+      "topic": "lakeside",
+      "slug": "lakeside",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
@@ -44,8 +69,8 @@
       ]
     },
     {
-      "topic": "instagram outage",
-      "slug": "instagram-outage",
+      "topic": "trump news",
+      "slug": "trump-news",
       "traffic": 2000,
       "geos": [
         "US"
@@ -61,116 +86,97 @@
       ]
     },
     {
-      "topic": "nfc wild card standings",
-      "slug": "nfc-wild-card-standings",
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kick",
+      "slug": "kick",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "downdetector",
-      "slug": "downdetector",
+      "topic": "new orleans pelicans vs sacramento kings",
+      "slug": "new-orleans-pelicans-vs-sacramento-kings",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "willer ditta",
+      "slug": "willer-ditta",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gm",
+      "slug": "gm",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "net",
+      "slug": "net",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "al jazeera live",
+      "slug": "al-jazeera-live",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
       "topic": "canada vs nepal",
       "slug": "canada-vs-nepal",
-      "traffic": 1500,
+      "traffic": 600,
       "geos": [
         "CA",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "whatsapp business",
-      "slug": "whatsapp-business",
+      "topic": "smuggling",
+      "slug": "smuggling",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
-      "topic": "buffalo bills",
-      "slug": "buffalo-bills",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "meta outage",
-      "slug": "meta-outage",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "darius acuff",
-      "slug": "darius-acuff",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "walton goggins",
-      "slug": "walton-goggins",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robert eggers",
-      "slug": "robert-eggers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "scorpio horoscope today",
-      "slug": "scorpio-horoscope-today",
+      "topic": "nehal wadhera",
+      "slug": "nehal-wadhera",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "pasukan bola sepak kebangsaan malaysia",
-      "slug": "pasukan-bola-sepak-kebangsaan-malaysia",
+      "topic": "helikopter",
+      "slug": "helikopter",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "kings vs pelicans",
-      "slug": "kings-vs-pelicans",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "darius acuff jr.",
-      "slug": "darius-acuff-jr",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "florida weather forecast",
-      "slug": "florida-weather-forecast",
+      "topic": "flair airlines",
+      "slug": "flair-airlines",
       "traffic": 500,
       "geos": [
         "CA"
@@ -185,67 +191,60 @@
       ]
     },
     {
-      "topic": "smuggling",
-      "slug": "smuggling",
+      "topic": "florida weather forecast",
+      "slug": "florida-weather-forecast",
       "traffic": 500,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tick bite meat allergy australia",
+      "slug": "tick-bite-meat-allergy-australia",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "michael crosby cfmeu royal commission",
+      "slug": "michael-crosby-cfmeu-royal-commission",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "has instagram been hacked",
+      "slug": "has-instagram-been-hacked",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kings vs pelicans",
+      "slug": "kings-vs-pelicans",
+      "traffic": 300,
+      "geos": [
+        "GB",
         "SG"
       ]
     },
     {
-      "topic": "are the packers out of the playoffs",
-      "slug": "are-the-packers-out-of-the-playoffs",
+      "topic": "internet outage",
+      "slug": "internet-outage",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "coleman owen",
-      "slug": "coleman-owen",
+      "topic": "jakobi meyers",
+      "slug": "jakobi-meyers",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "chivas vs cruz azul prediction",
-      "slug": "chivas-vs-cruz-azul-prediction",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rizalman ibrahim",
-      "slug": "rizalman-ibrahim",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "lee lam thye",
-      "slug": "lee-lam-thye",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "madras high court",
-      "slug": "madras-high-court",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "israel foreign minister",
-      "slug": "israel-foreign-minister",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
