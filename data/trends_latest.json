@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T17:01:40+00:00",
+  "updated": "2026-12-15T18:01:47+00:00",
   "items": [
+    {
+      "topic": "al-hazem f.c. vs al-qadsiah fc standings",
+      "slug": "al-hazem-f-c-vs-al-qadsiah-fc-standings",
+      "traffic": 8000,
+      "geos": [
+        "US",
+        "IN",
+        "GB"
+      ]
+    },
     {
       "topic": "sydney sixers vs brisbane heat standings",
       "slug": "sydney-sixers-vs-brisbane-heat-standings",
@@ -10,19 +20,12 @@
       ]
     },
     {
-      "topic": "neige",
-      "slug": "neige",
-      "traffic": 10000,
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 5200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "south carolina gamecocks football",
-      "slug": "south-carolina-gamecocks-football",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "IN",
+        "GB"
       ]
     },
     {
@@ -34,6 +37,49 @@
       ]
     },
     {
+      "topic": "trump g20",
+      "slug": "trump-g20",
+      "traffic": 2500,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "galleri",
+      "slug": "galleri",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockstar comments gta 6 dlc",
+      "slug": "rockstar-comments-gta-6-dlc",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "dax index",
+      "slug": "dax-index",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "al-ahli vs al-ettifaq",
+      "slug": "al-ahli-vs-al-ettifaq",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "MY"
+      ]
+    },
+    {
       "topic": "australia points test",
       "slug": "australia-points-test",
       "traffic": 2000,
@@ -42,8 +88,8 @@
       ]
     },
     {
-      "topic": "ufc rankings",
-      "slug": "ufc-rankings",
+      "topic": "zamora - real betis",
+      "slug": "zamora-real-betis",
       "traffic": 1000,
       "geos": [
         "US"
@@ -66,19 +112,11 @@
       ]
     },
     {
-      "topic": "december 25 snow forecast uk",
-      "slug": "december-25-snow-forecast-uk",
+      "topic": "final cpp oas payments 2026",
+      "slug": "final-cpp-oas-payments-2026",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "university of nottingham cyberattack costs",
-      "slug": "university-of-nottingham-cyberattack-costs",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
@@ -90,32 +128,16 @@
       ]
     },
     {
-      "topic": "product recall",
-      "slug": "product-recall",
+      "topic": "max preps",
+      "slug": "max-preps",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ncis cbs mark harmon news",
-      "slug": "ncis-cbs-mark-harmon-news",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sherrod brown",
-      "slug": "sherrod-brown",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "heidi klum avengers doomsday premiere",
-      "slug": "heidi-klum-avengers-doomsday-premiere",
+      "topic": "greta gerwig",
+      "slug": "greta-gerwig",
       "traffic": 500,
       "geos": [
         "US"
@@ -138,53 +160,11 @@
       ]
     },
     {
-      "topic": "al-ahli vs al-ettifaq",
-      "slug": "al-ahli-vs-al-ettifaq",
+      "topic": "zamora vs betis",
+      "slug": "zamora-vs-betis",
       "traffic": 500,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "ekta kapoor",
-      "slug": "ekta-kapoor",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "16 december",
-      "slug": "16-december",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "met office christmas day forecast",
-      "slug": "met-office-christmas-day-forecast",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "g20 summit day two trump",
-      "slug": "g20-summit-day-two-trump",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "al-hazem vs al qadsiah",
-      "slug": "al-hazem-vs-al-qadsiah",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "MY"
       ]
     },
     {
@@ -204,43 +184,68 @@
       ]
     },
     {
-      "topic": "australian dollar slump",
-      "slug": "australian-dollar-slump",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "naperville shooting",
-      "slug": "naperville-shooting",
+      "topic": "ai scientists criticize sam altman",
+      "slug": "ai-scientists-criticize-sam-altman",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "otto warmbier",
-      "slug": "otto-warmbier",
+      "topic": "nba all star voting",
+      "slug": "nba-all-star-voting",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "curt cignetti comments on sec",
-      "slug": "curt-cignetti-comments-on-sec",
+      "topic": "television show",
+      "slug": "television-show",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bob woodward",
-      "slug": "bob-woodward",
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hujan",
+      "slug": "hujan",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "organ donation",
+      "slug": "organ-donation",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "carabao cup",
+      "slug": "carabao-cup",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN",
+        "CA"
       ]
     }
   ]
