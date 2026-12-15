@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:01:37+00:00",
+  "updated": "2026-12-15T14:01:38+00:00",
   "items": [
     {
       "topic": "sydney sixers vs brisbane heat standings",
@@ -10,121 +10,140 @@
       ]
     },
     {
-      "topic": "iv wellness infusions hospitalisations australia",
-      "slug": "iv-wellness-infusions-hospitalisations-australia",
-      "traffic": 5000,
+      "topic": "sainsbury's cyber attack",
+      "slug": "sainsbury-s-cyber-attack",
+      "traffic": 10000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 5000,
-      "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
       "topic": "sultan selangor",
       "slug": "sultan-selangor",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "theweathernetwork",
-      "slug": "theweathernetwork",
+      "topic": "trent alexander-arnold",
+      "slug": "trent-alexander-arnold",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "CA",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bbl scores",
-      "slug": "bbl-scores",
+      "topic": "australia points test",
+      "slug": "australia-points-test",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "christian horner",
-      "slug": "christian-horner",
+      "topic": "ppi report",
+      "slug": "ppi-report",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "uob dbs share price drop",
-      "slug": "uob-dbs-share-price-drop",
+      "topic": "jumanji cast",
+      "slug": "jumanji-cast",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore bank stocks sell-off",
+      "slug": "singapore-bank-stocks-sell-off",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "christa pike",
-      "slug": "christa-pike",
-      "traffic": 1000,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "india vs thailand u19 asia cup",
-      "slug": "india-vs-thailand-u19-asia-cup",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vehicle",
-      "slug": "vehicle",
+      "topic": "racing post",
+      "slug": "racing-post",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 2000,
+      "topic": "weather edmonton",
+      "slug": "weather-edmonton",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "david reynolds",
-      "slug": "david-reynolds",
+      "topic": "djr signs david reynolds",
+      "slug": "djr-signs-david-reynolds",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "bucky irving",
+      "slug": "bucky-irving",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "el nino",
-      "slug": "el-nino",
+      "topic": "ppi",
+      "slug": "ppi",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "doomsday",
-      "slug": "doomsday",
+      "topic": "rts link",
+      "slug": "rts-link",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -139,105 +158,88 @@
       ]
     },
     {
-      "topic": "singapore ai economic boom",
-      "slug": "singapore-ai-economic-boom",
-      "traffic": 1000,
+      "topic": "travel visa",
+      "slug": "travel-visa",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 700,
+      "topic": "rashidi zinol",
+      "slug": "rashidi-zinol",
+      "traffic": 1000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "racing post",
-      "slug": "racing-post",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "clare balding",
-      "slug": "clare-balding",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "manchester united fc",
-      "slug": "manchester-united-fc",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "van",
-      "slug": "van",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "canadian winter travelers us entry",
-      "slug": "canadian-winter-travelers-us-entry",
+      "topic": "weather montreal",
+      "slug": "weather-montreal",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "edmonton weather",
-      "slug": "edmonton-weather",
+      "topic": "iv wellness infusions hospitalisations australia",
+      "slug": "iv-wellness-infusions-hospitalisations-australia",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
+      "topic": "australian dollar slump",
+      "slug": "australian-dollar-slump",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "rts link",
-      "slug": "rts-link",
+      "topic": "currency",
+      "slug": "currency",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "travel vaccine",
-      "slug": "travel-vaccine",
+      "topic": "kodansha",
+      "slug": "kodansha",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "in and out burger expansion",
-      "slug": "in-and-out-burger-expansion",
+      "topic": "economic calendar",
+      "slug": "economic-calendar",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cybercab",
-      "slug": "cybercab",
+      "topic": "wholesale inflation report",
+      "slug": "wholesale-inflation-report",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arresto",
+      "slug": "arresto",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "doug wilson",
+      "slug": "doug-wilson",
       "traffic": 200,
       "geos": [
         "US"
