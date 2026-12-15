@@ -1,54 +1,54 @@
 {
-  "updated": "2026-12-15T05:01:36+00:00",
+  "updated": "2026-12-15T06:01:40+00:00",
   "items": [
     {
-      "topic": "steelers nfl standings",
-      "slug": "steelers-nfl-standings",
-      "traffic": 20000,
+      "topic": "cna",
+      "slug": "cna",
+      "traffic": 5200,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "lakers",
-      "slug": "lakers",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "timberwolves",
-      "slug": "timberwolves",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "knicks vs houston rockets",
-      "slug": "knicks-vs-houston-rockets",
+      "topic": "harry brook psl offer",
+      "slug": "harry-brook-psl-offer",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "severe weather",
-      "slug": "severe-weather",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lakers vs pelicans",
+      "slug": "lakers-vs-pelicans",
+      "traffic": 1500,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ivar stenberg",
-      "slug": "ivar-stenberg",
-      "traffic": 1200,
+      "topic": "dune 2",
+      "slug": "dune-2",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
@@ -60,99 +60,40 @@
       ]
     },
     {
-      "topic": "cna",
-      "slug": "cna",
+      "topic": "changi airport group stolen data",
+      "slug": "changi-airport-group-stolen-data",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nse share price",
-      "slug": "nse-share-price",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jaguars vs steelers",
-      "slug": "jaguars-vs-steelers",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "grizzlies vs warriors",
-      "slug": "grizzlies-vs-warriors",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dollar",
-      "slug": "dollar",
+      "topic": "sydney metro",
+      "slug": "sydney-metro",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
+      "topic": "dwayne johnson",
+      "slug": "dwayne-johnson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "changi airport group stolen data",
-      "slug": "changi-airport-group-stolen-data",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bulls vs heat",
-      "slug": "bulls-vs-heat",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "travancore devaswom board",
-      "slug": "travancore-devaswom-board",
+      "topic": "top selling cars in india november 2026",
+      "slug": "top-selling-cars-in-india-november-2026",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "swiggy share price",
-      "slug": "swiggy-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vodafone idea share price",
-      "slug": "vodafone-idea-share-price",
+      "topic": "epic",
+      "slug": "epic",
       "traffic": 500,
       "geos": [
         "IN"
@@ -175,20 +116,52 @@
       ]
     },
     {
-      "topic": "new zealand vs bangladesh",
-      "slug": "new-zealand-vs-bangladesh",
-      "traffic": 600,
+      "topic": "hotel",
+      "slug": "hotel",
+      "traffic": 1000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
+      "topic": "weather vancouver",
+      "slug": "weather-vancouver",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "susan boyle red carpet",
+      "slug": "susan-boyle-red-carpet",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lakers",
+      "slug": "lakers",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "migration points test reform",
+      "slug": "migration-points-test-reform",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bulls vs heat",
+      "slug": "bulls-vs-heat",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "SG"
       ]
     },
     {
@@ -209,43 +182,67 @@
       ]
     },
     {
-      "topic": "week 15 fantasy rankings",
-      "slug": "week-15-fantasy-rankings",
+      "topic": "trevor lawrence concussion",
+      "slug": "trevor-lawrence-concussion",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl week 15",
-      "slug": "nfl-week-15",
+      "topic": "sj sharks",
+      "slug": "sj-sharks",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "collin gillespie",
-      "slug": "collin-gillespie",
+      "topic": "jake laravia",
+      "slug": "jake-laravia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lindsay lohan",
-      "slug": "lindsay-lohan",
+      "topic": "true detective",
+      "slug": "true-detective",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hotel",
-      "slug": "hotel",
-      "traffic": 500,
+      "topic": "quentin grimes",
+      "slug": "quentin-grimes",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "doomsday leaks",
+      "slug": "doomsday-leaks",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lakers pelicans",
+      "slug": "lakers-pelicans",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stanford basketball",
+      "slug": "stanford-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
