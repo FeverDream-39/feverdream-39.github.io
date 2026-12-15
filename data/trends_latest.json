@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T14:01:38+00:00",
+  "updated": "2026-12-15T15:01:37+00:00",
   "items": [
     {
       "topic": "sydney sixers vs brisbane heat standings",
@@ -10,46 +10,45 @@
       ]
     },
     {
-      "topic": "sainsbury's cyber attack",
-      "slug": "sainsbury-s-cyber-attack",
-      "traffic": 10000,
+      "topic": "us housing market mortgage rates",
+      "slug": "us-housing-market-mortgage-rates",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "sultan selangor",
-      "slug": "sultan-selangor",
-      "traffic": 10000,
+      "topic": "bucky irving",
+      "slug": "bucky-irving",
+      "traffic": 5000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "trent alexander-arnold",
-      "slug": "trent-alexander-arnold",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 1000,
-      "geos": [
-        "US",
-        "CA",
-        "GB",
-        "MY"
+        "US"
       ]
     },
     {
       "topic": "kevin o'leary",
       "slug": "kevin-o-leary",
+      "traffic": 5100,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "chanmari fc vs gokulam kerala fc standings",
+      "slug": "chanmari-fc-vs-gokulam-kerala-fc-standings",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -61,16 +60,16 @@
       ]
     },
     {
-      "topic": "ppi report",
-      "slug": "ppi-report",
+      "topic": "world chess",
+      "slug": "world-chess",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jumanji cast",
-      "slug": "jumanji-cast",
+      "topic": "devin cochran",
+      "slug": "devin-cochran",
       "traffic": 1000,
       "geos": [
         "US"
@@ -85,24 +84,24 @@
       ]
     },
     {
-      "topic": "racing post",
-      "slug": "racing-post",
-      "traffic": 1000,
+      "topic": "doomsday",
+      "slug": "doomsday",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "weather edmonton",
-      "slug": "weather-edmonton",
+      "topic": "chess",
+      "slug": "chess",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "djr signs david reynolds",
-      "slug": "djr-signs-david-reynolds",
+      "topic": "iv wellness infusions hospitalisations australia",
+      "slug": "iv-wellness-infusions-hospitalisations-australia",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -118,32 +117,32 @@
       ]
     },
     {
-      "topic": "bucky irving",
-      "slug": "bucky-irving",
+      "topic": "colin farrell",
+      "slug": "colin-farrell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ppi",
-      "slug": "ppi",
+      "topic": "kodansha",
+      "slug": "kodansha",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rts link",
-      "slug": "rts-link",
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "rts link",
+      "slug": "rts-link",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -158,32 +157,41 @@
       ]
     },
     {
-      "topic": "travel visa",
-      "slug": "travel-visa",
+      "topic": "avengers doomsday release date",
+      "slug": "avengers-doomsday-release-date",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "eastenders denise fox alternative reality",
+      "slug": "eastenders-denise-fox-alternative-reality",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rashidi zinol",
-      "slug": "rashidi-zinol",
-      "traffic": 1000,
+      "topic": "uk pension rise data discrepancy",
+      "slug": "uk-pension-rise-data-discrepancy",
+      "traffic": 500,
       "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "forex factory",
+      "slug": "forex-factory",
+      "traffic": 600,
+      "geos": [
+        "CA",
         "MY"
       ]
     },
     {
-      "topic": "weather montreal",
-      "slug": "weather-montreal",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "iv wellness infusions hospitalisations australia",
-      "slug": "iv-wellness-infusions-hospitalisations-australia",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 500,
       "geos": [
         "AU"
@@ -198,51 +206,43 @@
       ]
     },
     {
-      "topic": "currency",
-      "slug": "currency",
+      "topic": "las vegas raiders football",
+      "slug": "las-vegas-raiders-football",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "regina king",
+      "slug": "regina-king",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ppi data",
+      "slug": "ppi-data",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new nissan skyline 2027",
+      "slug": "new-nissan-skyline-2027",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "kodansha",
-      "slug": "kodansha",
+      "topic": "ananya pandey",
+      "slug": "ananya-pandey",
       "traffic": 200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "economic calendar",
-      "slug": "economic-calendar",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wholesale inflation report",
-      "slug": "wholesale-inflation-report",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arresto",
-      "slug": "arresto",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "doug wilson",
-      "slug": "doug-wilson",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "IN"
       ]
     }
   ]
