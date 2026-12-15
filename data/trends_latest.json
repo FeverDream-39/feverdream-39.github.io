@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-15T22:01:29+00:00",
+  "updated": "2026-12-15T23:01:41+00:00",
   "items": [
     {
-      "topic": "woolworths data breach recovery challenges",
-      "slug": "woolworths-data-breach-recovery-challenges",
+      "topic": "what details were shared in prince harry and meghan markle's 2026 christmas card",
+      "slug": "what-details-were-shared-in-prince-harry-and-meghan-markle-s-2026-chri",
       "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "australian central bank gold sale",
+      "slug": "australian-central-bank-gold-sale",
+      "traffic": 5000,
       "geos": [
         "AU"
       ]
@@ -12,85 +20,219 @@
     {
       "topic": "man city vs bradford city",
       "slug": "man-city-vs-bradford-city",
-      "traffic": 12000,
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "real zaragoza vs barcelona",
-      "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 6000,
+      "topic": "servicio de control de inmigración y aduanas",
+      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "bbc licence fee council tax",
-      "slug": "bbc-licence-fee-council-tax",
+      "topic": "labour mp adam jogee",
+      "slug": "labour-mp-adam-jogee",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "orian goren",
-      "slug": "orian-goren",
-      "traffic": 1200,
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 2000,
       "geos": [
-        "IN",
         "GB"
       ]
     },
     {
-      "topic": "fcb",
-      "slug": "fcb",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "CA"
-      ]
-    },
-    {
-      "topic": "david reynolds supercars",
-      "slug": "david-reynolds-supercars",
+      "topic": "strike",
+      "slug": "strike",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "mary moriarty",
-      "slug": "mary-moriarty",
+      "topic": "crimea",
+      "slug": "crimea",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "television co-anchors announce retirement together",
-      "slug": "television-co-anchors-announce-retirement-together",
+      "topic": "shedeur sanders cleveland browns win",
+      "slug": "shedeur-sanders-cleveland-browns-win",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "corruption",
-      "slug": "corruption",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "manchester united football",
-      "slug": "manchester-united-football",
+      "topic": "real zaragoza vs barcelona",
+      "slug": "real-zaragoza-vs-barcelona",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "orian goren",
+      "slug": "orian-goren",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "fcb",
+      "slug": "fcb",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "adam lockwood climber",
+      "slug": "adam-lockwood-climber",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "noah dobson",
+      "slug": "noah-dobson",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "unitedhealth outlook for 2027",
+      "slug": "unitedhealth-outlook-for-2027",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the range wilko homebase cyberattack",
+      "slug": "the-range-wilko-homebase-cyberattack",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "holliday grainger",
+      "slug": "holliday-grainger",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hôpital",
+      "slug": "hopital",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "fa cup",
+      "slug": "fa-cup",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "cris reisert",
+      "slug": "cris-reisert",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ben sauls",
+      "slug": "ben-sauls",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lions re-sign cedrick wilson jr",
+      "slug": "lions-re-sign-cedrick-wilson-jr",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ndaa",
+      "slug": "ndaa",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "maren wade taylor swift lawsuit",
+      "slug": "maren-wade-taylor-swift-lawsuit",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-ahli saudi fc vs al-ettifaq standings",
+      "slug": "al-ahli-saudi-fc-vs-al-ettifaq-standings",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -98,155 +240,7 @@
       "slug": "bologna-vs-palermo",
       "traffic": 500,
       "geos": [
-        "IN",
-        "AU",
         "MY"
-      ]
-    },
-    {
-      "topic": "rj luis",
-      "slug": "rj-luis",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "galileo broadway",
-      "slug": "galileo-broadway",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joão cancelo",
-      "slug": "joao-cancelo",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kashmir weather",
-      "slug": "kashmir-weather",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "2027 oscars shortlists",
-      "slug": "2027-oscars-shortlists",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "strike the running grave cast",
-      "slug": "strike-the-running-grave-cast",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "real zaragoza lwn fc barcelona",
-      "slug": "real-zaragoza-lwn-fc-barcelona",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "denis villeneuve",
-      "slug": "denis-villeneuve",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "monday night football",
-      "slug": "monday-night-football",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "isaac heeney chad warner lawsuit",
-      "slug": "isaac-heeney-chad-warner-lawsuit",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nicola coughlan",
-      "slug": "nicola-coughlan",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "efl cup",
-      "slug": "efl-cup",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "west indies vs pakistan",
-      "slug": "west-indies-vs-pakistan",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "winter 2027 anime lineup",
-      "slug": "winter-2027-anime-lineup",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cael sanderson",
-      "slug": "cael-sanderson",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "keith ellison",
-      "slug": "keith-ellison",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "olivia quinn",
-      "slug": "olivia-quinn",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joe rittenhouse",
-      "slug": "joe-rittenhouse",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     }
   ]
