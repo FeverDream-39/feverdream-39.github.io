@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:01:38+00:00",
+  "updated": "2026-12-15T17:01:40+00:00",
   "items": [
     {
       "topic": "sydney sixers vs brisbane heat standings",
@@ -10,14 +10,11 @@
       ]
     },
     {
-      "topic": "al-hazem vs al qadsiah",
-      "slug": "al-hazem-vs-al-qadsiah",
-      "traffic": 2500,
+      "topic": "neige",
+      "slug": "neige",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA",
-        "GB",
-        "MY"
+        "CA"
       ]
     },
     {
@@ -29,43 +26,11 @@
       ]
     },
     {
-      "topic": "us housing market mortgage rates",
-      "slug": "us-housing-market-mortgage-rates",
+      "topic": "marvel avengers doomsday review",
+      "slug": "marvel-avengers-doomsday-review",
       "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "avión",
-      "slug": "avion",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leading candidate replace fred vasseur",
-      "slug": "leading-candidate-replace-fred-vasseur",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "recalled chicken nuggets canada",
-      "slug": "recalled-chicken-nuggets-canada",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -77,8 +42,8 @@
       ]
     },
     {
-      "topic": "superdrag",
-      "slug": "superdrag",
+      "topic": "ufc rankings",
+      "slug": "ufc-rankings",
       "traffic": 1000,
       "geos": [
         "US"
@@ -101,36 +66,19 @@
       ]
     },
     {
-      "topic": "liam livingstone",
-      "slug": "liam-livingstone",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ella rutherford",
-      "slug": "ella-rutherford",
+      "topic": "december 25 snow forecast uk",
+      "slug": "december-25-snow-forecast-uk",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ryan searle",
-      "slug": "ryan-searle",
+      "topic": "university of nottingham cyberattack costs",
+      "slug": "university-of-nottingham-cyberattack-costs",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "SG"
       ]
     },
     {
@@ -142,16 +90,32 @@
       ]
     },
     {
-      "topic": "colin farrell",
-      "slug": "colin-farrell",
+      "topic": "product recall",
+      "slug": "product-recall",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "las vegas raiders football",
-      "slug": "las-vegas-raiders-football",
+      "topic": "ncis cbs mark harmon news",
+      "slug": "ncis-cbs-mark-harmon-news",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sherrod brown",
+      "slug": "sherrod-brown",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "heidi klum avengers doomsday premiere",
+      "slug": "heidi-klum-avengers-doomsday-premiere",
       "traffic": 500,
       "geos": [
         "US"
@@ -174,35 +138,69 @@
       ]
     },
     {
-      "topic": "landlords",
-      "slug": "landlords",
+      "topic": "al-ahli vs al-ettifaq",
+      "slug": "al-ahli-vs-al-ettifaq",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ekta kapoor",
+      "slug": "ekta-kapoor",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "16 december",
+      "slug": "16-december",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "met office christmas day forecast",
+      "slug": "met-office-christmas-day-forecast",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "portsmouth ferry port migrants concealed",
-      "slug": "portsmouth-ferry-port-migrants-concealed",
-      "traffic": 500,
+      "topic": "g20 summit day two trump",
+      "slug": "g20-summit-day-two-trump",
+      "traffic": 400,
       "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 1000,
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
+      "traffic": 600,
       "geos": [
+        "CA",
         "MY"
       ]
     },
     {
-      "topic": "bucky irving",
-      "slug": "bucky-irving",
+      "topic": "esquire",
+      "slug": "esquire",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -214,36 +212,35 @@
       ]
     },
     {
-      "topic": "heidi klum avengers doomsday premiere",
-      "slug": "heidi-klum-avengers-doomsday-premiere",
+      "topic": "naperville shooting",
+      "slug": "naperville-shooting",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "canada",
-      "slug": "canada",
+      "topic": "otto warmbier",
+      "slug": "otto-warmbier",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hujan",
-      "slug": "hujan",
-      "traffic": 500,
+      "topic": "curt cignetti comments on sec",
+      "slug": "curt-cignetti-comments-on-sec",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "kim jong-hyeon dating rumors confirmed",
-      "slug": "kim-jong-hyeon-dating-rumors-confirmed",
-      "traffic": 300,
+      "topic": "bob woodward",
+      "slug": "bob-woodward",
+      "traffic": 200,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     }
   ]
