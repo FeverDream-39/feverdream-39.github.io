@@ -1,37 +1,69 @@
 {
-  "updated": "2026-12-15T10:01:39+00:00",
+  "updated": "2026-12-15T11:01:35+00:00",
   "items": [
+    {
+      "topic": "sensex index",
+      "slug": "sensex-index",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "marvel avengers doomsday",
       "slug": "marvel-avengers-doomsday",
-      "traffic": 10500,
+      "traffic": 11000,
       "geos": [
         "AU",
         "MY"
       ]
     },
     {
-      "topic": "christmas",
-      "slug": "christmas",
+      "topic": "ny knicks",
+      "slug": "ny-knicks",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new covid variant perijove",
+      "slug": "new-covid-variant-perijove",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ss550",
+      "slug": "ss550",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "baroness casey benefits bill review",
+      "slug": "baroness-casey-benefits-bill-review",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "financial regulator drops car redress",
-      "slug": "financial-regulator-drops-car-redress",
+      "topic": "porter airlines pilots strike update",
+      "slug": "porter-airlines-pilots-strike-update",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "callum vidler",
-      "slug": "callum-vidler",
+      "topic": "mark carney trump g20",
+      "slug": "mark-carney-trump-g20",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -51,8 +83,8 @@
       ]
     },
     {
-      "topic": "trump g20 summit miami",
-      "slug": "trump-g20-summit-miami",
+      "topic": "steven pressley",
+      "slug": "steven-pressley",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -75,22 +107,6 @@
       ]
     },
     {
-      "topic": "susan boyle red carpet",
-      "slug": "susan-boyle-red-carpet",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "tszyu lara rematch clause",
       "slug": "tszyu-lara-rematch-clause",
       "traffic": 1000,
@@ -99,44 +115,92 @@
       ]
     },
     {
+      "topic": "servicio de ciudadanía e inmigración de los estados unidos",
+      "slug": "servicio-de-ciudadania-e-inmigracion-de-los-estados-unidos",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "school closures",
+      "slug": "school-closures",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore ai economic boom",
+      "slug": "singapore-ai-economic-boom",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "chanmari vs gokulam kerala",
+      "slug": "chanmari-vs-gokulam-kerala",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sivakarthikeyan",
+      "slug": "sivakarthikeyan",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "amaljith",
+      "slug": "amaljith",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "surya kant",
+      "slug": "surya-kant",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "supreme court",
+      "slug": "supreme-court",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "trump g20 summit miami",
+      "slug": "trump-g20-summit-miami",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "employees provident fund",
+      "slug": "employees-provident-fund",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "azure",
       "slug": "azure",
       "traffic": 400,
       "geos": [
-        "US",
+        "CA",
         "AU"
-      ]
-    },
-    {
-      "topic": "om",
-      "slug": "om",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india women's national under-19 cricket team vs thailand women's national under-19 cricket team standings",
-      "slug": "india-women-s-national-under-19-cricket-team-vs-thailand-women-s-natio",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lloyds share price",
-      "slug": "lloyds-share-price",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -145,6 +209,22 @@
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "david reynolds",
+      "slug": "david-reynolds",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "zendaya",
+      "slug": "zendaya",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -161,86 +241,6 @@
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "vidler cricket",
-      "slug": "vidler-cricket",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "singapore ai economic boom",
-      "slug": "singapore-ai-economic-boom",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "police officer",
-      "slug": "police-officer",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "5",
-      "slug": "5",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ps5 pro",
-      "slug": "ps5-pro",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iman vellani",
-      "slug": "iman-vellani",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ferrari f1",
-      "slug": "ferrari-f1",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "suruhanjaya pencegahan rasuah malaysia",
-      "slug": "suruhanjaya-pencegahan-rasuah-malaysia",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "patanjali share price",
-      "slug": "patanjali-share-price",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "era",
-      "slug": "era",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
