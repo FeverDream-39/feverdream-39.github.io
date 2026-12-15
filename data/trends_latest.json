@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-15T21:01:33+00:00",
+  "updated": "2026-12-15T22:01:29+00:00",
   "items": [
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 50000,
+      "topic": "woolworths data breach recovery challenges",
+      "slug": "woolworths-data-breach-recovery-challenges",
+      "traffic": 20000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
       "topic": "man city vs bradford city",
       "slug": "man-city-vs-bradford-city",
-      "traffic": 7000,
+      "traffic": 12000,
       "geos": [
         "SG",
         "MY"
@@ -21,61 +21,60 @@
     {
       "topic": "real zaragoza vs barcelona",
       "slug": "real-zaragoza-vs-barcelona",
-      "traffic": 4500,
+      "traffic": 6000,
       "geos": [
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "fc cartagena vs sevilla",
-      "slug": "fc-cartagena-vs-sevilla",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "charleston shooting",
-      "slug": "charleston-shooting",
+      "topic": "bbc licence fee council tax",
+      "slug": "bbc-licence-fee-council-tax",
       "traffic": 2000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "knicks hornets karl-anthony towns trade",
-      "slug": "knicks-hornets-karl-anthony-towns-trade",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "damian lillard",
-      "slug": "damian-lillard",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man city",
-      "slug": "man-city",
-      "traffic": 1500,
+      "topic": "orian goren",
+      "slug": "orian-goren",
+      "traffic": 1200,
       "geos": [
         "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "fcb",
+      "slug": "fcb",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "david reynolds supercars",
+      "slug": "david-reynolds-supercars",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "david reynolds racing",
-      "slug": "david-reynolds-racing",
-      "traffic": 2000,
+      "topic": "mary moriarty",
+      "slug": "mary-moriarty",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "television co-anchors announce retirement together",
+      "slug": "television-co-anchors-announce-retirement-together",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -87,85 +86,42 @@
       ]
     },
     {
-      "topic": "rts link",
-      "slug": "rts-link",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "doomsday",
-      "slug": "doomsday",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "zamora cf vs real betis",
-      "slug": "zamora-cf-vs-real-betis",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "fa cup",
-      "slug": "fa-cup",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "barca",
-      "slug": "barca",
+      "topic": "manchester united football",
+      "slug": "manchester-united-football",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "karim adeyemi",
-      "slug": "karim-adeyemi",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "mackenzie scott",
-      "slug": "mackenzie-scott",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "barcelona schedule",
-      "slug": "barcelona-schedule",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "GB"
       ]
     },
     {
       "topic": "bologna vs palermo",
       "slug": "bologna-vs-palermo",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
         "IN",
-        "CA",
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "gabriel jesus",
-      "slug": "gabriel-jesus",
+      "topic": "rj luis",
+      "slug": "rj-luis",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "galileo broadway",
+      "slug": "galileo-broadway",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joão cancelo",
+      "slug": "joao-cancelo",
       "traffic": 400,
       "geos": [
         "IN",
@@ -173,83 +129,124 @@
       ]
     },
     {
-      "topic": "temp",
-      "slug": "temp",
+      "topic": "kashmir weather",
+      "slug": "kashmir-weather",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "fcb",
-      "slug": "fcb",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "only murders in the building season 6",
-      "slug": "only-murders-in-the-building-season-6",
+      "topic": "2027 oscars shortlists",
+      "slug": "2027-oscars-shortlists",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
+      "topic": "strike the running grave cast",
+      "slug": "strike-the-running-grave-cast",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "real zaragoza lwn fc barcelona",
+      "slug": "real-zaragoza-lwn-fc-barcelona",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "alexandre texier",
-      "slug": "alexandre-texier",
+      "topic": "denis villeneuve",
+      "slug": "denis-villeneuve",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "us housing market mortgage rates",
-      "slug": "us-housing-market-mortgage-rates",
+      "topic": "monday night football",
+      "slug": "monday-night-football",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rhonj season 15 trailer",
-      "slug": "rhonj-season-15-trailer",
+      "topic": "isaac heeney chad warner lawsuit",
+      "slug": "isaac-heeney-chad-warner-lawsuit",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nicola coughlan",
+      "slug": "nicola-coughlan",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "efl cup",
+      "slug": "efl-cup",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "winter 2027 anime lineup",
+      "slug": "winter-2027-anime-lineup",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "real zaragoza lwn fc barcelona",
-      "slug": "real-zaragoza-lwn-fc-barcelona",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "al-hazem vs al qadsiah",
-      "slug": "al-hazem-vs-al-qadsiah",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "lucknow weather",
-      "slug": "lucknow-weather",
+      "topic": "cael sanderson",
+      "slug": "cael-sanderson",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "keith ellison",
+      "slug": "keith-ellison",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "olivia quinn",
+      "slug": "olivia-quinn",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joe rittenhouse",
+      "slug": "joe-rittenhouse",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
