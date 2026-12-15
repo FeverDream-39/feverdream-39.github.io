@@ -1,214 +1,185 @@
 {
-  "updated": "2026-12-15T01:01:38+00:00",
+  "updated": "2026-12-15T02:01:42+00:00",
   "items": [
     {
-      "topic": "knicks vs rockets",
-      "slug": "knicks-vs-rockets",
-      "traffic": 10200,
+      "topic": "jk dobbins",
+      "slug": "jk-dobbins",
+      "traffic": 5100,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "public holiday",
-      "slug": "public-holiday",
+      "topic": "troy aikman joe buck",
+      "slug": "troy-aikman-joe-buck",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sandringham estate",
-      "slug": "sandringham-estate",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "steelers vs jaguars",
-      "slug": "steelers-vs-jaguars",
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "jaylen warren",
-      "slug": "jaylen-warren",
+      "topic": "jaguars vs steelers",
+      "slug": "jaguars-vs-steelers",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "aj dybantsa",
+      "slug": "aj-dybantsa",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "liam coen",
-      "slug": "liam-coen",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hull vs spurs",
-      "slug": "hull-vs-spurs",
+      "topic": "hull city vs tottenham standings",
+      "slug": "hull-city-vs-tottenham-standings",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mtg commander brackets",
-      "slug": "mtg-commander-brackets",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "david corenswet",
-      "slug": "david-corenswet",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "florida panthers",
-      "slug": "florida-panthers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "elkins park",
-      "slug": "elkins-park",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stetson vs cincinnati",
-      "slug": "stetson-vs-cincinnati",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "naizaya gaddist",
-      "slug": "naizaya-gaddist",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cate blanchett",
-      "slug": "cate-blanchett",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027",
-      "slug": "2027",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "magic vs 76ers",
       "slug": "magic-vs-76ers",
-      "traffic": 400,
+      "traffic": 700,
       "geos": [
         "GB",
         "MY"
       ]
     },
     {
-      "topic": "devon levi",
-      "slug": "devon-levi",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cholestérol",
-      "slug": "cholesterol",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "grizzlies vs warriors",
       "slug": "grizzlies-vs-warriors",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "al jazeera english",
+      "slug": "al-jazeera-english",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mtg commander banned cards",
+      "slug": "mtg-commander-banned-cards",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "alex highsmith",
+      "slug": "alex-highsmith",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jalen suggs",
+      "slug": "jalen-suggs",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the tv app",
+      "slug": "the-tv-app",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "steelers qb",
+      "slug": "steelers-qb",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "steelers quarterback",
+      "slug": "steelers-quarterback",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mr irrelevant",
+      "slug": "mr-irrelevant",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "rockets vs knicks",
+      "slug": "rockets-vs-knicks",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "topic": "g20",
+      "slug": "g20",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "michael gross",
-      "slug": "michael-gross",
+      "topic": "cam little",
+      "slug": "cam-little",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hbo harry potter character changes",
-      "slug": "hbo-harry-potter-character-changes",
+      "topic": "michael pittman jr",
+      "slug": "michael-pittman-jr",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is monday night football on abc tonight",
-      "slug": "is-monday-night-football-on-abc-tonight",
+      "topic": "xauusd silver platinum market analysis",
+      "slug": "xauusd-silver-platinum-market-analysis",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 500,
+      "topic": "john cena classic",
+      "slug": "john-cena-classic",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
@@ -220,27 +191,60 @@
       ]
     },
     {
-      "topic": "bucks vs mavericks",
-      "slug": "bucks-vs-mavericks",
+      "topic": "cameo",
+      "slug": "cameo",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "oracle",
+      "slug": "oracle",
+      "traffic": 200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "oliver kapanen",
+      "slug": "oliver-kapanen",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "edmonton",
-      "slug": "edmonton",
+      "topic": "kapanen",
+      "slug": "kapanen",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "heat vs bulls",
-      "slug": "heat-vs-bulls",
+      "topic": "slafkovsky",
+      "slug": "slafkovsky",
       "traffic": 200,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "jazz vs timberwolves",
+      "slug": "jazz-vs-timberwolves",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mavericks vs bucks",
+      "slug": "mavericks-vs-bucks",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
