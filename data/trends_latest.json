@@ -1,27 +1,38 @@
 {
-  "updated": "2026-12-15T08:01:43+00:00",
+  "updated": "2026-12-15T09:01:41+00:00",
   "items": [
     {
-      "topic": "cpf basic healthcare sum 2027",
-      "slug": "cpf-basic-healthcare-sum-2027",
-      "traffic": 10000,
+      "topic": "mar a lago",
+      "slug": "mar-a-lago",
+      "traffic": 5000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "adelaide united vs brisbane roar",
+      "slug": "adelaide-united-vs-brisbane-roar",
+      "traffic": 2400,
+      "geos": [
+        "IN",
+        "AU",
         "SG"
       ]
     },
     {
-      "topic": "sydney sixers vs brisbane heat match scorecard",
-      "slug": "sydney-sixers-vs-brisbane-heat-match-scorecard",
-      "traffic": 5000,
+      "topic": "azure",
+      "slug": "azure",
+      "traffic": 1600,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 4000,
-      "geos": [
+        "US",
         "AU",
         "GB"
       ]
@@ -35,51 +46,35 @@
       ]
     },
     {
-      "topic": "gta 6 march 2027",
-      "slug": "gta-6-march-2027",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "zendaya tom holland costume battle",
-      "slug": "zendaya-tom-holland-costume-battle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hea vs six",
-      "slug": "hea-vs-six",
+      "topic": "child care",
+      "slug": "child-care",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "hugh jackman sutton foster rumours",
-      "slug": "hugh-jackman-sutton-foster-rumours",
+      "topic": "chicago weather snowfall",
+      "slug": "chicago-weather-snowfall",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cybercrime",
+      "slug": "cybercrime",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "snow weather forecast",
-      "slug": "snow-weather-forecast",
+      "topic": "jack edwards",
+      "slug": "jack-edwards",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rotten tomatoes",
-      "slug": "rotten-tomatoes",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -91,44 +86,35 @@
       ]
     },
     {
-      "topic": "canberra fire",
-      "slug": "canberra-fire",
+      "topic": "susan boyle red carpet",
+      "slug": "susan-boyle-red-carpet",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "callum vidler",
+      "slug": "callum-vidler",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sri lanka vs australia",
-      "slug": "sri-lanka-vs-australia",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "restaurant",
-      "slug": "restaurant",
+      "topic": "spectrum outage",
+      "slug": "spectrum-outage",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jfk airport",
-      "slug": "jfk-airport",
+      "topic": "what is the mystery virus going around",
+      "slug": "what-is-the-mystery-virus-going-around",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -140,48 +126,40 @@
       ]
     },
     {
-      "topic": "udhayanidhi stalin",
-      "slug": "udhayanidhi-stalin",
+      "topic": "bbl live",
+      "slug": "bbl-live",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "king cast",
-      "slug": "king-cast",
+      "topic": "bar association",
+      "slug": "bar-association",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "baroness casey",
-      "slug": "baroness-casey",
+      "topic": "katie price",
+      "slug": "katie-price",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "susan boyle red carpet",
-      "slug": "susan-boyle-red-carpet",
+      "topic": "bc hydro",
+      "slug": "bc-hydro",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "adelaide united vs brisbane roar",
-      "slug": "adelaide-united-vs-brisbane-roar",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "big bash 2026",
-      "slug": "big-bash-2026",
+      "topic": "vidler cricket",
+      "slug": "vidler-cricket",
       "traffic": 500,
       "geos": [
         "AU"
@@ -204,43 +182,67 @@
       ]
     },
     {
-      "topic": "what is the mystery virus going around",
-      "slug": "what-is-the-mystery-virus-going-around",
+      "topic": "ps5 pro",
+      "slug": "ps5-pro",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "james harden",
-      "slug": "james-harden",
+      "topic": "iman vellani",
+      "slug": "iman-vellani",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "usman khawaja",
-      "slug": "usman-khawaja",
+      "topic": "suruhanjaya pencegahan rasuah malaysia",
+      "slug": "suruhanjaya-pencegahan-rasuah-malaysia",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sebi",
+      "slug": "sebi",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sbi fixed deposit rate hike",
-      "slug": "sbi-fixed-deposit-rate-hike",
+      "topic": "u19 t20 asia cup",
+      "slug": "u19-t20-asia-cup",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "brisbane heat vs sydney sixers",
-      "slug": "brisbane-heat-vs-sydney-sixers",
+      "topic": "fc barcelona",
+      "slug": "fc-barcelona",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "olivia bailey",
+      "slug": "olivia-bailey",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
