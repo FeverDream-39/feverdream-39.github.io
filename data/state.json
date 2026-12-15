@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/jacky-liang-suspects/",
+    "https://feverdream-39.github.io/cybercrime/"
+  ],
   "daily": {
-    "2026-12-15": 9
+    "2026-12-15": 11
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

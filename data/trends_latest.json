@@ -1,69 +1,68 @@
 {
-  "updated": "2026-12-15T11:01:35+00:00",
+  "updated": "2026-12-15T12:01:48+00:00",
   "items": [
     {
-      "topic": "sensex index",
-      "slug": "sensex-index",
-      "traffic": 20000,
+      "topic": "bse sensex",
+      "slug": "bse-sensex",
+      "traffic": 10000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 11000,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ny knicks",
-      "slug": "ny-knicks",
+      "topic": "donald trump g20 summit",
+      "slug": "donald-trump-g20-summit",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new covid variant perijove",
-      "slug": "new-covid-variant-perijove",
+      "topic": "météo",
+      "slug": "meteo",
       "traffic": 5000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ss550",
-      "slug": "ss550",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "baroness casey benefits bill review",
-      "slug": "baroness-casey-benefits-bill-review",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "porter airlines pilots strike update",
-      "slug": "porter-airlines-pilots-strike-update",
-      "traffic": 2000,
-      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "mark carney trump g20",
-      "slug": "mark-carney-trump-g20",
+      "topic": "jacky liang suspects",
+      "slug": "jacky-liang-suspects",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "sultan selangor",
+      "slug": "sultan-selangor",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "johnson wallace burnham russia dispute",
+      "slug": "johnson-wallace-burnham-russia-dispute",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "presenter exits bbc weather after decades",
+      "slug": "presenter-exits-bbc-weather-after-decades",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "steven pressley",
+      "slug": "steven-pressley",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -83,27 +82,27 @@
       ]
     },
     {
-      "topic": "steven pressley",
-      "slug": "steven-pressley",
+      "topic": "district",
+      "slug": "district",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "hanafisah jais",
-      "slug": "hanafisah-jais",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "vancouver weather",
-      "slug": "vancouver-weather",
+      "topic": "david reynolds",
+      "slug": "david-reynolds",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -115,19 +114,19 @@
       ]
     },
     {
-      "topic": "servicio de ciudadanía e inmigración de los estados unidos",
-      "slug": "servicio-de-ciudadania-e-inmigracion-de-los-estados-unidos",
+      "topic": "samira de stefano",
+      "slug": "samira-de-stefano",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "school closures",
-      "slug": "school-closures",
-      "traffic": 500,
+      "topic": "china blizzard flight cancellations",
+      "slug": "china-blizzard-flight-cancellations",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -139,108 +138,108 @@
       ]
     },
     {
-      "topic": "chanmari vs gokulam kerala",
-      "slug": "chanmari-vs-gokulam-kerala",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sivakarthikeyan",
-      "slug": "sivakarthikeyan",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "amaljith",
-      "slug": "amaljith",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "surya kant",
-      "slug": "surya-kant",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "supreme court",
-      "slug": "supreme-court",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "trump g20 summit miami",
-      "slug": "trump-g20-summit-miami",
+      "topic": "strictly come dancing final absence",
+      "slug": "strictly-come-dancing-final-absence",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "employees provident fund",
-      "slug": "employees-provident-fund",
-      "traffic": 1000,
+      "topic": "andy burnham ai warning",
+      "slug": "andy-burnham-ai-warning",
+      "traffic": 500,
       "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 600,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "azure",
-      "slug": "azure",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "bc hydro",
-      "slug": "bc-hydro",
+      "topic": "meteomedia",
+      "slug": "meteomedia",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "david reynolds",
-      "slug": "david-reynolds",
+      "topic": "road",
+      "slug": "road",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "zendaya",
-      "slug": "zendaya",
+      "topic": "doomsday",
+      "slug": "doomsday",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "brisbane lions pre-season training",
-      "slug": "brisbane-lions-pre-season-training",
-      "traffic": 500,
+      "topic": "cameo",
+      "slug": "cameo",
+      "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "bob woodward",
-      "slug": "bob-woodward",
+      "topic": "crime",
+      "slug": "crime",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new zealand women's national cricket team vs bangladesh women's national cricket team",
+      "slug": "new-zealand-women-s-national-cricket-team-vs-bangladesh-women-s-nation",
       "traffic": 500,
       "geos": [
-        "AU"
+        "MY"
+      ]
+    },
+    {
+      "topic": "ecrl passengers carried to kota baru",
+      "slug": "ecrl-passengers-carried-to-kota-baru",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "xiaomi hyperos 4",
+      "slug": "xiaomi-hyperos-4",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "chhattisgarh government",
+      "slug": "chhattisgarh-government",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bonus share",
+      "slug": "bonus-share",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
