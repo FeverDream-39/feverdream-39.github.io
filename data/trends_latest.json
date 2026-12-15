@@ -1,79 +1,61 @@
 {
-  "updated": "2026-12-15T19:01:37+00:00",
+  "updated": "2026-12-15T20:01:42+00:00",
   "items": [
     {
-      "topic": "galleri cancer test",
-      "slug": "galleri-cancer-test",
-      "traffic": 5000,
+      "topic": "real zaragoza vs barcelona",
+      "slug": "real-zaragoza-vs-barcelona",
+      "traffic": 28200,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "man city vs bradford city",
+      "slug": "man-city-vs-bradford-city",
+      "traffic": 19500,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "cyber attacks australia",
+      "slug": "cyber-attacks-australia",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "thomas castellanos",
+      "slug": "thomas-castellanos",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "marvel avengers doomsday review",
-      "slug": "marvel-avengers-doomsday-review",
-      "traffic": 5000,
+      "topic": "real saragosse – barcelone",
+      "slug": "real-saragosse-barcelone",
+      "traffic": 2500,
       "geos": [
-        "AU"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "australia points test",
-      "slug": "australia-points-test",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "zamora vs betis",
-      "slug": "zamora-vs-betis",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "copa del rey",
-      "slug": "copa-del-rey",
-      "traffic": 2100,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "hayley matthews",
-      "slug": "hayley-matthews",
+      "topic": "kolkata weather",
+      "slug": "kolkata-weather",
       "traffic": 2000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "ipl",
-      "slug": "ipl",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "west indies women vs pakistan women's national cricket team match scorecard",
-      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team-match-scor",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jeffrey dean morgan",
-      "slug": "jeffrey-dean-morgan",
-      "traffic": 2000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -85,51 +67,19 @@
       ]
     },
     {
-      "topic": "final cpp oas payments 2026",
-      "slug": "final-cpp-oas-payments-2026",
+      "topic": "will hammond",
+      "slug": "will-hammond",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sydney storm",
-      "slug": "sydney-storm",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "oba femi",
-      "slug": "oba-femi",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snow squall",
-      "slug": "snow-squall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "denzel washington new netflix thriller",
-      "slug": "denzel-washington-new-netflix-thriller",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "europa - málaga",
-      "slug": "europa-malaga",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -141,109 +91,165 @@
       ]
     },
     {
-      "topic": "doomsday",
-      "slug": "doomsday",
-      "traffic": 2000,
+      "topic": "bologna vs palermo",
+      "slug": "bologna-vs-palermo",
+      "traffic": 700,
       "geos": [
-        "SG"
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "darts tonight",
+      "slug": "darts-tonight",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "denise eastenders",
+      "slug": "denise-eastenders",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "alex pretti",
+      "slug": "alex-pretti",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christopher laneve",
+      "slug": "christopher-laneve",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "skyy clark",
+      "slug": "skyy-clark",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oscars shortlist",
+      "slug": "oscars-shortlist",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "real zaragoza vs fc barcelona lineups",
+      "slug": "real-zaragoza-vs-fc-barcelona-lineups",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "h&m",
+      "slug": "h-m",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "playstation plus games",
+      "slug": "playstation-plus-games",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dunfermline athletic vs greenock morton",
+      "slug": "dunfermline-athletic-vs-greenock-morton",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "zamora vs betis",
+      "slug": "zamora-vs-betis",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "MY"
       ]
     },
     {
       "topic": "west indies vs pakistan",
       "slug": "west-indies-vs-pakistan",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "dani dyer strictly come dancing",
-      "slug": "dani-dyer-strictly-come-dancing",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "europa vs málaga",
-      "slug": "europa-vs-malaga",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "freezing rain",
-      "slug": "freezing-rain",
-      "traffic": 1000,
+      "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "trump g20",
-      "slug": "trump-g20",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sonny styles",
-      "slug": "sonny-styles",
-      "traffic": 500,
+      "topic": "jeremy pruitt",
+      "slug": "jeremy-pruitt",
+      "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "donald trump arch",
-      "slug": "donald-trump-arch",
-      "traffic": 500,
+      "topic": "tulsa football",
+      "slug": "tulsa-football",
+      "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wsl",
-      "slug": "wsl",
+      "topic": "al-hazem vs al qadsiah",
+      "slug": "al-hazem-vs-al-qadsiah",
       "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "corruption",
-      "slug": "corruption",
-      "traffic": 1000,
+      "topic": "hujan",
+      "slug": "hujan",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
+      "topic": "organ donation",
+      "slug": "organ-donation",
       "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "playstation plus",
-      "slug": "playstation-plus",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
       "topic": "esquire",
       "slug": "esquire",
-      "traffic": 500,
+      "traffic": 200,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "diane parish",
+      "slug": "diane-parish",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
