@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:01:40+00:00",
+  "updated": "2026-12-15T08:01:43+00:00",
   "items": [
     {
       "topic": "cpf basic healthcare sum 2027",
@@ -10,28 +10,60 @@
       ]
     },
     {
-      "topic": "darts results",
-      "slug": "darts-results",
-      "traffic": 2000,
+      "topic": "sydney sixers vs brisbane heat match scorecard",
+      "slug": "sydney-sixers-vs-brisbane-heat-match-scorecard",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 1500,
+      "traffic": 4000,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "gta 6 march 2027",
-      "slug": "gta-6-march-2027",
-      "traffic": 1000,
+      "topic": "fitness",
+      "slug": "fitness",
+      "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "gta 6 march 2027",
+      "slug": "gta-6-march-2027",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zendaya tom holland costume battle",
+      "slug": "zendaya-tom-holland-costume-battle",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hea vs six",
+      "slug": "hea-vs-six",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hugh jackman sutton foster rumours",
+      "slug": "hugh-jackman-sutton-foster-rumours",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -43,64 +75,89 @@
       ]
     },
     {
-      "topic": "zendaya",
-      "slug": "zendaya",
+      "topic": "rotten tomatoes",
+      "slug": "rotten-tomatoes",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "denis villeneuve",
-      "slug": "denis-villeneuve",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "abhishek banerjee",
-      "slug": "abhishek-banerjee",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lakers vs pelicans",
-      "slug": "lakers-vs-pelicans",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "weather vancouver",
-      "slug": "weather-vancouver",
+      "topic": "vancouver weather",
+      "slug": "vancouver-weather",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "hayden panettiere",
-      "slug": "hayden-panettiere",
+      "topic": "canberra fire",
+      "slug": "canberra-fire",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sri lanka vs australia",
+      "slug": "sri-lanka-vs-australia",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "restaurant",
+      "slug": "restaurant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sridevi",
-      "slug": "sridevi",
+      "topic": "jfk airport",
+      "slug": "jfk-airport",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cybercrime",
+      "slug": "cybercrime",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "uob dbs share price drop",
+      "slug": "uob-dbs-share-price-drop",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "udhayanidhi stalin",
+      "slug": "udhayanidhi-stalin",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ps5",
-      "slug": "ps5",
+      "topic": "king cast",
+      "slug": "king-cast",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "baroness casey",
+      "slug": "baroness-casey",
       "traffic": 500,
       "geos": [
         "GB"
@@ -115,49 +172,24 @@
       ]
     },
     {
-      "topic": "canberra fire",
-      "slug": "canberra-fire",
+      "topic": "adelaide united vs brisbane roar",
+      "slug": "adelaide-united-vs-brisbane-roar",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "hugh jackman sutton foster rumours",
-      "slug": "hugh-jackman-sutton-foster-rumours",
+      "topic": "big bash 2026",
+      "slug": "big-bash-2026",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "new skilled migration points test",
-      "slug": "new-skilled-migration-points-test",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jazz vs timberwolves",
-      "slug": "jazz-vs-timberwolves",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cybercrime",
-      "slug": "cybercrime",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uob dbs share price drop",
-      "slug": "uob-dbs-share-price-drop",
+      "topic": "singapore ai economic boom",
+      "slug": "singapore-ai-economic-boom",
       "traffic": 500,
       "geos": [
         "SG"
@@ -172,76 +204,43 @@
       ]
     },
     {
-      "topic": "sri lanka vs australia",
-      "slug": "sri-lanka-vs-australia",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "portland weather",
-      "slug": "portland-weather",
+      "topic": "what is the mystery virus going around",
+      "slug": "what-is-the-mystery-virus-going-around",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eric dane",
-      "slug": "eric-dane",
+      "topic": "james harden",
+      "slug": "james-harden",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "keisha lance",
-      "slug": "keisha-lance",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "investment",
-      "slug": "investment",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mcd",
-      "slug": "mcd",
+      "topic": "usman khawaja",
+      "slug": "usman-khawaja",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "navy",
-      "slug": "navy",
+      "topic": "sbi fixed deposit rate hike",
+      "slug": "sbi-fixed-deposit-rate-hike",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "elias pettersson",
-      "slug": "elias-pettersson",
+      "topic": "brisbane heat vs sydney sixers",
+      "slug": "brisbane-heat-vs-sydney-sixers",
       "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chris evans",
-      "slug": "chris-evans",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "IN"
       ]
     }
   ]
