@@ -1,10 +1,36 @@
 {
-  "updated": "2026-12-14T23:01:41+00:00",
+  "updated": "2026-12-15T00:01:52+00:00",
   "items": [
     {
-      "topic": "el nino winter snow states",
-      "slug": "el-nino-winter-snow-states",
-      "traffic": 10000,
+      "topic": "jaguars",
+      "slug": "jaguars",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wizards vs celtics",
+      "slug": "wizards-vs-celtics",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "oilers vs canadiens",
+      "slug": "oilers-vs-canadiens",
+      "traffic": 6000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "dionne warwick",
+      "slug": "dionne-warwick",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
@@ -19,6 +45,14 @@
       ]
     },
     {
+      "topic": "mtg commander banned cards",
+      "slug": "mtg-commander-banned-cards",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "gift nifty live",
       "slug": "gift-nifty-live",
       "traffic": 2000,
@@ -27,90 +61,49 @@
       ]
     },
     {
+      "topic": "rico dowdle",
+      "slug": "rico-dowdle",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the rookie",
+      "slug": "the-rookie",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "chatgpt skydive",
       "slug": "chatgpt-skydive",
-      "traffic": 1400,
+      "traffic": 1000,
       "geos": [
         "IN",
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "who killed jonbenet",
-      "slug": "who-killed-jonbenet",
-      "traffic": 2000,
+      "topic": "snow forecast ontario",
+      "slug": "snow-forecast-ontario",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "kim campbell",
-      "slug": "kim-campbell",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ss rajamouli varanasi",
-      "slug": "ss-rajamouli-varanasi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "matthew wright",
-      "slug": "matthew-wright",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cruz hewitt",
-      "slug": "cruz-hewitt",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nicolás maduro",
-      "slug": "nicolas-maduro",
+      "topic": "hailey bieber",
+      "slug": "hailey-bieber",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cate blanchett",
-      "slug": "cate-blanchett",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ree drummond",
-      "slug": "ree-drummond",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blake baker",
-      "slug": "blake-baker",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sauce gardner",
-      "slug": "sauce-gardner",
+      "topic": "chris rodriguez",
+      "slug": "chris-rodriguez",
       "traffic": 500,
       "geos": [
         "US"
@@ -125,14 +118,6 @@
       ]
     },
     {
-      "topic": "crystal palace f.c. vs manchester united f.c.",
-      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "youlin chen",
       "slug": "youlin-chen",
       "traffic": 1000,
@@ -141,28 +126,52 @@
       ]
     },
     {
-      "topic": "atalanta vs genoa",
-      "slug": "atalanta-vs-genoa",
-      "traffic": 600,
+      "topic": "women's national cricket league",
+      "slug": "women-s-national-cricket-league",
+      "traffic": 500,
       "geos": [
-        "SG",
+        "IN"
+      ]
+    },
+    {
+      "topic": "juventus vs monza",
+      "slug": "juventus-vs-monza",
+      "traffic": 1000,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "james b. comey",
-      "slug": "james-b-comey",
+      "topic": "skydive",
+      "slug": "skydive",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "oilers game tonight",
+      "slug": "oilers-game-tonight",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "oscar piastri",
-      "slug": "oscar-piastri",
+      "topic": "australian financial review",
+      "slug": "australian-financial-review",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs manchester united f.c.",
+      "slug": "crystal-palace-f-c-vs-manchester-united-f-c",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -175,78 +184,67 @@
       ]
     },
     {
-      "topic": "benfica vs braga",
-      "slug": "benfica-vs-braga",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jacoby windmon",
-      "slug": "jacoby-windmon",
+      "topic": "adamari lópez",
+      "slug": "adamari-lopez",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "josh cameron",
-      "slug": "josh-cameron",
+      "topic": "andrew ross sorkin",
+      "slug": "andrew-ross-sorkin",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tesla news",
-      "slug": "tesla-news",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cboe volatility index",
-      "slug": "cboe-volatility-index",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "juventus vs monza",
-      "slug": "juventus-vs-monza",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "oracle share price",
-      "slug": "oracle-share-price",
-      "traffic": 200,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "g20",
-      "slug": "g20",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "to",
-      "slug": "to",
+      "topic": "bengaluru airport",
+      "slug": "bengaluru-airport",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "eastenders spoilers",
+      "slug": "eastenders-spoilers",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "naizaya gaddist",
+      "slug": "naizaya-gaddist",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "avengers doomsday reviews",
+      "slug": "avengers-doomsday-reviews",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cate blanchett",
+      "slug": "cate-blanchett",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ted bundy",
+      "slug": "ted-bundy",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
