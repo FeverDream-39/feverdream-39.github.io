@@ -1,163 +1,222 @@
 {
-  "updated": "2026-12-16T00:01:36+00:00",
+  "updated": "2026-12-16T01:01:34+00:00",
   "items": [
     {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
-      "traffic": 20000,
+      "topic": "brad marchand",
+      "slug": "brad-marchand",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "maple leafs vs wild",
+      "slug": "maple-leafs-vs-wild",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "spurs vs cavaliers",
+      "slug": "spurs-vs-cavaliers",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "australian property market",
+      "slug": "australian-property-market",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cavaliers vs spurs",
+      "slug": "cavaliers-vs-spurs",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "carolina hurricanes",
+      "slug": "carolina-hurricanes",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dayton basketball",
+      "slug": "dayton-basketball",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eamonn holmes",
+      "slug": "eamonn-holmes",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "red wings",
+      "slug": "red-wings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "thunderball results euromillions",
+      "slug": "thunderball-results-euromillions",
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 600,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dune 3 rotten tomatoes",
-      "slug": "dune-3-rotten-tomatoes",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "team canada jersey",
-      "slug": "team-canada-jersey",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kings vs red wings",
-      "slug": "kings-vs-red-wings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chipotle cooking method policy update",
-      "slug": "chipotle-cooking-method-policy-update",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "orian goren",
-      "slug": "orian-goren",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "antequera vs villarreal",
-      "slug": "antequera-vs-villarreal",
-      "traffic": 800,
-      "geos": [
-        "AU",
+        "IN",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "prince harry meghan markle",
-      "slug": "prince-harry-meghan-markle",
+      "topic": "jets vs blues",
+      "slug": "jets-vs-blues",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lightning vs penguins",
-      "slug": "lightning-vs-penguins",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "panthers vs bruins",
-      "slug": "panthers-vs-bruins",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "avengers infinity war",
-      "slug": "avengers-infinity-war",
+      "topic": "ai bot earns college degree",
+      "slug": "ai-bot-earns-college-degree",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "delcy rodríguez",
-      "slug": "delcy-rodriguez",
+      "topic": "drexel vs pittsburgh",
+      "slug": "drexel-vs-pittsburgh",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sunshine protection act blocked",
-      "slug": "sunshine-protection-act-blocked",
+      "topic": "esquire",
+      "slug": "esquire",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "hurricanes vs blue jackets",
-      "slug": "hurricanes-vs-blue-jackets",
+      "topic": "antequera vs villarreal",
+      "slug": "antequera-vs-villarreal",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "money laundering",
+      "slug": "money-laundering",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "jesus ochoa",
-      "slug": "jesus-ochoa",
+      "topic": "perquisition",
+      "slug": "perquisition",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "katy perry",
+      "slug": "katy-perry",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "james b. comey",
+      "slug": "james-b-comey",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dune part 3",
+      "slug": "dune-part-3",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "chris henchy",
-      "slug": "chris-henchy",
+      "topic": "bread",
+      "slug": "bread",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "open government products data leak",
+      "slug": "open-government-products-data-leak",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "social security solvency tax proposal",
+      "slug": "social-security-solvency-tax-proposal",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bergen reilly",
-      "slug": "bergen-reilly",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "timothy busfield",
-      "slug": "timothy-busfield",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "evan mobley",
-      "slug": "evan-mobley",
+      "topic": "olivia rodrigo sacramento",
+      "slug": "olivia-rodrigo-sacramento",
       "traffic": 200,
       "geos": [
         "US"
@@ -172,77 +231,20 @@
       ]
     },
     {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "efl",
-      "slug": "efl",
-      "traffic": 200,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "up",
-      "slug": "up",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "t",
-      "slug": "t",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "marco rubio",
-      "slug": "marco-rubio",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
-      "traffic": 200,
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 300,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "rangers vs devils",
-      "slug": "rangers-vs-devils",
+      "topic": "fantastic four",
+      "slug": "fantastic-four",
       "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "feu",
-      "slug": "feu",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bread",
-      "slug": "bread",
-      "traffic": 200,
-      "geos": [
-        "AU"
+        "GB"
       ]
     }
   ]
