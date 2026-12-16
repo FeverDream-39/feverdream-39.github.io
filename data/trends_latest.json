@@ -1,82 +1,68 @@
 {
-  "updated": "2026-12-16T01:01:34+00:00",
+  "updated": "2026-12-16T02:01:38+00:00",
   "items": [
     {
-      "topic": "brad marchand",
-      "slug": "brad-marchand",
+      "topic": "dune 3",
+      "slug": "dune-3",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "maple leafs vs wild",
-      "slug": "maple-leafs-vs-wild",
-      "traffic": 2000,
+      "topic": "météo pour demain",
+      "slug": "meteo-pour-demain",
+      "traffic": 10000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "spurs vs cavaliers",
-      "slug": "spurs-vs-cavaliers",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "australian property market",
-      "slug": "australian-property-market",
-      "traffic": 2000,
-      "geos": [
-        "AU"
       ]
     },
     {
       "topic": "cavaliers vs spurs",
       "slug": "cavaliers-vs-spurs",
-      "traffic": 1200,
+      "traffic": 2900,
       "geos": [
         "AU",
-        "GB"
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "carolina hurricanes",
-      "slug": "carolina-hurricanes",
+      "topic": "only murders in london",
+      "slug": "only-murders-in-london",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "capitals vs stars",
+      "slug": "capitals-vs-stars",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dayton basketball",
-      "slug": "dayton-basketball",
+      "topic": "clima para amanhã",
+      "slug": "clima-para-amanha",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ryan seacrest",
-      "slug": "ryan-seacrest",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "eamonn holmes",
-      "slug": "eamonn-holmes",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "red wings",
-      "slug": "red-wings",
+      "topic": "jonathan majors",
+      "slug": "jonathan-majors",
       "traffic": 1000,
       "geos": [
         "US"
@@ -91,37 +77,35 @@
       ]
     },
     {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jets vs blues",
-      "slug": "jets-vs-blues",
+      "topic": "hacked australian businesses data loss",
+      "slug": "hacked-australian-businesses-data-loss",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "ai bot earns college degree",
-      "slug": "ai-bot-earns-college-degree",
+      "topic": "dune part 3",
+      "slug": "dune-part-3",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "is dylan harper playing tonight",
+      "slug": "is-dylan-harper-playing-tonight",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "drexel vs pittsburgh",
-      "slug": "drexel-vs-pittsburgh",
-      "traffic": 500,
+      "topic": "open government products data leak",
+      "slug": "open-government-products-data-leak",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -133,65 +117,32 @@
       ]
     },
     {
-      "topic": "antequera vs villarreal",
-      "slug": "antequera-vs-villarreal",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "money laundering",
-      "slug": "money-laundering",
+      "topic": "easton cowan",
+      "slug": "easton-cowan",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "perquisition",
-      "slug": "perquisition",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "katy perry",
-      "slug": "katy-perry",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "james b. comey",
-      "slug": "james-b-comey",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune part 3",
-      "slug": "dune-part-3",
+      "topic": "economists tip rba rate cuts",
+      "slug": "economists-tip-rba-rate-cuts",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bread",
-      "slug": "bread",
+      "topic": "rba interest rate forecasts 2027",
+      "slug": "rba-interest-rate-forecasts-2027",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
       "traffic": 400,
       "geos": [
         "SG",
@@ -199,35 +150,44 @@
       ]
     },
     {
-      "topic": "open government products data leak",
-      "slug": "open-government-products-data-leak",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "social security solvency tax proposal",
-      "slug": "social-security-solvency-tax-proposal",
+      "topic": "harrison barnes",
+      "slug": "harrison-barnes",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "olivia rodrigo sacramento",
-      "slug": "olivia-rodrigo-sacramento",
+      "topic": "bill murray",
+      "slug": "bill-murray",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-ahli saudi fc vs al-ettifaq standings",
-      "slug": "al-ahli-saudi-fc-vs-al-ettifaq-standings",
-      "traffic": 500,
+      "topic": "maggie hassan",
+      "slug": "maggie-hassan",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "echo & rig",
+      "slug": "echo-rig",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "denzel washington",
+      "slug": "denzel-washington",
+      "traffic": 200,
+      "geos": [
+        "AU",
+        "GB"
       ]
     },
     {
@@ -240,8 +200,48 @@
       ]
     },
     {
+      "topic": "திசம்பர் 16",
+      "slug": "16",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mohammed siraj",
+      "slug": "mohammed-siraj",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "temperature in delhi",
+      "slug": "temperature-in-delhi",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ai anthropic",
+      "slug": "ai-anthropic",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "fantastic four",
       "slug": "fantastic-four",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mazz murray eastenders return cleo",
+      "slug": "mazz-murray-eastenders-return-cleo",
       "traffic": 200,
       "geos": [
         "GB"
