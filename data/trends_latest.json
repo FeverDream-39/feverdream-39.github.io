@@ -1,62 +1,61 @@
 {
-  "updated": "2026-12-16T13:01:42+00:00",
+  "updated": "2026-12-16T14:01:57+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 100000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 11000,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kevin o'leary",
-      "slug": "kevin-o-leary",
+      "topic": "adelaide strikers vs sydney thunder standings",
+      "slug": "adelaide-strikers-vs-sydney-thunder-standings",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "odisha vs sc delhi",
+      "slug": "odisha-vs-sc-delhi",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "lawyer",
       "slug": "lawyer",
-      "traffic": 5200,
+      "traffic": 5000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "james coles",
-      "slug": "james-coles",
+      "topic": "grand theft auto vi",
+      "slug": "grand-theft-auto-vi",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "glazers delay manchester united sale",
+      "slug": "glazers-delay-manchester-united-sale",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "apple ios 27.3",
-      "slug": "apple-ios-27-3",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "us travel restrictions 2027",
-      "slug": "us-travel-restrictions-2027",
+      "topic": "kraken",
+      "slug": "kraken",
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -68,59 +67,92 @@
       ]
     },
     {
-      "topic": "weather forecast christmas day",
-      "slug": "weather-forecast-christmas-day",
+      "topic": "lindsey vonn",
+      "slug": "lindsey-vonn",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "willem dafoe",
+      "slug": "willem-dafoe",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "st james park",
-      "slug": "st-james-park",
+      "topic": "new covid variant",
+      "slug": "new-covid-variant",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "louise haigh",
-      "slug": "louise-haigh",
+      "topic": "banksy",
+      "slug": "banksy",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sky news live",
-      "slug": "sky-news-live",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "clima",
-      "slug": "clima",
+      "topic": "tanya lapointe",
+      "slug": "tanya-lapointe",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "porter airlines strike update",
+      "slug": "porter-airlines-strike-update",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "new covid variant symptoms",
-      "slug": "new-covid-variant-symptoms",
+      "topic": "apple iphone settlement claim",
+      "slug": "apple-iphone-settlement-claim",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "israel iran war",
+      "slug": "israel-iran-war",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cna news updates singapore breaches",
+      "slug": "cna-news-updates-singapore-breaches",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -133,35 +165,51 @@
       ]
     },
     {
-      "topic": "icc",
-      "slug": "icc",
+      "topic": "richard gleeson",
+      "slug": "richard-gleeson",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "klasemen persija jakarta vs madura united",
-      "slug": "klasemen-persija-jakarta-vs-madura-united",
+      "topic": "shamar joseph",
+      "slug": "shamar-joseph",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "shopee cup",
+      "slug": "shopee-cup",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "porter airlines",
-      "slug": "porter-airlines",
-      "traffic": 500,
+      "topic": "petrol",
+      "slug": "petrol",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "us travel restrictions 2027",
+      "slug": "us-travel-restrictions-2027",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -173,75 +221,27 @@
       ]
     },
     {
-      "topic": "cna news updates singapore breaches",
-      "slug": "cna-news-updates-singapore-breaches",
+      "topic": "woman",
+      "slug": "woman",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
+      "topic": "danica patrick",
+      "slug": "danica-patrick",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stellantis stock",
-      "slug": "stellantis-stock",
+      "topic": "sphere orlando",
+      "slug": "sphere-orlando",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "weather miami",
-      "slug": "weather-miami",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "who won love island australia season 8",
-      "slug": "who-won-love-island-australia-season-8",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "petrol",
-      "slug": "petrol",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "top glove first quarter profit",
-      "slug": "top-glove-first-quarter-profit",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mkt",
-      "slug": "mkt",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
