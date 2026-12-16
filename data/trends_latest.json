@@ -1,20 +1,42 @@
 {
-  "updated": "2026-12-16T15:01:44+00:00",
+  "updated": "2026-12-16T16:02:06+00:00",
   "items": [
     {
-      "topic": "ndaa bill",
-      "slug": "ndaa-bill",
-      "traffic": 10000,
+      "topic": "psg vs mamelodi sundowns",
+      "slug": "psg-vs-mamelodi-sundowns",
+      "traffic": 58000,
       "geos": [
-        "US"
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "christmas day weather forecast",
-      "slug": "christmas-day-weather-forecast",
-      "traffic": 10000,
+      "topic": "dunith wellalage",
+      "slug": "dunith-wellalage",
+      "traffic": 45000,
       "geos": [
-        "AU"
+        "CA",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "al-fayha vs al-nassr",
+      "slug": "al-fayha-vs-al-nassr",
+      "traffic": 25700,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -26,22 +48,6 @@
       ]
     },
     {
-      "topic": "jammu and kashmir cricket team vs mumbai cricket team",
-      "slug": "jammu-and-kashmir-cricket-team-vs-mumbai-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vande bharat express",
-      "slug": "vande-bharat-express",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
       "traffic": 2000,
@@ -50,59 +56,56 @@
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "edible arrangements",
-      "slug": "edible-arrangements",
+      "topic": "games",
+      "slug": "games",
       "traffic": 1000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "god emperor doom",
-      "slug": "god-emperor-doom",
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "snow weather forecast",
-      "slug": "snow-weather-forecast",
+      "topic": "secret wars release date",
+      "slug": "secret-wars-release-date",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kathryn newton",
+      "slug": "kathryn-newton",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "micron stock",
-      "slug": "micron-stock",
+      "topic": "turtleboy",
+      "slug": "turtleboy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "e jean carroll",
+      "slug": "e-jean-carroll",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris jansing",
+      "slug": "chris-jansing",
       "traffic": 500,
       "geos": [
         "US"
@@ -125,24 +128,16 @@
       ]
     },
     {
-      "topic": "adkr vs gg",
-      "slug": "adkr-vs-gg",
+      "topic": "finn allen",
+      "slug": "finn-allen",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "retirement age",
-      "slug": "retirement-age",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wielka brytania",
-      "slug": "wielka-brytania",
+      "topic": "uk coastguard chief steps down",
+      "slug": "uk-coastguard-chief-steps-down",
       "traffic": 500,
       "geos": [
         "GB"
@@ -157,19 +152,11 @@
       ]
     },
     {
-      "topic": "shopee cup",
-      "slug": "shopee-cup",
-      "traffic": 1000,
+      "topic": "big bash league",
+      "slug": "big-bash-league",
+      "traffic": 500,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "petrol",
-      "slug": "petrol",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
@@ -181,67 +168,92 @@
       ]
     },
     {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "woman",
-      "slug": "woman",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "american airlines elite status requirements",
-      "slug": "american-airlines-elite-status-requirements",
+      "topic": "kate middleton prince william arrival",
+      "slug": "kate-middleton-prince-william-arrival",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the lincoln lawyer season 5",
-      "slug": "the-lincoln-lawyer-season-5",
+      "topic": "minnesota golden gophers football",
+      "slug": "minnesota-golden-gophers-football",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dunkin new donut",
-      "slug": "dunkin-new-donut",
+      "topic": "imposter",
+      "slug": "imposter",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tiffany stratton",
-      "slug": "tiffany-stratton",
+      "topic": "brightspeed",
+      "slug": "brightspeed",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ben barnes",
-      "slug": "ben-barnes",
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "monsoon",
+      "slug": "monsoon",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "debt-to-gdp ratio",
+      "slug": "debt-to-gdp-ratio",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "police recover stolen nvidia hardware",
+      "slug": "police-recover-stolen-nvidia-hardware",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "search for roger birch colemere",
+      "slug": "search-for-roger-birch-colemere",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "evri fraud",
+      "slug": "evri-fraud",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kevin doets",
+      "slug": "kevin-doets",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
