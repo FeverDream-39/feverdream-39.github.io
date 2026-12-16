@@ -1,68 +1,59 @@
 {
-  "updated": "2026-12-16T02:01:38+00:00",
+  "updated": "2026-12-16T03:01:35+00:00",
   "items": [
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 10000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sabres",
+      "slug": "sabres",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "météo pour demain",
-      "slug": "meteo-pour-demain",
-      "traffic": 10000,
+      "topic": "jonbenet ramsey parents",
+      "slug": "jonbenet-ramsey-parents",
+      "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
       "topic": "cavaliers vs spurs",
       "slug": "cavaliers-vs-spurs",
-      "traffic": 2900,
+      "traffic": 1500,
       "geos": [
-        "AU",
         "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "only murders in london",
-      "slug": "only-murders-in-london",
+      "topic": "girl",
+      "slug": "girl",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "capitals vs stars",
-      "slug": "capitals-vs-stars",
+      "topic": "américa - once caldas",
+      "slug": "america-once-caldas",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jonathan majors",
-      "slug": "jonathan-majors",
+      "topic": "sylvester stallone",
+      "slug": "sylvester-stallone",
       "traffic": 1000,
       "geos": [
         "US"
@@ -77,108 +68,155 @@
       ]
     },
     {
-      "topic": "hacked australian businesses data loss",
-      "slug": "hacked-australian-businesses-data-loss",
+      "topic": "esquire",
+      "slug": "esquire",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "dune part 3",
-      "slug": "dune-part-3",
+      "topic": "dune 3",
+      "slug": "dune-3",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "is dylan harper playing tonight",
-      "slug": "is-dylan-harper-playing-tonight",
+      "topic": "bobby flay",
+      "slug": "bobby-flay",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "open government products data leak",
-      "slug": "open-government-products-data-leak",
+      "topic": "frisco bowl",
+      "slug": "frisco-bowl",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "esquire",
-      "slug": "esquire",
+      "topic": "perijove covid symptoms",
+      "slug": "perijove-covid-symptoms",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "easton cowan",
-      "slug": "easton-cowan",
+      "topic": "kewarganegaraan",
+      "slug": "kewarganegaraan",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sidney crosby",
+      "slug": "sidney-crosby",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "economists tip rba rate cuts",
-      "slug": "economists-tip-rba-rate-cuts",
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "s-400 missile system",
+      "slug": "s-400-missile-system",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "rba interest rate forecasts 2027",
-      "slug": "rba-interest-rate-forecasts-2027",
+      "topic": "kevin o'leary",
+      "slug": "kevin-o-leary",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
-      "traffic": 400,
+      "topic": "citizenship",
+      "slug": "citizenship",
+      "traffic": 500,
       "geos": [
-        "SG",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kaitlan collins",
+      "slug": "kaitlan-collins",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "401(k)",
+      "slug": "401-k",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jermaine mathews ohio state departure",
+      "slug": "jermaine-mathews-ohio-state-departure",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tamara",
+      "slug": "tamara",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bayaran",
+      "slug": "bayaran",
+      "traffic": 500,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "harrison barnes",
-      "slug": "harrison-barnes",
-      "traffic": 200,
+      "topic": "epf and asb returns outlook",
+      "slug": "epf-and-asb-returns-outlook",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "bill murray",
-      "slug": "bill-murray",
-      "traffic": 200,
+      "topic": "savings",
+      "slug": "savings",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "maggie hassan",
-      "slug": "maggie-hassan",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "echo & rig",
-      "slug": "echo-rig",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -191,57 +229,16 @@
       ]
     },
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "திசம்பர் 16",
-      "slug": "16",
+      "topic": "gate · 2027",
+      "slug": "gate-2027",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mohammed siraj",
-      "slug": "mohammed-siraj",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "temperature in delhi",
-      "slug": "temperature-in-delhi",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ai anthropic",
-      "slug": "ai-anthropic",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fantastic four",
-      "slug": "fantastic-four",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mazz murray eastenders return cleo",
-      "slug": "mazz-murray-eastenders-return-cleo",
+      "topic": "infinity vision",
+      "slug": "infinity-vision",
       "traffic": 200,
       "geos": [
         "GB"
