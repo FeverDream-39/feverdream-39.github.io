@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T05:01:39+00:00",
+  "updated": "2026-12-16T06:01:37+00:00",
   "items": [
+    {
+      "topic": "jiohotstar",
+      "slug": "jiohotstar",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nvidia jensen huang",
+      "slug": "nvidia-jensen-huang",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "jensen huang",
       "slug": "jensen-huang",
@@ -11,44 +27,86 @@
       ]
     },
     {
-      "topic": "eamonn holmes",
-      "slug": "eamonn-holmes",
-      "traffic": 2500,
+      "topic": "darts results",
+      "slug": "darts-results",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "deni avdija",
-      "slug": "deni-avdija",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thunderbolts",
-      "slug": "thunderbolts",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "waiver wire week 15",
-      "slug": "waiver-wire-week-15",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "GB"
       ]
     },
     {
       "topic": "citizenship",
       "slug": "citizenship",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "selebriti",
+      "slug": "selebriti",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "esquire",
+      "slug": "esquire",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "jio hotstar",
+      "slug": "jio-hotstar",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jensen huang nvidia",
+      "slug": "jensen-huang-nvidia",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "fitness",
+      "slug": "fitness",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 900,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jio",
+      "slug": "jio",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cormoran strike",
+      "slug": "cormoran-strike",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -60,108 +118,51 @@
       ]
     },
     {
-      "topic": "thunderball results euromillions",
-      "slug": "thunderball-results-euromillions",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "esquire",
-      "slug": "esquire",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "selebriti",
-      "slug": "selebriti",
+      "topic": "saman",
+      "slug": "saman",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "epf and asb returns outlook",
-      "slug": "epf-and-asb-returns-outlook",
-      "traffic": 2000,
+      "topic": "cole hutson",
+      "slug": "cole-hutson",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "hk actors open kl restaurant",
-      "slug": "hk-actors-open-kl-restaurant",
-      "traffic": 1200,
+      "topic": "jarred shaw",
+      "slug": "jarred-shaw",
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
+      "topic": "disney hulu hallmark streaming deal",
+      "slug": "disney-hulu-hallmark-streaming-deal",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "driving",
+      "slug": "driving",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "jesinta franklin",
-      "slug": "jesinta-franklin",
+      "topic": "news",
+      "slug": "news",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "demar derozan",
-      "slug": "demar-derozan",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "whitney thore pregnancy",
-      "slug": "whitney-thore-pregnancy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alex ovechkin",
-      "slug": "alex-ovechkin",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "16 december gold silver rates",
-      "slug": "16-december-gold-silver-rates",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sabarimala",
-      "slug": "sabarimala",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "stock market cresh",
-      "slug": "stock-market-cresh",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
@@ -173,44 +174,60 @@
       ]
     },
     {
-      "topic": "avengers secret wars",
-      "slug": "avengers-secret-wars",
+      "topic": "ipl auction 2027",
+      "slug": "ipl-auction-2027",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bayaran",
-      "slug": "bayaran",
+      "topic": "isteri",
+      "slug": "isteri",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "ipl auction 2027",
-      "slug": "ipl-auction-2027",
-      "traffic": 400,
+      "topic": "alexander ovechkin",
+      "slug": "alexander-ovechkin",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "samoan international joins png chiefs",
-      "slug": "samoan-international-joins-png-chiefs",
+      "topic": "crime",
+      "slug": "crime",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jamarra ugle-hagan",
-      "slug": "jamarra-ugle-hagan",
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "swee lee data breach",
+      "slug": "swee-lee-data-breach",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
+      ]
+    },
+    {
+      "topic": "hk actors open kl restaurant",
+      "slug": "hk-actors-open-kl-restaurant",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -222,24 +239,8 @@
       ]
     },
     {
-      "topic": "black panther",
-      "slug": "black-panther",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jarred shaw",
-      "slug": "jarred-shaw",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kendall jenner",
-      "slug": "kendall-jenner",
+      "topic": "pluribus",
+      "slug": "pluribus",
       "traffic": 200,
       "geos": [
         "US"
