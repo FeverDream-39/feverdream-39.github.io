@@ -1,93 +1,58 @@
 {
-  "updated": "2026-12-16T07:01:34+00:00",
+  "updated": "2026-12-16T08:01:36+00:00",
   "items": [
     {
-      "topic": "harry and meghan christmas card",
-      "slug": "harry-and-meghan-christmas-card",
-      "traffic": 20000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 50400,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "amber alert",
-      "slug": "amber-alert",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 6000,
-      "geos": [
+        "IN",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "citizenship",
-      "slug": "citizenship",
-      "traffic": 5000,
+      "topic": "nvidia ceo jensen huang",
+      "slug": "nvidia-ceo-jensen-huang",
+      "traffic": 7000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "insurance",
-      "slug": "insurance",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nethan smith",
-      "slug": "nethan-smith",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jensen huang nvidia",
-      "slug": "jensen-huang-nvidia",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "bom",
-      "slug": "bom",
+      "topic": "india national cricket team vs sri lanka national cricket team players",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
+      "traffic": 5200,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "vasseur leaves ferrari hamilton response",
+      "slug": "vasseur-leaves-ferrari-hamilton-response",
       "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pathirana",
-      "slug": "pathirana",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "srh",
-      "slug": "srh",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gta 6 dlc",
-      "slug": "gta-6-dlc",
-      "traffic": 1000,
-      "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 900,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "driving",
+      "slug": "driving",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -99,28 +64,35 @@
       ]
     },
     {
-      "topic": "trail blazers vs nuggets",
-      "slug": "trail-blazers-vs-nuggets",
+      "topic": "ipl auction live",
+      "slug": "ipl-auction-live",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "brisbane weather",
-      "slug": "brisbane-weather",
+      "topic": "esquire",
+      "slug": "esquire",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "thu vs str",
+      "slug": "thu-vs-str",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "driving",
-      "slug": "driving",
-      "traffic": 1000,
+      "topic": "nba trade rumors",
+      "slug": "nba-trade-rumors",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -132,35 +104,68 @@
       ]
     },
     {
-      "topic": "david beckham man utd takeover",
-      "slug": "david-beckham-man-utd-takeover",
-      "traffic": 500,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 700,
       "geos": [
-        "GB"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "esquire",
-      "slug": "esquire",
+      "topic": "bhutan vs bahrain",
+      "slug": "bhutan-vs-bahrain",
       "traffic": 500,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "s&p/asx 200",
-      "slug": "s-p-asx-200",
+      "topic": "mayat",
+      "slug": "mayat",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "commonwealth bank ceo matt comyn",
+      "slug": "commonwealth-bank-ceo-matt-comyn",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "robert scott stroke",
-      "slug": "robert-scott-stroke",
+      "topic": "sapol counterfeit notes eyre peninsula",
+      "slug": "sapol-counterfeit-notes-eyre-peninsula",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "chan brothers customer data leak",
+      "slug": "chan-brothers-customer-data-leak",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nuggets",
+      "slug": "trail-blazers-vs-nuggets",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -172,75 +177,75 @@
       ]
     },
     {
-      "topic": "xi takaichi g20 summit meeting",
-      "slug": "xi-takaichi-g20-summit-meeting",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sidy cissoko",
-      "slug": "sidy-cissoko",
+      "topic": "hugh jackman",
+      "slug": "hugh-jackman",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "donovan clingan",
-      "slug": "donovan-clingan",
+      "topic": "plummer",
+      "slug": "plummer",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arby's",
-      "slug": "arby-s",
+      "topic": "covid test",
+      "slug": "covid-test",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eileen gu",
-      "slug": "eileen-gu",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mayat",
-      "slug": "mayat",
+      "topic": "fitnah",
+      "slug": "fitnah",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
+      "topic": "nepal",
+      "slug": "nepal",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "tata ipl",
-      "slug": "tata-ipl",
+      "topic": "prema rawat",
+      "slug": "prema-rawat",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "silverton industries ipo",
-      "slug": "silverton-industries-ipo",
+      "topic": "lsg",
+      "slug": "lsg",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "vaibhav suryavanshi ipl price 2027",
+      "slug": "vaibhav-suryavanshi-ipl-price-2027",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "union jack beanie",
+      "slug": "union-jack-beanie",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
