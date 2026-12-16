@@ -1,122 +1,96 @@
 {
-  "updated": "2026-12-16T09:01:36+00:00",
+  "updated": "2026-12-16T10:01:32+00:00",
   "items": [
     {
-      "topic": "west indies women vs pakistan women's national cricket team",
-      "slug": "west-indies-women-vs-pakistan-women-s-national-cricket-team",
-      "traffic": 20000,
+      "topic": "siddharth joon",
+      "slug": "siddharth-joon",
+      "traffic": 201200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nvidia ceo jensen huang",
-      "slug": "nvidia-ceo-jensen-huang",
-      "traffic": 7000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "icc",
-      "slug": "icc",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 7200,
-      "geos": [
+        "IN",
         "CA",
-        "SG",
-        "MY"
+        "AU"
+      ]
+    },
+    {
+      "topic": "rohit sharma",
+      "slug": "rohit-sharma",
+      "traffic": 100000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "ind vs sl",
       "slug": "ind-vs-sl",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "india national cricket team",
-      "slug": "india-national-cricket-team",
-      "traffic": 5000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 10000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
+      "topic": "azam baki",
+      "slug": "azam-baki",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "channel 9",
+      "slug": "channel-9",
       "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "shafali verma",
-      "slug": "shafali-verma",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sports",
-      "slug": "sports",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "uday saharan",
-      "slug": "uday-saharan",
-      "traffic": 900,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 2400,
       "geos": [
         "US",
         "CA",
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "driving",
-      "slug": "driving",
+      "topic": "cbs",
+      "slug": "cbs",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "adelaide strikers vs sydney thunder",
-      "slug": "adelaide-strikers-vs-sydney-thunder",
-      "traffic": 1000,
+      "topic": "tabby stoecker",
+      "slug": "tabby-stoecker",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "bali",
-      "slug": "bali",
-      "traffic": 1000,
+      "topic": "nvidia ceo jensen huang",
+      "slug": "nvidia-ceo-jensen-huang",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "big bash scores",
+      "slug": "big-bash-scores",
+      "traffic": 2000,
       "geos": [
         "AU"
       ]
@@ -124,9 +98,50 @@
     {
       "topic": "week 15 defense rankings",
       "slug": "week-15-defense-rankings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uday saharan",
+      "slug": "uday-saharan",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "david baker",
+      "slug": "david-baker",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "delta goodrem",
+      "slug": "delta-goodrem",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "school closings and delays",
+      "slug": "school-closings-and-delays",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "cna news updates singapore breaches",
+      "slug": "cna-news-updates-singapore-breaches",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -138,27 +153,20 @@
       ]
     },
     {
-      "topic": "swee lee data breach",
-      "slug": "swee-lee-data-breach",
+      "topic": "tomorrowland",
+      "slug": "tomorrowland",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "husam musa",
+      "slug": "husam-musa",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "icc ranking",
-      "slug": "icc-ranking",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "christmas music",
-      "slug": "christmas-music",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -170,84 +178,76 @@
       ]
     },
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 1000,
+      "topic": "nine",
+      "slug": "nine",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "ipl auction 2027",
-      "slug": "ipl-auction-2027",
+      "topic": "lawyer",
+      "slug": "lawyer",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "trail blazers vs nuggets",
-      "slug": "trail-blazers-vs-nuggets",
-      "traffic": 500,
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 300,
       "geos": [
+        "CA",
         "SG"
       ]
     },
     {
-      "topic": "cbs",
-      "slug": "cbs",
+      "topic": "haiti",
+      "slug": "haiti",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tomorrowland",
-      "slug": "tomorrowland",
-      "traffic": 300,
+      "topic": "persija jakarta vs madura united",
+      "slug": "persija-jakarta-vs-madura-united",
+      "traffic": 500,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "bbl live",
-      "slug": "bbl-live",
+      "topic": "pasukan bola sepak kebangsaan malaysia",
+      "slug": "pasukan-bola-sepak-kebangsaan-malaysia",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "dpl",
+      "slug": "dpl",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "liquidation",
-      "slug": "liquidation",
+      "topic": "taarak mehta ka ooltah chashmah",
+      "slug": "taarak-mehta-ka-ooltah-chashmah",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "noel edmonds",
+      "slug": "noel-edmonds",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "sam altman",
-      "slug": "sam-altman",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nathan smith",
-      "slug": "nathan-smith",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
