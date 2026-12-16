@@ -1,37 +1,21 @@
 {
-  "updated": "2026-12-16T21:01:40+00:00",
+  "updated": "2026-12-16T22:01:39+00:00",
   "items": [
-    {
-      "topic": "liverpool vs bournemouth",
-      "slug": "liverpool-vs-bournemouth",
-      "traffic": 12000,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "jensen huang nvidia stock",
-      "slug": "jensen-huang-nvidia-stock",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "arosa vs atlético",
       "slug": "arosa-vs-atletico",
-      "traffic": 2400,
+      "traffic": 6200,
       "geos": [
         "IN",
         "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "ben sauls",
-      "slug": "ben-sauls",
-      "traffic": 2000,
+      "topic": "robert downey jr indio appearance",
+      "slug": "robert-downey-jr-indio-appearance",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
@@ -39,7 +23,7 @@
     {
       "topic": "napoli vs fiorentina",
       "slug": "napoli-vs-fiorentina",
-      "traffic": 1400,
+      "traffic": 3000,
       "geos": [
         "IN",
         "AU",
@@ -47,57 +31,40 @@
       ]
     },
     {
-      "topic": "world darts championship tonight",
-      "slug": "world-darts-championship-tonight",
+      "topic": "luke humphries",
+      "slug": "luke-humphries",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "palace vs sunderland",
-      "slug": "palace-vs-sunderland",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "vincent iorio",
-      "slug": "vincent-iorio",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "montreal weather forecast",
-      "slug": "montreal-weather-forecast",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ethan klein",
-      "slug": "ethan-klein",
+      "topic": "adelaide test",
+      "slug": "adelaide-test",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "quinn hughes",
-      "slug": "quinn-hughes",
+      "topic": "landman season 3",
+      "slug": "landman-season-3",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-fayha vs al-nassr",
-      "slug": "al-fayha-vs-al-nassr",
+      "topic": "liverpool vs bournemouth",
+      "slug": "liverpool-vs-bournemouth",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "al-fayha vs al-nassr standings",
+      "slug": "al-fayha-vs-al-nassr-standings",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -112,33 +79,108 @@
       ]
     },
     {
-      "topic": "sporting vs atletico cp",
-      "slug": "sporting-vs-atletico-cp",
-      "traffic": 700,
+      "topic": "rayan",
+      "slug": "rayan",
+      "traffic": 1000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "inter vs arsenal",
+      "slug": "inter-vs-arsenal",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "mark carney trump trade dispute",
+      "slug": "mark-carney-trump-trade-dispute",
+      "traffic": 1000,
+      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "adelaide test",
-      "slug": "adelaide-test",
-      "traffic": 1000,
+      "topic": "shiloh jolie",
+      "slug": "shiloh-jolie",
+      "traffic": 700,
       "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "justin reid",
-      "slug": "justin-reid",
+      "topic": "is steph curry playing tonight",
+      "slug": "is-steph-curry-playing-tonight",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "singapore police meta joint operation",
-      "slug": "singapore-police-meta-joint-operation",
+      "topic": "michael jackson estate response paris",
+      "slug": "michael-jackson-estate-response-paris",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michael fassbender",
+      "slug": "michael-fassbender",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "henry cuellar house ethics",
+      "slug": "henry-cuellar-house-ethics",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "missouri valley conference",
+      "slug": "missouri-valley-conference",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "erin andrews",
+      "slug": "erin-andrews",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "palace vs sunderland",
+      "slug": "palace-vs-sunderland",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "scams involving bts tickets",
+      "slug": "scams-involving-bts-tickets",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -153,92 +195,44 @@
       ]
     },
     {
-      "topic": "roma vs real madrid",
-      "slug": "roma-vs-real-madrid",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rio ngumoha",
-      "slug": "rio-ngumoha",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "napoli",
-      "slug": "napoli",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "police officer",
-      "slug": "police-officer",
+      "topic": "cruise ship",
+      "slug": "cruise-ship",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "palmer luckey",
-      "slug": "palmer-luckey",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sex pistols",
-      "slug": "sex-pistols",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lenore lindsey",
-      "slug": "lenore-lindsey",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "women's champions league",
-      "slug": "women-s-champions-league",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liga de campeones femenina de la uefa",
-      "slug": "liga-de-campeones-femenina-de-la-uefa",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stark solutions",
-      "slug": "stark-solutions",
+      "topic": "lfc",
+      "slug": "lfc",
       "traffic": 500,
       "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "efl",
+      "slug": "efl",
+      "traffic": 300,
+      "geos": [
+        "IN",
         "MY"
+      ]
+    },
+    {
+      "topic": "atlético madrid",
+      "slug": "atletico-madrid",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nicole wallace",
+      "slug": "nicole-wallace",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -247,6 +241,14 @@
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "emma paton",
+      "slug": "emma-paton",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
