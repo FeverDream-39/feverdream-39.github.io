@@ -1,58 +1,49 @@
 {
-  "updated": "2026-12-16T14:01:57+00:00",
+  "updated": "2026-12-16T15:01:44+00:00",
   "items": [
     {
-      "topic": "adelaide strikers vs sydney thunder standings",
-      "slug": "adelaide-strikers-vs-sydney-thunder-standings",
+      "topic": "ndaa bill",
+      "slug": "ndaa-bill",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christmas day weather forecast",
+      "slug": "christmas-day-weather-forecast",
       "traffic": 10000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "odisha vs sc delhi",
-      "slug": "odisha-vs-sc-delhi",
+      "topic": "malaysians renouncing citizenship for singapore",
+      "slug": "malaysians-renouncing-citizenship-for-singapore",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jammu and kashmir cricket team vs mumbai cricket team",
+      "slug": "jammu-and-kashmir-cricket-team-vs-mumbai-cricket-team",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lawyer",
-      "slug": "lawyer",
-      "traffic": 5000,
+      "topic": "vande bharat express",
+      "slug": "vande-bharat-express",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "glazers delay manchester united sale",
-      "slug": "glazers-delay-manchester-united-sale",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kraken",
-      "slug": "kraken",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "christmas day weather forecast",
-      "slug": "christmas-day-weather-forecast",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -67,117 +58,102 @@
       ]
     },
     {
-      "topic": "lindsey vonn",
-      "slug": "lindsey-vonn",
-      "traffic": 1200,
+      "topic": "edible arrangements",
+      "slug": "edible-arrangements",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gurnoor brar",
+      "slug": "gurnoor-brar",
+      "traffic": 700,
       "geos": [
         "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "willem dafoe",
-      "slug": "willem-dafoe",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new covid variant",
-      "slug": "new-covid-variant",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "banksy",
-      "slug": "banksy",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tanya lapointe",
-      "slug": "tanya-lapointe",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "porter airlines strike update",
-      "slug": "porter-airlines-strike-update",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "apple iphone settlement claim",
-      "slug": "apple-iphone-settlement-claim",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "israel iran war",
-      "slug": "israel-iran-war",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cna news updates singapore breaches",
-      "slug": "cna-news-updates-singapore-breaches",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 600,
-      "geos": [
+        "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "richard gleeson",
-      "slug": "richard-gleeson",
+      "topic": "police",
+      "slug": "police",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "god emperor doom",
+      "slug": "god-emperor-doom",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "snow weather forecast",
+      "slug": "snow-weather-forecast",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "micron stock",
+      "slug": "micron-stock",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore police meta joint operation",
+      "slug": "singapore-police-meta-joint-operation",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bts",
+      "slug": "bts",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "adkr vs gg",
+      "slug": "adkr-vs-gg",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "shamar joseph",
-      "slug": "shamar-joseph",
+      "topic": "retirement age",
+      "slug": "retirement-age",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "wielka brytania",
+      "slug": "wielka-brytania",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lemas",
+      "slug": "lemas",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -197,24 +173,16 @@
       ]
     },
     {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "us travel restrictions 2027",
-      "slug": "us-travel-restrictions-2027",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "bts",
-      "slug": "bts",
+      "topic": "cricket",
+      "slug": "cricket",
       "traffic": 500,
       "geos": [
         "SG"
@@ -229,16 +197,48 @@
       ]
     },
     {
-      "topic": "danica patrick",
-      "slug": "danica-patrick",
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "american airlines elite status requirements",
+      "slug": "american-airlines-elite-status-requirements",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sphere orlando",
-      "slug": "sphere-orlando",
+      "topic": "the lincoln lawyer season 5",
+      "slug": "the-lincoln-lawyer-season-5",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dunkin new donut",
+      "slug": "dunkin-new-donut",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tiffany stratton",
+      "slug": "tiffany-stratton",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ben barnes",
+      "slug": "ben-barnes",
       "traffic": 200,
       "geos": [
         "US"
