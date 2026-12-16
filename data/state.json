@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/kings-vs-red-wings/",
+    "https://feverdream-39.github.io/chipotle-cooking-method-policy-update/"
+  ],
   "daily": {
-    "2026-12-15": 20
+    "2026-12-16": 2
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

@@ -1,92 +1,52 @@
 {
-  "updated": "2026-12-15T23:01:41+00:00",
+  "updated": "2026-12-16T00:01:36+00:00",
   "items": [
     {
-      "topic": "what details were shared in prince harry and meghan markle's 2026 christmas card",
-      "slug": "what-details-were-shared-in-prince-harry-and-meghan-markle-s-2026-chri",
+      "topic": "meghan, duchess of sussex",
+      "slug": "meghan-duchess-of-sussex",
       "traffic": 20000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "australian central bank gold sale",
-      "slug": "australian-central-bank-gold-sale",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "man city vs bradford city",
-      "slug": "man-city-vs-bradford-city",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "servicio de control de inmigración y aduanas",
-      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "labour mp adam jogee",
-      "slug": "labour-mp-adam-jogee",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dune 3",
-      "slug": "dune-3",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "strike",
-      "slug": "strike",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "crimea",
-      "slug": "crimea",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shedeur sanders cleveland browns win",
-      "slug": "shedeur-sanders-cleveland-browns-win",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "weather",
       "slug": "weather",
-      "traffic": 2000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "real zaragoza vs barcelona",
-      "slug": "real-zaragoza-vs-barcelona",
+      "topic": "dune 3 rotten tomatoes",
+      "slug": "dune-3-rotten-tomatoes",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "team canada jersey",
+      "slug": "team-canada-jersey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kings vs red wings",
+      "slug": "kings-vs-red-wings",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chipotle cooking method policy update",
+      "slug": "chipotle-cooking-method-policy-update",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -98,122 +58,106 @@
       ]
     },
     {
-      "topic": "fcb",
-      "slug": "fcb",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "adam lockwood climber",
-      "slug": "adam-lockwood-climber",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
-      "traffic": 700,
+      "topic": "antequera vs villarreal",
+      "slug": "antequera-vs-villarreal",
+      "traffic": 800,
       "geos": [
         "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "noah dobson",
-      "slug": "noah-dobson",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "meghan, duchess of sussex",
-      "slug": "meghan-duchess-of-sussex",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "unitedhealth outlook for 2027",
-      "slug": "unitedhealth-outlook-for-2027",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the range wilko homebase cyberattack",
-      "slug": "the-range-wilko-homebase-cyberattack",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "holliday grainger",
-      "slug": "holliday-grainger",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hôpital",
-      "slug": "hopital",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fa cup",
-      "slug": "fa-cup",
-      "traffic": 300,
-      "geos": [
-        "IN",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "cris reisert",
-      "slug": "cris-reisert",
+      "topic": "prince harry meghan markle",
+      "slug": "prince-harry-meghan-markle",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lightning vs penguins",
+      "slug": "lightning-vs-penguins",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "panthers vs bruins",
+      "slug": "panthers-vs-bruins",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "avengers infinity war",
+      "slug": "avengers-infinity-war",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "delcy rodríguez",
+      "slug": "delcy-rodriguez",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sunshine protection act blocked",
+      "slug": "sunshine-protection-act-blocked",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hurricanes vs blue jackets",
+      "slug": "hurricanes-vs-blue-jackets",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jesus ochoa",
+      "slug": "jesus-ochoa",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "chris henchy",
+      "slug": "chris-henchy",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ben sauls",
-      "slug": "ben-sauls",
+      "topic": "bergen reilly",
+      "slug": "bergen-reilly",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lions re-sign cedrick wilson jr",
-      "slug": "lions-re-sign-cedrick-wilson-jr",
+      "topic": "timothy busfield",
+      "slug": "timothy-busfield",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ndaa",
-      "slug": "ndaa",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "maren wade taylor swift lawsuit",
-      "slug": "maren-wade-taylor-swift-lawsuit",
+      "topic": "evan mobley",
+      "slug": "evan-mobley",
       "traffic": 200,
       "geos": [
         "US"
@@ -236,11 +180,69 @@
       ]
     },
     {
-      "topic": "bologna vs palermo",
-      "slug": "bologna-vs-palermo",
-      "traffic": 500,
+      "topic": "efl",
+      "slug": "efl",
+      "traffic": 200,
       "geos": [
+        "IN",
         "MY"
+      ]
+    },
+    {
+      "topic": "up",
+      "slug": "up",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "t",
+      "slug": "t",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "marco rubio",
+      "slug": "marco-rubio",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rangers vs devils",
+      "slug": "rangers-vs-devils",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "feu",
+      "slug": "feu",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bread",
+      "slug": "bread",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
