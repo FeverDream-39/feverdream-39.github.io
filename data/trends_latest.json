@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-16T12:01:46+00:00",
+  "updated": "2026-12-16T13:01:42+00:00",
   "items": [
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 100000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "grand theft auto vi",
       "slug": "grand-theft-auto-vi",
-      "traffic": 6000,
+      "traffic": 11000,
       "geos": [
         "AU",
         "GB"
@@ -19,108 +27,42 @@
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "world",
-      "slug": "world",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kl rahul",
-      "slug": "kl-rahul",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ofgem rate rise ev drivers",
-      "slug": "ofgem-rate-rise-ev-drivers",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "lawyer",
       "slug": "lawyer",
-      "traffic": 2200,
+      "traffic": 5200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
+      "topic": "james coles",
+      "slug": "james-coles",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 1100,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "donald trump g20 summit",
-      "slug": "donald-trump-g20-summit",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "topic": "apple ios 27.3",
+      "slug": "apple-ios-27-3",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "chan brothers data breach",
-      "slug": "chan-brothers-data-breach",
+      "topic": "us travel restrictions 2027",
+      "slug": "us-travel-restrictions-2027",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
       "topic": "nbl",
       "slug": "nbl",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "AU"
       ]
@@ -128,9 +70,74 @@
     {
       "topic": "weather forecast christmas day",
       "slug": "weather-forecast-christmas-day",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "st james park",
+      "slug": "st-james-park",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "louise haigh",
+      "slug": "louise-haigh",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sky news live",
+      "slug": "sky-news-live",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "clima",
+      "slug": "clima",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "big bash league",
+      "slug": "big-bash-league",
       "traffic": 1000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "new covid variant symptoms",
+      "slug": "new-covid-variant-symptoms",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "icc",
+      "slug": "icc",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -142,52 +149,83 @@
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "clima",
-      "slug": "clima",
+      "topic": "porter airlines",
+      "slug": "porter-airlines",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lindsey vonn net worth",
-      "slug": "lindsey-vonn-net-worth",
+      "topic": "bts",
+      "slug": "bts",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cna news updates singapore breaches",
+      "slug": "cna-news-updates-singapore-breaches",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "connie chung",
-      "slug": "connie-chung",
+      "topic": "stellantis stock",
+      "slug": "stellantis-stock",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "school delays today",
-      "slug": "school-delays-today",
+      "topic": "weather miami",
+      "slug": "weather-miami",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "who won love island australia season 8",
+      "slug": "who-won-love-island-australia-season-8",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "petrol",
+      "slug": "petrol",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -204,46 +242,6 @@
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "టీవీ9 - తెలుగు",
-      "slug": "9",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ratna singh contempt plea",
-      "slug": "ratna-singh-contempt-plea",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "karnataka vs bengal",
-      "slug": "karnataka-vs-bengal",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "airbus a350-1000 over taj mahal",
-      "slug": "airbus-a350-1000-over-taj-mahal",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rohit sharma stats",
-      "slug": "rohit-sharma-stats",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
