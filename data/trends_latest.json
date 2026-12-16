@@ -1,27 +1,9 @@
 {
-  "updated": "2026-12-16T10:01:32+00:00",
+  "updated": "2026-12-16T11:01:38+00:00",
   "items": [
     {
-      "topic": "siddharth joon",
-      "slug": "siddharth-joon",
-      "traffic": 201200,
-      "geos": [
-        "IN",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "rohit sharma",
-      "slug": "rohit-sharma",
-      "traffic": 100000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
+      "topic": "housing market",
+      "slug": "housing-market",
       "traffic": 10000,
       "geos": [
         "US"
@@ -30,224 +12,241 @@
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 10000,
+      "traffic": 15000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "azam baki",
-      "slug": "azam-baki",
+      "topic": "dan lawrence",
+      "slug": "dan-lawrence",
       "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "channel 9",
-      "slug": "channel-9",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cbs",
-      "slug": "cbs",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tabby stoecker",
-      "slug": "tabby-stoecker",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nvidia ceo jensen huang",
-      "slug": "nvidia-ceo-jensen-huang",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "big bash scores",
-      "slug": "big-bash-scores",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "week 15 defense rankings",
-      "slug": "week-15-defense-rankings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uday saharan",
-      "slug": "uday-saharan",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "david baker",
-      "slug": "david-baker",
-      "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "delta goodrem",
-      "slug": "delta-goodrem",
-      "traffic": 1000,
+      "topic": "shubman gill",
+      "slug": "shubman-gill",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "school closings and delays",
-      "slug": "school-closings-and-delays",
-      "traffic": 500,
+      "topic": "school closings",
+      "slug": "school-closings",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cna news updates singapore breaches",
-      "slug": "cna-news-updates-singapore-breaches",
-      "traffic": 1000,
+      "topic": "ub football",
+      "slug": "ub-football",
+      "traffic": 5000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "chan brothers customer data leak",
-      "slug": "chan-brothers-customer-data-leak",
-      "traffic": 1000,
+      "topic": "wa",
+      "slug": "wa",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "tomorrowland",
-      "slug": "tomorrowland",
-      "traffic": 700,
+      "topic": "l manvanth kumar",
+      "slug": "l-manvanth-kumar",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "husam musa",
-      "slug": "husam-musa",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "mayat",
-      "slug": "mayat",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "nine",
-      "slug": "nine",
-      "traffic": 500,
+      "topic": "weather forecast christmas day",
+      "slug": "weather-forecast-christmas-day",
+      "traffic": 2000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "SG"
       ]
     },
     {
       "topic": "lawyer",
       "slug": "lawyer",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 1500,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bailapudi yeswanth",
+      "slug": "bailapudi-yeswanth",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "rohit sharma",
+      "slug": "rohit-sharma",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "montreal weather",
+      "slug": "montreal-weather",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "david warner",
+      "slug": "david-warner",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "delays and closings",
+      "slug": "delays-and-closings",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tomorrowland thailand 2027",
+      "slug": "tomorrowland-thailand-2027",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ryan gravenberch",
+      "slug": "ryan-gravenberch",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "siddharth joon",
+      "slug": "siddharth-joon",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "noel edmonds",
+      "slug": "noel-edmonds",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pasukan bola sepak kebangsaan malaysia",
+      "slug": "pasukan-bola-sepak-kebangsaan-malaysia",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "cricbuzz",
+      "slug": "cricbuzz",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cricinfo",
+      "slug": "cricinfo",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "cricbuzz",
-      "slug": "cricbuzz",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "haiti",
-      "slug": "haiti",
+      "topic": "vendula valdmannova",
+      "slug": "vendula-valdmannova",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "persija jakarta vs madura united",
-      "slug": "persija-jakarta-vs-madura-united",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "pasukan bola sepak kebangsaan malaysia",
-      "slug": "pasukan-bola-sepak-kebangsaan-malaysia",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "dpl",
-      "slug": "dpl",
+      "topic": "the walking dead: dead city",
+      "slug": "the-walking-dead-dead-city",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "taarak mehta ka ooltah chashmah",
-      "slug": "taarak-mehta-ka-ooltah-chashmah",
+      "topic": "wkyt",
+      "slug": "wkyt",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "noel edmonds",
-      "slug": "noel-edmonds",
+      "topic": "react",
+      "slug": "react",
       "traffic": 200,
       "geos": [
-        "GB"
+        "US"
       ]
     }
   ]
