@@ -1,13 +1,21 @@
 {
-  "updated": "2026-12-16T16:02:06+00:00",
+  "updated": "2026-12-16T17:01:46+00:00",
   "items": [
     {
-      "topic": "psg vs mamelodi sundowns",
-      "slug": "psg-vs-mamelodi-sundowns",
-      "traffic": 58000,
+      "topic": "dunith wellalage",
+      "slug": "dunith-wellalage",
+      "traffic": 20000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "psg",
+      "slug": "psg",
+      "traffic": 3900,
       "geos": [
         "US",
-        "IN",
         "CA",
         "AU",
         "GB",
@@ -16,25 +24,11 @@
       ]
     },
     {
-      "topic": "dunith wellalage",
-      "slug": "dunith-wellalage",
-      "traffic": 45000,
+      "topic": "psg vs mamelodi sundowns",
+      "slug": "psg-vs-mamelodi-sundowns",
+      "traffic": 6500,
       "geos": [
-        "CA",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "al-fayha vs al-nassr",
-      "slug": "al-fayha-vs-al-nassr",
-      "traffic": 25700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
+        "AU",
         "SG",
         "MY"
       ]
@@ -48,16 +42,75 @@
       ]
     },
     {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
-      "traffic": 2000,
+      "topic": "al-fayha vs al-nassr",
+      "slug": "al-fayha-vs-al-nassr",
+      "traffic": 6200,
       "geos": [
-        "AU"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
+      "topic": "cheesebert",
+      "slug": "cheesebert",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jim hiller responds mckenna usage",
+      "slug": "jim-hiller-responds-mckenna-usage",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jordan rodgers",
+      "slug": "jordan-rodgers",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "luke fahey responds announcement",
+      "slug": "luke-fahey-responds-announcement",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gemini titanium",
+      "slug": "gemini-titanium",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "josh rock",
+      "slug": "josh-rock",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "samuel montembeault",
+      "slug": "samuel-montembeault",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "l'ia pour tous",
+      "slug": "l-ia-pour-tous",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -72,40 +125,24 @@
       ]
     },
     {
-      "topic": "secret wars release date",
-      "slug": "secret-wars-release-date",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kathryn newton",
-      "slug": "kathryn-newton",
+      "topic": "mann elementary",
+      "slug": "mann-elementary",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "turtleboy",
-      "slug": "turtleboy",
+      "topic": "jeanine pirro",
+      "slug": "jeanine-pirro",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "e jean carroll",
-      "slug": "e-jean-carroll",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chris jansing",
-      "slug": "chris-jansing",
+      "topic": "saber interactive game awards leak",
+      "slug": "saber-interactive-game-awards-leak",
       "traffic": 500,
       "geos": [
         "US"
@@ -128,132 +165,92 @@
       ]
     },
     {
-      "topic": "finn allen",
-      "slug": "finn-allen",
+      "topic": "heinrich klaasen",
+      "slug": "heinrich-klaasen",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "uk coastguard chief steps down",
-      "slug": "uk-coastguard-chief-steps-down",
+      "topic": "cinema",
+      "slug": "cinema",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lemas",
-      "slug": "lemas",
-      "traffic": 1000,
+      "topic": "patrice roy",
+      "slug": "patrice-roy",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "big bash league",
-      "slug": "big-bash-league",
+      "topic": "mahli beardman ipl auction",
+      "slug": "mahli-beardman-ipl-auction",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
+      "topic": "when is secret wars coming out",
+      "slug": "when-is-secret-wars-coming-out",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "kate middleton prince william arrival",
-      "slug": "kate-middleton-prince-william-arrival",
+      "topic": "travis kelce jason kelce parenting",
+      "slug": "travis-kelce-jason-kelce-parenting",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "minnesota golden gophers football",
-      "slug": "minnesota-golden-gophers-football",
+      "topic": "cbc kids",
+      "slug": "cbc-kids",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "imposter",
-      "slug": "imposter",
+      "topic": "nvidia stock price today",
+      "slug": "nvidia-stock-price-today",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brightspeed",
-      "slug": "brightspeed",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gurnoor brar",
-      "slug": "gurnoor-brar",
+      "topic": "wanindu hasaranga",
+      "slug": "wanindu-hasaranga",
       "traffic": 300,
       "geos": [
-        "SG",
+        "CA",
         "MY"
       ]
     },
     {
-      "topic": "monsoon",
-      "slug": "monsoon",
+      "topic": "david miller",
+      "slug": "david-miller",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "debt-to-gdp ratio",
-      "slug": "debt-to-gdp-ratio",
+      "topic": "avengers secret wars",
+      "slug": "avengers-secret-wars",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "police recover stolen nvidia hardware",
-      "slug": "police-recover-stolen-nvidia-hardware",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "search for roger birch colemere",
-      "slug": "search-for-roger-birch-colemere",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "evri fraud",
-      "slug": "evri-fraud",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kevin doets",
-      "slug": "kevin-doets",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
