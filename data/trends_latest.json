@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-17T18:01:36+00:00",
+  "updated": "2026-12-17T19:01:34+00:00",
   "items": [
-    {
-      "topic": "cyber attacks",
-      "slug": "cyber-attacks",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
     {
       "topic": "passenger punches sbs transit driver",
       "slug": "passenger-punches-sbs-transit-driver",
@@ -18,24 +10,69 @@
       ]
     },
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
+      "topic": "savannah chrisley comments chase baby",
+      "slug": "savannah-chrisley-comments-chase-baby",
       "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "senator moreno",
-      "slug": "senator-moreno",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south park",
-      "slug": "south-park",
+      "topic": "west indies vs pakistan",
+      "slug": "west-indies-vs-pakistan",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "al hilal sfc vs abha club standings",
+      "slug": "al-hilal-sfc-vs-abha-club-standings",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "wi w vs pak w",
+      "slug": "wi-w-vs-pak-w",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "michelle yeoh",
+      "slug": "michelle-yeoh",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wsl",
+      "slug": "wsl",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "drug",
+      "slug": "drug",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "tommy tuberville",
+      "slug": "tommy-tuberville",
       "traffic": 1000,
       "geos": [
         "US"
@@ -58,8 +95,24 @@
       ]
     },
     {
+      "topic": "asansol coal mine blast",
+      "slug": "asansol-coal-mine-blast",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "503",
       "slug": "503",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "jdt",
+      "slug": "jdt",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -74,24 +127,32 @@
       ]
     },
     {
-      "topic": "wsl",
-      "slug": "wsl",
+      "topic": "oliver stark",
+      "slug": "oliver-stark",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "connected vehicle security act 2026",
-      "slug": "connected-vehicle-security-act-2026",
+      "topic": "tuberville",
+      "slug": "tuberville",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "blunt rochester",
-      "slug": "blunt-rochester",
+      "topic": "michael durrell",
+      "slug": "michael-durrell",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new braunfels high school",
+      "slug": "new-braunfels-high-school",
       "traffic": 500,
       "geos": [
         "US"
@@ -114,45 +175,27 @@
       ]
     },
     {
-      "topic": "al-hilal vs abha",
-      "slug": "al-hilal-vs-abha",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "rashid khan",
-      "slug": "rashid-khan",
+      "topic": "om",
+      "slug": "om",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vikalp tiwari cricketer",
-      "slug": "vikalp-tiwari-cricketer",
+      "topic": "anthropic cofounder 2027 predictions",
+      "slug": "anthropic-cofounder-2027-predictions",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "jdt",
-      "slug": "jdt",
-      "traffic": 1000,
+      "topic": "cole reschny",
+      "slug": "cole-reschny",
+      "traffic": 500,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "AU"
+        "CA"
       ]
     },
     {
@@ -164,20 +207,11 @@
       ]
     },
     {
-      "topic": "nancy mace",
-      "slug": "nancy-mace",
+      "topic": "secret wars cast",
+      "slug": "secret-wars-cast",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "xmen",
-      "slug": "xmen",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -189,59 +223,28 @@
       ]
     },
     {
-      "topic": "new braunfels high school",
-      "slug": "new-braunfels-high-school",
+      "topic": "cj gardner johnson",
+      "slug": "cj-gardner-johnson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "buffalo bills dell pettus signing",
-      "slug": "buffalo-bills-dell-pettus-signing",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bears playoff tickets",
-      "slug": "bears-playoff-tickets",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "camila morrone",
-      "slug": "camila-morrone",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "senator cramer",
-      "slug": "senator-cramer",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sbp",
-      "slug": "sbp",
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "mumbai temperature",
-      "slug": "mumbai-temperature",
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 200,
       "geos": [
-        "IN"
+        "IN",
+        "MY"
       ]
     }
   ]
