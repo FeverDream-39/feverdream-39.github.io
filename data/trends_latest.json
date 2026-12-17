@@ -1,32 +1,24 @@
 {
-  "updated": "2026-12-17T08:01:49+00:00",
+  "updated": "2026-12-17T09:01:40+00:00",
   "items": [
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 19000,
       "geos": [
         "US",
         "CA",
         "AU",
-        "GB"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 4000,
+      "topic": "airplane crash florida",
+      "slug": "airplane-crash-florida",
+      "traffic": 20000,
       "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday reviews",
-      "slug": "marvel-avengers-doomsday-reviews",
-      "traffic": 5000,
-      "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
@@ -38,19 +30,20 @@
       ]
     },
     {
-      "topic": "hobart hurricanes vs brisbane heat",
-      "slug": "hobart-hurricanes-vs-brisbane-heat",
+      "topic": "planet f1",
+      "slug": "planet-f1",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "ivar stenberg",
-      "slug": "ivar-stenberg",
-      "traffic": 2000,
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 2200,
       "geos": [
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -59,6 +52,30 @@
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "donald trump epstein",
+      "slug": "donald-trump-epstein",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "chipotle",
+      "slug": "chipotle",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cpf basic healthcare sum 2027",
+      "slug": "cpf-basic-healthcare-sum-2027",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -86,164 +103,148 @@
       ]
     },
     {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "david beckham",
       "slug": "david-beckham",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "hur vs hea",
-      "slug": "hur-vs-hea",
+      "topic": "jpmorgan 8th pay commission estimate",
+      "slug": "jpmorgan-8th-pay-commission-estimate",
       "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "airport",
-      "slug": "airport",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "emilio gay",
-      "slug": "emilio-gay",
-      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ollie robinson",
-      "slug": "ollie-robinson",
-      "traffic": 500,
+      "topic": "wpl",
+      "slug": "wpl",
+      "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "malaysians",
-      "slug": "malaysians",
+      "topic": "darts",
+      "slug": "darts",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
       "topic": "sara duterte impeachment update",
       "slug": "sara-duterte-impeachment-update",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "sussexes denied royal accommodation london",
-      "slug": "sussexes-denied-royal-accommodation-london",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "electric vehicle",
-      "slug": "electric-vehicle",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
       "topic": "spectrum outage",
       "slug": "spectrum-outage",
-      "traffic": 200,
+      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "simu liu",
-      "slug": "simu-liu",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jofra archer",
-      "slug": "jofra-archer",
-      "traffic": 200,
+      "topic": "ailet 2027",
+      "slug": "ailet-2027",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sa बनाम eng",
-      "slug": "sa-eng",
-      "traffic": 200,
+      "topic": "eng बनाम sa",
+      "slug": "eng-sa",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "is thor dead in doomsday",
-      "slug": "is-thor-dead-in-doomsday",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dan ewing",
-      "slug": "dan-ewing",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jill scott wedding",
-      "slug": "jill-scott-wedding",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "man city ffp ruling",
-      "slug": "man-city-ffp-ruling",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "megyn kelly",
-      "slug": "megyn-kelly",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mitch marner",
-      "slug": "mitch-marner",
-      "traffic": 200,
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "shai hope",
+      "slug": "shai-hope",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kings vs taipans",
+      "slug": "kings-vs-taipans",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "macaque sterilisation singapore",
+      "slug": "macaque-sterilisation-singapore",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "black panther",
+      "slug": "black-panther",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spencer johnson",
+      "slug": "spencer-johnson",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "tim david",
+      "slug": "tim-david",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gta6 online",
+      "slug": "gta6-online",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "warship",
+      "slug": "warship",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jason momoa",
+      "slug": "jason-momoa",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
