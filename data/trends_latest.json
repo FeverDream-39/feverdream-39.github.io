@@ -1,12 +1,39 @@
 {
-  "updated": "2026-12-16T23:01:56+00:00",
+  "updated": "2026-12-17T00:01:44+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 5000,
+      "topic": "spurs vs raptors",
+      "slug": "spurs-vs-raptors",
+      "traffic": 12000,
       "geos": [
-        "SG"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "wizards vs celtics",
+      "slug": "wizards-vs-celtics",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "school rankings hsc results",
+      "slug": "school-rankings-hsc-results",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rangers vs flyers",
+      "slug": "rangers-vs-flyers",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -18,180 +45,163 @@
       ]
     },
     {
-      "topic": "nasdaq composite",
-      "slug": "nasdaq-composite",
+      "topic": "mavericks vs nets",
+      "slug": "mavericks-vs-nets",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nba games tonight",
+      "slug": "nba-games-tonight",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "srinagar weather",
+      "slug": "srinagar-weather",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "steve burton",
+      "slug": "steve-burton",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-fayha vs al-nassr standings",
-      "slug": "al-fayha-vs-al-nassr-standings",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "napoli vs fiorentina",
-      "slug": "napoli-vs-fiorentina",
-      "traffic": 1100,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "lotto max jackpot",
-      "slug": "lotto-max-jackpot",
+      "topic": "omar abdullah",
+      "slug": "omar-abdullah",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "sporting vs atletico cp",
-      "slug": "sporting-vs-atletico-cp",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "shiloh jolie",
-      "slug": "shiloh-jolie",
-      "traffic": 600,
+      "topic": "pacers vs warriors",
+      "slug": "pacers-vs-warriors",
+      "traffic": 700,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "laney choboy",
-      "slug": "laney-choboy",
+      "topic": "pluribus",
+      "slug": "pluribus",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "palace vs sunderland",
-      "slug": "palace-vs-sunderland",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "national lottery lotto results",
-      "slug": "national-lottery-lotto-results",
+      "topic": "keira knightley",
+      "slug": "keira-knightley",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "accident super c buckingham",
-      "slug": "accident-super-c-buckingham",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "spurs injury report",
-      "slug": "spurs-injury-report",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "national park",
-      "slug": "national-park",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bowl games today",
-      "slug": "bowl-games-today",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "adamari lópez",
-      "slug": "adamari-lopez",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "troy aikman joe buck deal",
-      "slug": "troy-aikman-joe-buck-deal",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robert downey jr warning chalamet",
-      "slug": "robert-downey-jr-warning-chalamet",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charlie sheen new comedy series",
-      "slug": "charlie-sheen-new-comedy-series",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kara swisher",
-      "slug": "kara-swisher",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "giovanni van bronckhorst",
-      "slug": "giovanni-van-bronckhorst",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "hanifah yoong yin fah",
       "slug": "hanifah-yoong-yin-fah",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sporting vs atletico cp",
+      "slug": "sporting-vs-atletico-cp",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "motorcycling",
+      "slug": "motorcycling",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "arosa vs atlético",
+      "slug": "arosa-vs-atletico",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "david muir",
+      "slug": "david-muir",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "west georgia vs georgia",
+      "slug": "west-georgia-vs-georgia",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "guy fieri",
+      "slug": "guy-fieri",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "airasia",
+      "slug": "airasia",
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "michael fassbender",
+      "slug": "michael-fassbender",
+      "traffic": 200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "hindi",
+      "slug": "hindi",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "white",
       "slug": "white",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "god emperor doom",
+      "slug": "god-emperor-doom",
       "traffic": 200,
       "geos": [
         "IN"
@@ -206,43 +216,35 @@
       ]
     },
     {
-      "topic": "víctor muñoz",
-      "slug": "victor-munoz",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "uefa women's champions league",
-      "slug": "uefa-women-s-champions-league",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "scott mctominay",
-      "slug": "scott-mctominay",
+      "topic": "school",
+      "slug": "school",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "meenzer bub",
-      "slug": "meenzer-bub",
+      "topic": "shiloh jolie",
+      "slug": "shiloh-jolie",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "loki",
-      "slug": "loki",
+      "topic": "sentry",
+      "slug": "sentry",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "cavaliers vs magic",
+      "slug": "cavaliers-vs-magic",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
