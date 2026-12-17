@@ -1,32 +1,12 @@
 {
-  "updated": "2026-12-17T17:01:38+00:00",
+  "updated": "2026-12-17T18:01:36+00:00",
   "items": [
     {
-      "topic": "tammy bruce",
-      "slug": "tammy-bruce",
+      "topic": "cyber attacks",
+      "slug": "cyber-attacks",
       "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "al-hilal vs abha",
-      "slug": "al-hilal-vs-abha",
-      "traffic": 4700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "supreme",
-      "slug": "supreme",
-      "traffic": 5500,
-      "geos": [
-        "US",
-        "GB"
+        "AU"
       ]
     },
     {
@@ -38,49 +18,24 @@
       ]
     },
     {
-      "topic": "estados unidos",
-      "slug": "estados-unidos",
+      "topic": "vice president sara duterte impeachment",
+      "slug": "vice-president-sara-duterte-impeachment",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "clay higgins",
-      "slug": "clay-higgins",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shopee cup",
-      "slug": "shopee-cup",
-      "traffic": 2100,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "senator kim",
-      "slug": "senator-kim",
+      "topic": "senator moreno",
+      "slug": "senator-moreno",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "senator britt",
-      "slug": "senator-britt",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lil uzi vans",
-      "slug": "lil-uzi-vans",
+      "topic": "south park",
+      "slug": "south-park",
       "traffic": 1000,
       "geos": [
         "US"
@@ -103,27 +58,11 @@
       ]
     },
     {
-      "topic": "fabrizio romano",
-      "slug": "fabrizio-romano",
-      "traffic": 1000,
+      "topic": "503",
+      "slug": "503",
+      "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bigg boss 20 voting",
-      "slug": "bigg-boss-20-voting",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "the chase mark labbett",
-      "slug": "the-chase-mark-labbett",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -135,8 +74,24 @@
       ]
     },
     {
-      "topic": "megaman dual override deluxe edition",
-      "slug": "megaman-dual-override-deluxe-edition",
+      "topic": "wsl",
+      "slug": "wsl",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "connected vehicle security act 2026",
+      "slug": "connected-vehicle-security-act-2026",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "blunt rochester",
+      "slug": "blunt-rochester",
       "traffic": 500,
       "geos": [
         "US"
@@ -159,34 +114,69 @@
       ]
     },
     {
-      "topic": "asansol",
-      "slug": "asansol",
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rashid khan",
+      "slug": "rashid-khan",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "death",
-      "slug": "death",
+      "topic": "vikalp tiwari cricketer",
+      "slug": "vikalp-tiwari-cricketer",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "john mincher",
-      "slug": "john-mincher",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "503",
-      "slug": "503",
+      "topic": "jdt",
+      "slug": "jdt",
       "traffic": 1000,
       "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "all star fan vote",
+      "slug": "all-star-fan-vote",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nancy mace",
+      "slug": "nancy-mace",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "xmen",
+      "slug": "xmen",
+      "traffic": 300,
+      "geos": [
+        "IN",
         "MY"
       ]
     },
@@ -199,51 +189,59 @@
       ]
     },
     {
-      "topic": "truth social",
-      "slug": "truth-social",
+      "topic": "new braunfels high school",
+      "slug": "new-braunfels-high-school",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nicholas pooran",
-      "slug": "nicholas-pooran",
+      "topic": "buffalo bills dell pettus signing",
+      "slug": "buffalo-bills-dell-pettus-signing",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bears playoff tickets",
+      "slug": "bears-playoff-tickets",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "camila morrone",
+      "slug": "camila-morrone",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "senator cramer",
+      "slug": "senator-cramer",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sbp",
+      "slug": "sbp",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mumbai temperature",
+      "slug": "mumbai-temperature",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "phil salt",
-      "slug": "phil-salt",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "british transport police",
-      "slug": "british-transport-police",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "aston villa cash boost fifa",
-      "slug": "aston-villa-cash-boost-fifa",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "paul ince",
-      "slug": "paul-ince",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
