@@ -1,38 +1,72 @@
 {
-  "updated": "2026-12-17T07:01:40+00:00",
+  "updated": "2026-12-17T08:01:49+00:00",
   "items": [
     {
-      "topic": "michael clarke",
-      "slug": "michael-clarke",
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 19000,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "asa tribe",
+      "slug": "asa-tribe",
+      "traffic": 4000,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday reviews",
+      "slug": "marvel-avengers-doomsday-reviews",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "trump veto",
-      "slug": "trump-veto",
-      "traffic": 3000,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "insurance",
-      "slug": "insurance",
+      "topic": "prince",
+      "slug": "prince",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sara duterte impeachment update",
-      "slug": "sara-duterte-impeachment-update",
-      "traffic": 1000,
+      "topic": "hobart hurricanes vs brisbane heat",
+      "slug": "hobart-hurricanes-vs-brisbane-heat",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "ivar stenberg",
+      "slug": "ivar-stenberg",
+      "traffic": 2000,
+      "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "trump veto",
+      "slug": "trump-veto",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -44,8 +78,8 @@
       ]
     },
     {
-      "topic": "dbs stock falls below s $60",
-      "slug": "dbs-stock-falls-below-s-60",
+      "topic": "youtrip",
+      "slug": "youtrip",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -60,68 +94,44 @@
       ]
     },
     {
-      "topic": "lakers",
-      "slug": "lakers",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "spacex launch",
-      "slug": "spacex-launch",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "youtrip",
-      "slug": "youtrip",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "david beckham",
       "slug": "david-beckham",
-      "traffic": 600,
+      "traffic": 1100,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "qwen 4",
-      "slug": "qwen-4",
+      "topic": "hur vs hea",
+      "slug": "hur-vs-hea",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "airport",
+      "slug": "airport",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "emilio gay",
+      "slug": "emilio-gay",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "silver prices india december 17",
-      "slug": "silver-prices-india-december-17",
+      "topic": "ollie robinson",
+      "slug": "ollie-robinson",
       "traffic": 500,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "energy",
-      "slug": "energy",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "trump",
-      "slug": "trump",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -133,117 +143,107 @@
       ]
     },
     {
-      "topic": "mitch marner",
-      "slug": "mitch-marner",
-      "traffic": 300,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "nicolas roy",
-      "slug": "nicolas-roy",
+      "topic": "sara duterte impeachment update",
+      "slug": "sara-duterte-impeachment-update",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
+      "topic": "sussexes denied royal accommodation london",
+      "slug": "sussexes-denied-royal-accommodation-london",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "charles iii",
-      "slug": "charles-iii",
+      "topic": "electric vehicle",
+      "slug": "electric-vehicle",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "trey lyles",
-      "slug": "trey-lyles",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "spacex",
-      "slug": "spacex",
+      "topic": "spectrum outage",
+      "slug": "spectrum-outage",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "uhaul",
-      "slug": "uhaul",
+      "topic": "simu liu",
+      "slug": "simu-liu",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "xqc",
-      "slug": "xqc",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "covid test",
-      "slug": "covid-test",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jonah hill",
-      "slug": "jonah-hill",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "portos",
-      "slug": "portos",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anna archive",
-      "slug": "anna-archive",
+      "topic": "jofra archer",
+      "slug": "jofra-archer",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "appl containers ipo",
-      "slug": "appl-containers-ipo",
+      "topic": "sa बनाम eng",
+      "slug": "sa-eng",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sky news uk",
-      "slug": "sky-news-uk",
+      "topic": "is thor dead in doomsday",
+      "slug": "is-thor-dead-in-doomsday",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dan ewing",
+      "slug": "dan-ewing",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "jill scott wedding",
+      "slug": "jill-scott-wedding",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "man city ffp ruling",
+      "slug": "man-city-ffp-ruling",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "megyn kelly",
+      "slug": "megyn-kelly",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mitch marner",
+      "slug": "mitch-marner",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
