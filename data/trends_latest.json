@@ -1,59 +1,82 @@
 {
-  "updated": "2026-12-17T13:01:45+00:00",
+  "updated": "2026-12-17T14:01:39+00:00",
   "items": [
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
-      "traffic": 7000,
+      "topic": "disney plus",
+      "slug": "disney-plus",
+      "traffic": 10000,
       "geos": [
-        "CA",
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "filmy filmy",
-      "slug": "filmy-filmy",
-      "traffic": 2000,
+      "topic": "ipl 2027 auction 2027",
+      "slug": "ipl-2027-auction-2027",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 2000,
+      "topic": "bengaluru vs east bengal",
+      "slug": "bengaluru-vs-east-bengal",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "house of lords",
-      "slug": "house-of-lords",
+      "topic": "world chess",
+      "slug": "world-chess",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pizza salvatore faillite",
+      "slug": "pizza-salvatore-faillite",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "vice president sara duterte impeachment",
+      "slug": "vice-president-sara-duterte-impeachment",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "roxanne lapointe sherbrooke",
-      "slug": "roxanne-lapointe-sherbrooke",
+      "topic": "monica barbaro",
+      "slug": "monica-barbaro",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "christmas music",
+      "slug": "christmas-music",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
       "topic": "passenger punches sbs transit driver",
       "slug": "passenger-punches-sbs-transit-driver",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
@@ -61,66 +84,57 @@
     {
       "topic": "donovan liaw wei heng",
       "slug": "donovan-liaw-wei-heng",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "gold",
-      "slug": "gold",
+      "topic": "airbus a350-1000 air india debut",
+      "slug": "airbus-a350-1000-air-india-debut",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "vijay mallya",
-      "slug": "vijay-mallya",
+      "topic": "disney+",
+      "slug": "disney",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ibm costa rica",
+      "slug": "ibm-costa-rica",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "cuet pg 2027 registration updates",
-      "slug": "cuet-pg-2027-registration-updates",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "2027 formula one world championship",
-      "slug": "2027-formula-one-world-championship",
+      "topic": "mark nicholas",
+      "slug": "mark-nicholas",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "asa tribe",
-      "slug": "asa-tribe",
-      "traffic": 300,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "msnbc",
-      "slug": "msnbc",
+      "topic": "transat",
+      "slug": "transat",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "climbing",
+      "slug": "climbing",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -132,117 +146,100 @@
       ]
     },
     {
+      "topic": "immigration",
+      "slug": "immigration",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "immigration and checkpoints authority",
+      "slug": "immigration-and-checkpoints-authority",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "anthropic",
       "slug": "anthropic",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "ali siddiq",
-      "slug": "ali-siddiq",
+      "topic": "jenny lim",
+      "slug": "jenny-lim",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "microsoft dropping legacy bios 2027",
-      "slug": "microsoft-dropping-legacy-bios-2027",
+      "topic": "acn stock",
+      "slug": "acn-stock",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "shimron hetmyer",
-      "slug": "shimron-hetmyer",
+      "topic": "fortnite winterfest 2026",
+      "slug": "fortnite-winterfest-2026",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "hbo harry potter series",
-      "slug": "hbo-harry-potter-series",
-      "traffic": 200,
+      "topic": "myniise 2.0 digital arrival card",
+      "slug": "myniise-2-0-digital-arrival-card",
+      "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "accenture share price",
-      "slug": "accenture-share-price",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sunetra sarker",
-      "slug": "sunetra-sarker",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ftse 250",
-      "slug": "ftse-250",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027 state pension increase error",
-      "slug": "2027-state-pension-increase-error",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gbpusd",
-      "slug": "gbpusd",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "monsoon",
-      "slug": "monsoon",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "thunderbolts",
-      "slug": "thunderbolts",
-      "traffic": 200,
-      "geos": [
-        "AU",
         "MY"
       ]
     },
     {
-      "topic": "tiempo",
-      "slug": "tiempo",
-      "traffic": 200,
+      "topic": "persib bandung",
+      "slug": "persib-bandung",
+      "traffic": 500,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "climbing",
-      "slug": "climbing",
+      "topic": "amyra rosli",
+      "slug": "amyra-rosli",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "angkatan tentera",
+      "slug": "angkatan-tentera",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "moderna stock",
+      "slug": "moderna-stock",
       "traffic": 200,
       "geos": [
-        "AU"
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "ecb",
+      "slug": "ecb",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
