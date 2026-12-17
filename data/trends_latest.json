@@ -1,66 +1,14 @@
 {
-  "updated": "2026-12-17T20:01:38+00:00",
+  "updated": "2026-12-17T21:01:38+00:00",
   "items": [
     {
       "topic": "real ávila vs real madrid",
       "slug": "real-avila-vs-real-madrid",
-      "traffic": 24200,
+      "traffic": 4500,
       "geos": [
-        "US",
-        "CA",
         "AU",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "real ávila - real madrid",
-      "slug": "real-avila-real-madrid",
-      "traffic": 20200,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "fleetwood vs everton",
-      "slug": "fleetwood-vs-everton",
-      "traffic": 3700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "is denise leaving eastenders",
-      "slug": "is-denise-leaving-eastenders",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "panathinaikos vs brighton",
-      "slug": "panathinaikos-vs-brighton",
-      "traffic": 3400,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kawhi leonard",
-      "slug": "kawhi-leonard",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -72,28 +20,75 @@
       ]
     },
     {
-      "topic": "atalanta vs mjällby",
-      "slug": "atalanta-vs-mjallby",
-      "traffic": 1200,
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 1400,
       "geos": [
         "US",
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "dubai capitals vs mi emirates standings",
-      "slug": "dubai-capitals-vs-mi-emirates-standings",
-      "traffic": 2000,
+      "topic": "ajax vs getafe",
+      "slug": "ajax-vs-getafe",
+      "traffic": 1300,
       "geos": [
-        "IN"
+        "IN",
+        "CA",
+        "MY"
       ]
     },
     {
-      "topic": "real ávila cf – real madrid",
-      "slug": "real-avila-cf-real-madrid",
+      "topic": "death",
+      "slug": "death",
       "traffic": 2000,
       "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "benfica vs tondela",
+      "slug": "benfica-vs-tondela",
+      "traffic": 1200,
+      "geos": [
+        "US",
         "CA"
+      ]
+    },
+    {
+      "topic": "fleetwood vs everton",
+      "slug": "fleetwood-vs-everton",
+      "traffic": 1600,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "school rankings hsc results",
+      "slug": "school-rankings-hsc-results",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "epstein files",
+      "slug": "epstein-files",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "anthropic conjectures",
+      "slug": "anthropic-conjectures",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -105,40 +100,33 @@
       ]
     },
     {
-      "topic": "j. k. rowling",
-      "slug": "j-k-rowling",
+      "topic": "panathinaikos vs brighton",
+      "slug": "panathinaikos-vs-brighton",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "503",
-      "slug": "503",
-      "traffic": 2000,
-      "geos": [
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "khloé kardashian",
-      "slug": "khloe-kardashian",
+      "topic": "ryan seacrest wheel of fortune",
+      "slug": "ryan-seacrest-wheel-of-fortune",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "npr",
-      "slug": "npr",
+      "topic": "ajax",
+      "slug": "ajax",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris murphy",
-      "slug": "chris-murphy",
+      "topic": "meghan harry skip king charles",
+      "slug": "meghan-harry-skip-king-charles",
       "traffic": 500,
       "geos": [
         "US"
@@ -153,11 +141,11 @@
       ]
     },
     {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 1000,
+      "topic": "wi w vs pak w live",
+      "slug": "wi-w-vs-pak-w-live",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
@@ -169,28 +157,28 @@
       ]
     },
     {
-      "topic": "crewe vs salford city",
-      "slug": "crewe-vs-salford-city",
+      "topic": "paul whitehouse",
+      "slug": "paul-whitehouse",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "wsl",
-      "slug": "wsl",
-      "traffic": 500,
+      "topic": "atalanta vs mjällby",
+      "slug": "atalanta-vs-mjallby",
+      "traffic": 300,
       "geos": [
-        "AU"
+        "IN",
+        "CA"
       ]
     },
     {
-      "topic": "al hilal sfc vs abha club standings",
-      "slug": "al-hilal-sfc-vs-abha-club-standings",
-      "traffic": 400,
+      "topic": "the chase mark labbett",
+      "slug": "the-chase-mark-labbett",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -202,59 +190,68 @@
       ]
     },
     {
-      "topic": "vox machina fifth season preview",
-      "slug": "vox-machina-fifth-season-preview",
+      "topic": "europa conference league",
+      "slug": "europa-conference-league",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "micron earnings",
+      "slug": "micron-earnings",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-hilal vs abha",
-      "slug": "al-hilal-vs-abha",
+      "topic": "matthew wirgler pastor",
+      "slug": "matthew-wirgler-pastor",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "doomsday run time",
+      "slug": "doomsday-run-time",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fort lauderdale airport",
+      "slug": "fort-lauderdale-airport",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "real ávila lwn real madrid cf",
+      "slug": "real-avila-lwn-real-madrid-cf",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "gulmarg temperature",
-      "slug": "gulmarg-temperature",
+      "topic": "oscar naasei",
+      "slug": "oscar-naasei",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ajax vs getafe",
-      "slug": "ajax-vs-getafe",
+      "topic": "madrid match",
+      "slug": "madrid-match",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "europa conference league",
-      "slug": "europa-conference-league",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pak vs wi women",
-      "slug": "pak-vs-wi-women",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sky sports boxing",
-      "slug": "sky-sports-boxing",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
