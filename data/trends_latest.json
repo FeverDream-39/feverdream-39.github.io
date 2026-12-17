@@ -1,46 +1,30 @@
 {
-  "updated": "2026-12-17T02:01:36+00:00",
+  "updated": "2026-12-17T03:01:37+00:00",
   "items": [
     {
-      "topic": "nz बनाम aus",
-      "slug": "nz-aus",
-      "traffic": 10000,
+      "topic": "hsc 2026 99.95 students",
+      "slug": "hsc-2026-99-95-students",
+      "traffic": 5000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
       "topic": "new zealand vs australia",
       "slug": "new-zealand-vs-australia",
-      "traffic": 3500,
+      "traffic": 2500,
       "geos": [
         "GB",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "savannah guthrie",
-      "slug": "savannah-guthrie",
-      "traffic": 2000,
+      "topic": "scottie barnes injury",
+      "slug": "scottie-barnes-injury",
+      "traffic": 2500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lovb nebraska roster",
-      "slug": "lovb-nebraska-roster",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "um actually canceled",
-      "slug": "um-actually-canceled",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
@@ -49,56 +33,124 @@
       "traffic": 1500,
       "geos": [
         "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kyrie irving",
+      "slug": "kyrie-irving",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "colorado",
+      "slug": "colorado",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "raptors vs spurs",
+      "slug": "raptors-vs-spurs",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 600,
+      "geos": [
+        "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "accident super c buckingham gatineau",
+      "slug": "accident-super-c-buckingham-gatineau",
       "traffic": 1000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "terence crawford",
-      "slug": "terence-crawford",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mitchell marsh",
-      "slug": "mitchell-marsh",
+      "topic": "airbag",
+      "slug": "airbag",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "windthorst football",
-      "slug": "windthorst-football",
+      "topic": "celtics vs wizards",
+      "slug": "celtics-vs-wizards",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "phoenix suns vs detroit pistons",
+      "slug": "phoenix-suns-vs-detroit-pistons",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "final jeopardy",
-      "slug": "final-jeopardy",
+      "topic": "celtics score",
+      "slug": "celtics-score",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "quentin tarantino",
-      "slug": "quentin-tarantino",
+      "topic": "anthony edwards",
+      "slug": "anthony-edwards",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "tim allen",
+      "slug": "tim-allen",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "western disturbance north india",
+      "slug": "western-disturbance-north-india",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "betmgm",
+      "slug": "betmgm",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "new zealand national cricket team vs australia national cricket team match scorecard",
+      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team-m",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -110,142 +162,92 @@
       ]
     },
     {
-      "topic": "డిసెంబర్ 17",
-      "slug": "17",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "IN"
-      ]
-    },
-    {
-      "topic": "jamal murray",
-      "slug": "jamal-murray",
+      "topic": "australian public ev charging rollout",
+      "slug": "australian-public-ev-charging-rollout",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mark carney trump g20",
-      "slug": "mark-carney-trump-g20",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "san antonio spurs",
-      "slug": "san-antonio-spurs",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "raptors vs spurs",
-      "slug": "raptors-vs-spurs",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "bucaramanga vs santa fe",
-      "slug": "bucaramanga-vs-santa-fe",
-      "traffic": 300,
-      "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "motorcycling",
-      "slug": "motorcycling",
+      "topic": "brian davie",
+      "slug": "brian-davie",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nicole kidman",
+      "slug": "nicole-kidman",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "shane flanagan nrl coaching comeback",
+      "slug": "shane-flanagan-nrl-coaching-comeback",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dbs share price",
+      "slug": "dbs-share-price",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "se cupp",
-      "slug": "se-cupp",
+      "topic": "stake",
+      "slug": "stake",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kawhi leonard",
-      "slug": "kawhi-leonard",
+      "topic": "usc women's basketball",
+      "slug": "usc-women-s-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ssc napoli vs acf fiorentina",
-      "slug": "ssc-napoli-vs-acf-fiorentina",
+      "topic": "lindsay lohan",
+      "slug": "lindsay-lohan",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "asb dividen 2026",
+      "slug": "asb-dividen-2026",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "julia roberts",
-      "slug": "julia-roberts",
+      "topic": "broadcom inc",
+      "slug": "broadcom-inc",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "betmgm",
-      "slug": "betmgm",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "celtics vs wizards",
-      "slug": "celtics-vs-wizards",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hayley atwell",
-      "slug": "hayley-atwell",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lakers vs timberwolves",
-      "slug": "lakers-vs-timberwolves",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "thunderbolts",
-      "slug": "thunderbolts",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "poe2 patch notes",
-      "slug": "poe2-patch-notes",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
