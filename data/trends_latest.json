@@ -1,62 +1,77 @@
 {
-  "updated": "2026-12-17T09:01:40+00:00",
+  "updated": "2026-12-17T10:01:31+00:00",
   "items": [
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 19000,
+      "traffic": 17000,
       "geos": [
         "US",
         "CA",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "airplane crash florida",
-      "slug": "airplane-crash-florida",
-      "traffic": 20000,
+      "topic": "ipl auction 2027 auction players",
+      "slug": "ipl-auction-2027-auction-players",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "prince",
-      "slug": "prince",
+      "topic": "yishun",
+      "slug": "yishun",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nestle malaysia ice cream divestment",
+      "slug": "nestle-malaysia-ice-cream-divestment",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 3000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "gurinder sandhu",
+      "slug": "gurinder-sandhu",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "planet f1",
-      "slug": "planet-f1",
+      "topic": "affinity water baldock",
+      "slug": "affinity-water-baldock",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 2200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "trump veto",
-      "slug": "trump-veto",
+      "topic": "trump",
+      "slug": "trump",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "donald trump epstein",
-      "slug": "donald-trump-epstein",
+      "topic": "trump vetoes epstein files",
+      "slug": "trump-vetoes-epstein-files",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -79,22 +94,6 @@
       ]
     },
     {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "yishun",
-      "slug": "yishun",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "youtrip",
       "slug": "youtrip",
       "traffic": 2000,
@@ -103,36 +102,43 @@
       ]
     },
     {
-      "topic": "david beckham",
-      "slug": "david-beckham",
-      "traffic": 1200,
+      "topic": "dbs stock falls below s $60",
+      "slug": "dbs-stock-falls-below-s-60",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "jpmorgan 8th pay commission estimate",
-      "slug": "jpmorgan-8th-pay-commission-estimate",
+      "topic": "arosa sc vs atlético madrid",
+      "slug": "arosa-sc-vs-atletico-madrid",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "wpl",
-      "slug": "wpl",
+      "topic": "anrich nortje",
+      "slug": "anrich-nortje",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "darts",
-      "slug": "darts",
+      "topic": "games",
+      "slug": "games",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -144,48 +150,89 @@
       ]
     },
     {
-      "topic": "spectrum outage",
-      "slug": "spectrum-outage",
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "muse",
+      "slug": "muse",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ailet 2027",
-      "slug": "ailet-2027",
+      "topic": "udin",
+      "slug": "udin",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "eng बनाम sa",
-      "slug": "eng-sa",
+      "topic": "marnus labuschagne",
+      "slug": "marnus-labuschagne",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
+      "topic": "clat 2027 result date",
+      "slug": "clat-2027-result-date",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arne engels",
+      "slug": "arne-engels",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "christmas songs",
+      "slug": "christmas-songs",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sara duterte",
+      "slug": "sara-duterte",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "patrice roy radio canada",
+      "slug": "patrice-roy-radio-canada",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "shai hope",
-      "slug": "shai-hope",
+      "topic": "pamela smart",
+      "slug": "pamela-smart",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "kings vs taipans",
-      "slug": "kings-vs-taipans",
+      "topic": "adam zampa",
+      "slug": "adam-zampa",
       "traffic": 500,
       "geos": [
         "AU"
@@ -197,54 +244,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "black panther",
-      "slug": "black-panther",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spencer johnson",
-      "slug": "spencer-johnson",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tim david",
-      "slug": "tim-david",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gta6 online",
-      "slug": "gta6-online",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "warship",
-      "slug": "warship",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jason momoa",
-      "slug": "jason-momoa",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
