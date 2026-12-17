@@ -1,23 +1,30 @@
 {
-  "updated": "2026-12-17T10:01:31+00:00",
+  "updated": "2026-12-17T11:01:40+00:00",
   "items": [
+    {
+      "topic": "joel embiid mavericks 76ers trade",
+      "slug": "joel-embiid-mavericks-76ers-trade",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 17000,
+      "traffic": 5000,
       "geos": [
-        "US",
         "CA",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ipl auction 2027 auction players",
-      "slug": "ipl-auction-2027-auction-players",
-      "traffic": 10000,
+      "topic": "cpf basic healthcare sum 2027",
+      "slug": "cpf-basic-healthcare-sum-2027",
+      "traffic": 5000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
@@ -29,11 +36,19 @@
       ]
     },
     {
-      "topic": "nestle malaysia ice cream divestment",
-      "slug": "nestle-malaysia-ice-cream-divestment",
-      "traffic": 5000,
+      "topic": "nba scores",
+      "slug": "nba-scores",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "ny islanders",
+      "slug": "ny-islanders",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -46,104 +61,64 @@
       ]
     },
     {
-      "topic": "gurinder sandhu",
-      "slug": "gurinder-sandhu",
+      "topic": "mumbai city vs mohun bagan",
+      "slug": "mumbai-city-vs-mohun-bagan",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "affinity water baldock",
-      "slug": "affinity-water-baldock",
+      "topic": "ukraine",
+      "slug": "ukraine",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "trump",
-      "slug": "trump",
+      "topic": "porter airlines pilots strike update",
+      "slug": "porter-airlines-pilots-strike-update",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "trump vetoes epstein files",
-      "slug": "trump-vetoes-epstein-files",
+      "topic": "trump veto",
+      "slug": "trump-veto",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "chipotle",
-      "slug": "chipotle",
+      "topic": "thursday night football this week",
+      "slug": "thursday-night-football-this-week",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cpf basic healthcare sum 2027",
-      "slug": "cpf-basic-healthcare-sum-2027",
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "youtrip",
-      "slug": "youtrip",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dbs stock falls below s $60",
-      "slug": "dbs-stock-falls-below-s-60",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "arosa sc vs atlético madrid",
-      "slug": "arosa-sc-vs-atletico-madrid",
+      "topic": "icici senior citizen fd rates",
+      "slug": "icici-senior-citizen-fd-rates",
       "traffic": 1000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "anrich nortje",
-      "slug": "anrich-nortje",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "games",
-      "slug": "games",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "sa vs eng",
       "slug": "sa-vs-eng",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sara duterte impeachment update",
-      "slug": "sara-duterte-impeachment-update",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -158,60 +133,43 @@
       ]
     },
     {
-      "topic": "muse",
-      "slug": "muse",
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "udin",
-      "slug": "udin",
+      "topic": "school closings ky",
+      "slug": "school-closings-ky",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hugh weibgen",
+      "slug": "hugh-weibgen",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "marnus labuschagne",
-      "slug": "marnus-labuschagne",
-      "traffic": 500,
+      "topic": "noor nabila",
+      "slug": "noor-nabila",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "clat 2027 result date",
-      "slug": "clat-2027-result-date",
-      "traffic": 500,
+      "topic": "nestle malaysia ice cream divestment",
+      "slug": "nestle-malaysia-ice-cream-divestment",
+      "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arne engels",
-      "slug": "arne-engels",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sara duterte",
-      "slug": "sara-duterte",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "SG"
+        "MY"
       ]
     },
     {
@@ -223,19 +181,11 @@
       ]
     },
     {
-      "topic": "pamela smart",
-      "slug": "pamela-smart",
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
       "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adam zampa",
-      "slug": "adam-zampa",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
@@ -244,6 +194,54 @@
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "weather miami",
+      "slug": "weather-miami",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dolton mayor tiffany henyard",
+      "slug": "dolton-mayor-tiffany-henyard",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kerajaan negeri sembilan",
+      "slug": "kerajaan-negeri-sembilan",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "honda adv 160 india launch",
+      "slug": "honda-adv-160-india-launch",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "chor nikal ke bhaga 2 review",
+      "slug": "chor-nikal-ke-bhaga-2-review",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
