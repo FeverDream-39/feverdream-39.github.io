@@ -1,23 +1,32 @@
 {
-  "updated": "2026-12-17T16:02:37+00:00",
+  "updated": "2026-12-17T17:01:38+00:00",
   "items": [
     {
-      "topic": "noor ahmad",
-      "slug": "noor-ahmad",
-      "traffic": 5000,
+      "topic": "tammy bruce",
+      "slug": "tammy-bruce",
+      "traffic": 10000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
       "topic": "al-hilal vs abha",
       "slug": "al-hilal-vs-abha",
-      "traffic": 1600,
+      "traffic": 4700,
       "geos": [
         "US",
         "IN",
-        "GB",
+        "CA",
         "MY"
+      ]
+    },
+    {
+      "topic": "supreme",
+      "slug": "supreme",
+      "traffic": 5500,
+      "geos": [
+        "US",
+        "GB"
       ]
     },
     {
@@ -29,19 +38,19 @@
       ]
     },
     {
-      "topic": "lsu tigers football",
-      "slug": "lsu-tigers-football",
+      "topic": "estados unidos",
+      "slug": "estados-unidos",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "talksport mark nicholas apology",
-      "slug": "talksport-mark-nicholas-apology",
+      "topic": "clay higgins",
+      "slug": "clay-higgins",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
@@ -54,8 +63,24 @@
       ]
     },
     {
-      "topic": "taylor swift announcement after birthday",
-      "slug": "taylor-swift-announcement-after-birthday",
+      "topic": "senator kim",
+      "slug": "senator-kim",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "senator britt",
+      "slug": "senator-britt",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lil uzi vans",
+      "slug": "lil-uzi-vans",
       "traffic": 1000,
       "geos": [
         "US"
@@ -78,19 +103,27 @@
       ]
     },
     {
-      "topic": "games",
-      "slug": "games",
+      "topic": "fabrizio romano",
+      "slug": "fabrizio-romano",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "stratospheric warming forecast january 2027",
-      "slug": "stratospheric-warming-forecast-january-2027",
+      "topic": "bigg boss 20 voting",
+      "slug": "bigg-boss-20-voting",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "the chase mark labbett",
+      "slug": "the-chase-mark-labbett",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -102,40 +135,8 @@
       ]
     },
     {
-      "topic": "bevon jacobs",
-      "slug": "bevon-jacobs",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "tammy bruce",
-      "slug": "tammy-bruce",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cortez masto",
-      "slug": "cortez-masto",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thom tillis",
-      "slug": "thom-tillis",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mark warner",
-      "slug": "mark-warner",
+      "topic": "megaman dual override deluxe edition",
+      "slug": "megaman-dual-override-deluxe-edition",
       "traffic": 500,
       "geos": [
         "US"
@@ -150,100 +151,99 @@
       ]
     },
     {
-      "topic": "faf du plessis",
-      "slug": "faf-du-plessis",
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "asansol",
+      "slug": "asansol",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
+      "topic": "death",
+      "slug": "death",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "2027 state pension rise error",
-      "slug": "2027-state-pension-rise-error",
+      "topic": "john mincher",
+      "slug": "john-mincher",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "m6 traffic",
-      "slug": "m6-traffic",
-      "traffic": 500,
+      "topic": "503",
+      "slug": "503",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-ittihad",
-      "slug": "al-riyadh-vs-al-ittihad",
-      "traffic": 400,
-      "geos": [
-        "GB",
         "MY"
       ]
     },
     {
-      "topic": "school",
-      "slug": "school",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "anthropic",
-      "slug": "anthropic",
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "clay higgins",
-      "slug": "clay-higgins",
+      "topic": "truth social",
+      "slug": "truth-social",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "el chapo isidro",
-      "slug": "el-chapo-isidro",
+      "topic": "nicholas pooran",
+      "slug": "nicholas-pooran",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "knoxville weather",
-      "slug": "knoxville-weather",
+      "topic": "phil salt",
+      "slug": "phil-salt",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "myniise 2.0 digital arrival card",
-      "slug": "myniise-2-0-digital-arrival-card",
-      "traffic": 500,
+      "topic": "british transport police",
+      "slug": "british-transport-police",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "persib bandung",
-      "slug": "persib-bandung",
-      "traffic": 500,
+      "topic": "aston villa cash boost fifa",
+      "slug": "aston-villa-cash-boost-fifa",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "GB"
+      ]
+    },
+    {
+      "topic": "paul ince",
+      "slug": "paul-ince",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
