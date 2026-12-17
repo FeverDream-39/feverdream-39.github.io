@@ -1,29 +1,47 @@
 {
-  "updated": "2026-12-17T15:01:42+00:00",
+  "updated": "2026-12-17T16:02:37+00:00",
   "items": [
     {
-      "topic": "stratospheric warming forecast january 2027",
-      "slug": "stratospheric-warming-forecast-january-2027",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "mie vs dc",
-      "slug": "mie-vs-dc",
-      "traffic": 2000,
+      "topic": "noor ahmad",
+      "slug": "noor-ahmad",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vice president sara duterte impeachment",
-      "slug": "vice-president-sara-duterte-impeachment",
+      "topic": "al-hilal vs abha",
+      "slug": "al-hilal-vs-abha",
+      "traffic": 1600,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "passenger punches sbs transit driver",
+      "slug": "passenger-punches-sbs-transit-driver",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lsu tigers football",
+      "slug": "lsu-tigers-football",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "talksport mark nicholas apology",
+      "slug": "talksport-mark-nicholas-apology",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -36,24 +54,16 @@
       ]
     },
     {
-      "topic": "troy aikman joe buck feud",
-      "slug": "troy-aikman-joe-buck-feud",
+      "topic": "taylor swift announcement after birthday",
+      "slug": "taylor-swift-announcement-after-birthday",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jessika ponchet",
-      "slug": "jessika-ponchet",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "passenger punches sbs transit driver",
-      "slug": "passenger-punches-sbs-transit-driver",
+      "topic": "immigration",
+      "slug": "immigration",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -68,106 +78,17 @@
       ]
     },
     {
-      "topic": "al-riyadh vs al-ittihad",
-      "slug": "al-riyadh-vs-al-ittihad",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "lutnick",
-      "slug": "lutnick",
+      "topic": "games",
+      "slug": "games",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "ree drummond",
-      "slug": "ree-drummond",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "willem dafoe",
-      "slug": "willem-dafoe",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "immigration",
-      "slug": "immigration",
+      "topic": "stratospheric warming forecast january 2027",
+      "slug": "stratospheric-warming-forecast-january-2027",
       "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dc vs mie",
-      "slug": "dc-vs-mie",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "indian super league games",
-      "slug": "indian-super-league-games",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dermot gallagher",
-      "slug": "dermot-gallagher",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "harvey goldsmith",
-      "slug": "harvey-goldsmith",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jdt",
-      "slug": "jdt",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "disney plus",
-      "slug": "disney-plus",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "settlement",
-      "slug": "settlement",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "moderna stock",
-      "slug": "moderna-stock",
-      "traffic": 500,
       "geos": [
         "CA"
       ]
@@ -175,17 +96,106 @@
     {
       "topic": "climbing",
       "slug": "climbing",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "immigration & checkpoints authority",
-      "slug": "immigration-checkpoints-authority",
+      "topic": "bevon jacobs",
+      "slug": "bevon-jacobs",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "tammy bruce",
+      "slug": "tammy-bruce",
       "traffic": 500,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cortez masto",
+      "slug": "cortez-masto",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "thom tillis",
+      "slug": "thom-tillis",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mark warner",
+      "slug": "mark-warner",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "immigration & checkpoints authority",
+      "slug": "immigration-checkpoints-authority",
+      "traffic": 1000,
+      "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "faf du plessis",
+      "slug": "faf-du-plessis",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "stephen bunting",
+      "slug": "stephen-bunting",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "2027 state pension rise error",
+      "slug": "2027-state-pension-rise-error",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "m6 traffic",
+      "slug": "m6-traffic",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al-ittihad",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "school",
+      "slug": "school",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -197,32 +207,24 @@
       ]
     },
     {
-      "topic": "hauss hejny",
-      "slug": "hauss-hejny",
+      "topic": "clay higgins",
+      "slug": "clay-higgins",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tim scott senator",
-      "slug": "tim-scott-senator",
+      "topic": "el chapo isidro",
+      "slug": "el-chapo-isidro",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cbc kids",
-      "slug": "cbc-kids",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "robert eggers",
-      "slug": "robert-eggers",
+      "topic": "knoxville weather",
+      "slug": "knoxville-weather",
       "traffic": 200,
       "geos": [
         "US"
@@ -237,8 +239,8 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim",
-      "slug": "johor-darul-ta-zim",
+      "topic": "persib bandung",
+      "slug": "persib-bandung",
       "traffic": 500,
       "geos": [
         "MY"
