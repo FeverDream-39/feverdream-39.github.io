@@ -1,44 +1,21 @@
 {
-  "updated": "2026-12-17T14:01:39+00:00",
+  "updated": "2026-12-17T15:01:42+00:00",
   "items": [
     {
-      "topic": "disney plus",
-      "slug": "disney-plus",
-      "traffic": 10000,
+      "topic": "stratospheric warming forecast january 2027",
+      "slug": "stratospheric-warming-forecast-january-2027",
+      "traffic": 1500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ipl 2027 auction 2027",
-      "slug": "ipl-2027-auction-2027",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bengaluru vs east bengal",
-      "slug": "bengaluru-vs-east-bengal",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pizza salvatore faillite",
-      "slug": "pizza-salvatore-faillite",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
+      ]
+    },
+    {
+      "topic": "mie vs dc",
+      "slug": "mie-vs-dc",
+      "traffic": 2000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -50,24 +27,25 @@
       ]
     },
     {
-      "topic": "anthony mackie",
-      "slug": "anthony-mackie",
+      "topic": "shopee cup",
+      "slug": "shopee-cup",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "troy aikman joe buck feud",
+      "slug": "troy-aikman-joe-buck-feud",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "monica barbaro",
-      "slug": "monica-barbaro",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christmas music",
-      "slug": "christmas-music",
+      "topic": "jessika ponchet",
+      "slug": "jessika-ponchet",
       "traffic": 1000,
       "geos": [
         "US"
@@ -90,40 +68,105 @@
       ]
     },
     {
-      "topic": "airbus a350-1000 air india debut",
-      "slug": "airbus-a350-1000-air-india-debut",
-      "traffic": 1000,
+      "topic": "al-riyadh vs al-ittihad",
+      "slug": "al-riyadh-vs-al-ittihad",
+      "traffic": 700,
       "geos": [
+        "US",
         "IN"
       ]
     },
     {
-      "topic": "disney+",
-      "slug": "disney",
+      "topic": "lutnick",
+      "slug": "lutnick",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ree drummond",
+      "slug": "ree-drummond",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ibm costa rica",
-      "slug": "ibm-costa-rica",
+      "topic": "willem dafoe",
+      "slug": "willem-dafoe",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "immigration",
+      "slug": "immigration",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "dc vs mie",
+      "slug": "dc-vs-mie",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mark nicholas",
-      "slug": "mark-nicholas",
+      "topic": "indian super league games",
+      "slug": "indian-super-league-games",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dermot gallagher",
+      "slug": "dermot-gallagher",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "transat",
-      "slug": "transat",
+      "topic": "harvey goldsmith",
+      "slug": "harvey-goldsmith",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jdt",
+      "slug": "jdt",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "disney plus",
+      "slug": "disney-plus",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "settlement",
+      "slug": "settlement",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "moderna stock",
+      "slug": "moderna-stock",
       "traffic": 500,
       "geos": [
         "CA"
@@ -138,24 +181,8 @@
       ]
     },
     {
-      "topic": "sean o'sullivan png chiefs signing",
-      "slug": "sean-o-sullivan-png-chiefs-signing",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "immigration",
-      "slug": "immigration",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "immigration and checkpoints authority",
-      "slug": "immigration-and-checkpoints-authority",
+      "topic": "immigration & checkpoints authority",
+      "slug": "immigration-checkpoints-authority",
       "traffic": 500,
       "geos": [
         "SG"
@@ -170,24 +197,32 @@
       ]
     },
     {
-      "topic": "jenny lim",
-      "slug": "jenny-lim",
+      "topic": "hauss hejny",
+      "slug": "hauss-hejny",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "acn stock",
-      "slug": "acn-stock",
+      "topic": "tim scott senator",
+      "slug": "tim-scott-senator",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fortnite winterfest 2026",
-      "slug": "fortnite-winterfest-2026",
+      "topic": "cbc kids",
+      "slug": "cbc-kids",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robert eggers",
+      "slug": "robert-eggers",
       "traffic": 200,
       "geos": [
         "US"
@@ -202,44 +237,11 @@
       ]
     },
     {
-      "topic": "persib bandung",
-      "slug": "persib-bandung",
+      "topic": "johor darul ta'zim",
+      "slug": "johor-darul-ta-zim",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "amyra rosli",
-      "slug": "amyra-rosli",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "angkatan tentera",
-      "slug": "angkatan-tentera",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "moderna stock",
-      "slug": "moderna-stock",
-      "traffic": 200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "ecb",
-      "slug": "ecb",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]

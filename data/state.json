@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/stratospheric-warming-forecast-january-2027/",
+    "https://feverdream-39.github.io/mie-vs-dc/"
+  ],
   "daily": {
-    "2026-12-17": 18
+    "2026-12-17": 20
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
