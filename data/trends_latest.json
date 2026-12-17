@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-17T19:01:34+00:00",
+  "updated": "2026-12-17T20:01:38+00:00",
   "items": [
+    {
+      "topic": "real ávila vs real madrid",
+      "slug": "real-avila-vs-real-madrid",
+      "traffic": 24200,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "real ávila - real madrid",
+      "slug": "real-avila-real-madrid",
+      "traffic": 20200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "fleetwood vs everton",
+      "slug": "fleetwood-vs-everton",
+      "traffic": 3700,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "is denise leaving eastenders",
+      "slug": "is-denise-leaving-eastenders",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "panathinaikos vs brighton",
+      "slug": "panathinaikos-vs-brighton",
+      "traffic": 3400,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kawhi leonard",
+      "slug": "kawhi-leonard",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
     {
       "topic": "passenger punches sbs transit driver",
       "slug": "passenger-punches-sbs-transit-driver",
@@ -10,72 +72,28 @@
       ]
     },
     {
-      "topic": "savannah chrisley comments chase baby",
-      "slug": "savannah-chrisley-comments-chase-baby",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "west indies vs pakistan",
-      "slug": "west-indies-vs-pakistan",
+      "topic": "atalanta vs mjällby",
+      "slug": "atalanta-vs-mjallby",
       "traffic": 1200,
       "geos": [
         "US",
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "al hilal sfc vs abha club standings",
-      "slug": "al-hilal-sfc-vs-abha-club-standings",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "wi w vs pak w",
-      "slug": "wi-w-vs-pak-w",
+      "topic": "dubai capitals vs mi emirates standings",
+      "slug": "dubai-capitals-vs-mi-emirates-standings",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "michelle yeoh",
-      "slug": "michelle-yeoh",
+      "topic": "real ávila cf – real madrid",
+      "slug": "real-avila-cf-real-madrid",
       "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wsl",
-      "slug": "wsl",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "drug",
-      "slug": "drug",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "tommy tuberville",
-      "slug": "tommy-tuberville",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -87,19 +105,11 @@
       ]
     },
     {
-      "topic": "donovan liaw wei heng",
-      "slug": "donovan-liaw-wei-heng",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "asansol coal mine blast",
-      "slug": "asansol-coal-mine-blast",
+      "topic": "j. k. rowling",
+      "slug": "j-k-rowling",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -111,48 +121,24 @@
       ]
     },
     {
-      "topic": "jdt",
-      "slug": "jdt",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "climbing",
-      "slug": "climbing",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "oliver stark",
-      "slug": "oliver-stark",
+      "topic": "khloé kardashian",
+      "slug": "khloe-kardashian",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tuberville",
-      "slug": "tuberville",
+      "topic": "npr",
+      "slug": "npr",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "michael durrell",
-      "slug": "michael-durrell",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new braunfels high school",
-      "slug": "new-braunfels-high-school",
+      "topic": "chris murphy",
+      "slug": "chris-murphy",
       "traffic": 500,
       "geos": [
         "US"
@@ -175,43 +161,36 @@
       ]
     },
     {
-      "topic": "om",
-      "slug": "om",
+      "topic": "lucknow temperature",
+      "slug": "lucknow-temperature",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "anthropic cofounder 2027 predictions",
-      "slug": "anthropic-cofounder-2027-predictions",
+      "topic": "crewe vs salford city",
+      "slug": "crewe-vs-salford-city",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "cole reschny",
-      "slug": "cole-reschny",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "all star fan vote",
-      "slug": "all-star-fan-vote",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "secret wars cast",
-      "slug": "secret-wars-cast",
+      "topic": "wsl",
+      "slug": "wsl",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "al hilal sfc vs abha club standings",
+      "slug": "al-hilal-sfc-vs-abha-club-standings",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "MY"
       ]
     },
     {
@@ -223,8 +202,8 @@
       ]
     },
     {
-      "topic": "cj gardner johnson",
-      "slug": "cj-gardner-johnson",
+      "topic": "vox machina fifth season preview",
+      "slug": "vox-machina-fifth-season-preview",
       "traffic": 200,
       "geos": [
         "US"
@@ -239,12 +218,43 @@
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
+      "topic": "gulmarg temperature",
+      "slug": "gulmarg-temperature",
       "traffic": 200,
       "geos": [
-        "IN",
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "ajax vs getafe",
+      "slug": "ajax-vs-getafe",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "europa conference league",
+      "slug": "europa-conference-league",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pak vs wi women",
+      "slug": "pak-vs-wi-women",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sky sports boxing",
+      "slug": "sky-sports-boxing",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
