@@ -1,22 +1,12 @@
 {
-  "updated": "2026-12-17T11:01:40+00:00",
+  "updated": "2026-12-17T12:01:38+00:00",
   "items": [
     {
-      "topic": "joel embiid mavericks 76ers trade",
-      "slug": "joel-embiid-mavericks-76ers-trade",
-      "traffic": 5000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "CA",
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
@@ -28,73 +18,24 @@
       ]
     },
     {
-      "topic": "yishun",
-      "slug": "yishun",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nba scores",
-      "slug": "nba-scores",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ny islanders",
-      "slug": "ny-islanders",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 3000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mumbai city vs mohun bagan",
-      "slug": "mumbai-city-vs-mohun-bagan",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ukraine",
-      "slug": "ukraine",
+      "topic": "penmaenmawr station train line closed",
+      "slug": "penmaenmawr-station-train-line-closed",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "porter airlines pilots strike update",
-      "slug": "porter-airlines-pilots-strike-update",
+      "topic": "porter airlines",
+      "slug": "porter-airlines",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "trump veto",
-      "slug": "trump-veto",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "thursday night football this week",
-      "slug": "thursday-night-football-this-week",
+      "topic": "natures own bread recall",
+      "slug": "natures-own-bread-recall",
       "traffic": 1000,
       "geos": [
         "US"
@@ -109,19 +50,13 @@
       ]
     },
     {
-      "topic": "icici senior citizen fd rates",
-      "slug": "icici-senior-citizen-fd-rates",
-      "traffic": 1000,
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 800,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "CA",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -133,43 +68,51 @@
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 500,
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "school closings ky",
-      "slug": "school-closings-ky",
-      "traffic": 500,
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "hugh weibgen",
-      "slug": "hugh-weibgen",
+      "topic": "bengaluru",
+      "slug": "bengaluru",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "noor nabila",
-      "slug": "noor-nabila",
+      "topic": "rory mcilroy",
+      "slug": "rory-mcilroy",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "nestle malaysia ice cream divestment",
-      "slug": "nestle-malaysia-ice-cream-divestment",
-      "traffic": 1000,
+      "topic": "roxanne lapointe sherbrooke",
+      "slug": "roxanne-lapointe-sherbrooke",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
@@ -181,6 +124,14 @@
       ]
     },
     {
+      "topic": "gold",
+      "slug": "gold",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "ticketmaster",
       "slug": "ticketmaster",
       "traffic": 500,
@@ -189,59 +140,107 @@
       ]
     },
     {
-      "topic": "macaque sterilisation singapore",
-      "slug": "macaque-sterilisation-singapore",
+      "topic": "sara duterte",
+      "slug": "sara-duterte",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "weather miami",
-      "slug": "weather-miami",
+      "topic": "philadelphia phillies",
+      "slug": "philadelphia-phillies",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dolton mayor tiffany henyard",
-      "slug": "dolton-mayor-tiffany-henyard",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kerajaan negeri sembilan",
-      "slug": "kerajaan-negeri-sembilan",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "honda adv 160 india launch",
-      "slug": "honda-adv-160-india-launch",
+      "topic": "ponzi scheme",
+      "slug": "ponzi-scheme",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "chor nikal ke bhaga 2 review",
-      "slug": "chor-nikal-ke-bhaga-2-review",
+      "topic": "captain america",
+      "slug": "captain-america",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "avengers secret wars cast",
+      "slug": "avengers-secret-wars-cast",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "2027 formula one world championship",
+      "slug": "2027-formula-one-world-championship",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "monsoon",
+      "slug": "monsoon",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "man utd transfer news",
+      "slug": "man-utd-transfer-news",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "marines",
+      "slug": "marines",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pokemon winds and waves",
+      "slug": "pokemon-winds-and-waves",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mohamed simakan",
+      "slug": "mohamed-simakan",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "what did arlene phillips say about josh widdicombe and the new strictly come dancing hosts",
+      "slug": "what-did-arlene-phillips-say-about-josh-widdicombe-and-the-new-strictl",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tony blair",
+      "slug": "tony-blair",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
