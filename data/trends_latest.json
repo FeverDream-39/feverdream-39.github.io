@@ -1,53 +1,10 @@
 {
-  "updated": "2026-12-17T06:01:35+00:00",
+  "updated": "2026-12-17T07:01:40+00:00",
   "items": [
     {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 2100,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "julia roberts",
-      "slug": "julia-roberts",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 2000,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "vanessa kirby",
-      "slug": "vanessa-kirby",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "south australia parking fine changes",
-      "slug": "south-australia-parking-fine-changes",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "yotpo breach australian retailers",
-      "slug": "yotpo-breach-australian-retailers",
-      "traffic": 2000,
+      "topic": "michael clarke",
+      "slug": "michael-clarke",
+      "traffic": 5000,
       "geos": [
         "AU"
       ]
@@ -55,10 +12,35 @@
     {
       "topic": "trump veto",
       "slug": "trump-veto",
-      "traffic": 1200,
+      "traffic": 3000,
       "geos": [
         "CA",
         "AU"
+      ]
+    },
+    {
+      "topic": "insurance",
+      "slug": "insurance",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sara duterte impeachment update",
+      "slug": "sara-duterte-impeachment-update",
+      "traffic": 1000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "yishun",
+      "slug": "yishun",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -70,108 +52,33 @@
       ]
     },
     {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "lakers",
       "slug": "lakers",
       "traffic": 1000,
       "geos": [
-        "GB",
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "nicolas roy",
-      "slug": "nicolas-roy",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "stolen woolworths records phishing cost",
-      "slug": "stolen-woolworths-records-phishing-cost",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "thunderbolts",
-      "slug": "thunderbolts",
+      "topic": "spacex launch",
+      "slug": "spacex-launch",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "t mobile outage",
-      "slug": "t-mobile-outage",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mrt outfit confrontation police probe",
-      "slug": "mrt-outfit-confrontation-police-probe",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "malaysia citizenship",
-      "slug": "malaysia-citizenship",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "lakers vs timberwolves match player stats",
-      "slug": "lakers-vs-timberwolves-match-player-stats",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "australian football league",
-      "slug": "australian-football-league",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pelicans vs knicks",
-      "slug": "pelicans-vs-knicks",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "austin reaves",
-      "slug": "austin-reaves",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
       ]
     },
     {
       "topic": "youtrip",
       "slug": "youtrip",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "SG"
       ]
@@ -179,55 +86,24 @@
     {
       "topic": "david beckham",
       "slug": "david-beckham",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "qwen 4",
+      "slug": "qwen-4",
       "traffic": 500,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "x men",
-      "slug": "x-men",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "miss universo",
-      "slug": "miss-universo",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "full moon december 2026",
-      "slug": "full-moon-december-2026",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "denver broncos news",
-      "slug": "denver-broncos-news",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wordle hint dec 16",
-      "slug": "wordle-hint-dec-16",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sanjay nishad",
-      "slug": "sanjay-nishad",
-      "traffic": 200,
+      "topic": "silver prices india december 17",
+      "slug": "silver-prices-india-december-17",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
@@ -235,14 +111,136 @@
     {
       "topic": "energy",
       "slug": "energy",
-      "traffic": 200,
+      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
+      "topic": "trump",
+      "slug": "trump",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "malaysians",
+      "slug": "malaysians",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mitch marner",
+      "slug": "mitch-marner",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "nicolas roy",
+      "slug": "nicolas-roy",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "charles iii",
+      "slug": "charles-iii",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "trey lyles",
+      "slug": "trey-lyles",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "spacex",
+      "slug": "spacex",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uhaul",
+      "slug": "uhaul",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "xqc",
+      "slug": "xqc",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "covid test",
+      "slug": "covid-test",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jonah hill",
+      "slug": "jonah-hill",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "portos",
+      "slug": "portos",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anna archive",
+      "slug": "anna-archive",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "appl containers ipo",
+      "slug": "appl-containers-ipo",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sky news uk",
+      "slug": "sky-news-uk",
       "traffic": 200,
       "geos": [
         "GB"
