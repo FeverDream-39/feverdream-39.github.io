@@ -1,161 +1,134 @@
 {
-  "updated": "2026-12-17T05:01:46+00:00",
+  "updated": "2026-12-17T06:01:35+00:00",
   "items": [
     {
-      "topic": "woolworths cyber attack",
-      "slug": "woolworths-cyber-attack",
-      "traffic": 10000,
+      "topic": "cnn",
+      "slug": "cnn",
+      "traffic": 2100,
       "geos": [
-        "AU"
+        "US",
+        "GB"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 3000,
+      "topic": "julia roberts",
+      "slug": "julia-roberts",
+      "traffic": 2000,
       "geos": [
-        "GB",
-        "SG"
+        "US"
       ]
     },
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
       "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune 2",
-      "slug": "dune-2",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jonbenet",
-      "slug": "jonbenet",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lakers vs timberwolves box score",
-      "slug": "lakers-vs-timberwolves-box-score",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ayo dosunmu",
-      "slug": "ayo-dosunmu",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "lakers",
-      "slug": "lakers",
-      "traffic": 700,
-      "geos": [
         "GB",
         "SG"
       ]
     },
     {
-      "topic": "raptors vs spurs",
-      "slug": "raptors-vs-spurs",
-      "traffic": 600,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "ndaa",
-      "slug": "ndaa",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dbs share price",
-      "slug": "dbs-share-price",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nicolas roy",
-      "slug": "nicolas-roy",
-      "traffic": 400,
+      "topic": "vanessa kirby",
+      "slug": "vanessa-kirby",
+      "traffic": 1100,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "cancer horoscope today",
-      "slug": "cancer-horoscope-today",
-      "traffic": 500,
+      "topic": "south australia parking fine changes",
+      "slug": "south-australia-parking-fine-changes",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "mcx share price",
-      "slug": "mcx-share-price",
-      "traffic": 500,
+      "topic": "yotpo breach australian retailers",
+      "slug": "yotpo-breach-australian-retailers",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "csa blocks psl move jansen",
-      "slug": "csa-blocks-psl-move-jansen",
-      "traffic": 500,
+      "topic": "trump veto",
+      "slug": "trump-veto",
+      "traffic": 1200,
       "geos": [
-        "IN"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "betmgm",
-      "slug": "betmgm",
-      "traffic": 500,
+      "topic": "dbs stock falls below s $60",
+      "slug": "dbs-stock-falls-below-s-60",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "erra fazira",
-      "slug": "erra-fazira",
+      "topic": "lakers",
+      "slug": "lakers",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "GB",
+        "SG"
       ]
     },
     {
-      "topic": "sindiket",
-      "slug": "sindiket",
+      "topic": "nicolas roy",
+      "slug": "nicolas-roy",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "stolen woolworths records phishing cost",
+      "slug": "stolen-woolworths-records-phishing-cost",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "thunderbolts",
+      "slug": "thunderbolts",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "t mobile outage",
+      "slug": "t-mobile-outage",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mrt outfit confrontation police probe",
+      "slug": "mrt-outfit-confrontation-police-probe",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "malaysia citizenship",
+      "slug": "malaysia-citizenship",
       "traffic": 1000,
       "geos": [
         "MY"
@@ -170,19 +143,11 @@
       ]
     },
     {
-      "topic": "san jose sharks",
-      "slug": "san-jose-sharks",
+      "topic": "australian football league",
+      "slug": "australian-football-league",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "argent liquide",
-      "slug": "argent-liquide",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -195,60 +160,92 @@
       ]
     },
     {
-      "topic": "mrt outfit confrontation police probe",
-      "slug": "mrt-outfit-confrontation-police-probe",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sj sharks",
-      "slug": "sj-sharks",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jonathan kuminga",
-      "slug": "jonathan-kuminga",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "avs",
-      "slug": "avs",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jake laravia",
-      "slug": "jake-laravia",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nba trades",
-      "slug": "nba-trades",
-      "traffic": 200,
+      "topic": "austin reaves",
+      "slug": "austin-reaves",
+      "traffic": 300,
       "geos": [
         "CA",
         "AU"
       ]
     },
     {
-      "topic": "sun pharma share price",
-      "slug": "sun-pharma-share-price",
+      "topic": "youtrip",
+      "slug": "youtrip",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "david beckham",
+      "slug": "david-beckham",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "x men",
+      "slug": "x-men",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miss universo",
+      "slug": "miss-universo",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "full moon december 2026",
+      "slug": "full-moon-december-2026",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "denver broncos news",
+      "slug": "denver-broncos-news",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wordle hint dec 16",
+      "slug": "wordle-hint-dec-16",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sanjay nishad",
+      "slug": "sanjay-nishad",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "energy",
+      "slug": "energy",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
