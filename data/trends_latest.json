@@ -1,10 +1,42 @@
 {
-  "updated": "2026-12-18T09:02:06+00:00",
+  "updated": "2026-12-18T10:01:39+00:00",
   "items": [
     {
-      "topic": "lottery sangbad",
-      "slug": "lottery-sangbad",
+      "topic": "clat result 2027",
+      "slug": "clat-result-2027",
       "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kerala jackpot",
+      "slug": "kerala-jackpot",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
@@ -12,45 +44,18 @@
     {
       "topic": "hau hoang",
       "slug": "hau-hoang",
-      "traffic": 2500,
+      "traffic": 2000,
       "geos": [
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "sydney fc vs perth glory",
-      "slug": "sydney-fc-vs-perth-glory",
-      "traffic": 2200,
+      "topic": "4",
+      "slug": "4",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "hang seng index",
-      "slug": "hang-seng-index",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "theranos elizabeth holmes",
-      "slug": "theranos-elizabeth-holmes",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -62,48 +67,17 @@
       ]
     },
     {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 2000,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 1500,
       "geos": [
-        "SG"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "brn vs mdv",
-      "slug": "brn-vs-mdv",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kevin hart",
-      "slug": "kevin-hart",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bbc iplayer",
-      "slug": "bbc-iplayer",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "charlie stayt",
-      "slug": "charlie-stayt",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "naga munchetty",
-      "slug": "naga-munchetty",
+      "topic": "kerch bridge attack",
+      "slug": "kerch-bridge-attack",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -118,68 +92,19 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "matt short",
-      "slug": "matt-short",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kerch bridge",
-      "slug": "kerch-bridge",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "iplayer",
-      "slug": "iplayer",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tunku azizah aminah maimunah iskandariah",
-      "slug": "tunku-azizah-aminah-maimunah-iskandariah",
+      "topic": "armaguard",
+      "slug": "armaguard",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "1mdb",
-      "slug": "1mdb",
+      "topic": "instarem",
+      "slug": "instarem",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "SG"
       ]
     },
     {
@@ -199,19 +124,27 @@
       ]
     },
     {
-      "topic": "pamela smart",
-      "slug": "pamela-smart",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 500,
+      "topic": "dolton mayor tiffany henyard",
+      "slug": "dolton-mayor-tiffany-henyard",
+      "traffic": 200,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "madeleine frank reeves",
+      "slug": "madeleine-frank-reeves",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -231,19 +164,83 @@
       ]
     },
     {
-      "topic": "guardians of the galaxy",
-      "slug": "guardians-of-the-galaxy",
-      "traffic": 200,
+      "topic": "appellate court",
+      "slug": "appellate-court",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "jason arday",
-      "slug": "jason-arday",
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "this country",
+      "slug": "this-country",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "christian kofane",
+      "slug": "christian-kofane",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nick cannon",
+      "slug": "nick-cannon",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cbbc",
+      "slug": "cbbc",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "scuderia ferrari",
+      "slug": "scuderia-ferrari",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "caroline elliott",
+      "slug": "caroline-elliott",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "chargers standings",
+      "slug": "chargers-standings",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
