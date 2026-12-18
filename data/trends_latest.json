@@ -1,21 +1,61 @@
 {
-  "updated": "2026-12-18T01:01:42+00:00",
+  "updated": "2026-12-18T02:01:43+00:00",
   "items": [
     {
-      "topic": "dune 3",
-      "slug": "dune-3",
+      "topic": "fatima sana",
+      "slug": "fatima-sana",
       "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "football carabao cup draw",
+      "slug": "football-carabao-cup-draw",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "woolworths hack tony burke advice",
+      "slug": "woolworths-hack-tony-burke-advice",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hilary duff",
+      "slug": "hilary-duff",
+      "traffic": 2100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "servicio de control de inmigración y aduanas",
+      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tyrese maxey",
-      "slug": "tyrese-maxey",
-      "traffic": 2200,
+      "topic": "wisconsin volleyball",
+      "slug": "wisconsin-volleyball",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "AU"
+        "US"
       ]
     },
     {
@@ -27,28 +67,34 @@
       ]
     },
     {
-      "topic": "court",
-      "slug": "court",
-      "traffic": 2000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
       "topic": "76ers vs mavericks",
       "slug": "76ers-vs-mavericks",
-      "traffic": 700,
+      "traffic": 900,
       "geos": [
-        "IN",
         "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "se cupp",
-      "slug": "se-cupp",
+      "topic": "keenan allen",
+      "slug": "keenan-allen",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "san francisco",
+      "slug": "san-francisco",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mccaffrey",
+      "slug": "mccaffrey",
       "traffic": 1000,
       "geos": [
         "US"
@@ -59,73 +105,138 @@
       "slug": "chargers-vs-49ers",
       "traffic": 1000,
       "geos": [
-        "AU",
         "GB"
       ]
     },
     {
-      "topic": "richard sherman",
-      "slug": "richard-sherman",
+      "topic": "court",
+      "slug": "court",
+      "traffic": 1100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "claude",
+      "slug": "claude",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "khalil mack",
+      "slug": "khalil-mack",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nintendo holiday sale",
-      "slug": "nintendo-holiday-sale",
+      "topic": "john harbaugh",
+      "slug": "john-harbaugh",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "when",
-      "slug": "when",
+      "topic": "hillary duff",
+      "slug": "hillary-duff",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "keandre lambert-smith",
+      "slug": "keandre-lambert-smith",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "micron share price",
+      "slug": "micron-share-price",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "radhakishan damani",
+      "slug": "radhakishan-damani",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sentry",
-      "slug": "sentry",
+      "topic": "ajax amsterdam vs getafe standings",
+      "slug": "ajax-amsterdam-vs-getafe-standings",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "kejadian",
-      "slug": "kejadian",
+      "topic": "isteri",
+      "slug": "isteri",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "floyd mayweather jr.",
-      "slug": "floyd-mayweather-jr",
+      "topic": "konsert",
+      "slug": "konsert",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hurricanes vs mammoth",
+      "slug": "hurricanes-vs-mammoth",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "marketa vondrousova spectator ban",
+      "slug": "marketa-vondrousova-spectator-ban",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "pacers vs trail blazers",
-      "slug": "pacers-vs-trail-blazers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
       "traffic": 400,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "broadcom inc",
+      "slug": "broadcom-inc",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -134,118 +245,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "micron share price",
-      "slug": "micron-share-price",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "panathinaikos vs brighton",
-      "slug": "panathinaikos-vs-brighton",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uab basketball",
-      "slug": "uab-basketball",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "northern ky vs louisville",
-      "slug": "northern-ky-vs-louisville",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bruins game",
-      "slug": "bruins-game",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "captain marvel",
-      "slug": "captain-marvel",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "franklin graham",
-      "slug": "franklin-graham",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "isteri",
-      "slug": "isteri",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "konsert",
-      "slug": "konsert",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "prajavani paper",
-      "slug": "prajavani-paper",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "doomsday box office",
-      "slug": "doomsday-box-office",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "leonardo dicaprio",
-      "slug": "leonardo-dicaprio",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "simu liu",
-      "slug": "simu-liu",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "vanessa kirby",
-      "slug": "vanessa-kirby",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
