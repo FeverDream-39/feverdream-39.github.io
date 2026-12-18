@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/kasmpasa-vs-fenerbahce/",
+    "https://feverdream-39.github.io/ukraine-kerch-bridge/"
+  ],
   "daily": {
-    "2026-12-18": 15
+    "2026-12-18": 17
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
