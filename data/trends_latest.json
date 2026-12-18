@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T05:01:38+00:00",
+  "updated": "2026-12-18T06:01:34+00:00",
   "items": [
-    {
-      "topic": "chargers nfl standings",
-      "slug": "chargers-nfl-standings",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "football carabao cup draw",
       "slug": "football-carabao-cup-draw",
@@ -18,158 +10,119 @@
       ]
     },
     {
-      "topic": "ipo gmp",
-      "slug": "ipo-gmp",
-      "traffic": 2000,
+      "topic": "viola davis",
+      "slug": "viola-davis",
+      "traffic": 2200,
       "geos": [
-        "IN"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "jacob duffy",
-      "slug": "jacob-duffy",
-      "traffic": 2000,
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 2200,
       "geos": [
-        "IN"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "asansol mine blast",
-      "slug": "asansol-mine-blast",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nepal vs namibia",
-      "slug": "nepal-vs-namibia",
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
       "traffic": 2100,
       "geos": [
-        "CA",
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "super bowl 2027",
-      "slug": "super-bowl-2027",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
+      "topic": "bom",
+      "slug": "bom",
       "traffic": 2000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "motorcycle",
-      "slug": "motorcycle",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "au-w vs sl-w",
-      "slug": "au-w-vs-sl-w",
-      "traffic": 1000,
-      "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "luke favaloro london",
-      "slug": "luke-favaloro-london",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adele de los santos",
-      "slug": "adele-de-los-santos",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hurricanes",
-      "slug": "hurricanes",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "justin bieber",
-      "slug": "justin-bieber",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bethune-cookman wildcats men's basketball vs iowa hawkeyes men's basketball",
-      "slug": "bethune-cookman-wildcats-men-s-basketball-vs-iowa-hawkeyes-men-s-baske",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jensen ackles",
-      "slug": "jensen-ackles",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "oyo ipo",
-      "slug": "oyo-ipo",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "waaree energies share",
-      "slug": "waaree-energies-share",
-      "traffic": 500,
-      "geos": [
-        "IN"
       ]
     },
     {
       "topic": "marvel avengers doomsday",
       "slug": "marvel-avengers-doomsday",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "loki",
+      "slug": "loki",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "nrl takeover embattled tigers club",
+      "slug": "nrl-takeover-embattled-tigers-club",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "green card social media requirement",
+      "slug": "green-card-social-media-requirement",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vanessa kirby",
+      "slug": "vanessa-kirby",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fleetwood town f.c. vs everton",
+      "slug": "fleetwood-town-f-c-vs-everton",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "capricorn horoscope today",
+      "slug": "capricorn-horoscope-today",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "appl containers ipo gmp today",
+      "slug": "appl-containers-ipo-gmp-today",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -181,68 +134,116 @@
       ]
     },
     {
-      "topic": "49ers standings",
-      "slug": "49ers-standings",
+      "topic": "nuggets vs hawks",
+      "slug": "nuggets-vs-hawks",
       "traffic": 400,
       "geos": [
-        "CA",
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 500,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "nrl takeover embattled tigers club",
-      "slug": "nrl-takeover-embattled-tigers-club",
+      "topic": "49ers standings",
+      "slug": "49ers-standings",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "8视界新闻",
-      "slug": "8",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "76ers vs mavericks",
-      "slug": "76ers-vs-mavericks",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "appletv",
-      "slug": "appletv",
+      "topic": "dexter resurrection season 2 episode 8",
+      "slug": "dexter-resurrection-season-2-episode-8",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arabella stanton",
-      "slug": "arabella-stanton",
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "kendall jenner",
+      "slug": "kendall-jenner",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rich eisen",
+      "slug": "rich-eisen",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "byu vs indiana",
+      "slug": "byu-vs-indiana",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cas",
+      "slug": "cas",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "anthropic",
+      "slug": "anthropic",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fantastic four",
+      "slug": "fantastic-four",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jessica biel",
+      "slug": "jessica-biel",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
