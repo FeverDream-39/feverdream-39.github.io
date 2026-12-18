@@ -1,39 +1,20 @@
 {
-  "updated": "2026-12-18T06:01:34+00:00",
+  "updated": "2026-12-18T07:01:32+00:00",
   "items": [
     {
-      "topic": "football carabao cup draw",
-      "slug": "football-carabao-cup-draw",
-      "traffic": 10000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "viola davis",
-      "slug": "viola-davis",
-      "traffic": 2200,
+      "topic": "tax",
+      "slug": "tax",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -45,109 +26,110 @@
       ]
     },
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
+      "topic": "smuggling",
+      "slug": "smuggling",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
       "traffic": 1000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "dune 3",
+      "slug": "dune-3",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "amritsar",
+      "slug": "amritsar",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "artex ai",
+      "slug": "artex-ai",
+      "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "loki",
-      "slug": "loki",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "nrl takeover embattled tigers club",
-      "slug": "nrl-takeover-embattled-tigers-club",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "green card social media requirement",
-      "slug": "green-card-social-media-requirement",
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "vanessa kirby",
-      "slug": "vanessa-kirby",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fleetwood town f.c. vs everton",
-      "slug": "fleetwood-town-f-c-vs-everton",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "smuggling",
-      "slug": "smuggling",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dbs share price drop",
-      "slug": "dbs-share-price-drop",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "capricorn horoscope today",
-      "slug": "capricorn-horoscope-today",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "appl containers ipo gmp today",
-      "slug": "appl-containers-ipo-gmp-today",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "abby abadi",
-      "slug": "abby-abadi",
+      "topic": "mark zuckerberg wife",
+      "slug": "mark-zuckerberg-wife",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
-      "traffic": 400,
+      "topic": "jepun",
+      "slug": "jepun",
+      "traffic": 1000,
       "geos": [
-        "GB",
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "travis head",
-      "slug": "travis-head",
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -155,20 +137,68 @@
       "slug": "49ers-standings",
       "traffic": 500,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "weather brisbane",
+      "slug": "weather-brisbane",
+      "traffic": 500,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dexter resurrection season 2 episode 8",
-      "slug": "dexter-resurrection-season-2-episode-8",
+      "topic": "breakers vs jackjumpers",
+      "slug": "breakers-vs-jackjumpers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "isuzu recall",
+      "slug": "isuzu-recall",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lluvia",
+      "slug": "lluvia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom hiddleston",
-      "slug": "tom-hiddleston",
+      "topic": "seth meyers",
+      "slug": "seth-meyers",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gukesh",
+      "slug": "gukesh",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dexter resurrection season 2 episode 8",
+      "slug": "dexter-resurrection-season-2-episode-8",
       "traffic": 200,
       "geos": [
         "US"
@@ -183,67 +213,35 @@
       ]
     },
     {
-      "topic": "rich eisen",
-      "slug": "rich-eisen",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "byu vs indiana",
-      "slug": "byu-vs-indiana",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cas",
-      "slug": "cas",
+      "topic": "tunku azizah aminah maimunah iskandariah",
+      "slug": "tunku-azizah-aminah-maimunah-iskandariah",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
+      "topic": "1mdb",
+      "slug": "1mdb",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
+      "topic": "km nataraj",
+      "slug": "km-nataraj",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "anthropic",
-      "slug": "anthropic",
+      "topic": "red",
+      "slug": "red",
       "traffic": 200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fantastic four",
-      "slug": "fantastic-four",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jessica biel",
-      "slug": "jessica-biel",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "IN"
       ]
     }
   ]

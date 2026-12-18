@@ -11,6 +11,7 @@
     "timothee chalamet"
   ],
   "key_points": [
+    "Dune 3 targets over $17 million in domestic previews while sparking fresh critical discussions about its visual spectacle.",
     "Dune 3 is poised for a massive $90 million launch.",
     "Combined presales with Avengers: Doomsday point to a historic $1.1 billion opening weekend.",
     "Denis Villeneuve returns to direct the final chapter of the trilogy."
@@ -49,6 +50,21 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews — Box Office Update",
+      "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
+      "source": "Deadline"
+    },
+    {
+      "title": "‘Dune 3’ Director Denis Villeneuve on Finding His Bond on Arrakis, Anya Taylor-Joy’s ‘Psychotic’ Role, and Frank Herbert’s AI Prescience",
+      "url": "https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/",
+      "source": "IndieWire"
+    },
+    {
+      "title": "Dune: Part Three Is an Astonishing Spectacle That Forgets Something Crucial",
+      "url": "https://slate.com/culture/2026/12/dune-part-3-movie-reviews-zendaya-timothee-chalamet-florence-pugh.html",
+      "source": "Slate"
+    },
+    {
       "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
       "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
       "source": "AP News"
@@ -76,8 +92,13 @@
     "credit_url": "https://www.flickr.com/photos/12793585@N00/47500069"
   },
   "published": "2026-12-16T02:01:57+00:00",
-  "modified": "2026-12-16T02:01:57+00:00",
+  "modified": "2026-12-18T07:02:39+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-18T07:02:39+00:00",
+      "html": "<p>Fresh box office reporting indicates that the upcoming sci-fi epic is currently pacing toward an impressive $17 million or more in domestic preview earnings. Meanwhile, director Denis Villeneuve is opening up about the creative direction of the trilogy's conclusion, touching on topics ranging from his personal connection to the material to the complex characters populating Arrakis.</p><p>Critical commentary surrounding the project is also beginning to emerge. While observers widely praise the sheer visual grandeur of the production, some reviewers argue that the cinematic spectacle occasionally overlooks vital narrative elements from Frank Herbert's universe. As details are still emerging ahead of the wide theatrical debut, anticipation remains exceptionally high for the final cinematic installment.</p>"
+    }
+  ]
 }
