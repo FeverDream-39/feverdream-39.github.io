@@ -1,28 +1,53 @@
 {
-  "updated": "2026-12-18T07:01:32+00:00",
+  "updated": "2026-12-18T08:01:40+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 20000,
+      "topic": "travis head",
+      "slug": "travis-head",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "tax",
-      "slug": "tax",
+      "topic": "adelaide strikers vs melbourne stars",
+      "slug": "adelaide-strikers-vs-melbourne-stars",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "bom",
-      "slug": "bom",
+      "topic": "uganda national cricket team vs united arab emirates national cricket team standings",
+      "slug": "uganda-national-cricket-team-vs-united-arab-emirates-national-cricket",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "theranos elizabeth holmes",
+      "slug": "theranos-elizabeth-holmes",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -34,12 +59,44 @@
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
+      "topic": "madras high court",
+      "slug": "madras-high-court",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "jades law",
+      "slug": "jades-law",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "king charles christmas lunch guests",
+      "slug": "king-charles-christmas-lunch-guests",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "itv",
+      "slug": "itv",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -51,117 +108,62 @@
       ]
     },
     {
-      "topic": "tom hiddleston",
-      "slug": "tom-hiddleston",
+      "topic": "sta vs str",
+      "slug": "sta-vs-str",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "trump approval rating",
+      "slug": "trump-approval-rating",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "donald trump",
       "slug": "donald-trump",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "amritsar",
-      "slug": "amritsar",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "artex ai",
-      "slug": "artex-ai",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg wife",
-      "slug": "mark-zuckerberg-wife",
+      "topic": "tunku azizah aminah maimunah iskandariah",
+      "slug": "tunku-azizah-aminah-maimunah-iskandariah",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "jepun",
-      "slug": "jepun",
-      "traffic": 1000,
+      "topic": "peter siddle",
+      "slug": "peter-siddle",
+      "traffic": 300,
       "geos": [
-        "MY"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "roblox replay",
-      "slug": "roblox-replay",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
+      "topic": "blood test",
+      "slug": "blood-test",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "49ers standings",
-      "slug": "49ers-standings",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather brisbane",
-      "slug": "weather-brisbane",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "breakers vs jackjumpers",
-      "slug": "breakers-vs-jackjumpers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "isuzu recall",
-      "slug": "isuzu-recall",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -173,51 +175,27 @@
       ]
     },
     {
-      "topic": "lluvia",
-      "slug": "lluvia",
+      "topic": "michael b jordan",
+      "slug": "michael-b-jordan",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "seth meyers",
-      "slug": "seth-meyers",
+      "topic": "skydive chatgpt price",
+      "slug": "skydive-chatgpt-price",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gukesh",
-      "slug": "gukesh",
+      "topic": "why does doom look like tony stark",
+      "slug": "why-does-doom-look-like-tony-stark",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "dexter resurrection season 2 episode 8",
-      "slug": "dexter-resurrection-season-2-episode-8",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kendall jenner",
-      "slug": "kendall-jenner",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tunku azizah aminah maimunah iskandariah",
-      "slug": "tunku-azizah-aminah-maimunah-iskandariah",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -229,19 +207,43 @@
       ]
     },
     {
-      "topic": "km nataraj",
-      "slug": "km-nataraj",
+      "topic": "philippines vs thailand",
+      "slug": "philippines-vs-thailand",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "red",
-      "slug": "red",
+      "topic": "scott mctominay napoli",
+      "slug": "scott-mctominay-napoli",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "golmaal 5 trailer release date",
+      "slug": "golmaal-5-trailer-release-date",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pawan khera",
+      "slug": "pawan-khera",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "john leguizamo",
+      "slug": "john-leguizamo",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
