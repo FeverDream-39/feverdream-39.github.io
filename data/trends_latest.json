@@ -1,36 +1,21 @@
 {
-  "updated": "2026-12-18T13:01:46+00:00",
+  "updated": "2026-12-18T14:01:37+00:00",
   "items": [
     {
-      "topic": "rangers f.c.",
-      "slug": "rangers-f-c",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cfp games",
-      "slug": "cfp-games",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sk 82 lottery",
-      "slug": "sk-82-lottery",
+      "topic": "ibps rrb po prelims",
+      "slug": "ibps-rrb-po-prelims",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "josie gibson",
-      "slug": "josie-gibson",
-      "traffic": 5000,
+      "topic": "netflix",
+      "slug": "netflix",
+      "traffic": 2500,
       "geos": [
-        "GB"
+        "US",
+        "CA"
       ]
     },
     {
@@ -42,44 +27,20 @@
       ]
     },
     {
-      "topic": "hujan",
-      "slug": "hujan",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "f1 news",
-      "slug": "f1-news",
+      "topic": "henry coates",
+      "slug": "henry-coates",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "marco jansen",
-      "slug": "marco-jansen",
+      "topic": "christmas music",
+      "slug": "christmas-music",
       "traffic": 1100,
       "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "elissa slotkin",
-      "slug": "elissa-slotkin",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joanna garland",
-      "slug": "joanna-garland",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
@@ -91,11 +52,51 @@
       ]
     },
     {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
+      "topic": "india sri lanka odi decider",
+      "slug": "india-sri-lanka-odi-decider",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "louise millington",
+      "slug": "louise-millington",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vera",
+      "slug": "vera",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "luke smith",
+      "slug": "luke-smith",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jeremiah smith reacts teammate exit",
+      "slug": "jeremiah-smith-reacts-teammate-exit",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "instarem amaze",
+      "slug": "instarem-amaze",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -107,51 +108,60 @@
       ]
     },
     {
-      "topic": "instarem",
-      "slug": "instarem",
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "fazakerley",
-      "slug": "fazakerley",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cancer vaccines",
-      "slug": "cancer-vaccines",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "sonny baker",
       "slug": "sonny-baker",
+      "traffic": 600,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "india cricket match",
+      "slug": "india-cricket-match",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sky",
+      "slug": "sky",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vinod sekhar",
+      "slug": "vinod-sekhar",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "swimming australia olympic swimmers feud",
+      "slug": "swimming-australia-olympic-swimmers-feud",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "singapore tourism board",
+      "slug": "singapore-tourism-board",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -163,83 +173,75 @@
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "elizabeth holmes documentary",
-      "slug": "elizabeth-holmes-documentary",
+      "topic": "world chess",
+      "slug": "world-chess",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tulsa king episode 10",
-      "slug": "tulsa-king-episode-10",
+      "topic": "hbomax",
+      "slug": "hbomax",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "qatar",
-      "slug": "qatar",
+      "topic": "stranger things",
+      "slug": "stranger-things",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vinod sekhar",
-      "slug": "vinod-sekhar",
+      "topic": "sam altman",
+      "slug": "sam-altman",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cilia flores",
+      "slug": "cilia-flores",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wisconsin measles amish outbreak",
+      "slug": "wisconsin-measles-amish-outbreak",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "penipuan",
+      "slug": "penipuan",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "fazley yaakob",
-      "slug": "fazley-yaakob",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "cai",
-      "slug": "cai",
+      "topic": "government",
+      "slug": "government",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "odisha",
-      "slug": "odisha",
+      "topic": "magistrate",
+      "slug": "magistrate",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "haryana",
-      "slug": "haryana",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "xbox game pass",
-      "slug": "xbox-game-pass",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
