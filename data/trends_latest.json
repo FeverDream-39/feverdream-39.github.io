@@ -1,44 +1,58 @@
 {
-  "updated": "2026-12-18T17:01:52+00:00",
+  "updated": "2026-12-18T18:01:36+00:00",
   "items": [
     {
-      "topic": "kasımpaşa vs fenerbahçe",
-      "slug": "kasmpasa-vs-fenerbahce",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "tormenta",
-      "slug": "tormenta",
-      "traffic": 2000,
+      "topic": "security clearance scheme",
+      "slug": "security-clearance-scheme",
+      "traffic": 50000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ukraine kerch bridge",
-      "slug": "ukraine-kerch-bridge",
+      "topic": "prince william",
+      "slug": "prince-william",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "blackhawks vs senators",
+      "slug": "blackhawks-vs-senators",
+      "traffic": 4000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "hassan khan",
+      "slug": "hassan-khan",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "snow squall",
+      "slug": "snow-squall",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "liberal mp",
-      "slug": "liberal-mp",
-      "traffic": 2000,
+      "topic": "playstation plus",
+      "slug": "playstation-plus",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "iphone settlement",
-      "slug": "iphone-settlement",
+      "topic": "frosinone - lazio",
+      "slug": "frosinone-lazio",
       "traffic": 1000,
       "geos": [
         "US"
@@ -53,17 +67,24 @@
       ]
     },
     {
-      "topic": "cook islands",
-      "slug": "cook-islands",
-      "traffic": 600,
+      "topic": "ftse 100 index",
+      "slug": "ftse-100-index",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "fortnite",
-      "slug": "fortnite",
+      "topic": "aliff vs abdallah ondash",
+      "slug": "aliff-vs-abdallah-ondash",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mandeep lali",
+      "slug": "mandeep-lali",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -78,16 +99,8 @@
       ]
     },
     {
-      "topic": "fy 2026 ndaa draft registration",
-      "slug": "fy-2026-ndaa-draft-registration",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nvidia share price outlook 2031",
-      "slug": "nvidia-share-price-outlook-2031",
+      "topic": "cártel de jalisco nueva generación",
+      "slug": "cartel-de-jalisco-nueva-generacion",
       "traffic": 500,
       "geos": [
         "US"
@@ -102,6 +115,14 @@
       ]
     },
     {
+      "topic": "speed limit",
+      "slug": "speed-limit",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "johor darul ta'zim vs sabah",
       "slug": "johor-darul-ta-zim-vs-sabah",
       "traffic": 1000,
@@ -110,35 +131,11 @@
       ]
     },
     {
-      "topic": "instarem",
-      "slug": "instarem",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dune movie",
-      "slug": "dune-movie",
+      "topic": "ann summers",
+      "slug": "ann-summers",
       "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "qazi touqeer",
-      "slug": "qazi-touqeer",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "data center",
-      "slug": "data-center",
-      "traffic": 1000,
-      "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
@@ -151,27 +148,20 @@
       ]
     },
     {
-      "topic": "daniel radcliffe",
-      "slug": "daniel-radcliffe",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
       "topic": "swimming australia olympic swimmers feud",
       "slug": "swimming-australia-olympic-swimmers-feud",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "MY"
       ]
     },
     {
@@ -183,64 +173,73 @@
       ]
     },
     {
-      "topic": "speed limit",
-      "slug": "speed-limit",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nice vs toulouse",
-      "slug": "nice-vs-toulouse",
+      "topic": "pat murphy",
+      "slug": "pat-murphy",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "katie holmes",
-      "slug": "katie-holmes",
+      "topic": "sinkhole brooklyn",
+      "slug": "sinkhole-brooklyn",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dave bautista",
-      "slug": "dave-bautista",
+      "topic": "uic basketball",
+      "slug": "uic-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "shaq",
-      "slug": "shaq",
+      "topic": "ming tsai",
+      "slug": "ming-tsai",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "dune part 3",
+      "slug": "dune-part-3",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "sonny baker cricket",
-      "slug": "sonny-baker-cricket",
+      "topic": "gemini helium",
+      "slug": "gemini-helium",
+      "traffic": 200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sukesh chandrasekhar",
+      "slug": "sukesh-chandrasekhar",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
+      "topic": "phil salt",
+      "slug": "phil-salt",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "venu srinivasan",
+      "slug": "venu-srinivasan",
       "traffic": 200,
       "geos": [
         "IN"
