@@ -1,69 +1,64 @@
 {
-  "updated": "2026-12-18T20:01:50+00:00",
+  "updated": "2026-12-18T21:01:38+00:00",
   "items": [
     {
-      "topic": "cincinnati vs alabama",
-      "slug": "cincinnati-vs-alabama",
-      "traffic": 100200,
+      "topic": "cfb playoffs",
+      "slug": "cfb-playoffs",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "bayern vs werder",
-      "slug": "bayern-vs-werder",
-      "traffic": 21100,
+      "topic": "jay hill",
+      "slug": "jay-hill",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "AU",
-        "SG",
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "bayern munich",
+      "slug": "bayern-munich",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "genevieve bujold",
+      "slug": "genevieve-bujold",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "lecce vs inter",
       "slug": "lecce-vs-inter",
-      "traffic": 2900,
+      "traffic": 2000,
       "geos": [
-        "US",
         "CA",
         "AU",
         "MY"
       ]
     },
     {
-      "topic": "lecce - inter",
-      "slug": "lecce-inter",
-      "traffic": 2400,
+      "topic": "meghan lilibet coordinated christmas look",
+      "slug": "meghan-lilibet-coordinated-christmas-look",
+      "traffic": 1000,
       "geos": [
         "US",
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "the guardian australia",
-      "slug": "the-guardian-australia",
-      "traffic": 5000,
+      "topic": "japan earthquakes",
+      "slug": "japan-earthquakes",
+      "traffic": 1500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "brisbane weather",
-      "slug": "brisbane-weather",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cfb playoffs",
-      "slug": "cfb-playoffs",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "AU",
+        "SG"
       ]
     },
     {
@@ -75,76 +70,28 @@
       ]
     },
     {
-      "topic": "serie a",
-      "slug": "serie-a",
-      "traffic": 1000,
+      "topic": "bayern vs werder",
+      "slug": "bayern-vs-werder",
+      "traffic": 1200,
       "geos": [
-        "IN",
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "delta goodrem",
-      "slug": "delta-goodrem",
+      "topic": "trump news",
+      "slug": "trump-news",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "warwick davis",
-      "slug": "warwick-davis",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lauren laverne",
-      "slug": "lauren-laverne",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "steam games",
-      "slug": "steam-games",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fau basketball",
-      "slug": "fau-basketball",
+      "topic": "keelon russell",
+      "slug": "keelon-russell",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "bear alexander",
-      "slug": "bear-alexander",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "trey hendrickson",
-      "slug": "trey-hendrickson",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -164,49 +111,64 @@
       ]
     },
     {
-      "topic": "masterchef the professionals",
-      "slug": "masterchef-the-professionals",
+      "topic": "pin",
+      "slug": "pin",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "doomsday box office",
+      "slug": "doomsday-box-office",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bundesliga",
+      "slug": "bundesliga",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "tom cleverley",
+      "slug": "tom-cleverley",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dune 1",
-      "slug": "dune-1",
+      "topic": "fallon sherrock partner",
+      "slug": "fallon-sherrock-partner",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "fylde vs southend utd",
-      "slug": "fylde-vs-southend-utd",
+      "topic": "lecce – inter",
+      "slug": "lecce-inter",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 600,
+      "topic": "cincinnati vs alabama",
+      "slug": "cincinnati-vs-alabama",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "CA"
       ]
     },
     {
       "topic": "gold coast weather",
       "slug": "gold-coast-weather",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael neser",
-      "slug": "michael-neser",
       "traffic": 500,
       "geos": [
         "AU"
@@ -221,36 +183,68 @@
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "astartes 2",
-      "slug": "astartes-2",
+      "topic": "palworld fortnite",
+      "slug": "palworld-fortnite",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is there a post credit scene in doomsday",
-      "slug": "is-there-a-post-credit-scene-in-doomsday",
+      "topic": "eric weinberg",
+      "slug": "eric-weinberg",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "voters",
-      "slug": "voters",
+      "topic": "west brom vs sheffield united",
+      "slug": "west-brom-vs-sheffield-united",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "chris evans",
+      "slug": "chris-evans",
+      "traffic": 200,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "emma paton",
+      "slug": "emma-paton",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nick cannon baby mamas",
+      "slug": "nick-cannon-baby-mamas",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "connor masterchef",
+      "slug": "connor-masterchef",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
