@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/bangladesh-vs-new-zealand/",
+    "https://feverdream-39.github.io/marvel-avengers-doomsday-reviews/"
+  ],
   "daily": {
-    "2026-12-17": 20
+    "2026-12-18": 2
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

@@ -1,40 +1,57 @@
 {
-  "updated": "2026-12-17T23:02:11+00:00",
+  "updated": "2026-12-18T00:01:41+00:00",
   "items": [
-    {
-      "topic": "carabao cup draw semi final",
-      "slug": "carabao-cup-draw-semi-final",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "bangladesh vs new zealand",
       "slug": "bangladesh-vs-new-zealand",
-      "traffic": 2300,
+      "traffic": 6400,
       "geos": [
         "IN",
+        "CA",
         "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "oscar naasei",
-      "slug": "oscar-naasei",
-      "traffic": 1300,
+      "topic": "mavericks - 76ers",
+      "slug": "mavericks-76ers",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "CA",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "nasdaq composite",
-      "slug": "nasdaq-composite",
-      "traffic": 1000,
+      "topic": "maple leafs vs devils",
+      "slug": "maple-leafs-vs-devils",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "veterans act",
+      "slug": "veterans-act",
+      "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "doomsday cast",
+      "slug": "doomsday-cast",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday reviews",
+      "slug": "marvel-avengers-doomsday-reviews",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -46,174 +63,141 @@
       ]
     },
     {
-      "topic": "journaliste",
-      "slug": "journaliste",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "is doomsday out",
-      "slug": "is-doomsday-out",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "industry",
-      "slug": "industry",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brock purdy stats",
-      "slug": "brock-purdy-stats",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chargers schedule",
-      "slug": "chargers-schedule",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "in",
-      "slug": "in",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "is there a post credit scene in doomsday",
-      "slug": "is-there-a-post-credit-scene-in-doomsday",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "darryl pilgrim",
-      "slug": "darryl-pilgrim",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "micron share price",
       "slug": "micron-share-price",
-      "traffic": 400,
+      "traffic": 700,
       "geos": [
         "IN",
         "SG"
       ]
     },
     {
-      "topic": "crvena zvezda vs trabzonspor",
-      "slug": "crvena-zvezda-vs-trabzonspor",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mark zuckerberg",
-      "slug": "mark-zuckerberg",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "bonds cyberattack live updates",
-      "slug": "bonds-cyberattack-live-updates",
+      "topic": "fda new weight loss medication",
+      "slug": "fda-new-weight-loss-medication",
       "traffic": 500,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "philip rivers 2.3 million house",
+      "slug": "philip-rivers-2-3-million-house",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "avengers movies in order",
+      "slug": "avengers-movies-in-order",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "fleetwood vs everton",
       "slug": "fleetwood-vs-everton",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sentry",
+      "slug": "sentry",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "john simpson",
+      "slug": "john-simpson",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "76ers vs mavericks",
+      "slug": "76ers-vs-mavericks",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "atar results 2026 qld",
+      "slug": "atar-results-2026-qld",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "qantas seasonal flight changes 2027",
+      "slug": "qantas-seasonal-flight-changes-2027",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "court",
+      "slug": "court",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
+      "topic": "panathinaikos vs brighton",
+      "slug": "panathinaikos-vs-brighton",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "martin expands seven kingdoms franchise",
-      "slug": "martin-expands-seven-kingdoms-franchise",
+      "topic": "heather brown morning news departure",
+      "slug": "heather-brown-morning-news-departure",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sue walsh",
-      "slug": "sue-walsh",
+      "topic": "doomsday trailer",
+      "slug": "doomsday-trailer",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "49ers injury report",
-      "slug": "49ers-injury-report",
+      "topic": "unaccustomed earth netflix",
+      "slug": "unaccustomed-earth-netflix",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kaliningrad",
-      "slug": "kaliningrad",
+      "topic": "benfica vs tondela",
+      "slug": "benfica-vs-tondela",
       "traffic": 200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "oreo",
-      "slug": "oreo",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "when does secret wars come out",
-      "slug": "when-does-secret-wars-come-out",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gaji penjawat awam",
-      "slug": "gaji-penjawat-awam",
-      "traffic": 500,
-      "geos": [
+        "IN",
         "MY"
+      ]
+    },
+    {
+      "topic": "ipad",
+      "slug": "ipad",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -225,27 +209,43 @@
       ]
     },
     {
-      "topic": "chris evans",
-      "slug": "chris-evans",
+      "topic": "mark zuckerberg",
+      "slug": "mark-zuckerberg",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "crvena zvezda vs trabzonspor",
+      "slug": "crvena-zvezda-vs-trabzonspor",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "leonardo dicaprio",
+      "slug": "leonardo-dicaprio",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "phil jagielka",
-      "slug": "phil-jagielka",
+      "topic": "vanessa kirby",
+      "slug": "vanessa-kirby",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "laurentides",
-      "slug": "laurentides",
+      "topic": "fallon sherrock",
+      "slug": "fallon-sherrock",
       "traffic": 200,
       "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]
