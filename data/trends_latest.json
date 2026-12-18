@@ -1,53 +1,60 @@
 {
-  "updated": "2026-12-18T15:01:42+00:00",
+  "updated": "2026-12-18T16:01:43+00:00",
   "items": [
     {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 10000,
+      "topic": "donnie wahlberg blue bloods",
+      "slug": "donnie-wahlberg-blue-bloods",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
+      "topic": "roberto martinez",
+      "slug": "roberto-martinez",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "japan earthquake",
-      "slug": "japan-earthquake",
+      "topic": "uconn vs fl atlantic",
+      "slug": "uconn-vs-fl-atlantic",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ruth langsford tribute mother",
+      "slug": "ruth-langsford-tribute-mother",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cruz blocks schiff valkyries resolution",
+      "slug": "cruz-blocks-schiff-valkyries-resolution",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
+      "topic": "osiris",
+      "slug": "osiris",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "hau hoang",
-      "slug": "hau-hoang",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "john leguizamo interview",
-      "slug": "john-leguizamo-interview",
+      "topic": "games",
+      "slug": "games",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -59,74 +66,9 @@
       ]
     },
     {
-      "topic": "richard allen",
-      "slug": "richard-allen",
+      "topic": "quinn ewers",
+      "slug": "quinn-ewers",
       "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nick cannon",
-      "slug": "nick-cannon",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "gulf giants vs dubai capitals match scorecard",
-      "slug": "gulf-giants-vs-dubai-capitals-match-scorecard",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "man city premier league appeal",
-      "slug": "man-city-premier-league-appeal",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "games",
-      "slug": "games",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "marlo thomas moves after phil donahue",
-      "slug": "marlo-thomas-moves-after-phil-donahue",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "apple settlement claim",
-      "slug": "apple-settlement-claim",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the handmaid's tale",
-      "slug": "the-handmaid-s-tale",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "world chess",
-      "slug": "world-chess",
-      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -134,6 +76,63 @@
     {
       "topic": "car chase",
       "slug": "car-chase",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "hau hoang",
+      "slug": "hau-hoang",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "house of lords of the united kingdom",
+      "slug": "house-of-lords-of-the-united-kingdom",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "adrian sutil",
+      "slug": "adrian-sutil",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "roblox replay",
+      "slug": "roblox-replay",
+      "traffic": 700,
+      "geos": [
+        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "ukraine kerch bridge",
+      "slug": "ukraine-kerch-bridge",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "blackberry stock",
+      "slug": "blackberry-stock",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -156,44 +155,68 @@
       ]
     },
     {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
-      "traffic": 600,
+      "topic": "hokkaido earthquake",
+      "slug": "hokkaido-earthquake",
+      "traffic": 700,
       "geos": [
-        "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "nagarjuna",
-      "slug": "nagarjuna",
+      "topic": "heinrich klaasen",
+      "slug": "heinrich-klaasen",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "abdallah ondash",
-      "slug": "abdallah-ondash",
+      "topic": "azmatullah omarzai",
+      "slug": "azmatullah-omarzai",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "celtic f.c.",
+      "slug": "celtic-f-c",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dunesday",
+      "slug": "dunesday",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "data center",
+      "slug": "data-center",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "vinod sekhar",
-      "slug": "vinod-sekhar",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "le journal de montréal",
-      "slug": "le-journal-de-montreal",
+      "topic": "fortnite",
+      "slug": "fortnite",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "sonny baker",
+      "slug": "sonny-baker",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -202,14 +225,6 @@
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "hokkaido earthquake",
-      "slug": "hokkaido-earthquake",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -226,22 +241,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "today show",
-      "slug": "today-show",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cbc kids",
-      "slug": "cbc-kids",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     }
   ]
