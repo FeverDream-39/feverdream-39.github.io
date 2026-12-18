@@ -1,20 +1,28 @@
 {
-  "updated": "2026-12-18T10:01:39+00:00",
+  "updated": "2026-12-18T11:01:40+00:00",
   "items": [
     {
-      "topic": "clat result 2027",
-      "slug": "clat-result-2027",
+      "topic": "gst",
+      "slug": "gst",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
+      "topic": "johor darul ta'zim vs sabah",
+      "slug": "johor-darul-ta-zim-vs-sabah",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "japan restaurant bans singaporean diners",
+      "slug": "japan-restaurant-bans-singaporean-diners",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
@@ -26,41 +34,27 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim vs sabah",
-      "slug": "johor-darul-ta-zim-vs-sabah",
-      "traffic": 5000,
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 1400,
       "geos": [
-        "MY"
+        "US",
+        "IN",
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "kerala jackpot",
-      "slug": "kerala-jackpot",
+      "topic": "tv licence prosecution plea",
+      "slug": "tv-licence-prosecution-plea",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
       "topic": "hau hoang",
       "slug": "hau-hoang",
-      "traffic": 2000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "4",
-      "slug": "4",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "japan restaurant bans singaporean diners",
-      "slug": "japan-restaurant-bans-singaporean-diners",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -76,11 +70,19 @@
       ]
     },
     {
-      "topic": "kerch bridge attack",
-      "slug": "kerch-bridge-attack",
+      "topic": "marvel avengers secret wars",
+      "slug": "marvel-avengers-secret-wars",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
+      ]
+    },
+    {
+      "topic": "paul walter",
+      "slug": "paul-walter",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -92,10 +94,19 @@
       ]
     },
     {
-      "topic": "armaguard",
-      "slug": "armaguard",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 1000,
       "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
+      "traffic": 600,
+      "geos": [
+        "US",
         "AU"
       ]
     },
@@ -108,6 +119,22 @@
       ]
     },
     {
+      "topic": "neet",
+      "slug": "neet",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "canada pension plan",
+      "slug": "canada-pension-plan",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "blood test",
       "slug": "blood-test",
       "traffic": 500,
@@ -116,51 +143,68 @@
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dolton mayor tiffany henyard",
-      "slug": "dolton-mayor-tiffany-henyard",
+      "topic": "sydney fc",
+      "slug": "sydney-fc",
+      "traffic": 200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "florida lottery",
+      "slug": "florida-lottery",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "madeleine frank reeves",
-      "slug": "madeleine-frank-reeves",
+      "topic": "eng vs sa",
+      "slug": "eng-vs-sa",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "olivia munn",
-      "slug": "olivia-munn",
+      "topic": "dunkin tote bag",
+      "slug": "dunkin-tote-bag",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "owen wilson",
-      "slug": "owen-wilson",
-      "traffic": 200,
+      "topic": "one championship",
+      "slug": "one-championship",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -172,72 +216,32 @@
       ]
     },
     {
-      "topic": "roblox replay",
-      "slug": "roblox-replay",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
+      "topic": "jack clark anthropic",
+      "slug": "jack-clark-anthropic",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "this country",
-      "slug": "this-country",
+      "topic": "talktalk group",
+      "slug": "talktalk-group",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "christian kofane",
-      "slug": "christian-kofane",
+      "topic": "liverpool echo",
+      "slug": "liverpool-echo",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "nick cannon",
-      "slug": "nick-cannon",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cbbc",
-      "slug": "cbbc",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "scuderia ferrari",
-      "slug": "scuderia-ferrari",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "caroline elliott",
-      "slug": "caroline-elliott",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chargers standings",
-      "slug": "chargers-standings",
+      "topic": "mark carney trade deal",
+      "slug": "mark-carney-trade-deal",
       "traffic": 200,
       "geos": [
         "CA"
