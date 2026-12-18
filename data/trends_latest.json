@@ -1,103 +1,155 @@
 {
-  "updated": "2026-12-18T19:01:39+00:00",
+  "updated": "2026-12-18T20:01:50+00:00",
   "items": [
     {
       "topic": "cincinnati vs alabama",
       "slug": "cincinnati-vs-alabama",
-      "traffic": 20000,
+      "traffic": 100200,
       "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "bayern vs werder",
       "slug": "bayern-vs-werder",
-      "traffic": 2700,
+      "traffic": 21100,
       "geos": [
         "US",
-        "IN",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "lecce vs inter",
+      "slug": "lecce-vs-inter",
+      "traffic": 2900,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "lecce - inter",
+      "slug": "lecce-inter",
+      "traffic": 2400,
+      "geos": [
+        "US",
         "CA",
         "GB"
       ]
     },
     {
-      "topic": "prince william",
-      "slug": "prince-william",
+      "topic": "the guardian australia",
+      "slug": "the-guardian-australia",
       "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "brisbane weather",
+      "slug": "brisbane-weather",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cfb playoffs",
+      "slug": "cfb-playoffs",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ibps rrb po prelims score card 2026",
-      "slug": "ibps-rrb-po-prelims-score-card-2026",
-      "traffic": 5000,
+      "topic": "jon scheyer",
+      "slug": "jon-scheyer",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "snow squall",
-      "slug": "snow-squall",
-      "traffic": 2000,
+      "topic": "serie a",
+      "slug": "serie-a",
+      "traffic": 1000,
+      "geos": [
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "delta goodrem",
+      "slug": "delta-goodrem",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "warwick davis",
+      "slug": "warwick-davis",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lauren laverne",
+      "slug": "lauren-laverne",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "steam games",
+      "slug": "steam-games",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "syrup breakfast restaurant",
-      "slug": "syrup-breakfast-restaurant",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "marvel movies",
-      "slug": "marvel-movies",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "anthropic jack clark",
-      "slug": "anthropic-jack-clark",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wsl",
-      "slug": "wsl",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "lazio",
-      "slug": "lazio",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "raising the cannons",
-      "slug": "raising-the-cannons",
+      "topic": "fau basketball",
+      "slug": "fau-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hokkaido earthquake",
-      "slug": "hokkaido-earthquake",
+      "topic": "bear alexander",
+      "slug": "bear-alexander",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trey hendrickson",
+      "slug": "trey-hendrickson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "japan earthquakes",
+      "slug": "japan-earthquakes",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "instarem amaze",
+      "slug": "instarem-amaze",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -112,77 +164,52 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim vs sabah",
-      "slug": "johor-darul-ta-zim-vs-sabah",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "justin timberlake",
-      "slug": "justin-timberlake",
+      "topic": "masterchef the professionals",
+      "slug": "masterchef-the-professionals",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "matthew mcconaughey",
-      "slug": "matthew-mcconaughey",
-      "traffic": 300,
+      "topic": "dune 1",
+      "slug": "dune-1",
+      "traffic": 500,
       "geos": [
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "meghan markle",
-      "slug": "meghan-markle",
+      "topic": "fylde vs southend utd",
+      "slug": "fylde-vs-southend-utd",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "japan earthquakes",
-      "slug": "japan-earthquakes",
-      "traffic": 500,
+      "topic": "frosinone vs lazio",
+      "slug": "frosinone-vs-lazio",
+      "traffic": 600,
       "geos": [
-        "CA"
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "kmart australia",
-      "slug": "kmart-australia",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sonny baker",
-      "slug": "sonny-baker",
+      "topic": "gold coast weather",
+      "slug": "gold-coast-weather",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 300,
+      "topic": "michael neser",
+      "slug": "michael-neser",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "SG"
+        "AU"
       ]
     },
     {
@@ -194,56 +221,33 @@
       ]
     },
     {
-      "topic": "madison brooks",
-      "slug": "madison-brooks",
-      "traffic": 200,
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
+      "traffic": 300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fort bend crawford football",
-      "slug": "fort-bend-crawford-football",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "guggenheim",
-      "slug": "guggenheim",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pat murphy",
-      "slug": "pat-murphy",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "frosinone vs lazio",
-      "slug": "frosinone-vs-lazio",
-      "traffic": 500,
-      "geos": [
+        "IN",
         "MY"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 500,
+      "topic": "astartes 2",
+      "slug": "astartes-2",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "saudi super cup",
-      "slug": "saudi-super-cup",
+      "topic": "is there a post credit scene in doomsday",
+      "slug": "is-there-a-post-credit-scene-in-doomsday",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "voters",
+      "slug": "voters",
       "traffic": 200,
       "geos": [
         "IN"
