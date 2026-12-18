@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-18T04:02:09+00:00",
+  "updated": "2026-12-18T05:01:38+00:00",
   "items": [
+    {
+      "topic": "chargers nfl standings",
+      "slug": "chargers-nfl-standings",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "football carabao cup draw",
       "slug": "football-carabao-cup-draw",
@@ -10,75 +18,60 @@
       ]
     },
     {
-      "topic": "sl-w vs au-w",
-      "slug": "sl-w-vs-au-w",
-      "traffic": 5000,
+      "topic": "ipo gmp",
+      "slug": "ipo-gmp",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "blue velvet",
-      "slug": "blue-velvet",
+      "topic": "jacob duffy",
+      "slug": "jacob-duffy",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "black panther",
-      "slug": "black-panther",
+      "topic": "asansol mine blast",
+      "slug": "asansol-mine-blast",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "chargers vs 49ers",
-      "slug": "chargers-vs-49ers",
-      "traffic": 2000,
+      "topic": "nepal vs namibia",
+      "slug": "nepal-vs-namibia",
+      "traffic": 2100,
       "geos": [
-        "GB"
+        "CA",
+        "MY"
       ]
     },
     {
-      "topic": "1p veg",
-      "slug": "1p-veg",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday rotten tomatoes",
-      "slug": "marvel-avengers-doomsday-rotten-tomatoes",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jude law",
-      "slug": "jude-law",
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "epstein mystery solved by ai",
-      "slug": "epstein-mystery-solved-by-ai",
+      "topic": "super bowl 2027",
+      "slug": "super-bowl-2027",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al michaels",
-      "slug": "al-michaels",
-      "traffic": 1000,
+      "topic": "dbs share price drop",
+      "slug": "dbs-share-price-drop",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -90,51 +83,93 @@
       ]
     },
     {
-      "topic": "nepal vs namibia",
-      "slug": "nepal-vs-namibia",
-      "traffic": 2000,
+      "topic": "nuggets vs hawks",
+      "slug": "nuggets-vs-hawks",
+      "traffic": 900,
       "geos": [
+        "GB",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "denver nuggets",
-      "slug": "denver-nuggets",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chargers vs 49ers match player stats",
-      "slug": "chargers-vs-49ers-match-player-stats",
+      "topic": "au-w vs sl-w",
+      "slug": "au-w-vs-sl-w",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "the last of us",
-      "slug": "the-last-of-us",
+      "topic": "luke favaloro london",
+      "slug": "luke-favaloro-london",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "adele de los santos",
+      "slug": "adele-de-los-santos",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "grambling state tigers men's basketball vs duke blue devils men's basketball",
-      "slug": "grambling-state-tigers-men-s-basketball-vs-duke-blue-devils-men-s-bask",
+      "topic": "hurricanes",
+      "slug": "hurricanes",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "neuromancer apple tv",
-      "slug": "neuromancer-apple-tv",
+      "topic": "justin bieber",
+      "slug": "justin-bieber",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "bethune-cookman wildcats men's basketball vs iowa hawkeyes men's basketball",
+      "slug": "bethune-cookman-wildcats-men-s-basketball-vs-iowa-hawkeyes-men-s-baske",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jensen ackles",
+      "slug": "jensen-ackles",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oyo ipo",
+      "slug": "oyo-ipo",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "waaree energies share",
+      "slug": "waaree-energies-share",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -146,67 +181,25 @@
       ]
     },
     {
-      "topic": "nuggets vs hawks",
-      "slug": "nuggets-vs-hawks",
+      "topic": "49ers standings",
+      "slug": "49ers-standings",
       "traffic": 400,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kyle juszczyk",
-      "slug": "kyle-juszczyk",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vanessa kirby",
-      "slug": "vanessa-kirby",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nathan cleary",
-      "slug": "nathan-cleary",
-      "traffic": 500,
-      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "nab rba cash rate forecast",
-      "slug": "nab-rba-cash-rate-forecast",
+      "topic": "nrl takeover embattled tigers club",
+      "slug": "nrl-takeover-embattled-tigers-club",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "pacers vs trail blazers",
-      "slug": "pacers-vs-trail-blazers",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
       ]
     },
     {
       "topic": "8视界新闻",
       "slug": "8",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "76ers vs mavericks",
-      "slug": "76ers-vs-mavericks",
       "traffic": 500,
       "geos": [
         "SG"
@@ -221,6 +214,14 @@
       ]
     },
     {
+      "topic": "76ers vs mavericks",
+      "slug": "76ers-vs-mavericks",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "mark zuckerberg",
       "slug": "mark-zuckerberg",
       "traffic": 500,
@@ -229,16 +230,16 @@
       ]
     },
     {
-      "topic": "crocodiles",
-      "slug": "crocodiles",
-      "traffic": 500,
+      "topic": "appletv",
+      "slug": "appletv",
+      "traffic": 200,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "eddy pineiro",
-      "slug": "eddy-pineiro",
+      "topic": "arabella stanton",
+      "slug": "arabella-stanton",
       "traffic": 200,
       "geos": [
         "US"

@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/ipo-gmp/",
+    "https://feverdream-39.github.io/patrick-stewart/"
+  ],
   "daily": {
-    "2026-12-18": 2
+    "2026-12-18": 4
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
