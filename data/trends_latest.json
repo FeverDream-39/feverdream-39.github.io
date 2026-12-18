@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T11:01:40+00:00",
+  "updated": "2026-12-18T12:01:47+00:00",
   "items": [
-    {
-      "topic": "gst",
-      "slug": "gst",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
     {
       "topic": "johor darul ta'zim vs sabah",
       "slug": "johor-darul-ta-zim-vs-sabah",
@@ -34,25 +26,6 @@
       ]
     },
     {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "IN",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "tv licence prosecution plea",
-      "slug": "tv-licence-prosecution-plea",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "hau hoang",
       "slug": "hau-hoang",
       "traffic": 2000,
@@ -61,53 +34,45 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 1500,
+      "topic": "one championship",
+      "slug": "one-championship",
+      "traffic": 2000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "marvel avengers secret wars",
-      "slug": "marvel-avengers-secret-wars",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "paul walter",
-      "slug": "paul-walter",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dune 3",
-      "slug": "dune-3",
+      "topic": "canada pension plan",
+      "slug": "canada-pension-plan",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 1000,
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 700,
       "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "icc cwc qualifiers playoff",
-      "slug": "icc-cwc-qualifiers-playoff",
-      "traffic": 600,
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
+      "traffic": 700,
       "geos": [
-        "US",
-        "AU"
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "pick 4",
+      "slug": "pick-4",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -119,44 +84,35 @@
       ]
     },
     {
-      "topic": "neet",
-      "slug": "neet",
-      "traffic": 500,
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
-      "topic": "canada pension plan",
-      "slug": "canada-pension-plan",
+      "topic": "jack clark anthropic",
+      "slug": "jack-clark-anthropic",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "blood test",
-      "slug": "blood-test",
+      "topic": "talktalk group",
+      "slug": "talktalk-group",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "lhuan-dre pretorius",
-      "slug": "lhuan-dre-pretorius",
+      "topic": "icc cwc qualifiers playoff",
+      "slug": "icc-cwc-qualifiers-playoff",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "sydney fc",
-      "slug": "sydney-fc",
-      "traffic": 200,
-      "geos": [
-        "US",
-        "GB"
       ]
     },
     {
@@ -168,80 +124,120 @@
       ]
     },
     {
-      "topic": "england vs south africa",
-      "slug": "england-vs-south-africa",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "florida lottery",
-      "slug": "florida-lottery",
+      "topic": "tulsa king season 5",
+      "slug": "tulsa-king-season-5",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eng vs sa",
-      "slug": "eng-vs-sa",
+      "topic": "cory booker",
+      "slug": "cory-booker",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dunkin tote bag",
-      "slug": "dunkin-tote-bag",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "one championship",
-      "slug": "one-championship",
+      "topic": "one championship live",
+      "slug": "one-championship-live",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "appellate court",
-      "slug": "appellate-court",
-      "traffic": 500,
+      "topic": "marathi news",
+      "slug": "marathi-news",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "jack clark anthropic",
-      "slug": "jack-clark-anthropic",
+      "topic": "airforce",
+      "slug": "airforce",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "iaf",
+      "slug": "iaf",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "qualcomm",
+      "slug": "qualcomm",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "prize",
+      "slug": "prize",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mahua moitra",
+      "slug": "mahua-moitra",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "record cyber attacks targeting data",
+      "slug": "record-cyber-attacks-targeting-data",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "talktalk group",
-      "slug": "talktalk-group",
+      "topic": "westonbirt school",
+      "slug": "westonbirt-school",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "liverpool echo",
-      "slug": "liverpool-echo",
+      "topic": "kelechi iheanacho",
+      "slug": "kelechi-iheanacho",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mark carney trade deal",
-      "slug": "mark-carney-trade-deal",
+      "topic": "ibrox",
+      "slug": "ibrox",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bolton news",
+      "slug": "bolton-news",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
       "traffic": 200,
       "geos": [
         "CA"
