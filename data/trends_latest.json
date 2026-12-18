@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-18T08:01:40+00:00",
+  "updated": "2026-12-18T09:02:06+00:00",
   "items": [
     {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "adelaide strikers vs melbourne stars",
-      "slug": "adelaide-strikers-vs-melbourne-stars",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "uganda national cricket team vs united arab emirates national cricket team standings",
-      "slug": "uganda-national-cricket-team-vs-united-arab-emirates-national-cricket",
-      "traffic": 2000,
+      "topic": "lottery sangbad",
+      "slug": "lottery-sangbad",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
@@ -28,10 +12,37 @@
     {
       "topic": "hau hoang",
       "slug": "hau-hoang",
-      "traffic": 2000,
+      "traffic": 2500,
       "geos": [
+        "AU",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "sydney fc vs perth glory",
+      "slug": "sydney-fc-vs-perth-glory",
+      "traffic": 2200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "hang seng index",
+      "slug": "hang-seng-index",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -59,44 +70,43 @@
       ]
     },
     {
-      "topic": "madras high court",
-      "slug": "madras-high-court",
+      "topic": "brn vs mdv",
+      "slug": "brn-vs-mdv",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jades law",
-      "slug": "jades-law",
+      "topic": "kevin hart",
+      "slug": "kevin-hart",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "king charles christmas lunch guests",
-      "slug": "king-charles-christmas-lunch-guests",
+      "topic": "bbc iplayer",
+      "slug": "bbc-iplayer",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "itv",
-      "slug": "itv",
+      "topic": "charlie stayt",
+      "slug": "charlie-stayt",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 600,
+      "topic": "naga munchetty",
+      "slug": "naga-munchetty",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "GB"
       ]
     },
     {
@@ -105,31 +115,6 @@
       "traffic": 1000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "sta vs str",
-      "slug": "sta-vs-str",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "trump approval rating",
-      "slug": "trump-approval-rating",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -142,6 +127,46 @@
       ]
     },
     {
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "matt short",
+      "slug": "matt-short",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kerch bridge",
+      "slug": "kerch-bridge",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "iplayer",
+      "slug": "iplayer",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "christmas songs",
+      "slug": "christmas-songs",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "tunku azizah aminah maimunah iskandariah",
       "slug": "tunku-azizah-aminah-maimunah-iskandariah",
       "traffic": 1000,
@@ -150,12 +175,11 @@
       ]
     },
     {
-      "topic": "peter siddle",
-      "slug": "peter-siddle",
-      "traffic": 300,
+      "topic": "1mdb",
+      "slug": "1mdb",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "AU"
+        "MY"
       ]
     },
     {
@@ -167,6 +191,22 @@
       ]
     },
     {
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pamela smart",
+      "slug": "pamela-smart",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "dbs share price drop",
       "slug": "dbs-share-price-drop",
       "traffic": 500,
@@ -175,72 +215,32 @@
       ]
     },
     {
-      "topic": "michael b jordan",
-      "slug": "michael-b-jordan",
+      "topic": "olivia munn",
+      "slug": "olivia-munn",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "skydive chatgpt price",
-      "slug": "skydive-chatgpt-price",
+      "topic": "owen wilson",
+      "slug": "owen-wilson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "why does doom look like tony stark",
-      "slug": "why-does-doom-look-like-tony-stark",
+      "topic": "guardians of the galaxy",
+      "slug": "guardians-of-the-galaxy",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "1mdb",
-      "slug": "1mdb",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "philippines vs thailand",
-      "slug": "philippines-vs-thailand",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "scott mctominay napoli",
-      "slug": "scott-mctominay-napoli",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "golmaal 5 trailer release date",
-      "slug": "golmaal-5-trailer-release-date",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pawan khera",
-      "slug": "pawan-khera",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "john leguizamo",
-      "slug": "john-leguizamo",
+      "topic": "jason arday",
+      "slug": "jason-arday",
       "traffic": 200,
       "geos": [
         "GB"
