@@ -11,6 +11,7 @@
     "cricket news"
   ],
   "key_points": [
+    "Rohit Sharma reached 21,000 international runs as the team arrived in Vizag for the ongoing series.",
     "Rohit Sharma raced to a half-century off just 38 deliveries in the 2nd ODI against Sri Lanka.",
     "Sharma and Shubman Gill combined to post a century opening partnership for India.",
     "Sri Lanka chose to bowl first after winning the toss, while India included Washington Sundar and Mohammed Siraj in the lineup.",
@@ -47,6 +48,21 @@
   "traffic": 100000,
   "sources": [
     {
+      "title": "IND vs SL: Rohit Sharma becomes 4th Indian batter to complete 21,000 international runs",
+      "url": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-rohit-sharma-21000-international-runs-fourth-indian-3064952-2026-12-19",
+      "source": "India Today"
+    },
+    {
+      "title": "Rohit eyes double ton | Can India breach 400?",
+      "url": "https://www.cricbuzz.com/cricket-videos/224322/rohit-eyes-double-ton-can-india-breach-400",
+      "source": "Cricbuzz"
+    },
+    {
+      "title": "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/history-beckons-rohit-sharma-eyes-record-no-indian-has-ever-achieved/articleshow/136869153.cms",
+      "source": "The Times of India"
+    },
+    {
       "title": "Cricbuzz Live: SL opt to bowl | Washington and Siraj IN",
       "url": "https://www.cricbuzz.com/cricket-videos/224163/cricbuzz-live-sl-opt-to-bowl-washington-and-siraj-in",
       "source": "Cricbuzz"
@@ -74,8 +90,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Rohit_Sharma"
   },
   "published": "2026-12-16T10:03:02+00:00",
-  "modified": "2026-12-16T10:03:02+00:00",
+  "modified": "2026-12-19T14:03:00+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T14:03:00+00:00",
+      "html": "<p>As the series moves to Visakhapatnam, fresh milestones await the Indian captain. Rohit Sharma has officially entered an elite club, crossing the 21,000-run threshold in international cricket and becoming only the fourth batter from his country to achieve the feat.</p><p>With Vizag now welcoming the squad for the upcoming matches, anticipation is building. Observers are watching closely to see if the explosive opener can convert his current form into a double century, a milestone that would etch his name even deeper into the record books. Meanwhile, discussions circulate regarding whether the team can surpass the daunting 400-run barrier.</p>"
+    }
+  ]
 }

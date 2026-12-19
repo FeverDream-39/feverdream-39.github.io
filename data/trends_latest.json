@@ -1,100 +1,124 @@
 {
-  "updated": "2026-12-19T13:01:41+00:00",
+  "updated": "2026-12-19T14:01:34+00:00",
   "items": [
     {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 10200,
+      "topic": "rohit sharma",
+      "slug": "rohit-sharma",
+      "traffic": 20100,
       "geos": [
-        "US",
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "malaysian financial institutions transaction limit",
+      "slug": "malaysian-financial-institutions-transaction-limit",
+      "traffic": 7000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 3500,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nvidia investment returns by 2027",
+      "slug": "nvidia-investment-returns-by-2027",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "morrisons car parks new rules",
+      "slug": "morrisons-car-parks-new-rules",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "birmingham vs west ham",
+      "slug": "birmingham-vs-west-ham",
+      "traffic": 1300,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bryce cotton sixers comeback win",
+      "slug": "bryce-cotton-sixers-comeback-win",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
       "topic": "brentford vs newcastle",
       "slug": "brentford-vs-newcastle",
-      "traffic": 10000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs sydney sixers standings",
-      "slug": "sydney-thunder-vs-sydney-sixers-standings",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "saurav das",
-      "slug": "saurav-das",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "the sticks netflix",
-      "slug": "the-sticks-netflix",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sia survivor",
-      "slug": "sia-survivor",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malaysian financial institutions transaction limit",
-      "slug": "malaysian-financial-institutions-transaction-limit",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "birmingham vs west ham",
-      "slug": "birmingham-vs-west-ham",
-      "traffic": 900,
+      "topic": "sassuolo vs parma",
+      "slug": "sassuolo-vs-parma",
+      "traffic": 600,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
+        "US",
+        "IN",
+        "GB"
       ]
     },
     {
-      "topic": "data breaches",
-      "slug": "data-breaches",
+      "topic": "lisa ashton",
+      "slug": "lisa-ashton",
       "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "college gameday today",
+      "slug": "college-gameday-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dewalt saw blade recall",
+      "slug": "dewalt-saw-blade-recall",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "aiden markram",
+      "slug": "aiden-markram",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "princess eugenie family relocating dubai",
+      "slug": "princess-eugenie-family-relocating-dubai",
+      "traffic": 500,
       "geos": [
         "GB"
       ]
@@ -104,153 +128,130 @@
       "slug": "brighton-vs-chelsea",
       "traffic": 600,
       "geos": [
-        "US",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "caoimhin kelleher",
+      "slug": "caoimhin-kelleher",
+      "traffic": 400,
+      "geos": [
         "IN",
         "MY"
       ]
     },
     {
-      "topic": "william and mary basketball",
-      "slug": "william-and-mary-basketball",
+      "topic": "fpl",
+      "slug": "fpl",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "nfl schedule",
+      "slug": "nfl-schedule",
       "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "services vs saurashtra",
-      "slug": "services-vs-saurashtra",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "boston united vs yeovil town",
-      "slug": "boston-united-vs-yeovil-town",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "paul goldschmidt",
-      "slug": "paul-goldschmidt",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "notre dame fighting irish football",
-      "slug": "notre-dame-fighting-irish-football",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kecederaan",
-      "slug": "kecederaan",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "gokulam kerala vs shillong lajong",
-      "slug": "gokulam-kerala-vs-shillong-lajong",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cmat",
-      "slug": "cmat",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sutton united vs kid'minster",
-      "slug": "sutton-united-vs-kid-minster",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bcfc",
-      "slug": "bcfc",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sevilla vs racing santander",
-      "slug": "sevilla-vs-racing-santander",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "claude",
-      "slug": "claude",
-      "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "royal commission",
-      "slug": "royal-commission",
+      "topic": "saturday night live timothee chalamet / charli xcx",
+      "slug": "saturday-night-live-timothee-chalamet-charli-xcx",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "eileen gu",
+      "slug": "eileen-gu",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "forecasters el nino winter predictions",
+      "slug": "forecasters-el-nino-winter-predictions",
       "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "ben roberts smith gina rinehart",
-      "slug": "ben-roberts-smith-gina-rinehart",
+      "topic": "harvey barnes",
+      "slug": "harvey-barnes",
       "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "bangladesh",
-      "slug": "bangladesh",
-      "traffic": 100,
+      "topic": "connections today",
+      "slug": "connections-today",
+      "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "todd bowles on bucky irving",
-      "slug": "todd-bowles-on-bucky-irving",
-      "traffic": 100,
+      "topic": "westminster academy choir",
+      "slug": "westminster-academy-choir",
+      "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "christopher guest",
-      "slug": "christopher-guest",
-      "traffic": 100,
+      "topic": "bank of maharashtra",
+      "slug": "bank-of-maharashtra",
+      "traffic": 200,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "ind vs sl t20",
+      "slug": "ind-vs-sl-t20",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "newcastle fixtures",
+      "slug": "newcastle-fixtures",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "trump lee jae myung meeting",
+      "slug": "trump-lee-jae-myung-meeting",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fantasy football",
+      "slug": "fantasy-football",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
