@@ -1,11 +1,13 @@
 {
-  "updated": "2026-12-19T16:01:50+00:00",
+  "updated": "2026-12-19T17:01:38+00:00",
   "items": [
     {
-      "topic": "bournemouth vs coventry",
-      "slug": "bournemouth-vs-coventry",
-      "traffic": 3200,
+      "topic": "liverpool vs spurs",
+      "slug": "liverpool-vs-spurs",
+      "traffic": 10200,
       "geos": [
+        "US",
+        "IN",
         "CA",
         "AU",
         "SG",
@@ -13,169 +15,226 @@
       ]
     },
     {
-      "topic": "man city vs hull",
-      "slug": "man-city-vs-hull",
-      "traffic": 4000,
+      "topic": "milan vs como",
+      "slug": "milan-vs-como",
+      "traffic": 5700,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "brentford f.c. vs newcastle united f.c. standings",
+      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
+      "traffic": 10000,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
+      "traffic": 7000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "gokulam kerala fc vs shillong lajong standings",
+      "slug": "gokulam-kerala-fc-vs-shillong-lajong-standings",
       "traffic": 5000,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "laura wolvaardt",
+      "slug": "laura-wolvaardt",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "peyton manning",
+      "slug": "peyton-manning",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hull city a.f.c.",
+      "slug": "hull-city-a-f-c",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cheese recall",
+      "slug": "cheese-recall",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bruins vs devils",
+      "slug": "bruins-vs-devils",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bournemouth vs coventry",
+      "slug": "bournemouth-vs-coventry",
+      "traffic": 1500,
+      "geos": [
+        "AU",
         "SG"
       ]
     },
     {
       "topic": "leeds vs fulham",
       "slug": "leeds-vs-fulham",
-      "traffic": 3000,
-      "geos": [
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "landman season 3 cast changes",
-      "slug": "landman-season-3-cast-changes",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us population",
-      "slug": "us-population",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "galatasaray vs alanyaspor",
-      "slug": "galatasaray-vs-alanyaspor",
-      "traffic": 1400,
-      "geos": [
-        "IN",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kirk ferentz",
-      "slug": "kirk-ferentz",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "galatasaray - alanyaspor",
-      "slug": "galatasaray-alanyaspor",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "gerwyn price",
-      "slug": "gerwyn-price",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "storm diane",
-      "slug": "storm-diane",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "virat kohli",
-      "slug": "virat-kohli",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "al qadsiah vs al-ahli",
-      "slug": "al-qadsiah-vs-al-ahli",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ron howard",
-      "slug": "ron-howard",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "linfield vs cliftonville",
-      "slug": "linfield-vs-cliftonville",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "wrexham vs qpr",
-      "slug": "wrexham-vs-qpr",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "fpl",
-      "slug": "fpl",
-      "traffic": 300,
+      "traffic": 1500,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "xbox game pass games",
-      "slug": "xbox-game-pass-games",
+      "topic": "milan - como",
+      "slug": "milan-como",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bank of maharashtra cyber attack",
+      "slug": "bank-of-maharashtra-cyber-attack",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bigg boss tamil season 10",
+      "slug": "bigg-boss-tamil-season-10",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "seton hall basketball",
+      "slug": "seton-hall-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "desean bishop",
+      "slug": "desean-bishop",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arishfa khan",
+      "slug": "arishfa-khan",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bigg boss tamil season 10 winner",
+      "slug": "bigg-boss-tamil-season-10-winner",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "shahbaz ahmed",
+      "slug": "shahbaz-ahmed",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "botoșani vs fcsb",
+      "slug": "botosani-vs-fcsb",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "shirley ballas",
+      "slug": "shirley-ballas",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "al qadsiah vs al-ahli",
+      "slug": "al-qadsiah-vs-al-ahli",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "white house vietnam trade agreement",
+      "slug": "white-house-vietnam-trade-agreement",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al qadisiya - al-ahli saudi",
-      "slug": "al-qadisiya-al-ahli-saudi",
+      "topic": "kansas vs ohio state prediction",
+      "slug": "kansas-vs-ohio-state-prediction",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ro khanna",
-      "slug": "ro-khanna",
+      "topic": "pfl",
+      "slug": "pfl",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "middlesbrough vs portsmouth",
-      "slug": "middlesbrough-vs-portsmouth",
+      "topic": "antonee robinson",
+      "slug": "antonee-robinson",
       "traffic": 200,
       "geos": [
         "US"
@@ -195,62 +254,6 @@
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "mu vs arsenal",
-      "slug": "mu-vs-arsenal",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "asia cup 2027",
-      "slug": "asia-cup-2027",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cricket world cup",
-      "slug": "cricket-world-cup",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "how many odi matches will india play till 2027 world cup",
-      "slug": "how-many-odi-matches-will-india-play-till-2027-world-cup",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "abbas",
-      "slug": "abbas",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "odi ranking",
-      "slug": "odi-ranking",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sevilla fc vs racing santander",
-      "slug": "sevilla-fc-vs-racing-santander",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
