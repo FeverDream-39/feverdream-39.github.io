@@ -12,6 +12,7 @@
     "adelaide test"
   ],
   "key_points": [
+    "Head and Smith build a solid foundation while Ponting criticizes a star player's poor conduct.",
     "New Zealand chose to bat first on day one of the second Test in Adelaide.",
     "Pat Cummins has been ruled out of the Adelaide match due to injury.",
     "Steve Smith has stepped in to take over the captaincy duties for Australia.",
@@ -47,6 +48,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Head, Smith scrap to lay perfect foundation for Aussies",
+      "url": "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop",
+      "source": "cricket.com.au"
+    },
+    {
+      "title": "Ponting flips script, slams star’s ‘poor’ act",
+      "url": "https://www.news.com.au/sport/cricket/australia-vs-new-zealand-day-3-ricky-ponting-slams-stars-shock-act-as-aussie-chase-continues/live-coverage/b576e08a82b653ee7ae14ea9a7e5edd2",
+      "source": "News.com.au"
+    },
+    {
+      "title": "Australia v New Zealand - New Zealand in Australia 2026/2027, 2nd Test - Cricket Score Centre - Live Cricket Scores",
+      "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-19/aus-nzl/67304",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
       "title": "Australia vs New Zealand LIVE: Second Test, day one, Adelaide - cricket score & radio commentary",
       "url": "https://www.bbc.com/sport/cricket/live/cmzx972gz579t",
       "source": "BBC"
@@ -69,8 +85,13 @@
     "credit_url": "https://www.flickr.com/photos/85462258@N06/7919896176"
   },
   "published": "2026-12-17T01:04:45+00:00",
-  "modified": "2026-12-17T01:04:45+00:00",
+  "modified": "2026-12-19T02:01:54+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T02:01:54+00:00",
+      "html": "<p>The latest action from the Adelaide clash reveals Travis Head and Steve Smith digging deep to forge a strong partnership for the hosts, building a solid base after the early battles.</p><p>Meanwhile, former skipper Ricky Ponting has changed his tune regarding a recent player incident, publicly criticizing a major star's lackluster behavior on the field. As the live scores roll in from the second Test, the tactical battle on the pitch continues to intensify.</p>"
+    }
+  ]
 }

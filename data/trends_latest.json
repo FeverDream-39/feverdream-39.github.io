@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-19T01:01:32+00:00",
+  "updated": "2026-12-19T02:01:40+00:00",
   "items": [
-    {
-      "topic": "cfp",
-      "slug": "cfp",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "dune 3",
       "slug": "dune-3",
@@ -18,119 +10,110 @@
       ]
     },
     {
-      "topic": "steve young",
-      "slug": "steve-young",
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "youtube tv",
+      "slug": "youtube-tv",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "flyers",
+      "slug": "flyers",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "charlie becker",
-      "slug": "charlie-becker",
+      "topic": "lsu basketball",
+      "slug": "lsu-basketball",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 2500,
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1000,
       "geos": [
+        "AU",
+        "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "bayern munich vs sv werder bremen standings",
-      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "avengers doomsday post credits scene",
-      "slug": "avengers-doomsday-post-credits-scene",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "the straits times",
-      "slug": "the-straits-times",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ekadashi kab ki hai",
-      "slug": "ekadashi-kab-ki-hai",
+      "topic": "harry meghan miss king charles",
+      "slug": "harry-meghan-miss-king-charles",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "isobella perrie sullivan",
-      "slug": "isobella-perrie-sullivan",
-      "traffic": 1000,
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "detención",
+      "slug": "detencion",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl mock draft",
+      "slug": "nfl-mock-draft",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justice department comey indictment failure",
+      "slug": "justice-department-comey-indictment-failure",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brandon miller",
+      "slug": "brandon-miller",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "faletau satuala",
+      "slug": "faletau-satuala",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uber",
+      "slug": "uber",
+      "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "coronation street",
-      "slug": "coronation-street",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
-      "traffic": 500,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "made in america david muir tonight",
-      "slug": "made-in-america-david-muir-tonight",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "indiana football schedule",
-      "slug": "indiana-football-schedule",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -142,109 +125,125 @@
       ]
     },
     {
-      "topic": "chi mcbride",
-      "slug": "chi-mcbride",
+      "topic": "elias pettersson injury",
+      "slug": "elias-pettersson-injury",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lane hutson",
+      "slug": "lane-hutson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tsn",
+      "slug": "tsn",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cfp",
+      "slug": "cfp",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "byu vs indiana",
+      "slug": "byu-vs-indiana",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "harry grant nrl future",
+      "slug": "harry-grant-nrl-future",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
       "traffic": 400,
       "geos": [
-        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bayern munich vs sv werder bremen standings",
+      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bill murray",
+      "slug": "bill-murray",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "vancouver vs new england",
+      "slug": "vancouver-vs-new-england",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "state pension",
+      "slug": "state-pension",
+      "traffic": 200,
+      "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "chi mcbride",
+      "slug": "chi-mcbride",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "calgary snow forecast",
+      "slug": "calgary-snow-forecast",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "stephen curry",
       "slug": "stephen-curry",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ducks vs wild",
-      "slug": "ducks-vs-wild",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bulls vs spurs",
-      "slug": "bulls-vs-spurs",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cyber attacks australia",
-      "slug": "cyber-attacks-australia",
-      "traffic": 500,
+      "traffic": 200,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "hornets vs thunder",
-      "slug": "hornets-vs-thunder",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "luigi mangione",
-      "slug": "luigi-mangione",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
-    {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "aday mara",
-      "slug": "aday-mara",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nba league pass",
-      "slug": "nba-league-pass",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "richmond basketball",
-      "slug": "richmond-basketball",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lidom",
-      "slug": "lidom",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
