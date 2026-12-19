@@ -1,26 +1,10 @@
 {
-  "updated": "2026-12-19T03:01:40+00:00",
+  "updated": "2026-12-19T04:01:36+00:00",
   "items": [
     {
-      "topic": "are there end credits in doomsday",
-      "slug": "are-there-end-credits-in-doomsday",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "selangor f.c.",
-      "slug": "selangor-f-c",
-      "traffic": 20000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sylvester stallone",
-      "slug": "sylvester-stallone",
-      "traffic": 2000,
+      "topic": "timberwolves",
+      "slug": "timberwolves",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
@@ -28,7 +12,36 @@
     {
       "topic": "timberwolves vs lakers",
       "slug": "timberwolves-vs-lakers",
-      "traffic": 1200,
+      "traffic": 2500,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "austin reaves",
+      "slug": "austin-reaves",
+      "traffic": 1300,
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "scott bessent",
+      "slug": "scott-bessent",
+      "traffic": 2100,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "spurs vs bulls",
+      "slug": "spurs-vs-bulls",
+      "traffic": 1100,
       "geos": [
         "GB",
         "SG",
@@ -44,121 +57,51 @@
       ]
     },
     {
-      "topic": "college football",
-      "slug": "college-football",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
+      "topic": "lakers vs timberwolves",
+      "slug": "lakers-vs-timberwolves",
       "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "cfb",
-      "slug": "cfb",
+      "topic": "qantas",
+      "slug": "qantas",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "spurs vs bulls",
-      "slug": "spurs-vs-bulls",
-      "traffic": 500,
-      "geos": [
-        "IN",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jordan rodgers",
-      "slug": "jordan-rodgers",
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "matt turner",
-      "slug": "matt-turner",
+      "topic": "boston blue",
+      "slug": "boston-blue",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "appletv",
-      "slug": "appletv",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "espn nba",
-      "slug": "espn-nba",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "knicks score",
-      "slug": "knicks-score",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bruno caicedo",
-      "slug": "bruno-caicedo",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "josh inglis",
-      "slug": "josh-inglis",
+      "topic": "bhutan vs maldives",
+      "slug": "bhutan-vs-maldives",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "real madrid football",
-      "slug": "real-madrid-football",
+      "topic": "college football",
+      "slug": "college-football",
       "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "singapore vs philippines",
-      "slug": "singapore-vs-philippines",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -170,59 +113,117 @@
       ]
     },
     {
-      "topic": "uber",
-      "slug": "uber",
-      "traffic": 500,
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
+      "traffic": 400,
       "geos": [
-        "GB"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "islanders vs golden knights",
-      "slug": "islanders-vs-golden-knights",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "qantas",
-      "slug": "qantas",
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "byu football",
-      "slug": "byu-football",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bayern munich vs sv werder bremen standings",
-      "slug": "bayern-munich-vs-sv-werder-bremen-standings",
+      "topic": "long queues woodlands border crossing",
+      "slug": "long-queues-woodlands-border-crossing",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "duke's mayo bowl",
-      "slug": "duke-s-mayo-bowl",
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "smackdown results",
+      "slug": "smackdown-results",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "peyton miller",
-      "slug": "peyton-miller",
+      "topic": "ladera ranch cancer cluster",
+      "slug": "ladera-ranch-cancer-cluster",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "wild hockey",
+      "slug": "wild-hockey",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "iona basketball",
+      "slug": "iona-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "elizabeth olsen",
+      "slug": "elizabeth-olsen",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eternals",
+      "slug": "eternals",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vancouver vs new england",
+      "slug": "vancouver-vs-new-england",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bcci",
+      "slug": "bcci",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "vijay hazare trophy 2026",
+      "slug": "vijay-hazare-trophy-2026",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "form 6",
+      "slug": "form-6",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -230,21 +231,20 @@
       "slug": "mls",
       "traffic": 200,
       "geos": [
-        "AU",
         "GB"
       ]
     },
     {
-      "topic": "gautam gambhir",
-      "slug": "gautam-gambhir",
+      "topic": "mathías laborda",
+      "slug": "mathias-laborda",
       "traffic": 200,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "oliver kapanen",
-      "slug": "oliver-kapanen",
+      "topic": "laborda whitecaps",
+      "slug": "laborda-whitecaps",
       "traffic": 200,
       "geos": [
         "CA"
