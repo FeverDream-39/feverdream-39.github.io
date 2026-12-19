@@ -1,116 +1,96 @@
 {
-  "updated": "2026-12-19T09:02:06+00:00",
+  "updated": "2026-12-19T10:01:38+00:00",
   "items": [
     {
       "topic": "sl vs ind",
       "slug": "sl-vs-ind",
-      "traffic": 12000,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 7000,
+      "traffic": 15000,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "india national cricket team",
-      "slug": "india-national-cricket-team",
-      "traffic": 5000,
+      "topic": "kusal mendis",
+      "slug": "kusal-mendis",
+      "traffic": 20000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
-      "traffic": 2900,
-      "geos": [
-        "US",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
       ]
     },
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 4000,
+      "traffic": 10000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "snowfall",
-      "slug": "snowfall",
+      "topic": "mohammed siraj",
+      "slug": "mohammed-siraj",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jasprit bumrah",
+      "slug": "jasprit-bumrah",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "seedly financial data compromised",
+      "slug": "seedly-financial-data-compromised",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "rattle",
+      "slug": "rattle",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "sports",
-      "slug": "sports",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "live score cricket",
-      "slug": "live-score-cricket",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "chi mcbride death",
-      "slug": "chi-mcbride-death",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "melbourne city fc vs melbourne victory",
-      "slug": "melbourne-city-fc-vs-melbourne-victory",
-      "traffic": 2000,
-      "geos": [
-        "AU"
       ]
     },
     {
       "topic": "snow storm weather forecast",
       "slug": "snow-storm-weather-forecast",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 1200,
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 2200,
       "geos": [
+        "CA",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "cricinfo",
+      "slug": "cricinfo",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "stranger things",
+      "slug": "stranger-things",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -122,131 +102,147 @@
       ]
     },
     {
-      "topic": "azalina othman said",
-      "slug": "azalina-othman-said",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "united states forces japan",
-      "slug": "united-states-forces-japan",
+      "topic": "avengers doomsday post credits scenes",
+      "slug": "avengers-doomsday-post-credits-scenes",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
-      "topic": "manav suthar",
-      "slug": "manav-suthar",
+      "topic": "rocket launch today",
+      "slug": "rocket-launch-today",
       "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "cfb",
-      "slug": "cfb",
+      "topic": "news today",
+      "slug": "news-today",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "big bash 2026",
-      "slug": "big-bash-2026",
+      "topic": "brown brothers milawa vineyard recall",
+      "slug": "brown-brothers-milawa-vineyard-recall",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "seedly",
-      "slug": "seedly",
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "weather singapore",
-      "slug": "weather-singapore",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "scarlett johansson",
-      "slug": "scarlett-johansson",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pedro pascal",
-      "slug": "pedro-pascal",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hila klein",
-      "slug": "hila-klein",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team stats",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-stats",
+      "topic": "mayank agarwal",
+      "slug": "mayank-agarwal",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "navdeep saini",
-      "slug": "navdeep-saini",
+      "topic": "star sports",
+      "slug": "star-sports",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "wwe smackdown results",
-      "slug": "wwe-smackdown-results",
+      "topic": "andy serkis",
+      "slug": "andy-serkis",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "yvette cooper",
-      "slug": "yvette-cooper",
+      "topic": "calvert lewin",
+      "slug": "calvert-lewin",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "the other bennet sister star",
-      "slug": "the-other-bennet-sister-star",
+      "topic": "epstein files transparency act ii",
+      "slug": "epstein-files-transparency-act-ii",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "harry brook",
-      "slug": "harry-brook",
+      "topic": "ralf schumacher",
+      "slug": "ralf-schumacher",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "stark solutions marvel",
+      "slug": "stark-solutions-marvel",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dune 2",
+      "slug": "dune-2",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jude law",
+      "slug": "jude-law",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "grace hayden",
+      "slug": "grace-hayden",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "saturday night live timothee chalamet / charli xcx",
+      "slug": "saturday-night-live-timothee-chalamet-charli-xcx",
+      "traffic": 100,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kathryn newton",
+      "slug": "kathryn-newton",
+      "traffic": 100,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spacex",
+      "slug": "spacex",
+      "traffic": 100,
+      "geos": [
+        "US"
       ]
     }
   ]
