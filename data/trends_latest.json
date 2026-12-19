@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-19T10:01:38+00:00",
+  "updated": "2026-12-19T11:01:38+00:00",
   "items": [
     {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
-      "traffic": 15000,
+      "topic": "earthquake now",
+      "slug": "earthquake-now",
+      "traffic": 50000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
       "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dasun shanaka",
+      "slug": "dasun-shanaka",
+      "traffic": 10000,
       "geos": [
         "IN"
       ]
@@ -28,19 +35,45 @@
       ]
     },
     {
-      "topic": "mohammed siraj",
-      "slug": "mohammed-siraj",
-      "traffic": 5000,
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 10000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "jasprit bumrah",
-      "slug": "jasprit-bumrah",
+      "topic": "earthquake",
+      "slug": "earthquake",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "earthquake los angeles",
+      "slug": "earthquake-los-angeles",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lax airport ground stop",
+      "slug": "lax-airport-ground-stop",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 3200,
+      "geos": [
+        "CA",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -52,45 +85,59 @@
       ]
     },
     {
-      "topic": "rattle",
-      "slug": "rattle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
-      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cricinfo",
-      "slug": "cricinfo",
+      "topic": "cricket",
+      "slug": "cricket",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "stranger things",
-      "slug": "stranger-things",
+      "topic": "dune 3 movies",
+      "slug": "dune-3-movies",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "uttar pradesh cricket team vs pondicherry cricket team",
+      "slug": "uttar-pradesh-cricket-team-vs-pondicherry-cricket-team",
       "traffic": 1000,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "mukul choudhary",
+      "slug": "mukul-choudhary",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "restaurant",
+      "slug": "restaurant",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "rangers f.c.",
+      "slug": "rangers-f-c",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "the inbetweeners 3",
+      "slug": "the-inbetweeners-3",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -102,145 +149,99 @@
       ]
     },
     {
-      "topic": "avengers doomsday post credits scenes",
-      "slug": "avengers-doomsday-post-credits-scenes",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "rocket launch today",
-      "slug": "rocket-launch-today",
+      "topic": "earthquake simi valley",
+      "slug": "earthquake-simi-valley",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "news today",
-      "slug": "news-today",
-      "traffic": 500,
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "brown brothers milawa vineyard recall",
-      "slug": "brown-brothers-milawa-vineyard-recall",
+      "topic": "nda",
+      "slug": "nda",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "what happened to danny john-jules and how is his condition following his car accident",
+      "slug": "what-happened-to-danny-john-jules-and-how-is-his-condition-following-h",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "farmer",
+      "slug": "farmer",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "reece walsh",
+      "slug": "reece-walsh",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ticketmaster",
-      "slug": "ticketmaster",
+      "topic": "eileen gu",
+      "slug": "eileen-gu",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "us nvidia ai chip blacklist",
+      "slug": "us-nvidia-ai-chip-blacklist",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mayank agarwal",
-      "slug": "mayank-agarwal",
+      "topic": "earthquake now near los angeles, ca",
+      "slug": "earthquake-now-near-los-angeles-ca",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "star sports",
-      "slug": "star-sports",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "andy serkis",
-      "slug": "andy-serkis",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "calvert lewin",
-      "slug": "calvert-lewin",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "epstein files transparency act ii",
-      "slug": "epstein-files-transparency-act-ii",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ralf schumacher",
-      "slug": "ralf-schumacher",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stark solutions marvel",
-      "slug": "stark-solutions-marvel",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dune 2",
-      "slug": "dune-2",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jude law",
-      "slug": "jude-law",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "grace hayden",
-      "slug": "grace-hayden",
-      "traffic": 200,
-      "geos": [
-        "AU"
+        "US"
       ]
     },
     {
       "topic": "saturday night live timothee chalamet / charli xcx",
       "slug": "saturday-night-live-timothee-chalamet-charli-xcx",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kathryn newton",
-      "slug": "kathryn-newton",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spacex",
-      "slug": "spacex",
-      "traffic": 100,
+      "traffic": 200,
       "geos": [
         "US"
       ]
