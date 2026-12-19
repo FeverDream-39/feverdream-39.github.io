@@ -1,10 +1,18 @@
 {
-  "updated": "2026-12-19T21:01:30+00:00",
+  "updated": "2026-12-19T22:01:31+00:00",
   "items": [
     {
-      "topic": "cotton bowl",
-      "slug": "cotton-bowl",
-      "traffic": 5000,
+      "topic": "weather forecast snow storm",
+      "slug": "weather-forecast-snow-storm",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ferris state football",
+      "slug": "ferris-state-football",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
@@ -12,27 +20,10 @@
     {
       "topic": "barcelona vs real sociedad",
       "slug": "barcelona-vs-real-sociedad",
-      "traffic": 4500,
+      "traffic": 6000,
       "geos": [
-        "AU",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "mammoth vs oilers",
-      "slug": "mammoth-vs-oilers",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "man city vs hull city standings",
-      "slug": "man-city-vs-hull-city-standings",
-      "traffic": 5000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -44,75 +35,9 @@
       ]
     },
     {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "barca",
-      "slug": "barca",
+      "topic": "archie manning",
+      "slug": "archie-manning",
       "traffic": 2000,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "fc barcelona vs real sociedad lineups",
-      "slug": "fc-barcelona-vs-real-sociedad-lineups",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lacey turner injury",
-      "slug": "lacey-turner-injury",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rotherham united",
-      "slug": "rotherham-united",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dune cast",
-      "slug": "dune-cast",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "raphinha",
-      "slug": "raphinha",
-      "traffic": 1200,
-      "geos": [
-        "IN",
-        "CA"
-      ]
-    },
-    {
-      "topic": "tennessee football",
-      "slug": "tennessee-football",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "hbomax",
-      "slug": "hbomax",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -120,63 +45,73 @@
     {
       "topic": "fcb",
       "slug": "fcb",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "seahawks vs eagles",
+      "slug": "seahawks-vs-eagles",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "maddux madsen injury",
+      "slug": "maddux-madsen-injury",
       "traffic": 1000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dominik livaković",
+      "slug": "dominik-livakovic",
+      "traffic": 700,
+      "geos": [
+        "US",
         "IN"
       ]
     },
     {
-      "topic": "2026 roblox wrapped",
-      "slug": "2026-roblox-wrapped",
+      "topic": "qi",
+      "slug": "qi",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "roma vs juventus",
-      "slug": "roma-vs-juventus",
-      "traffic": 1000,
+      "topic": "liverpool",
+      "slug": "liverpool",
+      "traffic": 2000,
       "geos": [
-        "AU",
         "MY"
       ]
     },
     {
-      "topic": "boise state vs texas",
-      "slug": "boise-state-vs-texas",
-      "traffic": 1000,
+      "topic": "roma vs juventus",
+      "slug": "roma-vs-juventus",
+      "traffic": 1100,
       "geos": [
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "cyber attacks supermarket shortages australia",
-      "slug": "cyber-attacks-supermarket-shortages-australia",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "maddux madsen",
-      "slug": "maddux-madsen",
+      "topic": "rasheem biles",
+      "slug": "rasheem-biles",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gerard martín",
-      "slug": "gerard-martin",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iowa qb hank brown",
-      "slug": "iowa-qb-hank-brown",
+      "topic": "eastern michigan eagles men's basketball vs louisville cardinals men's basketball",
+      "slug": "eastern-michigan-eagles-men-s-basketball-vs-louisville-cardinals-men-s",
       "traffic": 500,
       "geos": [
         "US"
@@ -199,45 +134,68 @@
       ]
     },
     {
-      "topic": "michael sheen",
-      "slug": "michael-sheen",
+      "topic": "gerard martín",
+      "slug": "gerard-martin",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "lee reeves",
+      "slug": "lee-reeves",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rb leipzig vs dortmund",
-      "slug": "rb-leipzig-vs-dortmund",
-      "traffic": 600,
+      "topic": "steve mclaren",
+      "slug": "steve-mclaren",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "roma – juventus",
-      "slug": "roma-juventus",
+      "topic": "daily mirror",
+      "slug": "daily-mirror",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "joan garcía",
+      "slug": "joan-garcia",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "saskatoon police service",
+      "slug": "saskatoon-police-service",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "marvel avengers doomsday movie",
-      "slug": "marvel-avengers-doomsday-movie",
+      "topic": "mathieu joseph",
+      "slug": "mathieu-joseph",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "saint-pierre milizac vs psg",
-      "slug": "saint-pierre-milizac-vs-psg",
-      "traffic": 400,
+      "topic": "eagles vs seahawks",
+      "slug": "eagles-vs-seahawks",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -246,6 +204,46 @@
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "zach ertz",
+      "slug": "zach-ertz",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "quinnipiac vs ucla",
+      "slug": "quinnipiac-vs-ucla",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "saint-pierre milizac vs psg",
+      "slug": "saint-pierre-milizac-vs-psg",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "fc barcelona lwn real sociedad",
+      "slug": "fc-barcelona-lwn-real-sociedad",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "serie a",
+      "slug": "serie-a",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
