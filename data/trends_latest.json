@@ -1,21 +1,107 @@
 {
-  "updated": "2026-12-19T08:01:33+00:00",
+  "updated": "2026-12-19T09:02:06+00:00",
   "items": [
     {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
-      "traffic": 10200,
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 12000,
       "geos": [
-        "IN",
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "sydney thunder vs sydney sixers",
-      "slug": "sydney-thunder-vs-sydney-sixers",
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "india national cricket team",
+      "slug": "india-national-cricket-team",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cricket",
+      "slug": "cricket",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 2900,
+      "geos": [
+        "US",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 4000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "snowfall",
+      "slug": "snowfall",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sports",
+      "slug": "sports",
       "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "live score cricket",
+      "slug": "live-score-cricket",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "chi mcbride death",
+      "slug": "chi-mcbride-death",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "melbourne city fc vs melbourne victory",
+      "slug": "melbourne-city-fc-vs-melbourne-victory",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -28,11 +114,11 @@
       ]
     },
     {
-      "topic": "avengers doomsday dune 3 box office",
-      "slug": "avengers-doomsday-dune-3-box-office",
-      "traffic": 1000,
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
@@ -44,14 +130,6 @@
       ]
     },
     {
-      "topic": "thu vs six",
-      "slug": "thu-vs-six",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
       "topic": "united states forces japan",
       "slug": "united-states-forces-japan",
       "traffic": 1000,
@@ -60,52 +138,35 @@
       ]
     },
     {
-      "topic": "long queues woodlands border crossing",
-      "slug": "long-queues-woodlands-border-crossing",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "bbc news हिन्दी",
-      "slug": "bbc-news",
+      "topic": "manav suthar",
+      "slug": "manav-suthar",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "misfits boxing results",
-      "slug": "misfits-boxing-results",
+      "topic": "cfb",
+      "slug": "cfb",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jeffrey epstein",
-      "slug": "jeffrey-epstein",
+      "topic": "big bash 2026",
+      "slug": "big-bash-2026",
       "traffic": 500,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
+      "topic": "seedly",
+      "slug": "seedly",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "SG"
       ]
     },
     {
@@ -117,131 +178,75 @@
       ]
     },
     {
-      "topic": "jjk season 4 release date",
-      "slug": "jjk-season-4-release-date",
+      "topic": "scarlett johansson",
+      "slug": "scarlett-johansson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "blake lively",
-      "slug": "blake-lively",
+      "topic": "pedro pascal",
+      "slug": "pedro-pascal",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jessica alba",
-      "slug": "jessica-alba",
+      "topic": "hila klein",
+      "slug": "hila-klein",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "indiana fever fire stephanie white",
-      "slug": "indiana-fever-fire-stephanie-white",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rdj",
-      "slug": "rdj",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chris hemsworth wife",
-      "slug": "chris-hemsworth-wife",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vishal sikka",
-      "slug": "vishal-sikka",
+      "topic": "sri lanka national cricket team vs india national cricket team stats",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-stats",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "product recall",
-      "slug": "product-recall",
+      "topic": "navdeep saini",
+      "slug": "navdeep-saini",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "wwe smackdown results",
+      "slug": "wwe-smackdown-results",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "data breach",
-      "slug": "data-breach",
+      "topic": "yvette cooper",
+      "slug": "yvette-cooper",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tiempo",
-      "slug": "tiempo",
+      "topic": "the other bennet sister star",
+      "slug": "the-other-bennet-sister-star",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "avengers",
-      "slug": "avengers",
+      "topic": "harry brook",
+      "slug": "harry-brook",
       "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "don garber",
-      "slug": "don-garber",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bts",
-      "slug": "bts",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fantastic four",
-      "slug": "fantastic-four",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "thunderbolts",
-      "slug": "thunderbolts",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chris evans",
-      "slug": "chris-evans",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]

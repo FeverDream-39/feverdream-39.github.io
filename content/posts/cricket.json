@@ -11,6 +11,7 @@
     "australian sport"
   ],
   "key_points": [
+    "England dominates day three of the first Test against South Africa in Johannesburg as Baker leads a ruthless bowling attack.",
     "David Warner has opened up about the deep personal toll of the Sandpapergate scandal.",
     "The veteran batsman accused Cricket Australia of creating a specific narrative.",
     "Details are still emerging regarding his recent comments and revelations about captain Pat Cummins."
@@ -37,6 +38,21 @@
   ],
   "traffic": 5000,
   "sources": [
+    {
+      "title": "South Africa v England: Joe Root and Stephen Fleming hint at shape of new era",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo",
+      "source": "BBC"
+    },
+    {
+      "title": "South Africa vs England, first Test, Johannesburg, day three",
+      "url": "https://www.skysports.com/cricket/live-blog/13625540/south-africa-vs-england-first-test-day-three-live-latest-cricket-score-commentary-video-and-analysis-from-wanderers-stadium-in-johannesburg",
+      "source": "Sky Sports"
+    },
+    {
+      "title": "England in control after Baker spearheads ruthless bowling display",
+      "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-report",
+      "source": "Cricinfo"
+    },
     {
       "title": "David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga",
       "url": "https://www.abc.net.au/news/2026-12-15/dave-warner-pat-cummins-usman-khawaja-sandpaper/107502148",
@@ -65,8 +81,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Cricket"
   },
   "published": "2026-12-15T09:02:00+00:00",
-  "modified": "2026-12-15T09:02:00+00:00",
+  "modified": "2026-12-19T09:02:49+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T09:02:49+00:00",
+      "html": "<p>While past discussions focused on David Warner and the lingering weight of the Sandpapergate scandal, the cricket world's attention has swiftly shifted to the pitch. In Johannesburg, the first Test between South Africa and England has reached day three.</p><p>England currently sits in a commanding position. A fierce bowling performance, spearheaded by Baker, put the visitors firmly in control of the match.</p><p>Meanwhile, figures like Joe Root and Stephen Fleming have begun offering hints about what the future holds, suggesting the arrival of a brand new era for the sport. As the action unfolds on the field, further details are still emerging from the ongoing Test series.</p>"
+    }
+  ]
 }
