@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T18:01:33+00:00",
+  "updated": "2026-12-19T19:01:32+00:00",
   "items": [
     {
       "topic": "liverpool vs spurs",
       "slug": "liverpool-vs-spurs",
-      "traffic": 13000,
+      "traffic": 27000,
       "geos": [
         "AU",
         "SG",
@@ -21,37 +21,43 @@
       ]
     },
     {
-      "topic": "rb leipzig vs dortmund",
-      "slug": "rb-leipzig-vs-dortmund",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "posiciones de manchester city contra hull city",
-      "slug": "posiciones-de-manchester-city-contra-hull-city",
+      "topic": "mr irrelevant",
+      "slug": "mr-irrelevant",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
+      "topic": "myron gardner",
+      "slug": "myron-gardner",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "timothee chalamet",
+      "slug": "timothee-chalamet",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "leeds vs fulham",
+      "slug": "leeds-vs-fulham",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
       "topic": "flames vs panthers",
       "slug": "flames-vs-panthers",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
-        "US",
         "CA"
       ]
     },
@@ -65,92 +71,102 @@
       ]
     },
     {
-      "topic": "wsl",
-      "slug": "wsl",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "very high covid wastewater states",
-      "slug": "very-high-covid-wastewater-states",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "faizon brandon",
-      "slug": "faizon-brandon",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dar e nijaat episode 40 ary digital",
-      "slug": "dar-e-nijaat-episode-40-ary-digital",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ibps clerk mains admit card 2026",
-      "slug": "ibps-clerk-mains-admit-card-2026",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "best christmas movies of all time",
-      "slug": "best-christmas-movies-of-all-time",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "milan vs como",
       "slug": "milan-vs-como",
-      "traffic": 1200,
+      "traffic": 1300,
       "geos": [
+        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "taylor sheridan new streaming show",
-      "slug": "taylor-sheridan-new-streaming-show",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iowa hawkeyes football vs tennessee volunteers football match player stats",
-      "slug": "iowa-hawkeyes-football-vs-tennessee-volunteers-football-match-player-s",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cortland football",
-      "slug": "cortland-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leeds vs fulham",
-      "slug": "leeds-vs-fulham",
+      "topic": "iowa coach",
+      "slug": "iowa-coach",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "south carolina vs maryland",
+      "slug": "south-carolina-vs-maryland",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wrexham a.f.c. vs qpr standings",
+      "slug": "wrexham-a-f-c-vs-qpr-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "osasuna vs villarreal",
+      "slug": "osasuna-vs-villarreal",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "strait of hormuz",
+      "slug": "strait-of-hormuz",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "amber alert florida",
+      "slug": "amber-alert-florida",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "deadpool",
+      "slug": "deadpool",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "olly murs",
+      "slug": "olly-murs",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "amanda holden",
+      "slug": "amanda-holden",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "william kate family trip 2027",
+      "slug": "william-kate-family-trip-2027",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "osasuna – villarreal",
+      "slug": "osasuna-villarreal",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -162,92 +178,75 @@
       ]
     },
     {
-      "topic": "classement manchester city – hull city",
-      "slug": "classement-manchester-city-hull-city",
-      "traffic": 500,
+      "topic": "malik willis",
+      "slug": "malik-willis",
+      "traffic": 200,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "osasuna vs villarreal",
-      "slug": "osasuna-vs-villarreal",
-      "traffic": 400,
+      "topic": "kiyan anthony",
+      "slug": "kiyan-anthony",
+      "traffic": 200,
       "geos": [
-        "CA",
+        "US"
+      ]
+    },
+    {
+      "topic": "montana tech football game",
+      "slug": "montana-tech-football-game",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "smithson valley football score",
+      "slug": "smithson-valley-football-score",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rb leipzig vs dortmund",
+      "slug": "rb-leipzig-vs-dortmund",
+      "traffic": 500,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "naia football championship",
-      "slug": "naia-football-championship",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "norwich city vs wolverhampton wanderers f.c. standings",
-      "slug": "norwich-city-vs-wolverhampton-wanderers-f-c-standings",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sunny deol",
-      "slug": "sunny-deol",
+      "topic": "florian wirtz",
+      "slug": "florian-wirtz",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "yami gautam",
-      "slug": "yami-gautam",
+      "topic": "chris evans",
+      "slug": "chris-evans",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "barcelona vs real sociedad",
-      "slug": "barcelona-vs-real-sociedad",
+      "topic": "christian pulisic",
+      "slug": "christian-pulisic",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vedika pinto",
-      "slug": "vedika-pinto",
+      "topic": "mark and kelly",
+      "slug": "mark-and-kelly",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tamanna bhatia",
-      "slug": "tamanna-bhatia",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mers virus",
-      "slug": "mers-virus",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "unaccustomed earth netflix",
-      "slug": "unaccustomed-earth-netflix",
-      "traffic": 200,
-      "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
