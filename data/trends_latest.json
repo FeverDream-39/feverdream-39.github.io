@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-19T15:01:36+00:00",
+  "updated": "2026-12-19T16:01:50+00:00",
   "items": [
     {
-      "topic": "man city vs hull",
-      "slug": "man-city-vs-hull",
-      "traffic": 19000,
+      "topic": "bournemouth vs coventry",
+      "slug": "bournemouth-vs-coventry",
+      "traffic": 3200,
       "geos": [
-        "US",
         "CA",
         "AU",
         "SG",
@@ -14,140 +13,131 @@
       ]
     },
     {
-      "topic": "virat kohli",
-      "slug": "virat-kohli",
-      "traffic": 20000,
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
+      "traffic": 4000,
       "geos": [
-        "IN"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "student loan news",
-      "slug": "student-loan-news",
+      "topic": "brentford f.c. vs newcastle united f.c. standings",
+      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
       "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "suv",
-      "slug": "suv",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "freida pinto",
-      "slug": "freida-pinto",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
       "topic": "leeds vs fulham",
       "slug": "leeds-vs-fulham",
-      "traffic": 1600,
+      "traffic": 3000,
       "geos": [
         "CA",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
+      "topic": "landman season 3 cast changes",
+      "slug": "landman-season-3-cast-changes",
       "traffic": 2000,
       "geos": [
-        "AU",
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "bournemouth vs coventry",
-      "slug": "bournemouth-vs-coventry",
+      "topic": "us population",
+      "slug": "us-population",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "galatasaray vs alanyaspor",
+      "slug": "galatasaray-vs-alanyaspor",
       "traffic": 1400,
       "geos": [
+        "IN",
         "CA",
-        "SG",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "wrexham vs qpr",
-      "slug": "wrexham-vs-qpr",
+      "topic": "kirk ferentz",
+      "slug": "kirk-ferentz",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "valencia c. f. - rcd espanyol",
-      "slug": "valencia-c-f-rcd-espanyol",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "valencia vs espanyol",
-      "slug": "valencia-vs-espanyol",
+      "topic": "galatasaray - alanyaspor",
+      "slug": "galatasaray-alanyaspor",
       "traffic": 700,
       "geos": [
         "US",
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "mainz vs köln",
-      "slug": "mainz-vs-koln",
-      "traffic": 400,
+      "topic": "gerwyn price",
+      "slug": "gerwyn-price",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 500,
+      "topic": "storm diane",
+      "slug": "storm-diane",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bryce cotton sixers comeback win",
-      "slug": "bryce-cotton-sixers-comeback-win",
-      "traffic": 500,
+      "topic": "virat kohli",
+      "slug": "virat-kohli",
+      "traffic": 700,
       "geos": [
-        "AU"
+        "CA",
+        "SG"
       ]
     },
     {
-      "topic": "brighton vs chelsea",
-      "slug": "brighton-vs-chelsea",
+      "topic": "al qadsiah vs al-ahli",
+      "slug": "al-qadsiah-vs-al-ahli",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ron howard",
+      "slug": "ron-howard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "linfield vs cliftonville",
+      "slug": "linfield-vs-cliftonville",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wrexham vs qpr",
+      "slug": "wrexham-vs-qpr",
       "traffic": 300,
       "geos": [
         "CA",
         "AU"
-      ]
-    },
-    {
-      "topic": "birmingham vs west ham",
-      "slug": "birmingham-vs-west-ham",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -160,100 +150,107 @@
       ]
     },
     {
-      "topic": "norwich city vs wolves",
-      "slug": "norwich-city-vs-wolves",
+      "topic": "xbox game pass games",
+      "slug": "xbox-game-pass-games",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "philadelphia weather",
-      "slug": "philadelphia-weather",
+      "topic": "al qadisiya - al-ahli saudi",
+      "slug": "al-qadisiya-al-ahli-saudi",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fantasy premier league",
-      "slug": "fantasy-premier-league",
+      "topic": "ro khanna",
+      "slug": "ro-khanna",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "middlesbrough vs portsmouth",
+      "slug": "middlesbrough-vs-portsmouth",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "post credit scenes avengers doomsday",
+      "slug": "post-credit-scenes-avengers-doomsday",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "sevilla vs racing santander",
-      "slug": "sevilla-vs-racing-santander",
-      "traffic": 300,
+      "topic": "leverkusen vs eintracht frankfurt",
+      "slug": "leverkusen-vs-eintracht-frankfurt",
+      "traffic": 500,
       "geos": [
-        "CA",
         "MY"
       ]
     },
     {
-      "topic": "who is the winner of bigg boss season 10 telugu",
-      "slug": "who-is-the-winner-of-bigg-boss-season-10-telugu",
+      "topic": "mu vs arsenal",
+      "slug": "mu-vs-arsenal",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "asia cup 2027",
+      "slug": "asia-cup-2027",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "radar",
-      "slug": "radar",
+      "topic": "cricket world cup",
+      "slug": "cricket-world-cup",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "google play arena",
-      "slug": "google-play-arena",
+      "topic": "how many odi matches will india play till 2027 world cup",
+      "slug": "how-many-odi-matches-will-india-play-till-2027-world-cup",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "swindon town vs tranmere",
-      "slug": "swindon-town-vs-tranmere",
+      "topic": "abbas",
+      "slug": "abbas",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "motherwell vs dundee",
-      "slug": "motherwell-vs-dundee",
+      "topic": "odi ranking",
+      "slug": "odi-ranking",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "afc wimbledon vs oxford utd",
-      "slug": "afc-wimbledon-vs-oxford-utd",
+      "topic": "sevilla fc vs racing santander",
+      "slug": "sevilla-fc-vs-racing-santander",
       "traffic": 200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "m61",
-      "slug": "m61",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "leyton orient vs notts county",
-      "slug": "leyton-orient-vs-notts-county",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "IN"
       ]
     }
   ]
