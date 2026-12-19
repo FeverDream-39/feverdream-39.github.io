@@ -11,6 +11,7 @@
     "box office"
   ],
   "key_points": [
+    "New reviews and financial concerns spark fierce debate over the quality and potential business impact of Avengers: Doomsday.",
     "Critics and audiences are sharply divided over marvel avengers doomsday.",
     "Robert Downey Jr. leads the cast as Victor von Doom, sparking massive search interest.",
     "The film follows the Avengers, Fantastic Four, and X-Men uniting to save the multiverse."
@@ -42,6 +43,21 @@
   "traffic": 1000,
   "sources": [
     {
+      "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+      "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+      "source": "Rotten Tomatoes"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended",
+      "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans",
+      "source": "The Ringer"
+    },
+    {
+      "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
+      "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
+      "source": "Morning Brew"
+    },
+    {
       "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
       "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
       "source": "IndieWire"
@@ -69,8 +85,13 @@
     "credit_url": ""
   },
   "published": "2026-12-18T06:02:44+00:00",
-  "modified": "2026-12-18T06:02:44+00:00",
+  "modified": "2026-12-19T13:01:43+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-19T13:01:43+00:00",
+      "html": "<p>The conversation surrounding the latest Marvel blockbuster has taken a darker turn, sparking intense online arguments about its overall quality and potential business fallout for Disney.</p><p>Reviewers from major outlets have pulled no punches. Critics describe a chaotic narrative where Robert Downey Jr.'s villainous character attempts to dismantle the cinematic universe entirely. Some commentators even joked that viewers might wish the heroes had simply let him succeed.</p><p>Away from the critical reception, financial analysts are beginning to question whether the overwhelming wave of negative reactions could negatively impact Disney's stock. Meanwhile, discussions regarding major character deaths, narrative letdowns, and alternate reality doppelgangers are dominating fan forums, though details are still emerging.</p>"
+    }
+  ]
 }
