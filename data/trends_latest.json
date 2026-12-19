@@ -1,34 +1,19 @@
 {
-  "updated": "2026-12-19T17:01:38+00:00",
+  "updated": "2026-12-19T18:01:33+00:00",
   "items": [
     {
       "topic": "liverpool vs spurs",
       "slug": "liverpool-vs-spurs",
-      "traffic": 10200,
+      "traffic": 13000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "milan vs como",
-      "slug": "milan-vs-como",
-      "traffic": 5700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "brentford f.c. vs newcastle united f.c. standings",
-      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
       "traffic": 10000,
       "geos": [
         "AU",
@@ -36,67 +21,37 @@
       ]
     },
     {
-      "topic": "man city vs hull",
-      "slug": "man-city-vs-hull",
-      "traffic": 7000,
+      "topic": "rb leipzig vs dortmund",
+      "slug": "rb-leipzig-vs-dortmund",
+      "traffic": 2400,
       "geos": [
-        "AU",
-        "SG"
+        "IN",
+        "CA",
+        "MY"
       ]
     },
     {
-      "topic": "gokulam kerala fc vs shillong lajong standings",
-      "slug": "gokulam-kerala-fc-vs-shillong-lajong-standings",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "laura wolvaardt",
-      "slug": "laura-wolvaardt",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "william, prince of wales",
-      "slug": "william-prince-of-wales",
+      "topic": "brentford f.c. vs newcastle united f.c. standings",
+      "slug": "brentford-f-c-vs-newcastle-united-f-c-standings",
       "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "peyton manning",
-      "slug": "peyton-manning",
+      "topic": "posiciones de manchester city contra hull city",
+      "slug": "posiciones-de-manchester-city-contra-hull-city",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hull city a.f.c.",
-      "slug": "hull-city-a-f-c",
-      "traffic": 2000,
+      "topic": "flames vs panthers",
+      "slug": "flames-vs-panthers",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cheese recall",
-      "slug": "cheese-recall",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bruins vs devils",
-      "slug": "bruins-vs-devils",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
@@ -110,150 +65,189 @@
       ]
     },
     {
-      "topic": "leeds vs fulham",
-      "slug": "leeds-vs-fulham",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "milan - como",
-      "slug": "milan-como",
+      "topic": "wsl",
+      "slug": "wsl",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bank of maharashtra cyber attack",
-      "slug": "bank-of-maharashtra-cyber-attack",
+      "topic": "very high covid wastewater states",
+      "slug": "very-high-covid-wastewater-states",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "faizon brandon",
+      "slug": "faizon-brandon",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dar e nijaat episode 40 ary digital",
+      "slug": "dar-e-nijaat-episode-40-ary-digital",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "bigg boss tamil season 10",
-      "slug": "bigg-boss-tamil-season-10",
-      "traffic": 600,
+      "topic": "ibps clerk mains admit card 2026",
+      "slug": "ibps-clerk-mains-admit-card-2026",
+      "traffic": 1000,
       "geos": [
-        "IN",
+        "IN"
+      ]
+    },
+    {
+      "topic": "best christmas movies of all time",
+      "slug": "best-christmas-movies-of-all-time",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "milan vs como",
+      "slug": "milan-vs-como",
+      "traffic": 1200,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "seton hall basketball",
-      "slug": "seton-hall-basketball",
+      "topic": "taylor sheridan new streaming show",
+      "slug": "taylor-sheridan-new-streaming-show",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "desean bishop",
-      "slug": "desean-bishop",
+      "topic": "iowa hawkeyes football vs tennessee volunteers football match player stats",
+      "slug": "iowa-hawkeyes-football-vs-tennessee-volunteers-football-match-player-s",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arishfa khan",
-      "slug": "arishfa-khan",
+      "topic": "cortland football",
+      "slug": "cortland-football",
       "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "bigg boss tamil season 10 winner",
-      "slug": "bigg-boss-tamil-season-10-winner",
-      "traffic": 500,
+      "topic": "leeds vs fulham",
+      "slug": "leeds-vs-fulham",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
-      "topic": "shahbaz ahmed",
-      "slug": "shahbaz-ahmed",
+      "topic": "snow vancouver",
+      "slug": "snow-vancouver",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "botoșani vs fcsb",
-      "slug": "botosani-vs-fcsb",
+      "topic": "classement manchester city – hull city",
+      "slug": "classement-manchester-city-hull-city",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "shirley ballas",
-      "slug": "shirley-ballas",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al qadsiah vs al-ahli",
-      "slug": "al-qadsiah-vs-al-ahli",
-      "traffic": 600,
+      "topic": "osasuna vs villarreal",
+      "slug": "osasuna-vs-villarreal",
+      "traffic": 400,
       "geos": [
         "CA",
         "MY"
       ]
     },
     {
-      "topic": "white house vietnam trade agreement",
-      "slug": "white-house-vietnam-trade-agreement",
+      "topic": "naia football championship",
+      "slug": "naia-football-championship",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kansas vs ohio state prediction",
-      "slug": "kansas-vs-ohio-state-prediction",
+      "topic": "norwich city vs wolverhampton wanderers f.c. standings",
+      "slug": "norwich-city-vs-wolverhampton-wanderers-f-c-standings",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pfl",
-      "slug": "pfl",
+      "topic": "sunny deol",
+      "slug": "sunny-deol",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "antonee robinson",
-      "slug": "antonee-robinson",
+      "topic": "yami gautam",
+      "slug": "yami-gautam",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "post credit scenes avengers doomsday",
-      "slug": "post-credit-scenes-avengers-doomsday",
-      "traffic": 500,
+      "topic": "barcelona vs real sociedad",
+      "slug": "barcelona-vs-real-sociedad",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "leverkusen vs eintracht frankfurt",
-      "slug": "leverkusen-vs-eintracht-frankfurt",
-      "traffic": 500,
+      "topic": "vedika pinto",
+      "slug": "vedika-pinto",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "tamanna bhatia",
+      "slug": "tamanna-bhatia",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mers virus",
+      "slug": "mers-virus",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "unaccustomed earth netflix",
+      "slug": "unaccustomed-earth-netflix",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
