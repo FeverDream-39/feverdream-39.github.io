@@ -1,25 +1,9 @@
 {
-  "updated": "2026-12-18T23:01:40+00:00",
+  "updated": "2026-12-19T00:01:45+00:00",
   "items": [
     {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "missouri vs indiana",
-      "slug": "missouri-vs-indiana",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chi mcbride hawaii five-0 actor",
-      "slug": "chi-mcbride-hawaii-five-0-actor",
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
       "traffic": 5000,
       "geos": [
         "US"
@@ -28,101 +12,51 @@
     {
       "topic": "bayern munich vs sv werder bremen standings",
       "slug": "bayern-munich-vs-sv-werder-bremen-standings",
-      "traffic": 3200,
+      "traffic": 3500,
       "geos": [
         "IN",
-        "CA",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "bayern vs werder",
-      "slug": "bayern-vs-werder",
+      "topic": "canadiens vs sabres",
+      "slug": "canadiens-vs-sabres",
       "traffic": 2500,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "cfp playoff schedule",
-      "slug": "cfp-playoff-schedule",
-      "traffic": 1000,
+      "topic": "cavaliers vs pistons",
+      "slug": "cavaliers-vs-pistons",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "queen's park f.c. vs raith rovers standings",
-      "slug": "queen-s-park-f-c-vs-raith-rovers-standings",
-      "traffic": 1000,
+      "topic": "3",
+      "slug": "3",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
       "topic": "jensen huang",
       "slug": "jensen-huang",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "lecce vs inter",
-      "slug": "lecce-vs-inter",
-      "traffic": 1200,
+      "traffic": 2200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "tiff macklem digital payment disruptions",
-      "slug": "tiff-macklem-digital-payment-disruptions",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "the straits times",
-      "slug": "the-straits-times",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "eternals",
-      "slug": "eternals",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ekyc",
-      "slug": "ekyc",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "james marsden",
-      "slug": "james-marsden",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chi mcbride",
-      "slug": "chi-mcbride",
-      "traffic": 500,
+      "topic": "doomsday cast",
+      "slug": "doomsday-cast",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
@@ -130,122 +64,187 @@
     {
       "topic": "venezuela",
       "slug": "venezuela",
-      "traffic": 500,
+      "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "asiana airlines",
-      "slug": "asiana-airlines",
-      "traffic": 500,
+      "topic": "magic vs nets",
+      "slug": "magic-vs-nets",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "national rugby league",
-      "slug": "national-rugby-league",
-      "traffic": 500,
+      "topic": "people",
+      "slug": "people",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "secret wars",
-      "slug": "secret-wars",
-      "traffic": 400,
+      "topic": "the straits times",
+      "slug": "the-straits-times",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "up",
+      "slug": "up",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "coach",
+      "slug": "coach",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "raptors vs warriors",
+      "slug": "raptors-vs-warriors",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "cfb games today",
+      "slug": "cfb-games-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors - raptors",
+      "slug": "warriors-raptors",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chip lindsey",
+      "slug": "chip-lindsey",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is luka playing tonight",
+      "slug": "is-luka-playing-tonight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "knicks - wizards",
+      "slug": "knicks-wizards",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "harrison ford",
+      "slug": "harrison-ford",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "u.s. lecce vs inter milan standings",
+      "slug": "u-s-lecce-vs-inter-milan-standings",
+      "traffic": 600,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "maría elvira salazar",
-      "slug": "maria-elvira-salazar",
-      "traffic": 200,
+      "topic": "knicks vs wizards",
+      "slug": "knicks-vs-wizards",
+      "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "vanderbilt basketball",
-      "slug": "vanderbilt-basketball",
-      "traffic": 200,
+      "topic": "wanted man nova scotia rcmp",
+      "slug": "wanted-man-nova-scotia-rcmp",
+      "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "a'ja wilson caitlin clark wnba",
-      "slug": "a-ja-wilson-caitlin-clark-wnba",
-      "traffic": 200,
+      "topic": "red wings vs flyers",
+      "slug": "red-wings-vs-flyers",
+      "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "cboe volatility index",
-      "slug": "cboe-volatility-index",
-      "traffic": 200,
+      "topic": "wizards vs knicks",
+      "slug": "wizards-vs-knicks",
+      "traffic": 500,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "derek carr",
-      "slug": "derek-carr",
-      "traffic": 200,
+      "topic": "ricky ponting",
+      "slug": "ricky-ponting",
+      "traffic": 500,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "natalee holloway",
-      "slug": "natalee-holloway",
-      "traffic": 200,
+      "topic": "aemc electric vehicle charging costs",
+      "slug": "aemc-electric-vehicle-charging-costs",
+      "traffic": 500,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "serie a",
-      "slug": "serie-a",
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bayern vs werder",
+      "slug": "bayern-vs-werder",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "airasia",
+      "slug": "airasia",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "pin",
-      "slug": "pin",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "doomsday box office",
-      "slug": "doomsday-box-office",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "chris evans",
-      "slug": "chris-evans",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lord smith",
-      "slug": "lord-smith",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
