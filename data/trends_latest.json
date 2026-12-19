@@ -1,20 +1,57 @@
 {
-  "updated": "2026-12-19T14:01:34+00:00",
+  "updated": "2026-12-19T15:01:36+00:00",
   "items": [
     {
-      "topic": "rohit sharma",
-      "slug": "rohit-sharma",
-      "traffic": 20100,
+      "topic": "man city vs hull",
+      "slug": "man-city-vs-hull",
+      "traffic": 19000,
       "geos": [
-        "IN",
-        "AU"
+        "US",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "malaysian financial institutions transaction limit",
-      "slug": "malaysian-financial-institutions-transaction-limit",
-      "traffic": 7000,
+      "topic": "virat kohli",
+      "slug": "virat-kohli",
+      "traffic": 20000,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "student loan news",
+      "slug": "student-loan-news",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "suv",
+      "slug": "suv",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "freida pinto",
+      "slug": "freida-pinto",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "leeds vs fulham",
+      "slug": "leeds-vs-fulham",
+      "traffic": 1600,
+      "geos": [
+        "CA",
+        "AU",
         "SG",
         "MY"
       ]
@@ -22,123 +59,95 @@
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 3500,
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "bournemouth vs coventry",
+      "slug": "bournemouth-vs-coventry",
+      "traffic": 1400,
       "geos": [
         "CA",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "nvidia investment returns by 2027",
-      "slug": "nvidia-investment-returns-by-2027",
-      "traffic": 2000,
+      "topic": "wrexham vs qpr",
+      "slug": "wrexham-vs-qpr",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "morrisons car parks new rules",
-      "slug": "morrisons-car-parks-new-rules",
-      "traffic": 2000,
+      "topic": "valencia c. f. - rcd espanyol",
+      "slug": "valencia-c-f-rcd-espanyol",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "birmingham vs west ham",
-      "slug": "birmingham-vs-west-ham",
-      "traffic": 1300,
+      "topic": "valencia vs espanyol",
+      "slug": "valencia-vs-espanyol",
+      "traffic": 700,
       "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "mainz vs köln",
+      "slug": "mainz-vs-koln",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "bryce cotton sixers comeback win",
       "slug": "bryce-cotton-sixers-comeback-win",
-      "traffic": 2000,
+      "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "brentford vs newcastle",
-      "slug": "brentford-vs-newcastle",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sassuolo vs parma",
-      "slug": "sassuolo-vs-parma",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "lisa ashton",
-      "slug": "lisa-ashton",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "college gameday today",
-      "slug": "college-gameday-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dewalt saw blade recall",
-      "slug": "dewalt-saw-blade-recall",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "aiden markram",
-      "slug": "aiden-markram",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "princess eugenie family relocating dubai",
-      "slug": "princess-eugenie-family-relocating-dubai",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "brighton vs chelsea",
       "slug": "brighton-vs-chelsea",
-      "traffic": 600,
+      "traffic": 300,
       "geos": [
-        "AU",
-        "MY"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "caoimhin kelleher",
-      "slug": "caoimhin-kelleher",
-      "traffic": 400,
+      "topic": "birmingham vs west ham",
+      "slug": "birmingham-vs-west-ham",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -146,109 +155,102 @@
       "slug": "fpl",
       "traffic": 300,
       "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "nfl schedule",
-      "slug": "nfl-schedule",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "saturday night live timothee chalamet / charli xcx",
-      "slug": "saturday-night-live-timothee-chalamet-charli-xcx",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 500,
-      "geos": [
+        "AU",
         "SG"
       ]
     },
     {
-      "topic": "eileen gu",
-      "slug": "eileen-gu",
+      "topic": "norwich city vs wolves",
+      "slug": "norwich-city-vs-wolves",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "philadelphia weather",
+      "slug": "philadelphia-weather",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fantasy premier league",
+      "slug": "fantasy-premier-league",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "forecasters el nino winter predictions",
-      "slug": "forecasters-el-nino-winter-predictions",
-      "traffic": 200,
+      "topic": "sevilla vs racing santander",
+      "slug": "sevilla-vs-racing-santander",
+      "traffic": 300,
       "geos": [
-        "US"
+        "CA",
+        "MY"
       ]
     },
     {
-      "topic": "harvey barnes",
-      "slug": "harvey-barnes",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "connections today",
-      "slug": "connections-today",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "westminster academy choir",
-      "slug": "westminster-academy-choir",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bank of maharashtra",
-      "slug": "bank-of-maharashtra",
+      "topic": "who is the winner of bigg boss season 10 telugu",
+      "slug": "who-is-the-winner-of-bigg-boss-season-10-telugu",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ind vs sl t20",
-      "slug": "ind-vs-sl-t20",
+      "topic": "radar",
+      "slug": "radar",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "newcastle fixtures",
-      "slug": "newcastle-fixtures",
+      "topic": "google play arena",
+      "slug": "google-play-arena",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "swindon town vs tranmere",
+      "slug": "swindon-town-vs-tranmere",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "trump lee jae myung meeting",
-      "slug": "trump-lee-jae-myung-meeting",
+      "topic": "motherwell vs dundee",
+      "slug": "motherwell-vs-dundee",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "fantasy football",
-      "slug": "fantasy-football",
+      "topic": "afc wimbledon vs oxford utd",
+      "slug": "afc-wimbledon-vs-oxford-utd",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "m61",
+      "slug": "m61",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "leyton orient vs notts county",
+      "slug": "leyton-orient-vs-notts-county",
       "traffic": 200,
       "geos": [
         "GB"
