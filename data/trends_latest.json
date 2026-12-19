@@ -1,113 +1,69 @@
 {
-  "updated": "2026-12-19T04:01:36+00:00",
+  "updated": "2026-12-19T05:01:54+00:00",
   "items": [
     {
-      "topic": "timberwolves",
-      "slug": "timberwolves",
-      "traffic": 5000,
+      "topic": "tennessee vs iowa",
+      "slug": "tennessee-vs-iowa",
+      "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "timberwolves vs lakers",
-      "slug": "timberwolves-vs-lakers",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "austin reaves",
-      "slug": "austin-reaves",
-      "traffic": 1300,
-      "geos": [
-        "US",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "scott bessent",
-      "slug": "scott-bessent",
-      "traffic": 2100,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "spurs vs bulls",
-      "slug": "spurs-vs-bulls",
-      "traffic": 1100,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "travis head",
-      "slug": "travis-head",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lakers vs timberwolves",
-      "slug": "lakers-vs-timberwolves",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
       "topic": "qantas",
       "slug": "qantas",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "kevin durant",
-      "slug": "kevin-durant",
-      "traffic": 500,
+      "topic": "wellington phoenix vs auckland fc",
+      "slug": "wellington-phoenix-vs-auckland-fc",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "spurs vs bulls",
+      "slug": "spurs-vs-bulls",
+      "traffic": 900,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "did sentry die in doomsday",
+      "slug": "did-sentry-die-in-doomsday",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "boston blue",
-      "slug": "boston-blue",
-      "traffic": 500,
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
+      "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "bhutan vs maldives",
-      "slug": "bhutan-vs-maldives",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "college football",
-      "slug": "college-football",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "state pension",
       "slug": "state-pension",
-      "traffic": 500,
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "timberwolves vs lakers",
+      "slug": "timberwolves-vs-lakers",
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
@@ -115,15 +71,63 @@
     {
       "topic": "luka dončić",
       "slug": "luka-doncic",
-      "traffic": 400,
+      "traffic": 1000,
       "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "wellington phoenix vs auckland fc",
-      "slug": "wellington-phoenix-vs-auckland-fc",
+      "topic": "scott van pelt",
+      "slug": "scott-van-pelt",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "deadpool and wolverine",
+      "slug": "deadpool-and-wolverine",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lebuhraya utara-selatan",
+      "slug": "lebuhraya-utara-selatan",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "scott bessent",
+      "slug": "scott-bessent",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "jeevan badwal",
+      "slug": "jeevan-badwal",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bitcoin",
+      "slug": "bitcoin",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mobile phone",
+      "slug": "mobile-phone",
       "traffic": 500,
       "geos": [
         "AU"
@@ -138,56 +142,56 @@
       ]
     },
     {
-      "topic": "raptors vs warriors",
-      "slug": "raptors-vs-warriors",
+      "topic": "michigan",
+      "slug": "michigan",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "smackdown results",
-      "slug": "smackdown-results",
+      "topic": "russia",
+      "slug": "russia",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ryan gauld",
+      "slug": "ryan-gauld",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ladera ranch cancer cluster",
-      "slug": "ladera-ranch-cancer-cluster",
+      "topic": "johnny manziel",
+      "slug": "johnny-manziel",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wild hockey",
-      "slug": "wild-hockey",
+      "topic": "boise state vs texas",
+      "slug": "boise-state-vs-texas",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "iona basketball",
-      "slug": "iona-basketball",
+      "topic": "drew barrymore",
+      "slug": "drew-barrymore",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "elizabeth olsen",
-      "slug": "elizabeth-olsen",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "eternals",
-      "slug": "eternals",
+      "topic": "joseph quinn",
+      "slug": "joseph-quinn",
       "traffic": 200,
       "geos": [
         "US"
@@ -203,51 +207,44 @@
       ]
     },
     {
-      "topic": "bcci",
-      "slug": "bcci",
+      "topic": "lakers",
+      "slug": "lakers",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "abishek porel",
+      "slug": "abishek-porel",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "vijay hazare trophy 2026",
-      "slug": "vijay-hazare-trophy-2026",
+      "topic": "retirement",
+      "slug": "retirement",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "form 6",
-      "slug": "form-6",
+      "topic": "sdnv prasad",
+      "slug": "sdnv-prasad",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mls",
-      "slug": "mls",
+      "topic": "yash dhull",
+      "slug": "yash-dhull",
       "traffic": 200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mathías laborda",
-      "slug": "mathias-laborda",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "laborda whitecaps",
-      "slug": "laborda-whitecaps",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "IN"
       ]
     }
   ]
