@@ -1,61 +1,10 @@
 {
-  "updated": "2026-12-20T05:01:57+00:00",
+  "updated": "2026-12-20T06:01:35+00:00",
   "items": [
-    {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
-      "traffic": 52000,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "bills schedule",
-      "slug": "bills-schedule",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
-      "slug": "australia-women-s-national-cricket-team-vs-sri-lanka-women-s-national",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sports",
-      "slug": "sports",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfc north standings",
-      "slug": "nfc-north-standings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 2500,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
     {
       "topic": "alice huang",
       "slug": "alice-huang",
-      "traffic": 2600,
+      "traffic": 3200,
       "geos": [
         "CA",
         "SG",
@@ -63,46 +12,52 @@
       ]
     },
     {
-      "topic": "au-w vs sl-w",
-      "slug": "au-w-vs-sl-w",
-      "traffic": 1200,
+      "topic": "fake cyclist protest image singapore",
+      "slug": "fake-cyclist-protest-image-singapore",
+      "traffic": 5000,
       "geos": [
-        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 2000,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "tropical cyclone forecast",
+      "slug": "tropical-cyclone-forecast",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lions schedule",
-      "slug": "lions-schedule",
+      "topic": "tom hiddleston",
+      "slug": "tom-hiddleston",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fake cyclist protest image singapore",
-      "slug": "fake-cyclist-protest-image-singapore",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
-      "traffic": 800,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "daredevil ajith kumar",
-      "slug": "daredevil-ajith-kumar",
+      "topic": "tucker carlson",
+      "slug": "tucker-carlson",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "steve mcclaren",
+      "slug": "steve-mcclaren",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -114,112 +69,147 @@
       ]
     },
     {
-      "topic": "buffalo bills standings",
-      "slug": "buffalo-bills-standings",
-      "traffic": 1000,
+      "topic": "chicago bears standings",
+      "slug": "chicago-bears-standings",
+      "traffic": 700,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 1000,
-      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "denver broncos schedule",
-      "slug": "denver-broncos-schedule",
+      "topic": "hannah hidalgo",
+      "slug": "hannah-hidalgo",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "michael b jordan",
-      "slug": "michael-b-jordan",
+      "topic": "nfl mock draft 2027",
+      "slug": "nfl-mock-draft-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walker kessler",
-      "slug": "walker-kessler",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "new zealand national cricket team vs australia national cricket team",
+      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jensen huang",
-      "slug": "jensen-huang",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "most reliable car brands 2027",
-      "slug": "most-reliable-car-brands-2027",
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "devon conway",
-      "slug": "devon-conway",
+      "topic": "car",
+      "slug": "car",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "liam lawson news",
+      "slug": "liam-lawson-news",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ben roberts",
-      "slug": "ben-roberts",
+      "topic": "quentin grimes",
+      "slug": "quentin-grimes",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "ming tsai",
+      "slug": "ming-tsai",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sharks game",
+      "slug": "sharks-game",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bears schedule 2026",
-      "slug": "bears-schedule-2026",
+      "topic": "logan cooley",
+      "slug": "logan-cooley",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rb leipzig vs borussia dortmund",
-      "slug": "rb-leipzig-vs-borussia-dortmund",
+      "topic": "joseph quinn",
+      "slug": "joseph-quinn",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miami running backs",
+      "slug": "miami-running-backs",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "john mulaney",
+      "slug": "john-mulaney",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sj sharks",
+      "slug": "sj-sharks",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bayi",
+      "slug": "bayi",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 500,
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
+      "traffic": 300,
       "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
+      "topic": "stock market today",
+      "slug": "stock-market-today",
       "traffic": 200,
       "geos": [
         "GB"
@@ -234,19 +224,27 @@
       ]
     },
     {
-      "topic": "bills",
-      "slug": "bills",
+      "topic": "dinghy",
+      "slug": "dinghy",
       "traffic": 200,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "chicago bears",
-      "slug": "chicago-bears",
+      "topic": "colman domingo",
+      "slug": "colman-domingo",
       "traffic": 200,
       "geos": [
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "jason momoa",
+      "slug": "jason-momoa",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]

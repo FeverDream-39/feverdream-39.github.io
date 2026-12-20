@@ -11,6 +11,7 @@
     "tech news"
   ],
   "key_points": [
+    "Alice Huang gains minor celebrity status in Shanghai while officials debate new chip-tracking rules and acknowledge China's strong hand in the semiconductor conflict.",
     "Alice Huang has resurfaced in Shanghai to work on rebuilding her business empire.",
     "Reports indicate she is currently barred from leaving China.",
     "She was previously tied to Singapore-based tech firm Megaspeed.",
@@ -40,6 +41,16 @@
   ],
   "traffic": 1200,
   "sources": [
+    {
+      "title": "Where Is Alice Huang?",
+      "url": "https://www.cnn.com/2026/12/19/business/video/where-is-alice-huang-will-ripley-digvid-hnk",
+      "source": "CNN"
+    },
+    {
+      "title": "Former Megaspeed CEO tied to Nvidia boss surfaces in Shanghai amid legal woes",
+      "url": "https://www.thestandard.com.hk/world/article/351845/Former-Megaspeed-CEO-tied-to-Nvidia-boss-surfaces-in-Shanghai-amid-legal-woes",
+      "source": "The Standard (HK)"
+    },
     {
       "title": "Who are the key figures implicated in the Nvidia scandal?",
       "url": "https://www.cnn.com/2026/12/18/business/key-players-nvidia-scandal-intl-hnk",
@@ -78,8 +89,13 @@
     "credit_url": "https://www.flickr.com/photos/92423150@N03/55657923898"
   },
   "published": "2026-12-19T08:02:17+00:00",
-  "modified": "2026-12-19T08:02:17+00:00",
+  "modified": "2026-12-20T06:01:37+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-20T06:01:37+00:00",
+      "html": "<p>Former tech executive Alice Huang has re-emerged in Shanghai, transitioning into a minor celebrity while attempting to restart her commercial ventures. Despite her legal troubles and exit restrictions keeping her inside China, new reports connect her directly to Nvidia leadership.</p><p>At the same time, high-stakes political pressures continue to mount around the technology sector. US officials, including Lutnick, recently acknowledged that Beijing maintains a formidable position in the ongoing semiconductor battle, even as Washington explores mandatory chip-tracking regulations. Questions persist regarding how restricted advanced processors continue to bypass American export controls to reach the Chinese market.</p>"
+    }
+  ]
 }
