@@ -1,14 +1,12 @@
 {
-  "updated": "2026-12-20T06:01:35+00:00",
+  "updated": "2026-12-20T07:01:36+00:00",
   "items": [
     {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 3200,
+      "topic": "doomsday post credit scene how many",
+      "slug": "doomsday-post-credit-scene-how-many",
+      "traffic": 5000,
       "geos": [
-        "CA",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
@@ -20,33 +18,32 @@
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
+      "topic": "batman 2 casting johansson pattinson",
+      "slug": "batman-2-casting-johansson-pattinson",
       "traffic": 2000,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "tropical cyclone forecast",
-      "slug": "tropical-cyclone-forecast",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "tom hiddleston",
-      "slug": "tom-hiddleston",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tucker carlson",
-      "slug": "tucker-carlson",
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "did tobey maguire survive in doomsday",
+      "slug": "did-tobey-maguire-survive-in-doomsday",
       "traffic": 1000,
       "geos": [
         "US"
@@ -61,36 +58,43 @@
       ]
     },
     {
-      "topic": "government migrant crime data",
-      "slug": "government-migrant-crime-data",
+      "topic": "taipans vs wildcats",
+      "slug": "taipans-vs-wildcats",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chicago bears standings",
-      "slug": "chicago-bears-standings",
-      "traffic": 700,
-      "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "hannah hidalgo",
-      "slug": "hannah-hidalgo",
+      "topic": "is doom a tony stark variant",
+      "slug": "is-doom-a-tony-stark-variant",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl mock draft 2027",
-      "slug": "nfl-mock-draft-2027",
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "chamari athapaththu",
+      "slug": "chamari-athapaththu",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "charles iii",
+      "slug": "charles-iii",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -110,28 +114,68 @@
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
+      "topic": "stock market today",
+      "slug": "stock-market-today",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "liam lawson news",
-      "slug": "liam-lawson-news",
+      "topic": "alice huang",
+      "slug": "alice-huang",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "does doomsday have a post credit scene",
+      "slug": "does-doomsday-have-a-post-credit-scene",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "dinghy",
+      "slug": "dinghy",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "king charles christmas message highgrove",
+      "slug": "king-charles-christmas-message-highgrove",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "quentin grimes",
-      "slug": "quentin-grimes",
+      "topic": "heather locklear",
+      "slug": "heather-locklear",
       "traffic": 300,
       "geos": [
-        "IN",
-        "CA"
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "endrick",
+      "slug": "endrick",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "micron",
+      "slug": "micron",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -143,108 +187,59 @@
       ]
     },
     {
-      "topic": "sharks game",
-      "slug": "sharks-game",
+      "topic": "hugh jackman",
+      "slug": "hugh-jackman",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "logan cooley",
-      "slug": "logan-cooley",
+      "topic": "sicario",
+      "slug": "sicario",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joseph quinn",
-      "slug": "joseph-quinn",
+      "topic": "olivia rodrigo tour",
+      "slug": "olivia-rodrigo-tour",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miami running backs",
-      "slug": "miami-running-backs",
+      "topic": "timothee chalamet snl",
+      "slug": "timothee-chalamet-snl",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "john mulaney",
-      "slug": "john-mulaney",
+      "topic": "danny ramirez",
+      "slug": "danny-ramirez",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sj sharks",
-      "slug": "sj-sharks",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bayi",
-      "slug": "bayi",
+      "topic": "the straits times",
+      "slug": "the-straits-times",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "h-1b వీసా",
+      "slug": "h-1b",
       "traffic": 200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "aew worlds end 2026",
-      "slug": "aew-worlds-end-2026",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dinghy",
-      "slug": "dinghy",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "colman domingo",
-      "slug": "colman-domingo",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jason momoa",
-      "slug": "jason-momoa",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "IN"
       ]
     }
   ]
