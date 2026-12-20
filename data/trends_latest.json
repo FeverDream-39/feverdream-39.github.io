@@ -1,95 +1,95 @@
 {
-  "updated": "2026-12-20T19:01:34+00:00",
+  "updated": "2026-12-20T20:01:30+00:00",
   "items": [
     {
-      "topic": "trevor lawrence",
-      "slug": "trevor-lawrence",
-      "traffic": 50200,
+      "topic": "deportivo vs real madrid",
+      "slug": "deportivo-vs-real-madrid",
+      "traffic": 21700,
       "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 32000,
-      "geos": [
-        "CA",
+        "IN",
         "AU",
-        "GB",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "carnell tate",
-      "slug": "carnell-tate",
+      "topic": "packers",
+      "slug": "packers",
       "traffic": 20000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "tampa bay buccaneers",
-      "slug": "tampa-bay-buccaneers",
+      "topic": "arsenal f.c. vs manchester united f.c. standings",
+      "slug": "arsenal-f-c-vs-manchester-united-f-c-standings",
+      "traffic": 20000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "travis head",
+      "slug": "travis-head",
       "traffic": 10000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "ada metformin",
-      "slug": "ada-metformin",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "japan heavy snow highway closures",
-      "slug": "japan-heavy-snow-highway-closures",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "pakistan women's national cricket team vs west indies women match scorecard",
-      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women-match-scor",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al kholood",
-      "slug": "al-nassr-vs-al-kholood",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "chuba hubbard",
-      "slug": "chuba-hubbard",
-      "traffic": 1100,
+      "topic": "rockets vs raptors",
+      "slug": "rockets-vs-raptors",
+      "traffic": 3000,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "sean tucker",
-      "slug": "sean-tucker",
+      "topic": "panthers schedule",
+      "slug": "panthers-schedule",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jacory croskey-merritt",
+      "slug": "jacory-croskey-merritt",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ben sauls",
+      "slug": "ben-sauls",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "atalanta vs napoli",
+      "slug": "atalanta-vs-napoli",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "tommy tremble",
+      "slug": "tommy-tremble",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "paramount+",
-      "slug": "paramount",
+      "topic": "nico collins",
+      "slug": "nico-collins",
       "traffic": 1000,
       "geos": [
         "US"
@@ -104,66 +104,73 @@
       ]
     },
     {
-      "topic": "celta vs atlético",
-      "slug": "celta-vs-atletico",
+      "topic": "avengers infinity war",
+      "slug": "avengers-infinity-war",
       "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cameron diaz",
+      "slug": "cameron-diaz",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gary oneil",
+      "slug": "gary-oneil",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jude law",
+      "slug": "jude-law",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nottingham forest vs everton f.c. standings",
+      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "traffic": 1100,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "pakistan vs west indies",
-      "slug": "pakistan-vs-west-indies",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "colts vs titans",
-      "slug": "colts-vs-titans",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "premier league games",
-      "slug": "premier-league-games",
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "deion sanders",
-      "slug": "deion-sanders",
+      "topic": "kyle pitts",
+      "slug": "kyle-pitts",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miami dolphins vs green bay packers match player stats",
-      "slug": "miami-dolphins-vs-green-bay-packers-match-player-stats",
+      "topic": "jaxson dart",
+      "slug": "jaxson-dart",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "psv vs pec zwolle",
-      "slug": "psv-vs-pec-zwolle",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nottingham forest vs everton f.c. standings",
-      "slug": "nottingham-forest-vs-everton-f-c-standings",
+      "topic": "al-nassr vs al kholood",
+      "slug": "al-nassr-vs-al-kholood",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -178,16 +185,24 @@
       ]
     },
     {
-      "topic": "winter solstice sunrise",
-      "slug": "winter-solstice-sunrise",
+      "topic": "pierre-emerick aubameyang",
+      "slug": "pierre-emerick-aubameyang",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dune cast",
+      "slug": "dune-cast",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "premiership table",
-      "slug": "premiership-table",
+      "topic": "tom holland",
+      "slug": "tom-holland",
       "traffic": 500,
       "geos": [
         "GB"
@@ -202,27 +217,19 @@
       ]
     },
     {
-      "topic": "malaysia cyberattacks",
-      "slug": "malaysia-cyberattacks",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "iran news",
-      "slug": "iran-news",
+      "topic": "wizards vs nets",
+      "slug": "wizards-vs-nets",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "649 lotto",
-      "slug": "649-lotto",
+      "topic": "celta vs atlético",
+      "slug": "celta-vs-atletico",
       "traffic": 500,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
@@ -234,19 +241,11 @@
       ]
     },
     {
-      "topic": "psv - zwolle",
-      "slug": "psv-zwolle",
+      "topic": "jaylen wright",
+      "slug": "jaylen-wright",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "who won",
-      "slug": "who-won",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
