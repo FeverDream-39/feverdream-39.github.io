@@ -1,85 +1,64 @@
 {
-  "updated": "2026-12-20T11:01:38+00:00",
+  "updated": "2026-12-20T12:01:35+00:00",
   "items": [
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 20000,
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "today kerala lottery result",
-      "slug": "today-kerala-lottery-result",
-      "traffic": 10000,
+      "topic": "sc delhi vs churchill brothers",
+      "slug": "sc-delhi-vs-churchill-brothers",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "kuching vs selangor",
-      "slug": "kuching-vs-selangor",
-      "traffic": 10000,
+      "topic": "fiorentina vs bologna",
+      "slug": "fiorentina-vs-bologna",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "IN",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kopitiam 50 cent drinks singapore",
+      "slug": "kopitiam-50-cent-drinks-singapore",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "arsenal vs man utd",
+      "slug": "arsenal-vs-man-utd",
+      "traffic": 2100,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "arema vs persib",
+      "slug": "arema-vs-persib",
+      "traffic": 5000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "antti niemi",
-      "slug": "antti-niemi",
-      "traffic": 2000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "starship",
-      "slug": "starship",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
+      "topic": "bank cyber attack canada",
+      "slug": "bank-cyber-attack-canada",
       "traffic": 2000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "milwaukee bucks gary trent jr",
-      "slug": "milwaukee-bucks-gary-trent-jr",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "heather locklear",
-      "slug": "heather-locklear",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ntuc member coffee discount",
-      "slug": "ntuc-member-coffee-discount",
-      "traffic": 2000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -92,49 +71,41 @@
       ]
     },
     {
-      "topic": "endrick",
-      "slug": "endrick",
-      "traffic": 1200,
+      "topic": "antti niemi died",
+      "slug": "antti-niemi-died",
+      "traffic": 700,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "kerala lottery result today 3pm",
-      "slug": "kerala-lottery-result-today-3pm",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "clarkson criticizes hamilton after musk",
-      "slug": "clarkson-criticizes-hamilton-after-musk",
+      "topic": "charlton vs arsenal",
+      "slug": "charlton-vs-arsenal",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "liga super",
-      "slug": "liga-super",
+      "topic": "mangsa",
+      "slug": "mangsa",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "arema vs persib",
-      "slug": "arema-vs-persib",
+      "topic": "penyanyi",
+      "slug": "penyanyi",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "ray gunn rotten tomatoes",
-      "slug": "ray-gunn-rotten-tomatoes",
+      "topic": "lhuan-dre pretorius",
+      "slug": "lhuan-dre-pretorius",
       "traffic": 600,
       "geos": [
         "AU",
@@ -142,8 +113,8 @@
       ]
     },
     {
-      "topic": "bank cyber attack canada",
-      "slug": "bank-cyber-attack-canada",
+      "topic": "donald trump",
+      "slug": "donald-trump",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -158,51 +129,43 @@
       ]
     },
     {
-      "topic": "to",
-      "slug": "to",
+      "topic": "solstice 2026",
+      "slug": "solstice-2026",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "charlene white",
-      "slug": "charlene-white",
+      "topic": "protect against ai voice cloning",
+      "slug": "protect-against-ai-voice-cloning",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "british universities foreign students decline",
-      "slug": "british-universities-foreign-students-decline",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "destiny udogie",
-      "slug": "destiny-udogie",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "penyanyi",
-      "slug": "penyanyi",
+      "topic": "soh wooi yik marriage",
+      "slug": "soh-wooi-yik-marriage",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "post credits scene avengers doomsday",
-      "slug": "post-credits-scene-avengers-doomsday",
+      "topic": "environment canada",
+      "slug": "environment-canada",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "israel protests netanyahu",
+      "slug": "israel-protests-netanyahu",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -214,35 +177,75 @@
       ]
     },
     {
-      "topic": "bts concert covid",
-      "slug": "bts-concert-covid",
+      "topic": "england vs south africa",
+      "slug": "england-vs-south-africa",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "israel iran war",
-      "slug": "israel-iran-war",
+      "topic": "donald trump cuba",
+      "slug": "donald-trump-cuba",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "angel",
-      "slug": "angel",
+      "topic": "ncis",
+      "slug": "ncis",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mangsa",
-      "slug": "mangsa",
+      "topic": "philadelphia phillies",
+      "slug": "philadelphia-phillies",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malaysia super league",
+      "slug": "malaysia-super-league",
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "coloros 17 oneplus oppo schedule",
+      "slug": "coloros-17-oneplus-oppo-schedule",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "narendra modi",
+      "slug": "narendra-modi",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arena ai",
+      "slug": "arena-ai",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
