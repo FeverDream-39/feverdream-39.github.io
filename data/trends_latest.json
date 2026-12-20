@@ -1,12 +1,11 @@
 {
-  "updated": "2026-12-20T16:01:36+00:00",
+  "updated": "2026-12-20T17:01:40+00:00",
   "items": [
     {
       "topic": "arsenal vs man utd",
       "slug": "arsenal-vs-man-utd",
-      "traffic": 14000,
+      "traffic": 20000,
       "geos": [
-        "US",
         "CA",
         "SG"
       ]
@@ -14,9 +13,8 @@
     {
       "topic": "al-nassr vs al kholood",
       "slug": "al-nassr-vs-al-kholood",
-      "traffic": 8400,
+      "traffic": 11000,
       "geos": [
-        "US",
         "CA",
         "AU",
         "SG",
@@ -24,8 +22,16 @@
       ]
     },
     {
-      "topic": "jiohotstar",
-      "slug": "jiohotstar",
+      "topic": "what football games are on today",
+      "slug": "what-football-games-are-on-today",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al nassr",
+      "slug": "al-nassr",
       "traffic": 10000,
       "geos": [
         "IN"
@@ -49,6 +55,47 @@
       ]
     },
     {
+      "topic": "dolphins vs packers",
+      "slug": "dolphins-vs-packers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arsenal f.c. lwn manchester united f.c.",
+      "slug": "arsenal-f-c-lwn-manchester-united-f-c",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "heinrich klaasen",
+      "slug": "heinrich-klaasen",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nottm forest vs everton",
+      "slug": "nottm-forest-vs-everton",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kate middleton christmas card",
+      "slug": "kate-middleton-christmas-card",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "brighton vs ipswich town",
       "slug": "brighton-vs-ipswich-town",
       "traffic": 1500,
@@ -58,199 +105,149 @@
       ]
     },
     {
+      "topic": "jio",
+      "slug": "jio",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "celta vs atlético",
       "slug": "celta-vs-atletico",
-      "traffic": 1400,
+      "traffic": 700,
       "geos": [
         "AU",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "iron man return secret wars",
-      "slug": "iron-man-return-secret-wars",
-      "traffic": 1000,
+      "topic": "annie potts",
+      "slug": "annie-potts",
+      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nottm forest vs everton",
-      "slug": "nottm-forest-vs-everton",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "beşiktaş vs rizespor",
-      "slug": "besiktas-vs-rizespor",
+      "topic": "union berlin vs hoffenheim",
+      "slug": "union-berlin-vs-hoffenheim",
       "traffic": 400,
       "geos": [
-        "US",
+        "IN",
         "GB"
       ]
     },
     {
-      "topic": "paris fc",
-      "slug": "paris-fc",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "brandon aiyuk",
-      "slug": "brandon-aiyuk",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bernie sanders",
-      "slug": "bernie-sanders",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "senator john kennedy",
-      "slug": "senator-john-kennedy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is xat admit card out",
-      "slug": "is-xat-admit-card-out",
+      "topic": "tabu",
+      "slug": "tabu",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "harrison armstrong",
-      "slug": "harrison-armstrong",
+      "topic": "al-nassr fc",
+      "slug": "al-nassr-fc",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "arsenal f.c. lwn manchester united f.c.",
-      "slug": "arsenal-f-c-lwn-manchester-united-f-c",
-      "traffic": 1000,
+      "topic": "aman gandhi",
+      "slug": "aman-gandhi",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "brad marchand",
-      "slug": "brad-marchand",
+      "topic": "box office",
+      "slug": "box-office",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "protect college sports act",
-      "slug": "protect-college-sports-act",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "paris fc vs sochaux",
-      "slug": "paris-fc-vs-sochaux",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bigg boss telugu season 10 winner",
-      "slug": "bigg-boss-telugu-season-10-winner",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bibisara assaubayeva",
-      "slug": "bibisara-assaubayeva",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kick live",
-      "slug": "kick-live",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cat 2026 expected result date",
-      "slug": "cat-2026-expected-result-date",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hal tejas mk2",
-      "slug": "hal-tejas-mk2",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "brennan johnson",
-      "slug": "brennan-johnson",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "go ahead eagles vs ajax",
-      "slug": "go-ahead-eagles-vs-ajax",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "economy",
-      "slug": "economy",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "vince vaughn",
-      "slug": "vince-vaughn",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "sugar cookie recipe",
       "slug": "sugar-cookie-recipe",
-      "traffic": 200,
+      "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "white",
+      "slug": "white",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bigg boss 20 winner",
+      "slug": "bigg-boss-20-winner",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "airline ceases operations cancels flights",
+      "slug": "airline-ceases-operations-cancels-flights",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "alavés - elche c. f.",
+      "slug": "alaves-elche-c-f",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "supercopa de arabia saudita",
+      "slug": "supercopa-de-arabia-saudita",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rotoworld",
+      "slug": "rotoworld",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michael badgley",
+      "slug": "michael-badgley",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "genoa vs udinese",
+      "slug": "genoa-vs-udinese",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jaguars backup qb",
+      "slug": "jaguars-backup-qb",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
