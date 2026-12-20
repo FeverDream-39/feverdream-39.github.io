@@ -1,45 +1,15 @@
 {
-  "updated": "2026-12-20T22:01:35+00:00",
+  "updated": "2026-12-20T23:01:51+00:00",
   "items": [
     {
-      "topic": "afc playoff picture",
-      "slug": "afc-playoff-picture",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rams vs cowboys",
-      "slug": "rams-vs-cowboys",
-      "traffic": 10200,
+      "topic": "deportivo de la coruna vs real madrid standings",
+      "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
+      "traffic": 25500,
       "geos": [
         "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "lac ontario (lac d'amérique)",
-      "slug": "lac-ontario-lac-d-amerique",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfc east standings",
-      "slug": "nfc-east-standings",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stars vs jets",
-      "slug": "stars-vs-jets",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -68,28 +38,19 @@
       ]
     },
     {
-      "topic": "deportivo de la coruna vs real madrid lineups",
-      "slug": "deportivo-de-la-coruna-vs-real-madrid-lineups",
-      "traffic": 2100,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "konata mumpfield",
-      "slug": "konata-mumpfield",
+      "topic": "ashton jeanty",
+      "slug": "ashton-jeanty",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 5000,
+      "topic": "tormenta",
+      "slug": "tormenta",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
@@ -101,51 +62,91 @@
       ]
     },
     {
-      "topic": "canada banks cyber attacks",
-      "slug": "canada-banks-cyber-attacks",
+      "topic": "pittsburgh steelers standings",
+      "slug": "pittsburgh-steelers-standings",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
+      "topic": "adam trautman",
+      "slug": "adam-trautman",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lightning vs red wings",
-      "slug": "lightning-vs-red-wings",
+      "topic": "javonte williams",
+      "slug": "javonte-williams",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bhojpuri",
+      "slug": "bhojpuri",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "winter solstice shortest day",
+      "slug": "winter-solstice-shortest-day",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "donald trump cuba",
+      "slug": "donald-trump-cuba",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sean mcvay",
-      "slug": "sean-mcvay",
+      "topic": "kings vs sabres",
+      "slug": "kings-vs-sabres",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jacob elordi",
+      "slug": "jacob-elordi",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rj harvey",
-      "slug": "rj-harvey",
+      "topic": "izzy starck volleyball",
+      "slug": "izzy-starck-volleyball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brighton & hove albion f.c. vs ipswich town standings",
-      "slug": "brighton-hove-albion-f-c-vs-ipswich-town-standings",
-      "traffic": 1000,
+      "topic": "referee asks panthers fans stop booing",
+      "slug": "referee-asks-panthers-fans-stop-booing",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "aaron donald",
+      "slug": "aaron-donald",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -157,52 +158,51 @@
       ]
     },
     {
-      "topic": "ryan gosling",
-      "slug": "ryan-gosling",
+      "topic": "harry meghan notting hill stay",
+      "slug": "harry-meghan-notting-hill-stay",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mariah carey net worth",
-      "slug": "mariah-carey-net-worth",
+      "topic": "jude bellingham",
+      "slug": "jude-bellingham",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "deportivo de la coruna lwn real madrid cf",
-      "slug": "deportivo-de-la-coruna-lwn-real-madrid-cf",
+      "topic": "theft",
+      "slug": "theft",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "green bay packers standings",
-      "slug": "green-bay-packers-standings",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kylian mbappé",
-      "slug": "kylian-mbappe",
+      "topic": "trump lake ontario",
+      "slug": "trump-lake-ontario",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "laliga",
-      "slug": "laliga",
+      "topic": "raiders vs broncos",
+      "slug": "raiders-vs-broncos",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "a la grecque",
+      "slug": "a-la-grecque",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -214,32 +214,32 @@
       ]
     },
     {
-      "topic": "jermod mccoy",
-      "slug": "jermod-mccoy",
+      "topic": "buck aikman espn contract drama",
+      "slug": "buck-aikman-espn-contract-drama",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "davante adams",
-      "slug": "davante-adams",
+      "topic": "atalanta bc vs ssc napoli",
+      "slug": "atalanta-bc-vs-ssc-napoli",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eric rosado franklin lakes nj",
-      "slug": "eric-rosado-franklin-lakes-nj",
-      "traffic": 200,
+      "topic": "klasemen deportivo vs real madrid",
+      "slug": "klasemen-deportivo-vs-real-madrid",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "bundesliga table",
-      "slug": "bundesliga-table",
+      "topic": "la liga",
+      "slug": "la-liga",
       "traffic": 500,
       "geos": [
         "MY"
