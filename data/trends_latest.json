@@ -1,51 +1,26 @@
 {
-  "updated": "2026-12-20T02:01:44+00:00",
+  "updated": "2026-12-20T03:01:51+00:00",
   "items": [
     {
-      "topic": "hailee steinfeld",
-      "slug": "hailee-steinfeld",
-      "traffic": 2100,
+      "topic": "bulls game",
+      "slug": "bulls-game",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "landon jackson",
-      "slug": "landon-jackson",
+      "topic": "anthony cacace fight",
+      "slug": "anthony-cacace-fight",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "dillon thieneman",
+      "slug": "dillon-thieneman",
       "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "south carolina vs ucla",
-      "slug": "south-carolina-vs-ucla",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gary trent jr",
-      "slug": "gary-trent-jr",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dj moore",
-      "slug": "dj-moore",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jennifer garner",
-      "slug": "jennifer-garner",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -53,57 +28,101 @@
     {
       "topic": "bills vs bears",
       "slug": "bills-vs-bears",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lelaki",
-      "slug": "lelaki",
-      "traffic": 2000,
+      "topic": "nam vs uae",
+      "slug": "nam-vs-uae",
+      "traffic": 1200,
       "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "kalif raymond",
+      "slug": "kalif-raymond",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jahdae walker",
+      "slug": "jahdae-walker",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "channing tatum",
+      "slug": "channing-tatum",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "canadien montreal",
-      "slug": "canadien-montreal",
+      "topic": "abel ramos",
+      "slug": "abel-ramos",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "clay matthews",
+      "slug": "clay-matthews",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "deone walker",
+      "slug": "deone-walker",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "alice huang",
+      "slug": "alice-huang",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "christmas storm forecast",
-      "slug": "christmas-storm-forecast",
+      "topic": "tariff",
+      "slug": "tariff",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "melissa fumero",
-      "slug": "melissa-fumero",
-      "traffic": 500,
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 700,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "directv",
-      "slug": "directv",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the night before",
-      "slug": "the-night-before",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -115,20 +134,43 @@
       ]
     },
     {
-      "topic": "bears vs bills",
-      "slug": "bears-vs-bills",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kirill kaprizov",
-      "slug": "kirill-kaprizov",
+      "topic": "classement canadiens de montréal",
+      "slug": "classement-canadiens-de-montreal",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "st louis cardinals",
+      "slug": "st-louis-cardinals",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "stuart skinner",
+      "slug": "stuart-skinner",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "travis head psl contract offer",
+      "slug": "travis-head-psl-contract-offer",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "alex carey",
+      "slug": "alex-carey",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -140,106 +182,65 @@
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ja morant",
-      "slug": "ja-morant",
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
       "traffic": 300,
       "geos": [
-        "CA",
-        "AU"
+        "GB",
+        "MY"
       ]
     },
     {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "tariff",
-      "slug": "tariff",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "driving",
-      "slug": "driving",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "sean mcdermott",
-      "slug": "sean-mcdermott",
+      "topic": "ff7 remake series director interview",
+      "slug": "ff7-remake-series-director-interview",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bigg boss tamil season 10 winner",
-      "slug": "bigg-boss-tamil-season-10-winner",
+      "topic": "logan saldate",
+      "slug": "logan-saldate",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jensen huang",
+      "slug": "jensen-huang",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 300,
+      "topic": "rb leipzig vs borussia dortmund",
+      "slug": "rb-leipzig-vs-borussia-dortmund",
+      "traffic": 500,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "satya nadella",
-      "slug": "satya-nadella",
+      "topic": "namibia vs uae",
+      "slug": "namibia-vs-uae",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ekadashi kab ki hai",
-      "slug": "ekadashi-kab-ki-hai",
+      "topic": "dinghy",
+      "slug": "dinghy",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "bhagwant mann",
-      "slug": "bhagwant-mann",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kohli beats viv richards tally",
-      "slug": "kohli-beats-viv-richards-tally",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mavericks vs bulls",
-      "slug": "mavericks-vs-bulls",
+      "topic": "fantastic four",
+      "slug": "fantastic-four",
       "traffic": 200,
       "geos": [
         "GB"
