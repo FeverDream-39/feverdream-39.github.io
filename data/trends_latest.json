@@ -1,27 +1,10 @@
 {
-  "updated": "2026-12-20T08:01:37+00:00",
+  "updated": "2026-12-20T09:01:39+00:00",
   "items": [
-    {
-      "topic": "snow",
-      "slug": "snow",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "glenn phillips",
-      "slug": "glenn-phillips",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
     {
       "topic": "fake cyclist protest image singapore",
       "slug": "fake-cyclist-protest-image-singapore",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
@@ -29,73 +12,65 @@
     {
       "topic": "hobart hurricanes vs perth scorchers",
       "slug": "hobart-hurricanes-vs-perth-scorchers",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "tragedi",
+      "slug": "tragedi",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "u19 t20 asia cup",
+      "slug": "u19-t20-asia-cup",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "artificial intelligence hacking surge",
-      "slug": "artificial-intelligence-hacking-surge",
-      "traffic": 2000,
+      "topic": "services vs saurashtra",
+      "slug": "services-vs-saurashtra",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "services cricket team vs saurashtra cricket team",
+      "slug": "services-cricket-team-vs-saurashtra-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "counterterrorism",
+      "slug": "counterterrorism",
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
+      "topic": "kuching vs selangor",
+      "slug": "kuching-vs-selangor",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
-      "topic": "sco vs hur",
-      "slug": "sco-vs-hur",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "coles christmas gains woolworths aldi",
-      "slug": "coles-christmas-gains-woolworths-aldi",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "doomsday budget",
-      "slug": "doomsday-budget",
-      "traffic": 1000,
+      "topic": "did sentry die in doomsday",
+      "slug": "did-sentry-die-in-doomsday",
+      "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "charles iii",
-      "slug": "charles-iii",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "adelaide united vs newcastle jets",
-      "slug": "adelaide-united-vs-newcastle-jets",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "king charles andy burnham",
-      "slug": "king-charles-andy-burnham",
-      "traffic": 1000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -107,19 +82,11 @@
       ]
     },
     {
-      "topic": "daycare",
-      "slug": "daycare",
-      "traffic": 500,
+      "topic": "endrick",
+      "slug": "endrick",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pedro pascal",
-      "slug": "pedro-pascal",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -131,27 +98,27 @@
       ]
     },
     {
-      "topic": "nuggets vs lakers",
-      "slug": "nuggets-vs-lakers",
+      "topic": "bubble tea",
+      "slug": "bubble-tea",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "under",
-      "slug": "under",
+      "topic": "nikhil chaudhary",
+      "slug": "nikhil-chaudhary",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 500,
+      "topic": "arema vs persib",
+      "slug": "arema-vs-persib",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -179,19 +146,19 @@
       ]
     },
     {
-      "topic": "pacific highway",
-      "slug": "pacific-highway",
+      "topic": "shai hope",
+      "slug": "shai-hope",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "endrick",
-      "slug": "endrick",
+      "topic": "treaty",
+      "slug": "treaty",
       "traffic": 500,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
@@ -203,36 +170,27 @@
       ]
     },
     {
-      "topic": "australia vs sri lanka",
-      "slug": "australia-vs-sri-lanka",
-      "traffic": 300,
+      "topic": "loki",
+      "slug": "loki",
+      "traffic": 200,
       "geos": [
-        "GB",
+        "US"
+      ]
+    },
+    {
+      "topic": "marvel secret wars release date",
+      "slug": "marvel-secret-wars-release-date",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bank negara",
+      "slug": "bank-negara",
+      "traffic": 500,
+      "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "deadpool and wolverine",
-      "slug": "deadpool-and-wolverine",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jake gyllenhaal",
-      "slug": "jake-gyllenhaal",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "elsa pataky",
-      "slug": "elsa-pataky",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -241,6 +199,46 @@
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "suhana khan",
+      "slug": "suhana-khan",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "motorola razr flex 27 images",
+      "slug": "motorola-razr-flex-27-images",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "john higgins scottish open defeat",
+      "slug": "john-higgins-scottish-open-defeat",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "australian cyber attacks wave",
+      "slug": "australian-cyber-attacks-wave",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
