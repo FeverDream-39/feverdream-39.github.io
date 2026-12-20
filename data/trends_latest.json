@@ -1,20 +1,48 @@
 {
-  "updated": "2026-12-20T18:24:30+00:00",
+  "updated": "2026-12-20T19:01:34+00:00",
   "items": [
     {
-      "topic": "arsenal vs man utd",
-      "slug": "arsenal-vs-man-utd",
-      "traffic": 10000,
+      "topic": "trevor lawrence",
+      "slug": "trevor-lawrence",
+      "traffic": 50200,
       "geos": [
-        "SG"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "panthers vs bengals",
-      "slug": "panthers-vs-bengals",
-      "traffic": 5000,
+      "topic": "epl table",
+      "slug": "epl-table",
+      "traffic": 32000,
       "geos": [
-        "GB"
+        "CA",
+        "AU",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "carnell tate",
+      "slug": "carnell-tate",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tampa bay buccaneers",
+      "slug": "tampa-bay-buccaneers",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ada metformin",
+      "slug": "ada-metformin",
+      "traffic": 10000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -23,31 +51,6 @@
       "traffic": 5000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "uconn vs lsu",
-      "slug": "uconn-vs-lsu",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "packer game today",
-      "slug": "packer-game-today",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nottingham forest vs everton f.c. standings",
-      "slug": "nottingham-forest-vs-everton-f-c-standings",
-      "traffic": 3000,
-      "geos": [
-        "SG",
-        "MY"
       ]
     },
     {
@@ -68,33 +71,25 @@
       ]
     },
     {
-      "topic": "sunderland vs palace",
-      "slug": "sunderland-vs-palace",
-      "traffic": 2000,
+      "topic": "chuba hubbard",
+      "slug": "chuba-hubbard",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "brighton vs ipswich town",
-      "slug": "brighton-vs-ipswich-town",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "bryce young",
-      "slug": "bryce-young",
+      "topic": "sean tucker",
+      "slug": "sean-tucker",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "packer game",
-      "slug": "packer-game",
+      "topic": "paramount+",
+      "slug": "paramount",
       "traffic": 1000,
       "geos": [
         "US"
@@ -109,14 +104,6 @@
       ]
     },
     {
-      "topic": "brighton & hove albion f.c. vs ipswich town standings",
-      "slug": "brighton-hove-albion-f-c-vs-ipswich-town-standings",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
       "topic": "celta vs atlético",
       "slug": "celta-vs-atletico",
       "traffic": 1000,
@@ -126,67 +113,92 @@
       ]
     },
     {
-      "topic": "flyers vs bruins",
-      "slug": "flyers-vs-bruins",
+      "topic": "pakistan vs west indies",
+      "slug": "pakistan-vs-west-indies",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "colts vs titans",
+      "slug": "colts-vs-titans",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "dolphins vs packers",
-      "slug": "dolphins-vs-packers",
+      "topic": "premier league games",
+      "slug": "premier-league-games",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "ravens vs steelers",
-      "slug": "ravens-vs-steelers",
+      "topic": "deion sanders",
+      "slug": "deion-sanders",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miami dolphins vs green bay packers match player stats",
+      "slug": "miami-dolphins-vs-green-bay-packers-match-player-stats",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "psv vs pec zwolle",
+      "slug": "psv-vs-pec-zwolle",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nottingham forest vs everton f.c. standings",
+      "slug": "nottingham-forest-vs-everton-f-c-standings",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "tetairoa mcmillan",
-      "slug": "tetairoa-mcmillan",
-      "traffic": 500,
+      "topic": "brighton vs ipswich town",
+      "slug": "brighton-vs-ipswich-town",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "houston vs florida state",
-      "slug": "houston-vs-florida-state",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "parker washington",
-      "slug": "parker-washington",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "carlos tevez farewell match",
-      "slug": "carlos-tevez-farewell-match",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "shea lacey",
-      "slug": "shea-lacey",
+      "topic": "winter solstice sunrise",
+      "slug": "winter-solstice-sunrise",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "premiership table",
+      "slug": "premiership-table",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mu",
+      "slug": "mu",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -198,27 +210,19 @@
       ]
     },
     {
-      "topic": "rc celta de vigo vs atlético madrid",
-      "slug": "rc-celta-de-vigo-vs-atletico-madrid",
+      "topic": "iran news",
+      "slug": "iran-news",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bengals vs panthers",
-      "slug": "bengals-vs-panthers",
+      "topic": "649 lotto",
+      "slug": "649-lotto",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "bigg boss 20 winner",
-      "slug": "bigg-boss-20-winner",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -230,19 +234,19 @@
       ]
     },
     {
-      "topic": "gunnar helm",
-      "slug": "gunnar-helm",
+      "topic": "psv - zwolle",
+      "slug": "psv-zwolle",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "harold fannin jr",
-      "slug": "harold-fannin-jr",
+      "topic": "who won",
+      "slug": "who-won",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
       ]
     }
   ]
