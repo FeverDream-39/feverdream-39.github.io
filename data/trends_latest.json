@@ -1,59 +1,51 @@
 {
-  "updated": "2026-12-20T01:01:50+00:00",
+  "updated": "2026-12-20T02:01:44+00:00",
   "items": [
     {
-      "topic": "australia",
-      "slug": "australia",
-      "traffic": 50000,
+      "topic": "hailee steinfeld",
+      "slug": "hailee-steinfeld",
+      "traffic": 2100,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "zach charbonnet",
-      "slug": "zach-charbonnet",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christmas storm forecast",
-      "slug": "christmas-storm-forecast",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "national lottery results",
-      "slug": "national-lottery-results",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fc barcelona vs real sociedad standings",
-      "slug": "fc-barcelona-vs-real-sociedad-standings",
-      "traffic": 5500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "vampire survivors party",
-      "slug": "vampire-survivors-party",
-      "traffic": 5000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "joe milton injury",
-      "slug": "joe-milton-injury",
+      "topic": "landon jackson",
+      "slug": "landon-jackson",
       "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "south carolina vs ucla",
+      "slug": "south-carolina-vs-ucla",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gary trent jr",
+      "slug": "gary-trent-jr",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dj moore",
+      "slug": "dj-moore",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jennifer garner",
+      "slug": "jennifer-garner",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -61,31 +53,6 @@
     {
       "topic": "bills vs bears",
       "slug": "bills-vs-bears",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "jesse palmer",
-      "slug": "jesse-palmer",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "barcelona vs real sociedad",
-      "slug": "barcelona-vs-real-sociedad",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nfl",
-      "slug": "nfl",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -100,148 +67,182 @@
       ]
     },
     {
-      "topic": "soh wooi yik",
-      "slug": "soh-wooi-yik",
-      "traffic": 1100,
+      "topic": "canadien montreal",
+      "slug": "canadien-montreal",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "christmas storm forecast",
+      "slug": "christmas-storm-forecast",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "melissa fumero",
+      "slug": "melissa-fumero",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "directv",
+      "slug": "directv",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the night before",
+      "slug": "the-night-before",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl scores",
+      "slug": "nfl-scores",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bears vs bills",
+      "slug": "bears-vs-bills",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "kirill kaprizov",
+      "slug": "kirill-kaprizov",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "seahawks standings",
+      "slug": "seahawks-standings",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ja morant",
+      "slug": "ja-morant",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "alice huang",
+      "slug": "alice-huang",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "tariff",
+      "slug": "tariff",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "driving",
+      "slug": "driving",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sean mcdermott",
+      "slug": "sean-mcdermott",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bigg boss tamil season 10 winner",
+      "slug": "bigg-boss-tamil-season-10-winner",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "new zealand vs australia",
+      "slug": "new-zealand-vs-australia",
+      "traffic": 300,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "jalen hurts injury",
-      "slug": "jalen-hurts-injury",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfl standings 2026",
-      "slug": "nfl-standings-2026",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "asiana airlines",
-      "slug": "asiana-airlines",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "real madrid football",
-      "slug": "real-madrid-football",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jd vance",
-      "slug": "jd-vance",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "serbia explosion russia",
-      "slug": "serbia-explosion-russia",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cole caufield",
-      "slug": "cole-caufield",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "super bowl 2026",
-      "slug": "super-bowl-2026",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "luther burden",
-      "slug": "luther-burden",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "explosión",
-      "slug": "explosion",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "milton eagles",
-      "slug": "milton-eagles",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "డిసెంబర్ 20",
-      "slug": "20",
+      "topic": "satya nadella",
+      "slug": "satya-nadella",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "will smith",
-      "slug": "will-smith",
+      "topic": "ekadashi kab ki hai",
+      "slug": "ekadashi-kab-ki-hai",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bhagwant mann",
+      "slug": "bhagwant-mann",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kohli beats viv richards tally",
+      "slug": "kohli-beats-viv-richards-tally",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mavericks vs bulls",
+      "slug": "mavericks-vs-bulls",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "joe hart",
-      "slug": "joe-hart",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "victor hedman",
-      "slug": "victor-hedman",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "quinn hughes",
-      "slug": "quinn-hughes",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bulls vs mavericks",
-      "slug": "bulls-vs-mavericks",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
