@@ -1,12 +1,21 @@
 {
-  "updated": "2026-12-20T07:01:36+00:00",
+  "updated": "2026-12-20T08:01:37+00:00",
   "items": [
     {
-      "topic": "doomsday post credit scene how many",
-      "slug": "doomsday-post-credit-scene-how-many",
-      "traffic": 5000,
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "glenn phillips",
+      "slug": "glenn-phillips",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "AU"
       ]
     },
     {
@@ -18,16 +27,16 @@
       ]
     },
     {
-      "topic": "batman 2 casting johansson pattinson",
-      "slug": "batman-2-casting-johansson-pattinson",
+      "topic": "hobart hurricanes vs perth scorchers",
+      "slug": "hobart-hurricanes-vs-perth-scorchers",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "snow",
-      "slug": "snow",
+      "topic": "artificial intelligence hacking surge",
+      "slug": "artificial-intelligence-hacking-surge",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -42,35 +51,83 @@
       ]
     },
     {
-      "topic": "did tobey maguire survive in doomsday",
-      "slug": "did-tobey-maguire-survive-in-doomsday",
+      "topic": "sco vs hur",
+      "slug": "sco-vs-hur",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "coles christmas gains woolworths aldi",
+      "slug": "coles-christmas-gains-woolworths-aldi",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "doomsday budget",
+      "slug": "doomsday-budget",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "steve mcclaren",
-      "slug": "steve-mcclaren",
+      "topic": "charles iii",
+      "slug": "charles-iii",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "taipans vs wildcats",
-      "slug": "taipans-vs-wildcats",
+      "topic": "adelaide united vs newcastle jets",
+      "slug": "adelaide-united-vs-newcastle-jets",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "is doom a tony stark variant",
-      "slug": "is-doom-a-tony-stark-variant",
+      "topic": "king charles andy burnham",
+      "slug": "king-charles-andy-burnham",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kindergarten",
+      "slug": "kindergarten",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "daycare",
+      "slug": "daycare",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pedro pascal",
+      "slug": "pedro-pascal",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ming tsai",
+      "slug": "ming-tsai",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -82,51 +139,19 @@
       ]
     },
     {
-      "topic": "chamari athapaththu",
-      "slug": "chamari-athapaththu",
+      "topic": "under",
+      "slug": "under",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "charles iii",
-      "slug": "charles-iii",
+      "topic": "nz vs aus",
+      "slug": "nz-vs-aus",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "new zealand national cricket team vs australia national cricket team",
-      "slug": "new-zealand-national-cricket-team-vs-australia-national-cricket-team",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "alice huang",
-      "slug": "alice-huang",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -146,19 +171,18 @@
       ]
     },
     {
-      "topic": "king charles christmas message highgrove",
-      "slug": "king-charles-christmas-message-highgrove",
+      "topic": "heather locklear",
+      "slug": "heather-locklear",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "heather locklear",
-      "slug": "heather-locklear",
-      "traffic": 300,
+      "topic": "pacific highway",
+      "slug": "pacific-highway",
+      "traffic": 500,
       "geos": [
-        "CA",
         "AU"
       ]
     },
@@ -179,67 +203,44 @@
       ]
     },
     {
-      "topic": "ming tsai",
-      "slug": "ming-tsai",
-      "traffic": 500,
+      "topic": "australia vs sri lanka",
+      "slug": "australia-vs-sri-lanka",
+      "traffic": 300,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "hugh jackman",
-      "slug": "hugh-jackman",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sicario",
-      "slug": "sicario",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "olivia rodrigo tour",
-      "slug": "olivia-rodrigo-tour",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "timothee chalamet snl",
-      "slug": "timothee-chalamet-snl",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "danny ramirez",
-      "slug": "danny-ramirez",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the straits times",
-      "slug": "the-straits-times",
-      "traffic": 500,
-      "geos": [
+        "GB",
         "MY"
       ]
     },
     {
-      "topic": "h-1b వీసా",
-      "slug": "h-1b",
+      "topic": "deadpool and wolverine",
+      "slug": "deadpool-and-wolverine",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "jake gyllenhaal",
+      "slug": "jake-gyllenhaal",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "elsa pataky",
+      "slug": "elsa-pataky",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michelle yeoh",
+      "slug": "michelle-yeoh",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
