@@ -1,102 +1,34 @@
 {
-  "updated": "2026-12-21T02:01:46+00:00",
+  "updated": "2026-12-21T03:01:58+00:00",
   "items": [
     {
-      "topic": "kirk cousins",
-      "slug": "kirk-cousins",
-      "traffic": 10500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "detroit lions vs minnesota vikings match player stats",
-      "slug": "detroit-lions-vs-minnesota-vikings-match-player-stats",
+      "topic": "strait of hormuz",
+      "slug": "strait-of-hormuz",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bobby wagner",
-      "slug": "bobby-wagner",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "niu vs iowa",
-      "slug": "niu-vs-iowa",
+      "topic": "scarlett johansson",
+      "slug": "scarlett-johansson",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "neuromancer apple tv",
-      "slug": "neuromancer-apple-tv",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jordan mason",
-      "slug": "jordan-mason",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "deportivo vs real madrid",
-      "slug": "deportivo-vs-real-madrid",
+      "topic": "nz vs aus test",
+      "slug": "nz-vs-aus-test",
       "traffic": 2000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "the other bennet sister mrs hayward",
-      "slug": "the-other-bennet-sister-mrs-hayward",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gaji",
-      "slug": "gaji",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "vikings vs lions",
-      "slug": "vikings-vs-lions",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "airline",
-      "slug": "airline",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
       "topic": "bucks vs warriors",
       "slug": "bucks-vs-warriors",
-      "traffic": 600,
+      "traffic": 1200,
       "geos": [
         "GB",
         "SG",
@@ -104,65 +36,121 @@
       ]
     },
     {
-      "topic": "lions",
-      "slug": "lions",
-      "traffic": 1000,
+      "topic": "abbas araghchi",
+      "slug": "abbas-araghchi",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "colorado avalanche",
-      "slug": "colorado-avalanche",
-      "traffic": 1000,
+      "topic": "jack campbell nfl",
+      "slug": "jack-campbell-nfl",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "new zealand vs australia",
-      "slug": "new-zealand-vs-australia",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "kyler murray",
-      "slug": "kyler-murray",
-      "traffic": 500,
+      "topic": "fred warner",
+      "slug": "fred-warner",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jared goff wife",
-      "slug": "jared-goff-wife",
-      "traffic": 500,
+      "topic": "gilded age cast",
+      "slug": "gilded-age-cast",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
+      "topic": "lions coach",
+      "slug": "lions-coach",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "deportivo de la coruna vs real madrid standings",
-      "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
+      "topic": "udta teer",
+      "slug": "udta-teer",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "colin jost",
+      "slug": "colin-jost",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "mers",
       "slug": "mers",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "avengers doomsday 180 million debut",
+      "slug": "avengers-doomsday-180-million-debut",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "eurostar cyber attack",
+      "slug": "eurostar-cyber-attack",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bn",
+      "slug": "bn",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "malaysiakini",
+      "slug": "malaysiakini",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "will reichard",
+      "slug": "will-reichard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vikings vs lions",
+      "slug": "vikings-vs-lions",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pelicans vs spurs",
+      "slug": "pelicans-vs-spurs",
       "traffic": 600,
       "geos": [
         "SG",
@@ -170,84 +158,92 @@
       ]
     },
     {
-      "topic": "eurostar cyber attack",
-      "slug": "eurostar-cyber-attack",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dallas cowboys",
-      "slug": "dallas-cowboys",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "zahid hamidi",
-      "slug": "zahid-hamidi",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "adelaide weather",
-      "slug": "adelaide-weather",
+      "topic": "nep vs kuw",
+      "slug": "nep-vs-kuw",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "devin white",
-      "slug": "devin-white",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michelle pfeiffer",
-      "slug": "michelle-pfeiffer",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bn",
-      "slug": "bn",
+      "topic": "william and catherine christmas card",
+      "slug": "william-and-catherine-christmas-card",
       "traffic": 500,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "stock",
-      "slug": "stock",
+      "topic": "matt renshaw",
+      "slug": "matt-renshaw",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "adam simpson",
+      "slug": "adam-simpson",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cold moon full moon",
+      "slug": "cold-moon-full-moon",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "airline",
+      "slug": "airline",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "openai",
+      "slug": "openai",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "walton goggins",
+      "slug": "walton-goggins",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "utep basketball",
+      "slug": "utep-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "root matches tendulkar test milestone",
+      "slug": "root-matches-tendulkar-test-milestone",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "pike",
-      "slug": "pike",
+      "topic": "china mers cases",
+      "slug": "china-mers-cases",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     }
   ]
