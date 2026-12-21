@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-21T05:01:37+00:00",
+  "updated": "2026-12-21T06:01:38+00:00",
   "items": [
-    {
-      "topic": "bears schedule 2026",
-      "slug": "bears-schedule-2026",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "frankie valli",
       "slug": "frankie-valli",
-      "traffic": 4500,
+      "traffic": 12000,
       "geos": [
         "CA",
         "AU",
@@ -20,9 +12,33 @@
       ]
     },
     {
-      "topic": "seattle kraken vs colorado avalanche",
-      "slug": "seattle-kraken-vs-colorado-avalanche",
-      "traffic": 5000,
+      "topic": "pakistan women's national cricket team vs west indies women",
+      "slug": "pakistan-women-s-national-cricket-team-vs-west-indies-women",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sean dyche",
+      "slug": "sean-dyche",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "brad bird",
+      "slug": "brad-bird",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
@@ -30,18 +46,9 @@
     {
       "topic": "lance henriksen",
       "slug": "lance-henriksen",
-      "traffic": 4000,
+      "traffic": 2000,
       "geos": [
-        "AU",
         "GB"
-      ]
-    },
-    {
-      "topic": "minnesota vikings standings",
-      "slug": "minnesota-vikings-standings",
-      "traffic": 5000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -54,67 +61,50 @@
       ]
     },
     {
-      "topic": "bucks vs warriors",
-      "slug": "bucks-vs-warriors",
-      "traffic": 1000,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "ruturaj gaikwad",
-      "slug": "ruturaj-gaikwad",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vikings vs lions",
-      "slug": "vikings-vs-lions",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "amon ra st brown injury",
+      "slug": "amon-ra-st-brown-injury",
       "traffic": 2000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pike",
+      "slug": "pike",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "charmaine sheh",
+      "slug": "charmaine-sheh",
+      "traffic": 1200,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "aireys inlet fire",
-      "slug": "aireys-inlet-fire",
+      "topic": "minnesota vikings standings",
+      "slug": "minnesota-vikings-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "openai agents train daughter model",
+      "slug": "openai-agents-train-daughter-model",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "celtics vs pistons",
-      "slug": "celtics-vs-pistons",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "trump administration name change website",
-      "slug": "trump-administration-name-change-website",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charlie sheen",
-      "slug": "charlie-sheen",
+      "topic": "latveria",
+      "slug": "latveria",
       "traffic": 500,
       "geos": [
         "US"
@@ -129,9 +119,25 @@
       ]
     },
     {
-      "topic": "chen xiuhuan",
-      "slug": "chen-xiuhuan",
-      "traffic": 1000,
+      "topic": "mary fowler",
+      "slug": "mary-fowler",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "beau greaves",
+      "slug": "beau-greaves",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new straits times",
+      "slug": "new-straits-times",
+      "traffic": 500,
       "geos": [
         "SG"
       ]
@@ -139,115 +145,107 @@
     {
       "topic": "openai",
       "slug": "openai",
-      "traffic": 700,
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "namor",
+      "slug": "namor",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jeremiah fears",
+      "slug": "jeremiah-fears",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "janelle brown",
+      "slug": "janelle-brown",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pge power outage",
+      "slug": "pge-power-outage",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "saniyah hall",
+      "slug": "saniyah-hall",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "reno weather",
+      "slug": "reno-weather",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "clippers vs pacers",
+      "slug": "clippers-vs-pacers",
+      "traffic": 300,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "rrb ntpc graduate admit card 2026",
-      "slug": "rrb-ntpc-graduate-admit-card-2026",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "snow forecast",
-      "slug": "snow-forecast",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "andrew scott",
-      "slug": "andrew-scott",
+      "topic": "celtics vs pistons",
+      "slug": "celtics-vs-pistons",
       "traffic": 300,
       "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "baba miller",
-      "slug": "baba-miller",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "prescott historic nfl touchdown milestone",
-      "slug": "prescott-historic-nfl-touchdown-milestone",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pascal siakam",
-      "slug": "pascal-siakam",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tommy lee jones",
-      "slug": "tommy-lee-jones",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lions record",
-      "slug": "lions-record",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bears record",
-      "slug": "bears-record",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "awani",
-      "slug": "awani",
-      "traffic": 500,
-      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "aadhar card update",
-      "slug": "aadhar-card-update",
+      "topic": "tasmania women versus victoria women",
+      "slug": "tasmania-women-versus-victoria-women",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "bing",
-      "slug": "bing",
+      "topic": "appl containers ipo",
+      "slug": "appl-containers-ipo",
       "traffic": 200,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "detroit lions standings",
-      "slug": "detroit-lions-standings",
+      "topic": "sagar defence engineering",
+      "slug": "sagar-defence-engineering",
       "traffic": 200,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "suzlon share",
+      "slug": "suzlon-share",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
