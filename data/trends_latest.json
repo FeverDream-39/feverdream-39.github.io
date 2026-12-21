@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:01:41+00:00",
+  "updated": "2026-12-21T15:01:35+00:00",
   "items": [
     {
       "topic": "melbourne stars vs brisbane heat standings",
@@ -10,44 +10,30 @@
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
+      "topic": "mike mccarthy",
+      "slug": "mike-mccarthy",
       "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "openai wedding",
-      "slug": "openai-wedding",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia",
-      "slug": "australia",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ukraine news",
-      "slug": "ukraine-news",
-      "traffic": 4000,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "prince william kate christmas photos",
-      "slug": "prince-william-kate-christmas-photos",
-      "traffic": 5000,
-      "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "al-riyadh vs al-hilal",
+      "slug": "al-riyadh-vs-al-hilal",
+      "traffic": 3500,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kelly morrison",
+      "slug": "kelly-morrison",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -59,19 +45,19 @@
       ]
     },
     {
-      "topic": "harry potter (tv series)",
-      "slug": "harry-potter-tv-series",
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "weather forecast snow storm",
-      "slug": "weather-forecast-snow-storm",
+      "topic": "melbourne heatwave",
+      "slug": "melbourne-heatwave",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -83,6 +69,14 @@
       ]
     },
     {
+      "topic": "asts stock",
+      "slug": "asts-stock",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "marks and spencer",
       "slug": "marks-and-spencer",
       "traffic": 2000,
@@ -91,49 +85,9 @@
       ]
     },
     {
-      "topic": "heather kovich",
-      "slug": "heather-kovich",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "royal caribbean",
-      "slug": "royal-caribbean",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "deputy prime minister of malaysia",
-      "slug": "deputy-prime-minister-of-malaysia",
+      "topic": "tractor",
+      "slug": "tractor",
       "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "8th pay commission fitment factor",
-      "slug": "8th-pay-commission-fitment-factor",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gasoline",
-      "slug": "gasoline",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 500,
       "geos": [
         "GB"
       ]
@@ -141,26 +95,107 @@
     {
       "topic": "malaysia banks cyberattack",
       "slug": "malaysia-banks-cyberattack",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 400,
+      "topic": "katie miller",
+      "slug": "katie-miller",
+      "traffic": 600,
       "geos": [
-        "GB",
-        "SG"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "lake-effect snow muskoka simcoe",
+      "slug": "lake-effect-snow-muskoka-simcoe",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "nextdc",
       "slug": "nextdc",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "pltr stock",
+      "slug": "pltr-stock",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "inheritance",
+      "slug": "inheritance",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "monique worrell",
+      "slug": "monique-worrell",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "singapore companies us chip restrictions",
+      "slug": "singapore-companies-us-chip-restrictions",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "khaled nordin",
+      "slug": "khaled-nordin",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "andy lau",
+      "slug": "andy-lau",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "india vs zimbabwe 3rd odi tickets",
+      "slug": "india-vs-zimbabwe-3rd-odi-tickets",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "andy cowell",
+      "slug": "andy-cowell",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "richard lugner",
+      "slug": "richard-lugner",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -172,40 +207,24 @@
       ]
     },
     {
-      "topic": "andy lau",
-      "slug": "andy-lau",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "iranian armed forces",
-      "slug": "iranian-armed-forces",
+      "topic": "schd stock",
+      "slug": "schd-stock",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dave filoni ahsoka season 2",
-      "slug": "dave-filoni-ahsoka-season-2",
+      "topic": "what time does the stock market open",
+      "slug": "what-time-does-the-stock-market-open",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "csg outage",
-      "slug": "csg-outage",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us embassy eu immigration survey",
-      "slug": "us-embassy-eu-immigration-survey",
+      "topic": "karcher uk",
+      "slug": "karcher-uk",
       "traffic": 200,
       "geos": [
         "US"
@@ -225,22 +244,6 @@
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "oppo a7 ultra",
-      "slug": "oppo-a7-ultra",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ras result",
-      "slug": "ras-result",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
