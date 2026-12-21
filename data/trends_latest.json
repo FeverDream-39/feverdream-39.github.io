@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-21T19:01:41+00:00",
+  "updated": "2026-12-21T20:01:39+00:00",
   "items": [
+    {
+      "topic": "capitals vs maple leafs",
+      "slug": "capitals-vs-maple-leafs",
+      "traffic": 20000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "australian cricket",
+      "slug": "australian-cricket",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -10,12 +26,46 @@
       ]
     },
     {
-      "topic": "capitals vs maple leafs",
-      "slug": "capitals-vs-maple-leafs",
-      "traffic": 7000,
+      "topic": "spcx",
+      "slug": "spcx",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "chelsea vs aston villa",
+      "slug": "chelsea-vs-aston-villa",
+      "traffic": 6500,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "melbourne heatwave",
+      "slug": "melbourne-heatwave",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "athletic - real betis",
+      "slug": "athletic-real-betis",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "janet street porter",
+      "slug": "janet-street-porter",
+      "traffic": 5000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -27,9 +77,41 @@
       ]
     },
     {
-      "topic": "rio ave vs benfica",
-      "slug": "rio-ave-vs-benfica",
-      "traffic": 1400,
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "survivor 52",
+      "slug": "survivor-52",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "what is a trump account",
+      "slug": "what-is-a-trump-account",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "troy deeney",
+      "slug": "troy-deeney",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
+      "traffic": 1200,
       "geos": [
         "IN",
         "CA",
@@ -37,107 +119,60 @@
       ]
     },
     {
-      "topic": "mumbai city fc vs inter kashi",
-      "slug": "mumbai-city-fc-vs-inter-kashi",
-      "traffic": 2000,
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 1500,
       "geos": [
-        "IN"
+        "IN",
+        "CA"
       ]
     },
     {
-      "topic": "dr anjali malpani passes away",
-      "slug": "dr-anjali-malpani-passes-away",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "capitals – maple leafs",
-      "slug": "capitals-maple-leafs",
-      "traffic": 2000,
+      "topic": "rio ave vs benfica",
+      "slug": "rio-ave-vs-benfica",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "breaking news",
-      "slug": "breaking-news",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nicole kidman first single christmas",
-      "slug": "nicole-kidman-first-single-christmas",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "taika waititi",
-      "slug": "taika-waititi",
-      "traffic": 1000,
+      "topic": "costco tariff refunds lower prices",
+      "slug": "costco-tariff-refunds-lower-prices",
+      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "marks and spencer",
-      "slug": "marks-and-spencer",
-      "traffic": 2000,
+      "topic": "toddler",
+      "slug": "toddler",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "north florida vs texas a&m",
+      "slug": "north-florida-vs-texas-a-m",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ken lee thiam hock",
+      "slug": "ken-lee-thiam-hock",
+      "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "n chandrasekaran",
-      "slug": "n-chandrasekaran",
+      "topic": "winter solstice",
+      "slug": "winter-solstice",
       "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kelvin fletcher",
-      "slug": "kelvin-fletcher",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nextdc",
-      "slug": "nextdc",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "isabel may",
-      "slug": "isabel-may",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "clavicular",
-      "slug": "clavicular",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jeff probst",
-      "slug": "jeff-probst",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -146,6 +181,22 @@
       "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "koffee with karan",
+      "slug": "koffee-with-karan",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ursid meteor shower tonight",
+      "slug": "ursid-meteor-shower-tonight",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -166,86 +217,35 @@
       ]
     },
     {
-      "topic": "drone warfare",
-      "slug": "drone-warfare",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "al-ittihad vs al-shabab",
-      "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ken lee thiam hock",
-      "slug": "ken-lee-thiam-hock",
+      "topic": "brisbane weather",
+      "slug": "brisbane-weather",
       "traffic": 500,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "chelsea vs aston villa",
-      "slug": "chelsea-vs-aston-villa",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "brittany mahomes",
-      "slug": "brittany-mahomes",
+      "topic": "gj kinne",
+      "slug": "gj-kinne",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "summer house trailer",
-      "slug": "summer-house-trailer",
+      "topic": "travis hunter historic nfl stat",
+      "slug": "travis-hunter-historic-nfl-stat",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "usc upstate vs miami fl",
-      "slug": "usc-upstate-vs-miami-fl",
+      "topic": "le moyne vs notre dame",
+      "slug": "le-moyne-vs-notre-dame",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "opus 5.6",
-      "slug": "opus-5-6",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dungeon crawler carl production update",
-      "slug": "dungeon-crawler-carl-production-update",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "corruption",
-      "slug": "corruption",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
