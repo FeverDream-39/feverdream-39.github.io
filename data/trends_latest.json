@@ -1,36 +1,10 @@
 {
-  "updated": "2026-12-21T07:01:35+00:00",
+  "updated": "2026-12-21T08:01:38+00:00",
   "items": [
-    {
-      "topic": "frankie valli",
-      "slug": "frankie-valli",
-      "traffic": 20100,
-      "geos": [
-        "CA",
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sean dyche",
-      "slug": "sean-dyche",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
     {
       "topic": "johor darul ta'zim f.c.",
       "slug": "johor-darul-ta-zim-f-c",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "MY"
       ]
@@ -53,66 +27,25 @@
       ]
     },
     {
-      "topic": "aus vs nz test",
-      "slug": "aus-vs-nz-test",
+      "topic": "melbourne stars vs brisbane heat",
+      "slug": "melbourne-stars-vs-brisbane-heat",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nz vs aus",
-      "slug": "nz-vs-aus",
-      "traffic": 1500,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "marvel",
-      "slug": "marvel",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "doomsday explained",
-      "slug": "doomsday-explained",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "parliament winter session",
-      "slug": "parliament-winter-session",
-      "traffic": 1000,
+      "topic": "parliament winter session 2026",
+      "slug": "parliament-winter-session-2026",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mers virus china",
-      "slug": "mers-virus-china",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hall ticket rrb ntpc admit card",
-      "slug": "hall-ticket-rrb-ntpc-admit-card",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "andrew scott",
-      "slug": "andrew-scott",
-      "traffic": 1000,
+      "topic": "is today the shortest day of the year",
+      "slug": "is-today-the-shortest-day-of-the-year",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
@@ -120,113 +53,107 @@
     {
       "topic": "minnesota vikings standings",
       "slug": "minnesota-vikings-standings",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "openai agents train daughter model",
-      "slug": "openai-agents-train-daughter-model",
+      "topic": "the marvels",
+      "slug": "the-marvels",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fresno weather",
-      "slug": "fresno-weather",
-      "traffic": 500,
-      "geos": [
         "US"
       ]
     },
     {
-      "topic": "paul atreides",
-      "slug": "paul-atreides",
-      "traffic": 500,
+      "topic": "bedok tent collapse bird contest",
+      "slug": "bedok-tent-collapse-bird-contest",
+      "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "janelle brown",
-      "slug": "janelle-brown",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
       "topic": "new straits times",
       "slug": "new-straits-times",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "openai",
-      "slug": "openai",
+      "topic": "christmas lights",
+      "slug": "christmas-lights",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sta vs hea",
+      "slug": "sta-vs-hea",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "immigration & checkpoints authority",
-      "slug": "immigration-checkpoints-authority",
+      "topic": "boxing day test",
+      "slug": "boxing-day-test",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "thailand vs philippines",
-      "slug": "thailand-vs-philippines",
+      "topic": "allegra spender capital gains tax",
+      "slug": "allegra-spender-capital-gains-tax",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "michael neser",
+      "slug": "michael-neser",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "pike",
+      "slug": "pike",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "morrisons",
-      "slug": "morrisons",
+      "topic": "carhartt",
+      "slug": "carhartt",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "rory mcilroy",
-      "slug": "rory-mcilroy",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nepal vs kuwait",
-      "slug": "nepal-vs-kuwait",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "commbank free truyu identity alerts",
-      "slug": "commbank-free-truyu-identity-alerts",
+      "topic": "macarthur vs central coast mariners",
+      "slug": "macarthur-vs-central-coast-mariners",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "s&p/asx 200",
-      "slug": "s-p-asx-200",
-      "traffic": 500,
+      "topic": "carlos tevez",
+      "slug": "carlos-tevez",
+      "traffic": 400,
       "geos": [
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -238,11 +165,83 @@
       ]
     },
     {
+      "topic": "nvidia stock unusual market trend",
+      "slug": "nvidia-stock-unusual-market-trend",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "remodeling",
+      "slug": "remodeling",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fresno weather",
+      "slug": "fresno-weather",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "prisoners",
       "slug": "prisoners",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "tokyo snowfall",
+      "slug": "tokyo-snowfall",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "asyraf wajdi dusuki",
+      "slug": "asyraf-wajdi-dusuki",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kuala terengganu phone scam pensioner",
+      "slug": "kuala-terengganu-phone-scam-pensioner",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "aus vs nz test live streaming",
+      "slug": "aus-vs-nz-test-live-streaming",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "saransh jain",
+      "slug": "saransh-jain",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "traffic enforcement camera",
+      "slug": "traffic-enforcement-camera",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
