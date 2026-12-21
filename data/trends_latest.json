@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-21T15:01:35+00:00",
+  "updated": "2026-12-21T16:01:39+00:00",
   "items": [
+    {
+      "topic": "lottery sambad",
+      "slug": "lottery-sambad",
+      "traffic": 50000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "melbourne stars vs brisbane heat standings",
       "slug": "melbourne-stars-vs-brisbane-heat-standings",
@@ -10,46 +18,51 @@
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-hilal",
-      "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 3500,
-      "geos": [
-        "US",
-        "IN",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kelly morrison",
-      "slug": "kelly-morrison",
+      "topic": "app state vs middle tenn.",
+      "slug": "app-state-vs-middle-tenn",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "charmaine sheh mother",
-      "slug": "charmaine-sheh-mother",
-      "traffic": 5000,
+      "topic": "polar bears arrive in iceland",
+      "slug": "polar-bears-arrive-in-iceland",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
+      "topic": "shahbaz ahmed",
+      "slug": "shahbaz-ahmed",
       "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "adam gawlas",
+      "slug": "adam-gawlas",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "charlie manby",
+      "slug": "charlie-manby",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jim hiller",
+      "slug": "jim-hiller",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -69,11 +82,29 @@
       ]
     },
     {
-      "topic": "asts stock",
-      "slug": "asts-stock",
+      "topic": "al-riyadh vs al-hilal",
+      "slug": "al-riyadh-vs-al-hilal",
+      "traffic": 1300,
+      "geos": [
+        "CA",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "scarlett johansson netflix sci-fi movie",
+      "slug": "scarlett-johansson-netflix-sci-fi-movie",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "singapore companies us chip restrictions",
+      "slug": "singapore-companies-us-chip-restrictions",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -85,36 +116,19 @@
       ]
     },
     {
-      "topic": "tractor",
-      "slug": "tractor",
+      "topic": "anthropic stock",
+      "slug": "anthropic-stock",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "malaysia banks cyberattack",
-      "slug": "malaysia-banks-cyberattack",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "katie miller",
-      "slug": "katie-miller",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "lake-effect snow muskoka simcoe",
-      "slug": "lake-effect-snow-muskoka-simcoe",
+      "topic": "ajay brahmbhatt",
+      "slug": "ajay-brahmbhatt",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
@@ -126,35 +140,11 @@
       ]
     },
     {
-      "topic": "pltr stock",
-      "slug": "pltr-stock",
+      "topic": "openai voyager",
+      "slug": "openai-voyager",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "inheritance",
-      "slug": "inheritance",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "monique worrell",
-      "slug": "monique-worrell",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore companies us chip restrictions",
-      "slug": "singapore-companies-us-chip-restrictions",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -175,27 +165,35 @@
       ]
     },
     {
-      "topic": "india vs zimbabwe 3rd odi tickets",
-      "slug": "india-vs-zimbabwe-3rd-odi-tickets",
+      "topic": "pyaar ka pressure cooker",
+      "slug": "pyaar-ka-pressure-cooker",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "andy cowell",
-      "slug": "andy-cowell",
+      "topic": "cm kamal application status check",
+      "slug": "cm-kamal-application-status-check",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mini",
+      "slug": "mini",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "richard lugner",
-      "slug": "richard-lugner",
-      "traffic": 500,
+      "topic": "paus",
+      "slug": "paus",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -207,43 +205,44 @@
       ]
     },
     {
-      "topic": "schd stock",
-      "slug": "schd-stock",
-      "traffic": 200,
+      "topic": "chelsea vs aston villa",
+      "slug": "chelsea-vs-aston-villa",
+      "traffic": 300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "what time does the stock market open",
-      "slug": "what-time-does-the-stock-market-open",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "karcher uk",
-      "slug": "karcher-uk",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "paus",
-      "slug": "paus",
-      "traffic": 500,
-      "geos": [
+        "GB",
         "MY"
       ]
     },
     {
-      "topic": "pelaburan",
-      "slug": "pelaburan",
-      "traffic": 500,
+      "topic": "vgt",
+      "slug": "vgt",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "mit no claude",
+      "slug": "mit-no-claude",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vti stock",
+      "slug": "vti-stock",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "s&p 500 retirement wave risk",
+      "slug": "s-p-500-retirement-wave-risk",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
