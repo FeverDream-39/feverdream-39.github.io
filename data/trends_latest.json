@@ -1,79 +1,88 @@
 {
-  "updated": "2026-12-21T00:01:51+00:00",
+  "updated": "2026-12-21T01:01:44+00:00",
   "items": [
+    {
+      "topic": "broncos nfl standings",
+      "slug": "broncos-nfl-standings",
+      "traffic": 200000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl games tonight",
+      "slug": "nfl-games-tonight",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "south carolina vs notre dame",
+      "slug": "south-carolina-vs-notre-dame",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bills vs broncos",
+      "slug": "bills-vs-broncos",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jets standings nfl",
+      "slug": "jets-standings-nfl",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "deportivo de la coruna vs real madrid standings",
       "slug": "deportivo-de-la-coruna-vs-real-madrid-standings",
-      "traffic": 31000,
+      "traffic": 11000,
       "geos": [
-        "IN",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "raiders vs broncos",
-      "slug": "raiders-vs-broncos",
-      "traffic": 5000,
+      "topic": "nfl standings rams",
+      "slug": "nfl-standings-rams",
+      "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "lions schedule",
+      "slug": "lions-schedule",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "airline",
+      "slug": "airline",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "deportivo vs real madrid",
       "slug": "deportivo-vs-real-madrid",
-      "traffic": 6000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "bhojpuri",
-      "slug": "bhojpuri",
       "traffic": 2000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "breece hall",
-      "slug": "breece-hall",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tori anderson",
-      "slug": "tori-anderson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran war",
-      "slug": "iran-war",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "waymo",
-      "slug": "waymo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "harrison wallace",
-      "slug": "harrison-wallace",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -85,105 +94,72 @@
       ]
     },
     {
-      "topic": "sunderland a.f.c. vs crystal palace f.c. standings",
-      "slug": "sunderland-a-f-c-vs-crystal-palace-f-c-standings",
-      "traffic": 2000,
+      "topic": "the other bennet sister mrs hayward",
+      "slug": "the-other-bennet-sister-mrs-hayward",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "mers",
-      "slug": "mers",
-      "traffic": 700,
+      "topic": "nazaré portugal waves",
+      "slug": "nazare-portugal-waves",
+      "traffic": 1000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "jets game",
+      "slug": "jets-game",
+      "traffic": 1000,
+      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "kent police public order bluewater",
-      "slug": "kent-police-public-order-bluewater",
+      "topic": "warriors vs bucks",
+      "slug": "warriors-vs-bucks",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "tomasz schafernaker",
-      "slug": "tomasz-schafernaker",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "when is the other bennet sister on tv",
-      "slug": "when-is-the-other-bennet-sister-on-tv",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "theft",
-      "slug": "theft",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "harry grant",
-      "slug": "harry-grant",
+      "topic": "ricky ponting",
+      "slug": "ricky-ponting",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "courtland sutton",
-      "slug": "courtland-sutton",
+      "topic": "russo brothers",
+      "slug": "russo-brothers",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "municipal - xelajú mc",
-      "slug": "municipal-xelaju-mc",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brighton & hove albion f.c. vs ipswich town standings",
-      "slug": "brighton-hove-albion-f-c-vs-ipswich-town-standings",
+      "topic": "cyberattack",
+      "slug": "cyberattack",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "al-nassr vs al kholood",
-      "slug": "al-nassr-vs-al-kholood",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "rams vs cowboys",
-      "slug": "rams-vs-cowboys",
+      "topic": "liverpool transfer news",
+      "slug": "liverpool-transfer-news",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "anne hathaway",
-      "slug": "anne-hathaway",
+      "topic": "iceland polar bears",
+      "slug": "iceland-polar-bears",
       "traffic": 500,
       "geos": [
         "GB"
@@ -198,53 +174,75 @@
       ]
     },
     {
-      "topic": "heat vs kings",
-      "slug": "heat-vs-kings",
-      "traffic": 400,
+      "topic": "isteri",
+      "slug": "isteri",
+      "traffic": 1000,
       "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "ricky ponting",
-      "slug": "ricky-ponting",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "atalanta bc vs ssc napoli standings",
-      "slug": "atalanta-bc-vs-ssc-napoli-standings",
-      "traffic": 300,
-      "geos": [
-        "IN",
         "MY"
       ]
     },
     {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
+      "topic": "steve simmons toronto sun",
+      "slug": "steve-simmons-toronto-sun",
       "traffic": 500,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
-      "topic": "jim caviezel thriller dropped theaters",
-      "slug": "jim-caviezel-thriller-dropped-theaters",
+      "topic": "crime",
+      "slug": "crime",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bucks vs warriors",
+      "slug": "bucks-vs-warriors",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "john farnham tribute tv seven",
+      "slug": "john-farnham-tribute-tv-seven",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "skip bayless",
+      "slug": "skip-bayless",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "max shikenjanski",
+      "slug": "max-shikenjanski",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gaji",
+      "slug": "gaji",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "banw vs nz-w",
+      "slug": "banw-vs-nz-w",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
