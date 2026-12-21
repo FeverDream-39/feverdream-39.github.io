@@ -1,162 +1,97 @@
 {
-  "updated": "2026-12-21T21:01:38+00:00",
+  "updated": "2026-12-21T22:01:35+00:00",
   "items": [
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 50000,
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
+      "traffic": 5600,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "australian cricket",
-      "slug": "australian-cricket",
-      "traffic": 20000,
-      "geos": [
+        "US",
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "spacex launch",
-      "slug": "spacex-launch",
-      "traffic": 2200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "epl",
-      "slug": "epl",
+      "topic": "gpt ada openai",
+      "slug": "gpt-ada-openai",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
       "topic": "opus 5.6",
       "slug": "opus-5-6",
-      "traffic": 1200,
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "deposit insurance",
-      "slug": "deposit-insurance",
+      "topic": "alysson",
+      "slug": "alysson",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "canada deposit insurance corporation",
+      "slug": "canada-deposit-insurance-corporation",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "alysson",
-      "slug": "alysson",
-      "traffic": 900,
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 2000,
       "geos": [
-        "IN",
-        "CA",
         "AU"
-      ]
-    },
-    {
-      "topic": "payton gendron",
-      "slug": "payton-gendron",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mls draft",
-      "slug": "mls-draft",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "drew allar",
-      "slug": "drew-allar",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "country music",
-      "slug": "country-music",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gpt ada openai",
-      "slug": "gpt-ada-openai",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kashmir temperature",
-      "slug": "kashmir-temperature",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "poziții cs universitatea craiova vs oțelul galați",
-      "slug": "pozitii-cs-universitatea-craiova-vs-otelul-galati",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-hilal",
-      "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nicolas jackson",
-      "slug": "nicolas-jackson",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "ben affleck",
-      "slug": "ben-affleck",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "post office closed federal holidays",
-      "slug": "post-office-closed-federal-holidays",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "chelsea vs aston villa",
       "slug": "chelsea-vs-aston-villa",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "danny welbeck",
+      "slug": "danny-welbeck",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "rashod bateman",
+      "slug": "rashod-bateman",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -176,60 +111,116 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
+      "topic": "emma paton",
+      "slug": "emma-paton",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jean-philippe mateta",
-      "slug": "jean-philippe-mateta",
+      "topic": "gilded age",
+      "slug": "gilded-age",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "travel vaccine",
-      "slug": "travel-vaccine",
+      "topic": "valentin barco",
+      "slug": "valentin-barco",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tyrone mings",
+      "slug": "tyrone-mings",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "canada us trade negotiations",
+      "slug": "canada-us-trade-negotiations",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
+      "topic": "premier league",
+      "slug": "premier-league",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "kirby smart",
+      "slug": "kirby-smart",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cliff bleszinski",
+      "slug": "cliff-bleszinski",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jim hiller",
+      "slug": "jim-hiller",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tulsa basketball",
+      "slug": "tulsa-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nvidia spacex anthropic stock outlook",
+      "slug": "nvidia-spacex-anthropic-stock-outlook",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rio ave f.c. vs benfica standings",
+      "slug": "rio-ave-f-c-vs-benfica-standings",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "athletic vs betis",
       "slug": "athletic-vs-betis",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
-        "AU",
         "MY"
-      ]
-    },
-    {
-      "topic": "will howard steelers",
-      "slug": "will-howard-steelers",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kanye west",
-      "slug": "kanye-west",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "49ers chiefs week 16 preview",
-      "slug": "49ers-chiefs-week-16-preview",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -241,11 +232,19 @@
       ]
     },
     {
-      "topic": "trabzonspor vs kocaelispor",
-      "slug": "trabzonspor-vs-kocaelispor",
-      "traffic": 500,
+      "topic": "barco",
+      "slug": "barco",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "GB"
+      ]
+    },
+    {
+      "topic": "hacker",
+      "slug": "hacker",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
