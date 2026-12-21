@@ -1,94 +1,147 @@
 {
-  "updated": "2026-12-21T22:01:35+00:00",
+  "updated": "2026-12-21T23:01:41+00:00",
   "items": [
     {
-      "topic": "kevin durant",
-      "slug": "kevin-durant",
-      "traffic": 5600,
-      "geos": [
-        "US",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "gpt ada openai",
-      "slug": "gpt-ada-openai",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "opus 5.6",
-      "slug": "opus-5-6",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "alysson",
-      "slug": "alysson",
-      "traffic": 1200,
+      "topic": "chelsea f.c. vs aston villa standings",
+      "slug": "chelsea-f-c-vs-aston-villa-standings",
+      "traffic": 12000,
       "geos": [
         "IN",
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "canada deposit insurance corporation",
-      "slug": "canada-deposit-insurance-corporation",
+      "topic": "richard portnow",
+      "slug": "richard-portnow",
+      "traffic": 5400,
+      "geos": [
+        "US",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "athletic bilbao vs real betis standings",
+      "slug": "athletic-bilbao-vs-real-betis-standings",
+      "traffic": 3400,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "chelsea vs aston villa",
+      "slug": "chelsea-vs-aston-villa",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "claude opus 5.6",
+      "slug": "claude-opus-5-6",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "s&p/tsx composite index",
+      "slug": "s-p-tsx-composite-index",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
+      "topic": "canada us trade deal",
+      "slug": "canada-us-trade-deal",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "chelsea vs aston villa",
-      "slug": "chelsea-vs-aston-villa",
-      "traffic": 2000,
+      "topic": "famalicão vs porto",
+      "slug": "famalicao-vs-porto",
+      "traffic": 900,
       "geos": [
-        "SG"
+        "IN",
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "danny welbeck",
-      "slug": "danny-welbeck",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "pl",
-      "slug": "pl",
+      "topic": "2026 boxing day substitute holiday",
+      "slug": "2026-boxing-day-substitute-holiday",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 600,
+      "topic": "nathan aspinall",
+      "slug": "nathan-aspinall",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "rashod bateman",
-      "slug": "rashod-bateman",
+      "topic": "athletic vs betis",
+      "slug": "athletic-vs-betis",
+      "traffic": 1100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kevin durant",
+      "slug": "kevin-durant",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "marlo thomas",
+      "slug": "marlo-thomas",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "phil mickelson",
+      "slug": "phil-mickelson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "boise state basketball",
+      "slug": "boise-state-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vanderbilt basketball",
+      "slug": "vanderbilt-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nascar",
+      "slug": "nascar",
       "traffic": 500,
       "geos": [
         "US"
@@ -103,145 +156,96 @@
       ]
     },
     {
-      "topic": "winter solstice",
-      "slug": "winter-solstice",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "emma paton",
-      "slug": "emma-paton",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gilded age",
-      "slug": "gilded-age",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "valentin barco",
-      "slug": "valentin-barco",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tyrone mings",
-      "slug": "tyrone-mings",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "famalicão vs porto",
-      "slug": "famalicao-vs-porto",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "canada us trade negotiations",
-      "slug": "canada-us-trade-negotiations",
+      "topic": "mackenzie scott",
+      "slug": "mackenzie-scott",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "premier league",
-      "slug": "premier-league",
+      "topic": "spacex",
+      "slug": "spacex",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "kirby smart",
-      "slug": "kirby-smart",
+      "topic": "daniel radcliffe",
+      "slug": "daniel-radcliffe",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cliff bleszinski",
-      "slug": "cliff-bleszinski",
+      "topic": "christmas eve supermoon",
+      "slug": "christmas-eve-supermoon",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jim hiller",
-      "slug": "jim-hiller",
+      "topic": "omarion miller",
+      "slug": "omarion-miller",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tulsa basketball",
-      "slug": "tulsa-basketball",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nvidia spacex anthropic stock outlook",
-      "slug": "nvidia-spacex-anthropic-stock-outlook",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rio ave f.c. vs benfica standings",
-      "slug": "rio-ave-f-c-vs-benfica-standings",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "athletic vs betis",
-      "slug": "athletic-vs-betis",
+      "topic": "ewon benedick",
+      "slug": "ewon-benedick",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "al-ittihad vs al-shabab",
-      "slug": "al-ittihad-vs-al-shabab",
+      "topic": "al-riyadh vs al hilal sfc standings",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "barco",
-      "slug": "barco",
+      "topic": "5",
+      "slug": "5",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "danny welbeck",
+      "slug": "danny-welbeck",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "porto fc",
+      "slug": "porto-fc",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hacker",
-      "slug": "hacker",
+      "topic": "rydz",
+      "slug": "rydz",
       "traffic": 200,
       "geos": [
         "GB"
