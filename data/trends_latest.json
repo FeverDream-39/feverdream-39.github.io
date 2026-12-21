@@ -1,119 +1,70 @@
 {
-  "updated": "2026-12-21T03:01:58+00:00",
+  "updated": "2026-12-21T04:01:39+00:00",
   "items": [
     {
-      "topic": "strait of hormuz",
-      "slug": "strait-of-hormuz",
-      "traffic": 5000,
+      "topic": "prince",
+      "slug": "prince",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "scarlett johansson",
-      "slug": "scarlett-johansson",
+      "topic": "colorado avalanche",
+      "slug": "colorado-avalanche",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nz vs aus test",
-      "slug": "nz-vs-aus-test",
-      "traffic": 2000,
+      "topic": "lance henriksen",
+      "slug": "lance-henriksen",
+      "traffic": 1500,
       "geos": [
-        "IN"
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "barry sanders",
+      "slug": "barry-sanders",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "norwegian cruise line",
+      "slug": "norwegian-cruise-line",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "bucks vs warriors",
       "slug": "bucks-vs-warriors",
-      "traffic": 1200,
+      "traffic": 1000,
       "geos": [
         "GB",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "abbas araghchi",
-      "slug": "abbas-araghchi",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jack campbell nfl",
-      "slug": "jack-campbell-nfl",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "fred warner",
-      "slug": "fred-warner",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gilded age cast",
-      "slug": "gilded-age-cast",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lions coach",
-      "slug": "lions-coach",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "udta teer",
-      "slug": "udta-teer",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "colin jost",
-      "slug": "colin-jost",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mers",
-      "slug": "mers",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "avengers doomsday 180 million debut",
-      "slug": "avengers-doomsday-180-million-debut",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "eurostar cyber attack",
-      "slug": "eurostar-cyber-attack",
+      "topic": "vikings vs lions",
+      "slug": "vikings-vs-lions",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -125,122 +76,174 @@
       ]
     },
     {
-      "topic": "malaysiakini",
-      "slug": "malaysiakini",
-      "traffic": 2000,
+      "topic": "clippers vs pacers",
+      "slug": "clippers-vs-pacers",
+      "traffic": 700,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "will reichard",
-      "slug": "will-reichard",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vikings vs lions",
-      "slug": "vikings-vs-lions",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pelicans vs spurs",
-      "slug": "pelicans-vs-spurs",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nep vs kuw",
-      "slug": "nep-vs-kuw",
-      "traffic": 500,
-      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "william and catherine christmas card",
-      "slug": "william-and-catherine-christmas-card",
-      "traffic": 500,
+      "topic": "gary trent jr.",
+      "slug": "gary-trent-jr",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "matt renshaw",
-      "slug": "matt-renshaw",
-      "traffic": 500,
+      "topic": "peter gallagher",
+      "slug": "peter-gallagher",
+      "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adam simpson",
-      "slug": "adam-simpson",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cold moon full moon",
-      "slug": "cold-moon-full-moon",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "airline",
-      "slug": "airline",
-      "traffic": 500,
-      "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
       "topic": "openai",
       "slug": "openai",
-      "traffic": 300,
+      "traffic": 600,
       "geos": [
-        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kelvin sheppard",
+      "slug": "kelvin-sheppard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nevada basketball",
+      "slug": "nevada-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "openai bsd conjecture",
+      "slug": "openai-bsd-conjecture",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "celtics vs pistons",
+      "slug": "celtics-vs-pistons",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "christmas",
+      "slug": "christmas",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "scorpio horoscope today",
+      "slug": "scorpio-horoscope-today",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nepal vs kuwait",
+      "slug": "nepal-vs-kuwait",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "stephen curry",
+      "slug": "stephen-curry",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "matthew hayden",
+      "slug": "matthew-hayden",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "serbia",
+      "slug": "serbia",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "immigration & checkpoints authority",
+      "slug": "immigration-checkpoints-authority",
+      "traffic": 500,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "walton goggins",
-      "slug": "walton-goggins",
+      "topic": "beyoncé",
+      "slug": "beyonce",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "utep basketball",
-      "slug": "utep-basketball",
+      "topic": "byron murphy",
+      "slug": "byron-murphy",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "root matches tendulkar test milestone",
-      "slug": "root-matches-tendulkar-test-milestone",
+      "topic": "taylor sheridan tulsa king spin-off",
+      "slug": "taylor-sheridan-tulsa-king-spin-off",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bursa malaysia",
+      "slug": "bursa-malaysia",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "imd",
+      "slug": "imd",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "china mers cases",
-      "slug": "china-mers-cases",
+      "topic": "carlsberg ipo",
+      "slug": "carlsberg-ipo",
       "traffic": 200,
       "geos": [
         "IN"
