@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:01:43+00:00",
+  "updated": "2026-12-21T19:01:41+00:00",
   "items": [
     {
       "topic": "melbourne stars vs brisbane heat standings",
@@ -10,78 +10,59 @@
       ]
     },
     {
-      "topic": "trabzonspor vs kocaelispor",
-      "slug": "trabzonspor-vs-kocaelispor",
-      "traffic": 4000,
+      "topic": "capitals vs maple leafs",
+      "slug": "capitals-vs-maple-leafs",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "open ai wedding",
+      "slug": "open-ai-wedding",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rio ave vs benfica",
+      "slug": "rio-ave-vs-benfica",
+      "traffic": 1400,
       "geos": [
         "IN",
         "CA",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al hilal sfc standings",
-      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
-      "traffic": 3200,
-      "geos": [
-        "US",
-        "IN",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "gerwyn price darts decision",
-      "slug": "gerwyn-price-darts-decision",
-      "traffic": 5000,
-      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "trump accounts for kids",
-      "slug": "trump-accounts-for-kids",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dax index",
-      "slug": "dax-index",
+      "topic": "mumbai city fc vs inter kashi",
+      "slug": "mumbai-city-fc-vs-inter-kashi",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sony playstation",
-      "slug": "sony-playstation",
+      "topic": "dr anjali malpani passes away",
+      "slug": "dr-anjali-malpani-passes-away",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "money",
-      "slug": "money",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "winter storm",
-      "slug": "winter-storm",
+      "topic": "capitals – maple leafs",
+      "slug": "capitals-maple-leafs",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "melbourne heatwave",
-      "slug": "melbourne-heatwave",
+      "topic": "breaking news",
+      "slug": "breaking-news",
       "traffic": 2000,
       "geos": [
         "AU"
@@ -96,16 +77,8 @@
       ]
     },
     {
-      "topic": "space x stock price",
-      "slug": "space-x-stock-price",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "capital one cars.com acquisition",
-      "slug": "capital-one-cars-com-acquisition",
+      "topic": "taika waititi",
+      "slug": "taika-waititi",
       "traffic": 1000,
       "geos": [
         "US"
@@ -120,30 +93,19 @@
       ]
     },
     {
-      "topic": "jamie laing",
-      "slug": "jamie-laing",
+      "topic": "n chandrasekaran",
+      "slug": "n-chandrasekaran",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kelvin fletcher",
+      "slug": "kelvin-fletcher",
       "traffic": 1000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "al-riyadh vs al-hilal",
-      "slug": "al-riyadh-vs-al-hilal",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "al-ittihad vs al-shabab",
-      "slug": "al-ittihad-vs-al-shabab",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "GB",
-        "MY"
       ]
     },
     {
@@ -155,8 +117,24 @@
       ]
     },
     {
-      "topic": "hubble exploding star photo",
-      "slug": "hubble-exploding-star-photo",
+      "topic": "isabel may",
+      "slug": "isabel-may",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "clavicular",
+      "slug": "clavicular",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jeff probst",
+      "slug": "jeff-probst",
       "traffic": 500,
       "geos": [
         "US"
@@ -171,43 +149,38 @@
       ]
     },
     {
-      "topic": "dr anjali malpani passes away",
-      "slug": "dr-anjali-malpani-passes-away",
-      "traffic": 500,
+      "topic": "al-riyadh vs al hilal sfc standings",
+      "slug": "al-riyadh-vs-al-hilal-sfc-standings",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "sukesh chandrasekhar",
-      "slug": "sukesh-chandrasekhar",
-      "traffic": 500,
+      "topic": "trabzonspor vs kocaelispor",
+      "slug": "trabzonspor-vs-kocaelispor",
+      "traffic": 600,
       "geos": [
-        "IN"
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "morgan barron",
-      "slug": "morgan-barron",
-      "traffic": 500,
+      "topic": "drone warfare",
+      "slug": "drone-warfare",
+      "traffic": 300,
       "geos": [
-        "CA"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "elena kagan",
-      "slug": "elena-kagan",
-      "traffic": 500,
+      "topic": "al-ittihad vs al-shabab",
+      "slug": "al-ittihad-vs-al-shabab",
+      "traffic": 400,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "a league",
-      "slug": "a-league",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "CA",
+        "MY"
       ]
     },
     {
@@ -219,35 +192,60 @@
       ]
     },
     {
-      "topic": "friday the 13th",
-      "slug": "friday-the-13th",
+      "topic": "chelsea vs aston villa",
+      "slug": "chelsea-vs-aston-villa",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "brittany mahomes",
+      "slug": "brittany-mahomes",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jenna bush hager holiday card",
-      "slug": "jenna-bush-hager-holiday-card",
+      "topic": "summer house trailer",
+      "slug": "summer-house-trailer",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "detroit mercy vs michigan",
-      "slug": "detroit-mercy-vs-michigan",
+      "topic": "usc upstate vs miami fl",
+      "slug": "usc-upstate-vs-miami-fl",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "elizabeth smart",
-      "slug": "elizabeth-smart",
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "dungeon crawler carl production update",
+      "slug": "dungeon-crawler-carl-production-update",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "corruption",
+      "slug": "corruption",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
