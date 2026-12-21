@@ -1,61 +1,37 @@
 {
-  "updated": "2026-12-21T08:01:38+00:00",
+  "updated": "2026-12-21T09:02:02+00:00",
   "items": [
+    {
+      "topic": "australia",
+      "slug": "australia",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "frankie valli",
+      "slug": "frankie-valli",
+      "traffic": 10200,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
     {
       "topic": "johor darul ta'zim f.c.",
       "slug": "johor-darul-ta-zim-f-c",
-      "traffic": 20000,
+      "traffic": 5000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "openai agents",
-      "slug": "openai-agents",
+      "topic": "ian smith cricket",
+      "slug": "ian-smith-cricket",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charmaine sheh",
-      "slug": "charmaine-sheh",
-      "traffic": 2500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "melbourne stars vs brisbane heat",
-      "slug": "melbourne-stars-vs-brisbane-heat",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "parliament winter session 2026",
-      "slug": "parliament-winter-session-2026",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "is today the shortest day of the year",
-      "slug": "is-today-the-shortest-day-of-the-year",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "minnesota vikings standings",
-      "slug": "minnesota-vikings-standings",
-      "traffic": 2000,
-      "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -75,52 +51,83 @@
       ]
     },
     {
-      "topic": "new straits times",
-      "slug": "new-straits-times",
-      "traffic": 2000,
+      "topic": "hang seng",
+      "slug": "hang-seng",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "openai wedding",
+      "slug": "openai-wedding",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "trent alexander-arnold replacement liverpool",
+      "slug": "trent-alexander-arnold-replacement-liverpool",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "delta goodrem",
+      "slug": "delta-goodrem",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "isaac heeney",
+      "slug": "isaac-heeney",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "marks and spencer",
+      "slug": "marks-and-spencer",
+      "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "christmas lights",
-      "slug": "christmas-lights",
-      "traffic": 600,
+      "topic": "mumbai indians jersey 2027",
+      "slug": "mumbai-indians-jersey-2027",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "sta vs hea",
-      "slug": "sta-vs-hea",
-      "traffic": 1000,
+      "topic": "peter siddle",
+      "slug": "peter-siddle",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "boxing day test",
-      "slug": "boxing-day-test",
-      "traffic": 1000,
+      "topic": "northern lights forecast",
+      "slug": "northern-lights-forecast",
+      "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "allegra spender capital gains tax",
-      "slug": "allegra-spender-capital-gains-tax",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael neser",
-      "slug": "michael-neser",
-      "traffic": 1000,
-      "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -142,18 +149,10 @@
     {
       "topic": "macarthur vs central coast mariners",
       "slug": "macarthur-vs-central-coast-mariners",
-      "traffic": 500,
+      "traffic": 300,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "carlos tevez",
-      "slug": "carlos-tevez",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
+        "IN",
+        "SG"
       ]
     },
     {
@@ -165,6 +164,22 @@
       ]
     },
     {
+      "topic": "trump immigration",
+      "slug": "trump-immigration",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kelsey mitchell",
+      "slug": "kelsey-mitchell",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "nvidia stock unusual market trend",
       "slug": "nvidia-stock-unusual-market-trend",
       "traffic": 200,
@@ -173,27 +188,19 @@
       ]
     },
     {
-      "topic": "remodeling",
-      "slug": "remodeling",
+      "topic": "invincible",
+      "slug": "invincible",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fresno weather",
-      "slug": "fresno-weather",
-      "traffic": 200,
+      "topic": "heo kyung hwan",
+      "slug": "heo-kyung-hwan",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "prisoners",
-      "slug": "prisoners",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -205,40 +212,32 @@
       ]
     },
     {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
+      "topic": "ular",
+      "slug": "ular",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "kuala terengganu phone scam pensioner",
-      "slug": "kuala-terengganu-phone-scam-pensioner",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "aus vs nz test live streaming",
-      "slug": "aus-vs-nz-test-live-streaming",
+      "topic": "glenn maxwell",
+      "slug": "glenn-maxwell",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "saransh jain",
-      "slug": "saransh-jain",
+      "topic": "delhi police",
+      "slug": "delhi-police",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "traffic enforcement camera",
-      "slug": "traffic-enforcement-camera",
+      "topic": "electric car",
+      "slug": "electric-car",
       "traffic": 200,
       "geos": [
         "GB"
