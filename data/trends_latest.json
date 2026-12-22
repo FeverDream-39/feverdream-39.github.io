@@ -1,25 +1,41 @@
 {
-  "updated": "2026-12-22T05:01:41+00:00",
+  "updated": "2026-12-22T06:01:39+00:00",
   "items": [
     {
-      "topic": "nfl playoff picture",
-      "slug": "nfl-playoff-picture",
-      "traffic": 20000,
+      "topic": "broncos schedule",
+      "slug": "broncos-schedule",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aj brown",
-      "slug": "aj-brown",
+      "topic": "steelers schedule",
+      "slug": "steelers-schedule",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "khaled nordin swearing-in absence",
+      "slug": "khaled-nordin-swearing-in-absence",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nuggets",
+      "slug": "nuggets",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bank of maharashtra share price",
-      "slug": "bank-of-maharashtra-share-price",
+      "topic": "taiwan index",
+      "slug": "taiwan-index",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -42,8 +58,8 @@
       ]
     },
     {
-      "topic": "nfl standings",
-      "slug": "nfl-standings",
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -58,19 +74,27 @@
       ]
     },
     {
-      "topic": "nfl week 16",
-      "slug": "nfl-week-16",
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "49ers vs chiefs",
-      "slug": "49ers-vs-chiefs",
+      "topic": "walker kessler",
+      "slug": "walker-kessler",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "israel protests netanyahu",
+      "slug": "israel-protests-netanyahu",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -78,16 +102,7 @@
       "slug": "lakers-vs-pacers",
       "traffic": 1000,
       "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "shah rukh khan",
-      "slug": "shah-rukh-khan",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -99,150 +114,134 @@
       ]
     },
     {
-      "topic": "spurs vs bucks",
-      "slug": "spurs-vs-bucks",
+      "topic": "boxing day test",
+      "slug": "boxing-day-test",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new england patriots standings",
+      "slug": "new-england-patriots-standings",
       "traffic": 700,
       "geos": [
-        "GB",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "chavalit yongchaiyudh",
+      "slug": "chavalit-yongchaiyudh",
+      "traffic": 1000,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "kansas city chiefs standings",
-      "slug": "kansas-city-chiefs-standings",
+      "topic": "circles.life m1 network outage",
+      "slug": "circles-life-m1-network-outage",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "woolworths news",
-      "slug": "woolworths-news",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "timberwolves vs suns",
-      "slug": "timberwolves-vs-suns",
-      "traffic": 500,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mahomes pass bounces kelce helmet",
-      "slug": "mahomes-pass-bounces-kelce-helmet",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iifl share price",
-      "slug": "iifl-share-price",
+      "topic": "jammu and kashmir",
+      "slug": "jammu-and-kashmir",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "israel protests netanyahu",
-      "slug": "israel-protests-netanyahu",
-      "traffic": 500,
+      "topic": "suspek",
+      "slug": "suspek",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "amanda bynes",
-      "slug": "amanda-bynes",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ben roberts-smith article removal order",
-      "slug": "ben-roberts-smith-article-removal-order",
+      "topic": "snezana wood christmas trip",
+      "slug": "snezana-wood-christmas-trip",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "tommy devito",
-      "slug": "tommy-devito",
+      "topic": "rba minutes interest rate outlook",
+      "slug": "rba-minutes-interest-rate-outlook",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "circles.life m1 network outage",
-      "slug": "circles-life-m1-network-outage",
+      "topic": "rui hachimura",
+      "slug": "rui-hachimura",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "corruption",
+      "slug": "corruption",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "cleveland browns schedule",
-      "slug": "cleveland-browns-schedule",
+      "topic": "jake laravia",
+      "slug": "jake-laravia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl wild card standings",
-      "slug": "nfl-wild-card-standings",
+      "topic": "keaton wagler",
+      "slug": "keaton-wagler",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "week 16 nfl schedule",
-      "slug": "week-16-nfl-schedule",
+      "topic": "pascal siakam",
+      "slug": "pascal-siakam",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "browns playoff chances",
-      "slug": "browns-playoff-chances",
+      "topic": "laker game",
+      "slug": "laker-game",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ralph fiennes",
-      "slug": "ralph-fiennes",
+      "topic": "javier bardem",
+      "slug": "javier-bardem",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "robin van persie",
-      "slug": "robin-van-persie",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
