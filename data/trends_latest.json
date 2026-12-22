@@ -1,124 +1,122 @@
 {
-  "updated": "2026-12-22T11:01:43+00:00",
+  "updated": "2026-12-22T12:01:36+00:00",
   "items": [
     {
-      "topic": "earthquake now",
-      "slug": "earthquake-now",
-      "traffic": 5000,
+      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
+      "traffic": 100700,
+      "geos": [
+        "IN",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "flood watch",
+      "slug": "flood-watch",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "earthquake",
-      "slug": "earthquake",
+      "topic": "is xbox down",
+      "slug": "is-xbox-down",
       "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia cyber attack",
-      "slug": "australia-cyber-attack",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "chiefs patriots early whistle",
-      "slug": "chiefs-patriots-early-whistle",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kelvin fletcher",
-      "slug": "kelvin-fletcher",
-      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "coal tariffs",
-      "slug": "coal-tariffs",
-      "traffic": 2000,
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 1900,
       "geos": [
-        "CA"
+        "US",
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
       "topic": "andy lau daughter at concert",
       "slug": "andy-lau-daughter-at-concert",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "johor singapore rail link pricing",
+      "slug": "johor-singapore-rail-link-pricing",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "chavalit yongchaiyudh",
-      "slug": "chavalit-yongchaiyudh",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "circles.life m1 network outage",
-      "slug": "circles-life-m1-network-outage",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "m5",
-      "slug": "m5",
+      "topic": "nick ferrari",
+      "slug": "nick-ferrari",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cholesterol",
-      "slug": "cholesterol",
+      "topic": "bushfire emergency warning",
+      "slug": "bushfire-emergency-warning",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "fire point",
-      "slug": "fire-point",
+      "topic": "xbox outage",
+      "slug": "xbox-outage",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "madison brooks",
-      "slug": "madison-brooks",
+      "topic": "dye and durham cyber attack",
+      "slug": "dye-and-durham-cyber-attack",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cuba",
+      "slug": "cuba",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "earthquake near me",
-      "slug": "earthquake-near-me",
-      "traffic": 500,
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "grand theft auto vi snow",
-      "slug": "grand-theft-auto-vi-snow",
+      "topic": "paul scholes",
+      "slug": "paul-scholes",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
+      ]
+    },
+    {
+      "topic": "passport",
+      "slug": "passport",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -130,6 +128,31 @@
       ]
     },
     {
+      "topic": "xbox",
+      "slug": "xbox",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "grab platform fee increase 2027",
+      "slug": "grab-platform-fee-increase-2027",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "flu season",
+      "slug": "flu-season",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "ticketmaster",
       "slug": "ticketmaster",
       "traffic": 500,
@@ -138,107 +161,91 @@
       ]
     },
     {
-      "topic": "corruption",
-      "slug": "corruption",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "earthquake today",
-      "slug": "earthquake-today",
+      "topic": "sunrise today",
+      "slug": "sunrise-today",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "earthquakes today",
-      "slug": "earthquakes-today",
+      "topic": "alan ritchson prime video viewership",
+      "slug": "alan-ritchson-prime-video-viewership",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aaron chia",
-      "slug": "aaron-chia",
+      "topic": "six flags",
+      "slug": "six-flags",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hujan",
+      "slug": "hujan",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "scoot",
-      "slug": "scoot",
-      "traffic": 500,
+      "topic": "ceo telangana",
+      "slug": "ceo-telangana",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "will best",
-      "slug": "will-best",
+      "topic": "airtel iptv",
+      "slug": "airtel-iptv",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "umar khalid",
+      "slug": "umar-khalid",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "full moon december 2026 astrology",
+      "slug": "full-moon-december-2026-astrology",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "loteria de navidad 2026",
-      "slug": "loteria-de-navidad-2026",
+      "topic": "last ps plus update 2026",
+      "slug": "last-ps-plus-update-2026",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "wales rugby online",
-      "slug": "wales-rugby-online",
+      "topic": "michael smith",
+      "slug": "michael-smith",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ryan giggs",
-      "slug": "ryan-giggs",
+      "topic": "anthony barry",
+      "slug": "anthony-barry",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "london marathon",
-      "slug": "london-marathon",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "apple",
-      "slug": "apple",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sony",
-      "slug": "sony",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
