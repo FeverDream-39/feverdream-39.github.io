@@ -1,20 +1,29 @@
 {
-  "updated": "2026-12-22T01:01:41+00:00",
+  "updated": "2026-12-22T02:01:45+00:00",
   "items": [
     {
-      "topic": "white",
-      "slug": "white",
-      "traffic": 50000,
+      "topic": "chiefs",
+      "slug": "chiefs",
+      "traffic": 100000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "robert downey jr",
-      "slug": "robert-downey-jr",
-      "traffic": 5000,
+      "topic": "taylor swift",
+      "slug": "taylor-swift",
+      "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "giannis antetokounmpo",
+      "slug": "giannis-antetokounmpo",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "AU"
       ]
     },
     {
@@ -26,74 +35,49 @@
       ]
     },
     {
-      "topic": "servicio de control de inmigración y aduanas",
-      "slug": "servicio-de-control-de-inmigracion-y-aduanas",
+      "topic": "isiah pacheco",
+      "slug": "isiah-pacheco",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "patriots vs chiefs",
-      "slug": "patriots-vs-chiefs",
+      "topic": "pats",
+      "slug": "pats",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "newfoundland winter storm road closures",
+      "slug": "newfoundland-winter-storm-road-closures",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "us canada trade deal",
-      "slug": "us-canada-trade-deal",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "rosa delauro",
-      "slug": "rosa-delauro",
+      "topic": "justin tucker",
+      "slug": "justin-tucker",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kim kardashian",
-      "slug": "kim-kardashian",
+      "topic": "mack hollins",
+      "slug": "mack-hollins",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chelsea f.c. vs aston villa standings",
-      "slug": "chelsea-f-c-vs-aston-villa-standings",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "sam konstas",
-      "slug": "sam-konstas",
+      "topic": "rhamondre stevenson",
+      "slug": "rhamondre-stevenson",
       "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "gta vi game",
-      "slug": "gta-vi-game",
-      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -101,98 +85,110 @@
     {
       "topic": "umno",
       "slug": "umno",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "epl",
-      "slug": "epl",
-      "traffic": 1000,
+      "topic": "opus 5.6",
+      "slug": "opus-5-6",
+      "traffic": 1200,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "athletic bilbao vs real betis standings",
-      "slug": "athletic-bilbao-vs-real-betis-standings",
-      "traffic": 1000,
-      "geos": [
+        "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "chiefs vs patriots",
+      "slug": "chiefs-vs-patriots",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hornets vs 76ers",
+      "slug": "hornets-vs-76ers",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "george karlaftis",
+      "slug": "george-karlaftis",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
       "topic": "ailee",
       "slug": "ailee",
-      "traffic": 400,
+      "traffic": 700,
       "geos": [
-        "US",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "bucks vs spurs",
-      "slug": "bucks-vs-spurs",
-      "traffic": 500,
+      "topic": "amanda bynes",
+      "slug": "amanda-bynes",
+      "traffic": 400,
       "geos": [
-        "CA"
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "spurs vs bucks",
-      "slug": "spurs-vs-bucks",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "heat vs bulls",
-      "slug": "heat-vs-bulls",
+      "topic": "cyclone",
+      "slug": "cyclone",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "claude",
-      "slug": "claude",
+      "topic": "manchester city f.c.",
+      "slug": "manchester-city-f-c",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nfl schedule this week",
+      "slug": "nfl-schedule-this-week",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mers virus china",
+      "slug": "mers-virus-china",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "bronny james",
-      "slug": "bronny-james",
-      "traffic": 200,
+      "topic": "rakyat malaysia",
+      "slug": "rakyat-malaysia",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "magic johnson",
-      "slug": "magic-johnson",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "knights of the old republic leak",
-      "slug": "knights-of-the-old-republic-leak",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jeopardy",
-      "slug": "jeopardy",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -204,27 +200,11 @@
       ]
     },
     {
-      "topic": "al-ittihad club vs al shabab fc standings",
-      "slug": "al-ittihad-club-vs-al-shabab-fc-standings",
+      "topic": "vaksin",
+      "slug": "vaksin",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "klasemen chelsea vs aston villa",
-      "slug": "klasemen-chelsea-vs-aston-villa",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "prajavani paper",
-      "slug": "prajavani-paper",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     },
     {
@@ -236,11 +216,35 @@
       ]
     },
     {
-      "topic": "hornets vs 76ers",
-      "slug": "hornets-vs-76ers",
+      "topic": "cavaliers vs knicks",
+      "slug": "cavaliers-vs-knicks",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "tommy devito",
+      "slug": "tommy-devito",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kuwait",
+      "slug": "kuwait",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "travis kelce",
+      "slug": "travis-kelce",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
