@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-22T08:01:52+00:00",
+  "updated": "2026-12-22T09:01:42+00:00",
   "items": [
-    {
-      "topic": "south australia",
-      "slug": "south-australia",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
     {
       "topic": "minister",
       "slug": "minister",
@@ -34,11 +26,28 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
+      "topic": "sensex nifty stock market",
+      "slug": "sensex-nifty-stock-market",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
+      ]
+    },
+    {
+      "topic": "josh brown",
+      "slug": "josh-brown",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "coal tariffs",
+      "slug": "coal-tariffs",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -58,11 +67,27 @@
       ]
     },
     {
-      "topic": "snap",
-      "slug": "snap",
+      "topic": "charlie kirk",
+      "slug": "charlie-kirk",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "andy lau daughter at concert",
+      "slug": "andy-lau-daughter-at-concert",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "chavalit yongchaiyudh",
+      "slug": "chavalit-yongchaiyudh",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -74,35 +99,28 @@
       ]
     },
     {
-      "topic": "storm diane spain",
-      "slug": "storm-diane-spain",
-      "traffic": 1000,
+      "topic": "fahrin ahmad",
+      "slug": "fahrin-ahmad",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "coal tariffs",
-      "slug": "coal-tariffs",
-      "traffic": 1000,
+      "topic": "melbourne renegades vs sydney sixers match scorecard",
+      "slug": "melbourne-renegades-vs-sydney-sixers-match-scorecard",
+      "traffic": 700,
       "geos": [
-        "CA"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "andy lau daughter at concert",
-      "slug": "andy-lau-daughter-at-concert",
+      "topic": "ren vs six",
+      "slug": "ren-vs-six",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "chavalit yongchaiyudh",
-      "slug": "chavalit-yongchaiyudh",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
@@ -123,36 +141,35 @@
       ]
     },
     {
-      "topic": "गोलमाल 5",
-      "slug": "5",
+      "topic": "jonny bairstow",
+      "slug": "jonny-bairstow",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "thailand vs philippines",
-      "slug": "thailand-vs-philippines",
+      "topic": "netanyahu iran strike",
+      "slug": "netanyahu-iran-strike",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "suspek",
-      "slug": "suspek",
+      "topic": "when is the winter solstice 2026",
+      "slug": "when-is-the-winter-solstice-2026",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jalil elías",
+      "slug": "jalil-elias",
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "ren vs six",
-      "slug": "ren-vs-six",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "AU"
       ]
     },
     {
@@ -164,25 +181,49 @@
       ]
     },
     {
-      "topic": "sony",
-      "slug": "sony",
+      "topic": "full moon december 2026",
+      "slug": "full-moon-december-2026",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "madison brooks",
-      "slug": "madison-brooks",
-      "traffic": 300,
+      "topic": "fraser mcgurk",
+      "slug": "fraser-mcgurk",
+      "traffic": 500,
       "geos": [
-        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "palau",
+      "slug": "palau",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "snap",
+      "slug": "snap",
+      "traffic": 200,
+      "geos": [
+        "US",
         "GB"
       ]
     },
     {
       "topic": "corruption",
       "slug": "corruption",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "travel visa",
+      "slug": "travel-visa",
       "traffic": 500,
       "geos": [
         "SG"
@@ -197,51 +238,11 @@
       ]
     },
     {
-      "topic": "stan lee",
-      "slug": "stan-lee",
+      "topic": "justicia",
+      "slug": "justicia",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "hayley atwell",
-      "slug": "hayley-atwell",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sasha obama",
-      "slug": "sasha-obama",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fahrin ahmad",
-      "slug": "fahrin-ahmad",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jalil elías",
-      "slug": "jalil-elias",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jude bellingham",
-      "slug": "jude-bellingham",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
