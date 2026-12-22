@@ -1,101 +1,132 @@
 {
-  "updated": "2026-12-22T04:01:53+00:00",
+  "updated": "2026-12-22T05:01:41+00:00",
   "items": [
     {
-      "topic": "canada banks cyber attacks",
-      "slug": "canada-banks-cyber-attacks",
-      "traffic": 5000,
+      "topic": "nfl playoff picture",
+      "slug": "nfl-playoff-picture",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "chicago bulls vs miami heat",
-      "slug": "chicago-bulls-vs-miami-heat",
+      "topic": "aj brown",
+      "slug": "aj-brown",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "portland trail blazers vs brooklyn nets",
-      "slug": "portland-trail-blazers-vs-brooklyn-nets",
+      "topic": "bank of maharashtra share price",
+      "slug": "bank-of-maharashtra-share-price",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "hmrc data breach",
-      "slug": "hmrc-data-breach",
+      "topic": "arsenal transfer news",
+      "slug": "arsenal-transfer-news",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 1200,
+      "topic": "hmrc hacked",
+      "slug": "hmrc-hacked",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "nfl standings",
+      "slug": "nfl-standings",
+      "traffic": 2000,
+      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "umno withdraw support",
-      "slug": "umno-withdraw-support",
+      "topic": "greenland",
+      "slug": "greenland",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "CA"
+      ]
+    },
+    {
+      "topic": "nfl week 16",
+      "slug": "nfl-week-16",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "49ers vs chiefs",
+      "slug": "49ers-vs-chiefs",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "lakers vs pacers",
       "slug": "lakers-vs-pacers",
-      "traffic": 900,
+      "traffic": 1000,
       "geos": [
         "GB",
-        "SG",
+        "SG"
+      ]
+    },
+    {
+      "topic": "shah rukh khan",
+      "slug": "shah-rukh-khan",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
+      "traffic": 2000,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "the rookie north",
-      "slug": "the-rookie-north",
-      "traffic": 500,
+      "topic": "spurs vs bucks",
+      "slug": "spurs-vs-bucks",
+      "traffic": 700,
       "geos": [
-        "US"
+        "GB",
+        "SG"
       ]
     },
     {
-      "topic": "mn timberwolves",
-      "slug": "mn-timberwolves",
-      "traffic": 500,
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "robert spillane",
-      "slug": "robert-spillane",
-      "traffic": 500,
+      "topic": "woolworths news",
+      "slug": "woolworths-news",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "danny ramirez",
-      "slug": "danny-ramirez",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "AU"
       ]
     },
     {
       "topic": "timberwolves vs suns",
       "slug": "timberwolves-vs-suns",
-      "traffic": 400,
+      "traffic": 500,
       "geos": [
         "GB",
         "SG",
@@ -103,18 +134,16 @@
       ]
     },
     {
-      "topic": "heat vs bulls",
-      "slug": "heat-vs-bulls",
-      "traffic": 400,
+      "topic": "mahomes pass bounces kelce helmet",
+      "slug": "mahomes-pass-bounces-kelce-helmet",
+      "traffic": 500,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "weather srinagar",
-      "slug": "weather-srinagar",
+      "topic": "iifl share price",
+      "slug": "iifl-share-price",
       "traffic": 500,
       "geos": [
         "IN"
@@ -137,67 +166,64 @@
       ]
     },
     {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
+      "topic": "ben roberts-smith article removal order",
+      "slug": "ben-roberts-smith-article-removal-order",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ato illicit cigarette raid",
-      "slug": "ato-illicit-cigarette-raid",
+      "topic": "tommy devito",
+      "slug": "tommy-devito",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "spurs vs bucks",
-      "slug": "spurs-vs-bucks",
-      "traffic": 300,
+      "topic": "circles.life m1 network outage",
+      "slug": "circles-life-m1-network-outage",
+      "traffic": 500,
       "geos": [
-        "GB",
         "SG"
       ]
     },
     {
-      "topic": "norman powell",
-      "slug": "norman-powell",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "canada",
-      "slug": "canada",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "dianna russini",
-      "slug": "dianna-russini",
+      "topic": "cleveland browns schedule",
+      "slug": "cleveland-browns-schedule",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tyrus",
-      "slug": "tyrus",
+      "topic": "nfl wild card standings",
+      "slug": "nfl-wild-card-standings",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chief",
-      "slug": "chief",
+      "topic": "week 16 nfl schedule",
+      "slug": "week-16-nfl-schedule",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "browns playoff chances",
+      "slug": "browns-playoff-chances",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ralph fiennes",
+      "slug": "ralph-fiennes",
       "traffic": 200,
       "geos": [
         "US"
@@ -212,43 +238,11 @@
       ]
     },
     {
-      "topic": "cat · 2026",
-      "slug": "cat-2026",
-      "traffic": 200,
+      "topic": "robin van persie",
+      "slug": "robin-van-persie",
+      "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "anjali labtech ipo",
-      "slug": "anjali-labtech-ipo",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "foreigners banned protesting state projects",
-      "slug": "foreigners-banned-protesting-state-projects",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ramadan 2027",
-      "slug": "ramadan-2027",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chiefs",
-      "slug": "chiefs",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "MY"
       ]
     }
   ]
