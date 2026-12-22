@@ -1,46 +1,6 @@
 {
-  "updated": "2026-12-22T22:01:42+00:00",
+  "updated": "2026-12-22T23:01:49+00:00",
   "items": [
-    {
-      "topic": "joe buck",
-      "slug": "joe-buck",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gian van veen",
-      "slug": "gian-van-veen",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "henry coates",
-      "slug": "henry-coates",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "banks cyberattacks",
-      "slug": "banks-cyberattacks",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jerry o connell",
-      "slug": "jerry-o-connell",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
@@ -50,59 +10,65 @@
       ]
     },
     {
-      "topic": "van veen darts",
-      "slug": "van-veen-darts",
-      "traffic": 5000,
+      "topic": "weather forecast",
+      "slug": "weather-forecast",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "december cold moon supermoon",
+      "slug": "december-cold-moon-supermoon",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ross smith",
+      "slug": "ross-smith",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jared goff",
-      "slug": "jared-goff",
+      "topic": "dune",
+      "slug": "dune",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "banks cyber attacks",
-      "slug": "banks-cyber-attacks",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "binghamton vs syracuse",
-      "slug": "binghamton-vs-syracuse",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "GB"
       ]
     },
     {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 1500,
+      "traffic": 2500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
-      "traffic": 800,
+      "topic": "gta 6 story expansion rumors",
+      "slug": "gta-6-story-expansion-rumors",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "CA",
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "dune",
-      "slug": "dune",
+      "topic": "rob owen",
+      "slug": "rob-owen",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -120,57 +86,41 @@
     {
       "topic": "bam margera",
       "slug": "bam-margera",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nc central vs south carolina",
-      "slug": "nc-central-vs-south-carolina",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "uc riverside vs ucla",
-      "slug": "uc-riverside-vs-ucla",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dynamo",
-      "slug": "dynamo",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "klasemen persijap vs persija jakarta",
-      "slug": "klasemen-persijap-vs-persija-jakarta",
       "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jennifer lawrence",
-      "slug": "jennifer-lawrence",
-      "traffic": 500,
-      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "hockey canada jerseys",
-      "slug": "hockey-canada-jerseys",
+      "topic": "tony stewart",
+      "slug": "tony-stewart",
       "traffic": 500,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "is curry playing tonight",
+      "slug": "is-curry-playing-tonight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cooper flagg stats",
+      "slug": "cooper-flagg-stats",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -182,40 +132,57 @@
       ]
     },
     {
-      "topic": "pensioner",
-      "slug": "pensioner",
+      "topic": "liverpool f.c.",
+      "slug": "liverpool-f-c",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "zheng geping",
+      "slug": "zheng-geping",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "stony brook basketball",
-      "slug": "stony-brook-basketball",
+      "topic": "jon horst",
+      "slug": "jon-horst",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "liga portugal",
-      "slug": "liga-portugal",
+      "topic": "50 cent",
+      "slug": "50-cent",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "derrick rose",
-      "slug": "derrick-rose",
+      "topic": "ole miss basketball",
+      "slug": "ole-miss-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
-      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "topic": "nick folk",
+      "slug": "nick-folk",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sporting vs estoril",
+      "slug": "sporting-vs-estoril",
       "traffic": 200,
       "geos": [
         "IN"
@@ -238,11 +205,43 @@
       ]
     },
     {
-      "topic": "ross smith",
-      "slug": "ross-smith",
+      "topic": "ebola",
+      "slug": "ebola",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "matthew macfadyen",
+      "slug": "matthew-macfadyen",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "brittany bell",
+      "slug": "brittany-bell",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "robert bell",
+      "slug": "robert-bell",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "avengers doomsday audience scores drop",
+      "slug": "avengers-doomsday-audience-scores-drop",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
