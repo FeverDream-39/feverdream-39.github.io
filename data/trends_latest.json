@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:01:48+00:00",
+  "updated": "2026-12-22T18:01:46+00:00",
   "items": [
     {
       "topic": "india women's national cricket team vs south africa women's national cricket team",
@@ -20,29 +20,52 @@
       ]
     },
     {
-      "topic": "patriots veteran hurt kansas city",
-      "slug": "patriots-veteran-hurt-kansas-city",
+      "topic": "mufg ipo allotment status",
+      "slug": "mufg-ipo-allotment-status",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mc stan bigg boss winner",
+      "slug": "mc-stan-bigg-boss-winner",
       "traffic": 5000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
       "topic": "naman dhir",
       "slug": "naman-dhir",
-      "traffic": 2500,
+      "traffic": 1500,
       "geos": [
         "US",
-        "CA",
+        "CA"
+      ]
+    },
+    {
+      "topic": "winter storms us",
+      "slug": "winter-storms-us",
+      "traffic": 2000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mufg ipo allotment status",
-      "slug": "mufg-ipo-allotment-status",
+      "topic": "jamie laing",
+      "slug": "jamie-laing",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "cheap christmas vegetables supermarket backlash",
+      "slug": "cheap-christmas-vegetables-supermarket-backlash",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -55,32 +78,24 @@
       ]
     },
     {
-      "topic": "iran attacks",
-      "slug": "iran-attacks",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "steve smith mitchell marsh psl",
-      "slug": "steve-smith-mitchell-marsh-psl",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nvidia news",
-      "slug": "nvidia-news",
+      "topic": "nolan wells",
+      "slug": "nolan-wells",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "maradona",
-      "slug": "maradona",
+      "topic": "mario craver",
+      "slug": "mario-craver",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "daniel jones",
+      "slug": "daniel-jones",
       "traffic": 1000,
       "geos": [
         "US"
@@ -95,19 +110,12 @@
       ]
     },
     {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
-      "traffic": 1000,
+      "topic": "sam kerr",
+      "slug": "sam-kerr",
+      "traffic": 700,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jim hiller tenure maple leafs",
-      "slug": "jim-hiller-tenure-maple-leafs",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "US",
+        "AU"
       ]
     },
     {
@@ -129,67 +137,51 @@
       ]
     },
     {
-      "topic": "nolan wells",
-      "slug": "nolan-wells",
+      "topic": "fenerbahçe - 24 erzincanspor",
+      "slug": "fenerbahce-24-erzincanspor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mario craver",
-      "slug": "mario-craver",
+      "topic": "coastal carolina basketball",
+      "slug": "coastal-carolina-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "daniel jones",
-      "slug": "daniel-jones",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "diego maradona",
-      "slug": "diego-maradona",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "xavier miles",
-      "slug": "xavier-miles",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mc stan bigg boss winner",
-      "slug": "mc-stan-bigg-boss-winner",
+      "topic": "bigg boss double trouble winner",
+      "slug": "bigg-boss-double-trouble-winner",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "andrew mountbatten-windsor",
-      "slug": "andrew-mountbatten-windsor",
+      "topic": "green card",
+      "slug": "green-card",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "pengerusi",
-      "slug": "pengerusi",
-      "traffic": 1000,
+      "topic": "northern lights",
+      "slug": "northern-lights",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "nicole kidman",
+      "slug": "nicole-kidman",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -201,11 +193,19 @@
       ]
     },
     {
-      "topic": "smriti mandhana",
-      "slug": "smriti-mandhana",
+      "topic": "kematian",
+      "slug": "kematian",
       "traffic": 1000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "panne xbox live",
+      "slug": "panne-xbox-live",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -225,28 +225,27 @@
       ]
     },
     {
-      "topic": "abhishek sharma",
-      "slug": "abhishek-sharma",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "russian ukraine war",
-      "slug": "russian-ukraine-war",
+      "topic": "artificial intelligence financial institution hacks",
+      "slug": "artificial-intelligence-financial-institution-hacks",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "liu wai-hung",
-      "slug": "liu-wai-hung",
-      "traffic": 500,
+      "topic": "brad idzik",
+      "slug": "brad-idzik",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "james vowles",
+      "slug": "james-vowles",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
