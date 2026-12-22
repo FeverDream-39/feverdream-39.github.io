@@ -1,90 +1,65 @@
 {
-  "updated": "2026-12-22T02:01:45+00:00",
+  "updated": "2026-12-22T03:02:04+00:00",
   "items": [
     {
-      "topic": "chiefs",
-      "slug": "chiefs",
-      "traffic": 100000,
+      "topic": "nuggets vs clippers",
+      "slug": "nuggets-vs-clippers",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "taylor swift",
-      "slug": "taylor-swift",
-      "traffic": 10000,
+      "topic": "ja morant",
+      "slug": "ja-morant",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "giannis antetokounmpo",
-      "slug": "giannis-antetokounmpo",
-      "traffic": 2200,
+      "topic": "fred warner",
+      "slug": "fred-warner",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "US"
+      ]
+    },
+    {
+      "topic": "flyers",
+      "slug": "flyers",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "andy reid",
+      "slug": "andy-reid",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather jammu",
+      "slug": "weather-jammu",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "steve smith",
+      "slug": "steve-smith",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "chelsea vs aston villa",
-      "slug": "chelsea-vs-aston-villa",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "isiah pacheco",
-      "slug": "isiah-pacheco",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pats",
-      "slug": "pats",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "newfoundland winter storm road closures",
-      "slug": "newfoundland-winter-storm-road-closures",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "justin tucker",
-      "slug": "justin-tucker",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mack hollins",
-      "slug": "mack-hollins",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rhamondre stevenson",
-      "slug": "rhamondre-stevenson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
+      "topic": "umno withdraw support",
+      "slug": "umno-withdraw-support",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -93,74 +68,118 @@
     {
       "topic": "opus 5.6",
       "slug": "opus-5-6",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "chiefs vs patriots",
-      "slug": "chiefs-vs-patriots",
+      "topic": "lakers vs pacers",
+      "slug": "lakers-vs-pacers",
+      "traffic": 900,
+      "geos": [
+        "IN",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ailee",
+      "slug": "ailee",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hmrc data breach",
+      "slug": "hmrc-data-breach",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hornets vs 76ers",
-      "slug": "hornets-vs-76ers",
+      "topic": "spider-man: brand new day",
+      "slug": "spider-man-brand-new-day",
       "traffic": 600,
       "geos": [
+        "AU",
         "GB",
         "MY"
       ]
     },
     {
-      "topic": "george karlaftis",
-      "slug": "george-karlaftis",
+      "topic": "pacers vs lakers",
+      "slug": "pacers-vs-lakers",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "thor loki after avengers doomsday",
+      "slug": "thor-loki-after-avengers-doomsday",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 1000,
+      "topic": "chris jones",
+      "slug": "chris-jones",
+      "traffic": 500,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 400,
+      "geos": [
+        "IN",
         "SG"
       ]
     },
     {
-      "topic": "ailee",
-      "slug": "ailee",
-      "traffic": 700,
+      "topic": "hurricanes vs golden knights",
+      "slug": "hurricanes-vs-golden-knights",
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "amanda bynes",
-      "slug": "amanda-bynes",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "cyclone",
-      "slug": "cyclone",
+      "topic": "kansas city chiefs vs new england patriots",
+      "slug": "kansas-city-chiefs-vs-new-england-patriots",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "manchester city f.c.",
-      "slug": "manchester-city-f-c",
+      "topic": "spurs vs bucks",
+      "slug": "spurs-vs-bucks",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "hornets vs 76ers",
+      "slug": "hornets-vs-76ers",
       "traffic": 400,
       "geos": [
         "SG",
@@ -168,8 +187,32 @@
       ]
     },
     {
-      "topic": "nfl schedule this week",
-      "slug": "nfl-schedule-this-week",
+      "topic": "manchester city f.c.",
+      "slug": "manchester-city-f-c",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ja morant injury",
+      "slug": "ja-morant-injury",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "magic",
+      "slug": "magic",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "corey kiner",
+      "slug": "corey-kiner",
       "traffic": 200,
       "geos": [
         "US"
@@ -184,67 +227,28 @@
       ]
     },
     {
-      "topic": "rakyat malaysia",
-      "slug": "rakyat-malaysia",
-      "traffic": 500,
+      "topic": "canada",
+      "slug": "canada",
+      "traffic": 300,
       "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "fraud",
-      "slug": "fraud",
-      "traffic": 500,
+      "topic": "today special",
+      "slug": "today-special",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "vaksin",
-      "slug": "vaksin",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "israel netanyahu",
-      "slug": "israel-netanyahu",
+      "topic": "ramadan 2027",
+      "slug": "ramadan-2027",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "cavaliers vs knicks",
-      "slug": "cavaliers-vs-knicks",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tommy devito",
-      "slug": "tommy-devito",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kuwait",
-      "slug": "kuwait",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "travis kelce",
-      "slug": "travis-kelce",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
