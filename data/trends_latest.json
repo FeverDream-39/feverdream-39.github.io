@@ -1,86 +1,57 @@
 {
-  "updated": "2026-12-22T16:02:07+00:00",
+  "updated": "2026-12-22T17:01:48+00:00",
   "items": [
+    {
+      "topic": "india women's national cricket team vs south africa women's national cricket team",
+      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
+      "traffic": 200500,
+      "geos": [
+        "IN",
+        "SG"
+      ]
+    },
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
       "traffic": 20000,
       "geos": [
-        "SG",
-        "MY"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "dasun shanaka",
-      "slug": "dasun-shanaka",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sl vs ind",
-      "slug": "sl-vs-ind",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "harmanpreet kaur",
-      "slug": "harmanpreet-kaur",
+      "topic": "patriots veteran hurt kansas city",
+      "slug": "patriots-veteran-hurt-kansas-city",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "william, prince of wales",
-      "slug": "william-prince-of-wales",
-      "traffic": 3000,
+      "topic": "naman dhir",
+      "slug": "naman-dhir",
+      "traffic": 2500,
       "geos": [
         "US",
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "woolworths billion dollar cyber loss",
-      "slug": "woolworths-billion-dollar-cyber-loss",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "launceston fire",
-      "slug": "launceston-fire",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "live cricket match today",
-      "slug": "live-cricket-match-today",
+      "topic": "mufg ipo allotment status",
+      "slug": "mufg-ipo-allotment-status",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "grand theft auto vi",
-      "slug": "grand-theft-auto-vi",
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
       "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "coinbase",
-      "slug": "coinbase",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "AU",
+        "SG"
       ]
     },
     {
@@ -92,43 +63,51 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
+      "topic": "steve smith mitchell marsh psl",
+      "slug": "steve-smith-mitchell-marsh-psl",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nvidia news",
+      "slug": "nvidia-news",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "carlsberg ipo",
-      "slug": "carlsberg-ipo",
+      "topic": "maradona",
+      "slug": "maradona",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "juhi bhatt",
-      "slug": "juhi-bhatt",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "iran news",
-      "slug": "iran-news",
+      "topic": "bridge strikes before holiday truce",
+      "slug": "bridge-strikes-before-holiday-truce",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "stephen bunting",
+      "slug": "stephen-bunting",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jim hiller tenure maple leafs",
+      "slug": "jim-hiller-tenure-maple-leafs",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -150,51 +129,67 @@
       ]
     },
     {
-      "topic": "stock market futures",
-      "slug": "stock-market-futures",
+      "topic": "nolan wells",
+      "slug": "nolan-wells",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aikman espn crew exchange",
-      "slug": "aikman-espn-crew-exchange",
+      "topic": "mario craver",
+      "slug": "mario-craver",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 1000,
+      "topic": "daniel jones",
+      "slug": "daniel-jones",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "grab platform fee increase 2027",
-      "slug": "grab-platform-fee-increase-2027",
-      "traffic": 1000,
+      "topic": "diego maradona",
+      "slug": "diego-maradona",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "james vowles",
-      "slug": "james-vowles",
+      "topic": "xavier miles",
+      "slug": "xavier-miles",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mc stan bigg boss winner",
+      "slug": "mc-stan-bigg-boss-winner",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "andrew mountbatten-windsor",
+      "slug": "andrew-mountbatten-windsor",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "justin hood",
-      "slug": "justin-hood",
-      "traffic": 500,
+      "topic": "pengerusi",
+      "slug": "pengerusi",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -206,19 +201,11 @@
       ]
     },
     {
-      "topic": "employees provident fund",
-      "slug": "employees-provident-fund",
+      "topic": "smriti mandhana",
+      "slug": "smriti-mandhana",
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "jim hiller tenure maple leafs",
-      "slug": "jim-hiller-tenure-maple-leafs",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -238,11 +225,28 @@
       ]
     },
     {
-      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
+      "topic": "abhishek sharma",
+      "slug": "abhishek-sharma",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "russian ukraine war",
+      "slug": "russian-ukraine-war",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "liu wai-hung",
+      "slug": "liu-wai-hung",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     }
   ]
