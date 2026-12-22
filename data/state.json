@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/india-vs-south-africa/",
+    "https://feverdream-39.github.io/sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s/"
+  ],
   "daily": {
-    "2026-12-22": 17
+    "2026-12-22": 19
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

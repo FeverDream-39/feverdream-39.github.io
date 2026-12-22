@@ -1,65 +1,57 @@
 {
-  "updated": "2026-12-22T13:01:43+00:00",
+  "updated": "2026-12-22T14:01:49+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 200000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team players",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-players",
-      "traffic": 20200,
+      "topic": "sri lanka vs india",
+      "slug": "sri-lanka-vs-india",
+      "traffic": 1005000,
       "geos": [
         "IN",
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "clima",
-      "slug": "clima",
-      "traffic": 20000,
+      "topic": "sl vs ind",
+      "slug": "sl-vs-ind",
+      "traffic": 15000,
       "geos": [
-        "US"
+        "US",
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "archie self prize money purchase",
-      "slug": "archie-self-prize-money-purchase",
-      "traffic": 20000,
+      "topic": "bengaluru fc vs punjab fc standings",
+      "slug": "bengaluru-fc-vs-punjab-fc-standings",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 5000,
+      "traffic": 4000,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 1500,
+      "topic": "xbox outage",
+      "slug": "xbox-outage",
+      "traffic": 5000,
       "geos": [
-        "AU",
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "xbox outage",
-      "slug": "xbox-outage",
-      "traffic": 2000,
+      "topic": "sri lanka national cricket team vs india national cricket team match scorecard",
+      "slug": "sri-lanka-national-cricket-team-vs-india-national-cricket-team-match-s",
+      "traffic": 5000,
       "geos": [
-        "AU"
+        "MY"
       ]
     },
     {
@@ -71,56 +63,24 @@
       ]
     },
     {
-      "topic": "nadine de klerk",
-      "slug": "nadine-de-klerk",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "your first home scheme register",
-      "slug": "your-first-home-scheme-register",
+      "topic": "carrot",
+      "slug": "carrot",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mayat",
-      "slug": "mayat",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "xbox server status",
-      "slug": "xbox-server-status",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dye and durham cyber attack",
-      "slug": "dye-and-durham-cyber-attack",
+      "topic": "roblox",
+      "slug": "roblox",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "mcentee",
-      "slug": "mcentee",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "roller coaster",
-      "slug": "roller-coaster",
+      "topic": "nancy mace",
+      "slug": "nancy-mace",
       "traffic": 500,
       "geos": [
         "US"
@@ -135,73 +95,48 @@
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 700,
+      "topic": "flu season",
+      "slug": "flu-season",
+      "traffic": 1000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "ps6 release date",
-      "slug": "ps6-release-date",
+      "topic": "dafabet",
+      "slug": "dafabet",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "avengers doomsday post credits scene",
+      "slug": "avengers-doomsday-post-credits-scene",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "pengasas emas sri semantan",
-      "slug": "pengasas-emas-sri-semantan",
-      "traffic": 1000,
+      "topic": "immigration rules",
+      "slug": "immigration-rules",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "hujan",
-      "slug": "hujan",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "cpp payment dates 2027",
-      "slug": "cpp-payment-dates-2027",
+      "topic": "kuwait attack",
+      "slug": "kuwait-attack",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mers virus",
-      "slug": "mers-virus",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "roblox",
-      "slug": "roblox",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "iran news al jazeera",
-      "slug": "iran-news-al-jazeera",
+      "topic": "steve smith mitchell marsh psl",
+      "slug": "steve-smith-mitchell-marsh-psl",
       "traffic": 500,
       "geos": [
         "AU"
@@ -216,14 +151,6 @@
       ]
     },
     {
-      "topic": "flu season",
-      "slug": "flu-season",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "ticketmaster",
       "slug": "ticketmaster",
       "traffic": 500,
@@ -232,19 +159,91 @@
       ]
     },
     {
-      "topic": "bill gates",
-      "slug": "bill-gates",
+      "topic": "dacre montgomery",
+      "slug": "dacre-montgomery",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "manuel rocha",
-      "slug": "manuel-rocha",
+      "topic": "tadej pogačar",
+      "slug": "tadej-pogacar",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "widows bay",
+      "slug": "widows-bay",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nintendo direct",
+      "slug": "nintendo-direct",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mpox",
+      "slug": "mpox",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nvidia one year stock projection",
+      "slug": "nvidia-one-year-stock-projection",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "employees provident fund",
+      "slug": "employees-provident-fund",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tunku besar tampin",
+      "slug": "tunku-besar-tampin",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "persijap vs persija jakarta",
+      "slug": "persijap-vs-persija-jakarta",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "virat kohli anushka sharma",
+      "slug": "virat-kohli-anushka-sharma",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "star sports",
+      "slug": "star-sports",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
