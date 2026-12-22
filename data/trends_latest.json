@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-22T06:01:39+00:00",
+  "updated": "2026-12-22T07:02:01+00:00",
   "items": [
     {
-      "topic": "broncos schedule",
-      "slug": "broncos-schedule",
-      "traffic": 5000,
+      "topic": "south australia",
+      "slug": "south-australia",
+      "traffic": 50000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "steelers schedule",
-      "slug": "steelers-schedule",
+      "topic": "brad bird",
+      "slug": "brad-bird",
       "traffic": 5000,
       "geos": [
         "US"
@@ -26,32 +26,24 @@
       ]
     },
     {
-      "topic": "nuggets",
-      "slug": "nuggets",
-      "traffic": 2000,
+      "topic": "elfira loy",
+      "slug": "elfira-loy",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "taiwan index",
-      "slug": "taiwan-index",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arsenal transfer news",
-      "slug": "arsenal-transfer-news",
+      "topic": "martinelli",
+      "slug": "martinelli",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "hmrc hacked",
-      "slug": "hmrc-hacked",
+      "topic": "new private parking rules uk",
+      "slug": "new-private-parking-rules-uk",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -74,51 +66,37 @@
       ]
     },
     {
-      "topic": "luka dončić",
-      "slug": "luka-doncic",
+      "topic": "elijah wood",
+      "slug": "elijah-wood",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walker kessler",
-      "slug": "walker-kessler",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "israel protests netanyahu",
-      "slug": "israel-protests-netanyahu",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lakers vs pacers",
-      "slug": "lakers-vs-pacers",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "elfira loy",
-      "slug": "elfira-loy",
+      "topic": "choi si-hun",
+      "slug": "choi-si-hun",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "boxing day test",
-      "slug": "boxing-day-test",
+      "topic": "cat result 2026",
+      "slug": "cat-result-2026",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "clippers vs nuggets",
+      "slug": "clippers-vs-nuggets",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -127,7 +105,47 @@
       "traffic": 700,
       "geos": [
         "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "coal tariffs",
+      "slug": "coal-tariffs",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "light aircraft",
+      "slug": "light-aircraft",
+      "traffic": 1000,
+      "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "police",
+      "slug": "police",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "weather los angeles",
+      "slug": "weather-los-angeles",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "phoenix weather",
+      "slug": "phoenix-weather",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -147,11 +165,11 @@
       ]
     },
     {
-      "topic": "jammu and kashmir",
-      "slug": "jammu-and-kashmir",
+      "topic": "boxing news",
+      "slug": "boxing-news",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -163,37 +181,27 @@
       ]
     },
     {
-      "topic": "snezana wood christmas trip",
-      "slug": "snezana-wood-christmas-trip",
+      "topic": "grand theft auto vi snow",
+      "slug": "grand-theft-auto-vi-snow",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cba nab westpac 2027 outlook",
+      "slug": "cba-nab-westpac-2027-outlook",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "rba minutes interest rate outlook",
-      "slug": "rba-minutes-interest-rate-outlook",
+      "topic": "breakers vs bullets",
+      "slug": "breakers-vs-bullets",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "rui hachimura",
-      "slug": "rui-hachimura",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "clippers vs nuggets",
-      "slug": "clippers-vs-nuggets",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
       ]
     },
     {
@@ -205,40 +213,32 @@
       ]
     },
     {
-      "topic": "jake laravia",
-      "slug": "jake-laravia",
+      "topic": "masayoshi yokoyama",
+      "slug": "masayoshi-yokoyama",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "keaton wagler",
-      "slug": "keaton-wagler",
+      "topic": "gen x",
+      "slug": "gen-x",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pascal siakam",
-      "slug": "pascal-siakam",
+      "topic": "brisbane bullets",
+      "slug": "brisbane-bullets",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "laker game",
-      "slug": "laker-game",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "javier bardem",
-      "slug": "javier-bardem",
+      "topic": "dune 1984",
+      "slug": "dune-1984",
       "traffic": 200,
       "geos": [
         "US"
