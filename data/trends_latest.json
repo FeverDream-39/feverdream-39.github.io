@@ -1,129 +1,86 @@
 {
-  "updated": "2026-12-22T18:01:46+00:00",
+  "updated": "2026-12-22T19:01:36+00:00",
   "items": [
-    {
-      "topic": "india women's national cricket team vs south africa women's national cricket team",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
-      "traffic": 200500,
-      "geos": [
-        "IN",
-        "SG"
-      ]
-    },
     {
       "topic": "sri lanka vs india",
       "slug": "sri-lanka-vs-india",
-      "traffic": 20000,
+      "traffic": 30000,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "mufg ipo allotment status",
-      "slug": "mufg-ipo-allotment-status",
+      "topic": "what did taylor swift's choreographer say about the pregnancy rumors",
+      "slug": "what-did-taylor-swift-s-choreographer-say-about-the-pregnancy-rumors",
       "traffic": 10000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "mc stan bigg boss winner",
-      "slug": "mc-stan-bigg-boss-winner",
+      "topic": "microsoft xbox outages",
+      "slug": "microsoft-xbox-outages",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "woolworths billion dollar cyber loss",
+      "slug": "woolworths-billion-dollar-cyber-loss",
       "traffic": 5000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "naman dhir",
-      "slug": "naman-dhir",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "winter storms us",
-      "slug": "winter-storms-us",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jamie laing",
-      "slug": "jamie-laing",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cheap christmas vegetables supermarket backlash",
-      "slug": "cheap-christmas-vegetables-supermarket-backlash",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 2000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "nolan wells",
-      "slug": "nolan-wells",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mario craver",
-      "slug": "mario-craver",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "daniel jones",
-      "slug": "daniel-jones",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bridge strikes before holiday truce",
-      "slug": "bridge-strikes-before-holiday-truce",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sam kerr",
-      "slug": "sam-kerr",
-      "traffic": 700,
-      "geos": [
-        "US",
         "AU"
       ]
     },
     {
-      "topic": "roblox",
-      "slug": "roblox",
+      "topic": "barnet vs leicester city",
+      "slug": "barnet-vs-leicester-city",
+      "traffic": 2200,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sacred heart basketball",
+      "slug": "sacred-heart-basketball",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "shannon brown",
+      "slug": "shannon-brown",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "alabama a&m vs nc state",
+      "slug": "alabama-a-m-vs-nc-state",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kelvin sheppard",
+      "slug": "kelvin-sheppard",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "irs immigrant tax credit limits",
+      "slug": "irs-immigrant-tax-credit-limits",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -137,19 +94,51 @@
       ]
     },
     {
-      "topic": "fenerbahçe - 24 erzincanspor",
-      "slug": "fenerbahce-24-erzincanspor",
+      "topic": "fire country",
+      "slug": "fire-country",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "coastal carolina basketball",
-      "slug": "coastal-carolina-basketball",
+      "topic": "jeremy pruitt",
+      "slug": "jeremy-pruitt",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "lucy guo",
+      "slug": "lucy-guo",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "rrb je result",
+      "slug": "rrb-je-result",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pyaar ka pressure cooker",
+      "slug": "pyaar-ka-pressure-cooker",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -161,24 +150,16 @@
       ]
     },
     {
-      "topic": "green card",
-      "slug": "green-card",
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "northern lights",
-      "slug": "northern-lights",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nicole kidman",
-      "slug": "nicole-kidman",
+      "topic": "notts county vs blackpool",
+      "slug": "notts-county-vs-blackpool",
       "traffic": 500,
       "geos": [
         "GB"
@@ -193,19 +174,11 @@
       ]
     },
     {
-      "topic": "kematian",
-      "slug": "kematian",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "panne xbox live",
-      "slug": "panne-xbox-live",
+      "topic": "sam kerr",
+      "slug": "sam-kerr",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -217,35 +190,59 @@
       ]
     },
     {
-      "topic": "olympic medal",
-      "slug": "olympic-medal",
+      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
+      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "artificial intelligence financial institution hacks",
-      "slug": "artificial-intelligence-financial-institution-hacks",
+      "topic": "weapons",
+      "slug": "weapons",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brad idzik",
-      "slug": "brad-idzik",
-      "traffic": 200,
+      "topic": "x",
+      "slug": "x",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "james vowles",
-      "slug": "james-vowles",
+      "topic": "liu wai-hung",
+      "slug": "liu-wai-hung",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "freida pinto",
+      "slug": "freida-pinto",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "sukesh chandrasekhar",
+      "slug": "sukesh-chandrasekhar",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ravi kishan",
+      "slug": "ravi-kishan",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
