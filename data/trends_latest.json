@@ -1,12 +1,44 @@
 {
-  "updated": "2026-12-22T21:01:41+00:00",
+  "updated": "2026-12-22T22:01:42+00:00",
   "items": [
     {
-      "topic": "weather tomorrow",
-      "slug": "weather-tomorrow",
-      "traffic": 100000,
+      "topic": "joe buck",
+      "slug": "joe-buck",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gian van veen",
+      "slug": "gian-van-veen",
+      "traffic": 10000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "henry coates",
+      "slug": "henry-coates",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "banks cyberattacks",
+      "slug": "banks-cyberattacks",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jerry o connell",
+      "slug": "jerry-o-connell",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -18,70 +50,62 @@
       ]
     },
     {
-      "topic": "robinhood",
-      "slug": "robinhood",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
-      "traffic": 900,
-      "geos": [
-        "US",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "connor mcdavid wife",
-      "slug": "connor-mcdavid-wife",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "blizzard warning",
-      "slug": "blizzard-warning",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cedar park",
-      "slug": "cedar-park",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thunderball results",
-      "slug": "thunderball-results",
-      "traffic": 1000,
+      "topic": "van veen darts",
+      "slug": "van-veen-darts",
+      "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
+      "topic": "jared goff",
+      "slug": "jared-goff",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "banks cyber attacks",
+      "slug": "banks-cyber-attacks",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "binghamton vs syracuse",
+      "slug": "binghamton-vs-syracuse",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 1200,
+      "traffic": 1500,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "sporting vs estoril",
+      "slug": "sporting-vs-estoril",
+      "traffic": 800,
+      "geos": [
+        "IN",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "dune",
+      "slug": "dune",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -94,56 +118,32 @@
       ]
     },
     {
-      "topic": "inter – lazio",
-      "slug": "inter-lazio",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sheridan refunded jennifer lawrence lessons",
-      "slug": "sheridan-refunded-jennifer-lawrence-lessons",
+      "topic": "bam margera",
+      "slug": "bam-margera",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris johnson",
-      "slug": "chris-johnson",
+      "topic": "nc central vs south carolina",
+      "slug": "nc-central-vs-south-carolina",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "morgan freeman",
-      "slug": "morgan-freeman",
+      "topic": "uc riverside vs ucla",
+      "slug": "uc-riverside-vs-ucla",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dawood ibrahim karachi",
-      "slug": "dawood-ibrahim-karachi",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "henry coates",
-      "slug": "henry-coates",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stuart maconie",
-      "slug": "stuart-maconie",
+      "topic": "dynamo",
+      "slug": "dynamo",
       "traffic": 500,
       "geos": [
         "GB"
@@ -158,44 +158,67 @@
       ]
     },
     {
-      "topic": "thời tiết",
-      "slug": "thoi-tiet",
+      "topic": "jennifer lawrence",
+      "slug": "jennifer-lawrence",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hockey canada jerseys",
+      "slug": "hockey-canada-jerseys",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "police officer",
+      "slug": "police-officer",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "barnet vs leicester city",
-      "slug": "barnet-vs-leicester-city",
-      "traffic": 300,
+      "topic": "pensioner",
+      "slug": "pensioner",
+      "traffic": 500,
       "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "annabel bowlen",
-      "slug": "annabel-bowlen",
+      "topic": "stony brook basketball",
+      "slug": "stony-brook-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "supercopa de italia",
-      "slug": "supercopa-de-italia",
+      "topic": "liga portugal",
+      "slug": "liga-portugal",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "liu wai-hung",
-      "slug": "liu-wai-hung",
-      "traffic": 500,
+      "topic": "derrick rose",
+      "slug": "derrick-rose",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+      "slug": "bangladesh-women-s-national-cricket-team-vs-new-zealand-women-s-nation",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -215,35 +238,11 @@
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "ross smith",
+      "slug": "ross-smith",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "luton town fc",
-      "slug": "luton-town-fc",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rockstar games",
-      "slug": "rockstar-games",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "spacex stock",
-      "slug": "spacex-stock",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
