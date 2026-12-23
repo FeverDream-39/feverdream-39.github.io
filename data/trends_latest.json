@@ -1,18 +1,25 @@
 {
-  "updated": "2026-12-23T16:01:42+00:00",
+  "updated": "2026-12-23T17:01:44+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 36700,
+      "traffic": 18000,
       "geos": [
-        "US",
-        "IN",
         "CA",
         "AU",
-        "GB",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "werwulf",
+      "slug": "werwulf",
+      "traffic": 5600,
+      "geos": [
+        "US",
+        "CA",
+        "AU"
       ]
     },
     {
@@ -24,14 +31,6 @@
       ]
     },
     {
-      "topic": "stephanie ruhle",
-      "slug": "stephanie-ruhle",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "mdac",
       "slug": "mdac",
       "traffic": 10000,
@@ -40,43 +39,53 @@
       ]
     },
     {
-      "topic": "werwulf reviews",
-      "slug": "werwulf-reviews",
-      "traffic": 2000,
+      "topic": "werewulf",
+      "slug": "werewulf",
+      "traffic": 2100,
       "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "terengganu vs kuching",
-      "slug": "terengganu-vs-kuching",
+      "topic": "cte bus",
+      "slug": "cte-bus",
       "traffic": 5000,
       "geos": [
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "december 23 gold rates india",
-      "slug": "december-23-gold-rates-india",
+      "topic": "al nassr",
+      "slug": "al-nassr",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "nancy sinatra frankie valli friendship",
-      "slug": "nancy-sinatra-frankie-valli-friendship",
+      "topic": "maple leafs hockey",
+      "slug": "maple-leafs-hockey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "tom holland",
+      "slug": "tom-holland",
+      "traffic": 1000,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "schd dividend growth slowing",
+      "slug": "schd-dividend-growth-slowing",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "car chase",
-      "slug": "car-chase",
-      "traffic": 2000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -88,19 +97,18 @@
       ]
     },
     {
-      "topic": "klasemen persib bandung vs bhayangkara fc",
-      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
-      "traffic": 2000,
+      "topic": "fog",
+      "slug": "fog",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "werwulf",
-      "slug": "werwulf",
-      "traffic": 700,
+      "topic": "rangers f.c.",
+      "slug": "rangers-f-c",
+      "traffic": 1000,
       "geos": [
-        "CA",
         "GB"
       ]
     },
@@ -121,16 +129,24 @@
       ]
     },
     {
-      "topic": "disney+ marvel series after doomsday",
-      "slug": "disney-marvel-series-after-doomsday",
+      "topic": "covid flu rsv",
+      "slug": "covid-flu-rsv",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "keke palmer",
-      "slug": "keke-palmer",
+      "topic": "devin royal",
+      "slug": "devin-royal",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kelce reaction chiefs patriots game",
+      "slug": "kelce-reaction-chiefs-patriots-game",
       "traffic": 500,
       "geos": [
         "US"
@@ -161,19 +177,27 @@
       ]
     },
     {
-      "topic": "civil service world",
-      "slug": "civil-service-world",
+      "topic": "school holiday",
+      "slug": "school-holiday",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "hmrc cyber hack resignation call",
-      "slug": "hmrc-cyber-hack-resignation-call",
+      "topic": "ângelo gabriel",
+      "slug": "angelo-gabriel",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
+      ]
+    },
+    {
+      "topic": "al ahli saudi fc lwn al-nassr",
+      "slug": "al-ahli-saudi-fc-lwn-al-nassr",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -209,43 +233,19 @@
       ]
     },
     {
-      "topic": "schd dividend growth slowing",
-      "slug": "schd-dividend-growth-slowing",
+      "topic": "michelle yeoh",
+      "slug": "michelle-yeoh",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miniseries",
-      "slug": "miniseries",
+      "topic": "supercopa de arabia saudita",
+      "slug": "supercopa-de-arabia-saudita",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "discord downdetector",
-      "slug": "discord-downdetector",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "voyager 1",
-      "slug": "voyager-1",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wake",
-      "slug": "wake",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
