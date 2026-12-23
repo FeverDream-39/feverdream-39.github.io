@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-23T04:01:42+00:00",
+  "updated": "2026-12-23T05:01:47+00:00",
   "items": [
-    {
-      "topic": "weather storm forecast",
-      "slug": "weather-storm-forecast",
-      "traffic": 500000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
@@ -20,6 +12,14 @@
       ]
     },
     {
+      "topic": "weather tornado",
+      "slug": "weather-tornado",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
       "traffic": 10000,
@@ -28,84 +28,17 @@
       ]
     },
     {
-      "topic": "steph curry",
-      "slug": "steph-curry",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "radar",
-      "slug": "radar",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vedanta aluminium share price",
-      "slug": "vedanta-aluminium-share-price",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "asic christmas break portal closure",
-      "slug": "asic-christmas-break-portal-closure",
-      "traffic": 5000,
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 10000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sheikh hasina",
-      "slug": "sheikh-hasina",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kourtney kardashian",
-      "slug": "kourtney-kardashian",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bribery charges facilities firm coo",
-      "slug": "bribery-charges-facilities-firm-coo",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "warriors vs mavericks",
-      "slug": "warriors-vs-mavericks",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "bank of maharashtra cyberattack",
-      "slug": "bank-of-maharashtra-cyberattack",
-      "traffic": 500,
+      "topic": "ttd",
+      "slug": "ttd",
+      "traffic": 5000,
       "geos": [
         "IN"
       ]
@@ -113,138 +46,204 @@
     {
       "topic": "news",
       "slug": "news",
-      "traffic": 500,
+      "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "channing tatum",
-      "slug": "channing-tatum",
-      "traffic": 500,
+      "topic": "world juniors hockey canada jerseys",
+      "slug": "world-juniors-hockey-canada-jerseys",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "vtac university offers",
-      "slug": "vtac-university-offers",
-      "traffic": 500,
+      "topic": "desjardins carte de crédit",
+      "slug": "desjardins-carte-de-credit",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "apple cyber attack",
+      "slug": "apple-cyber-attack",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
+      "traffic": 1700,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "shai gilgeous-alexander",
-      "slug": "shai-gilgeous-alexander",
-      "traffic": 300,
+      "topic": "retail",
+      "slug": "retail",
+      "traffic": 2000,
       "geos": [
-        "CA",
         "AU"
       ]
     },
     {
-      "topic": "kendall jenner",
-      "slug": "kendall-jenner",
+      "topic": "mers virus in china",
+      "slug": "mers-virus-in-china",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bribery charges facilities firm coo",
+      "slug": "bribery-charges-facilities-firm-coo",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ireda share price",
+      "slug": "ireda-share-price",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mohd shuhaily mohd zain",
+      "slug": "mohd-shuhaily-mohd-zain",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "thunder vs pistons",
+      "slug": "thunder-vs-pistons",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "klay thompson",
+      "slug": "klay-thompson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michael jordan",
+      "slug": "michael-jordan",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "guardians of the galaxy vol. 3",
+      "slug": "guardians-of-the-galaxy-vol-3",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "meteorite",
+      "slug": "meteorite",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brandin podziemski",
+      "slug": "brandin-podziemski",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "laurus labs share price",
+      "slug": "laurus-labs-share-price",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "apple",
+      "slug": "apple",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "naji marshall",
+      "slug": "naji-marshall",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "michael jordan daughter engaged",
-      "slug": "michael-jordan-daughter-engaged",
+      "topic": "4029 weather",
+      "slug": "4029-weather",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "uc davis basketball",
-      "slug": "uc-davis-basketball",
+      "topic": "gui santos",
+      "slug": "gui-santos",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "flash flood warning",
-      "slug": "flash-flood-warning",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bre tiesi before",
-      "slug": "bre-tiesi-before",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "apple hacked",
-      "slug": "apple-hacked",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woodlands checkpoint",
-      "slug": "woodlands-checkpoint",
+      "topic": "igp interdiction order shuhaily",
+      "slug": "igp-interdiction-order-shuhaily",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "bosch share price",
-      "slug": "bosch-share-price",
+      "topic": "travancore devaswom board",
+      "slug": "travancore-devaswom-board",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "pm kisan samman nidhi",
-      "slug": "pm-kisan-samman-nidhi",
+      "topic": "2027 budget income tax expectations",
+      "slug": "2027-budget-income-tax-expectations",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "betway",
-      "slug": "betway",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "won currency",
-      "slug": "won-currency",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "frederik andersen",
-      "slug": "frederik-andersen",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
