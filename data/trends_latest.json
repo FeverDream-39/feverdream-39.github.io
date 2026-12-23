@@ -1,14 +1,21 @@
 {
-  "updated": "2026-12-23T20:01:39+00:00",
+  "updated": "2026-12-23T21:01:45+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 27000,
+      "traffic": 22000,
       "geos": [
-        "AU",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "lotto results",
+      "slug": "lotto-results",
+      "traffic": 10000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -20,6 +27,22 @@
       ]
     },
     {
+      "topic": "judge halts somali refugee removal",
+      "slug": "judge-halts-somali-refugee-removal",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cte accident",
+      "slug": "cte-accident",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "mdac",
       "slug": "mdac",
       "traffic": 10000,
@@ -28,19 +51,43 @@
       ]
     },
     {
-      "topic": "vehicle",
-      "slug": "vehicle",
+      "topic": "data breach",
+      "slug": "data-breach",
       "traffic": 5000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "jax state football",
-      "slug": "jax-state-football",
+      "topic": "georgetown vs uconn",
+      "slug": "georgetown-vs-uconn",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "cooper rush",
+      "slug": "cooper-rush",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "love actually",
+      "slug": "love-actually",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pluie verglaçante",
+      "slug": "pluie-verglacante",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -52,24 +99,40 @@
       ]
     },
     {
-      "topic": "steelers tight end contract ended",
-      "slug": "steelers-tight-end-contract-ended",
+      "topic": "apple iphone security breach",
+      "slug": "apple-iphone-security-breach",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "boise state vs new mexico",
+      "slug": "boise-state-vs-new-mexico",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "arianna roberson",
-      "slug": "arianna-roberson",
+      "topic": "uconn men's basketball",
+      "slug": "uconn-men-s-basketball",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lunch winfield",
-      "slug": "lunch-winfield",
+      "topic": "russo brothers avengers doomsday interview",
+      "slug": "russo-brothers-avengers-doomsday-interview",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bears injury report",
+      "slug": "bears-injury-report",
       "traffic": 1000,
       "geos": [
         "US"
@@ -84,11 +147,11 @@
       ]
     },
     {
-      "topic": "snow storm weather forecast",
-      "slug": "snow-storm-weather-forecast",
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
@@ -100,32 +163,24 @@
       ]
     },
     {
-      "topic": "bears injury report",
-      "slug": "bears-injury-report",
+      "topic": "tash peterson assets frozen",
+      "slug": "tash-peterson-assets-frozen",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "faizon brandon",
+      "slug": "faizon-brandon",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joel huiqui",
-      "slug": "joel-huiqui",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ohio basketball",
-      "slug": "ohio-basketball",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cybercab",
-      "slug": "cybercab",
+      "topic": "country music groups breaking up 2026",
+      "slug": "country-music-groups-breaking-up-2026",
       "traffic": 500,
       "geos": [
         "US"
@@ -148,6 +203,15 @@
       ]
     },
     {
+      "topic": "jang dong-joo",
+      "slug": "jang-dong-joo",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
       "topic": "dada movie review",
       "slug": "dada-movie-review",
       "traffic": 500,
@@ -156,24 +220,16 @@
       ]
     },
     {
-      "topic": "ayr vs greenock morton",
-      "slug": "ayr-vs-greenock-morton",
+      "topic": "skyfall",
+      "slug": "skyfall",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arbroath vs inverness",
-      "slug": "arbroath-vs-inverness",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "catherine tyldesley",
-      "slug": "catherine-tyldesley",
+      "topic": "lotto result today",
+      "slug": "lotto-result-today",
       "traffic": 500,
       "geos": [
         "GB"
@@ -184,64 +240,6 @@
       "slug": "bn-ministers-resign-asyraf",
       "traffic": 1000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "boston bruins",
-      "slug": "boston-bruins",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "european central bank cyber warning",
-      "slug": "european-central-bank-cyber-warning",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tash peterson assets frozen",
-      "slug": "tash-peterson-assets-frozen",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "stomp",
-      "slug": "stomp",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 300,
-      "geos": [
-        "AU",
         "MY"
       ]
     }
