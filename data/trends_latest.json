@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-23T15:01:44+00:00",
+  "updated": "2026-12-23T16:01:42+00:00",
   "items": [
+    {
+      "topic": "al-ahli vs al-nassr",
+      "slug": "al-ahli-vs-al-nassr",
+      "traffic": 36700,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
     {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
@@ -10,19 +24,27 @@
       ]
     },
     {
-      "topic": "category b coe price drop",
-      "slug": "category-b-coe-price-drop",
+      "topic": "stephanie ruhle",
+      "slug": "stephanie-ruhle",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mdac",
+      "slug": "mdac",
       "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mdac",
-      "slug": "mdac",
-      "traffic": 5000,
+      "topic": "werwulf reviews",
+      "slug": "werwulf-reviews",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
@@ -34,19 +56,27 @@
       ]
     },
     {
-      "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
-      "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
-      "traffic": 5000,
+      "topic": "december 23 gold rates india",
+      "slug": "december-23-gold-rates-india",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "supreme court of the united states",
-      "slug": "supreme-court-of-the-united-states",
+      "topic": "nancy sinatra frankie valli friendship",
+      "slug": "nancy-sinatra-frankie-valli-friendship",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -58,19 +88,28 @@
       ]
     },
     {
-      "topic": "uncontacted tribe brazil",
-      "slug": "uncontacted-tribe-brazil",
-      "traffic": 1000,
+      "topic": "klasemen persib bandung vs bhayangkara fc",
+      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
+      "traffic": 2000,
       "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "werwulf",
+      "slug": "werwulf",
+      "traffic": 700,
+      "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
-      "traffic": 2000,
+      "topic": "severe storms",
+      "slug": "severe-storms",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
@@ -82,27 +121,27 @@
       ]
     },
     {
-      "topic": "steelers mike mccarthy frustration",
-      "slug": "steelers-mike-mccarthy-frustration",
+      "topic": "disney+ marvel series after doomsday",
+      "slug": "disney-marvel-series-after-doomsday",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "colossal biosciences dire wolf project",
-      "slug": "colossal-biosciences-dire-wolf-project",
+      "topic": "keke palmer",
+      "slug": "keke-palmer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "silas demary jr",
-      "slug": "silas-demary-jr",
-      "traffic": 500,
+      "topic": "shopping",
+      "slug": "shopping",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -122,51 +161,35 @@
       ]
     },
     {
-      "topic": "csptcl admit card",
-      "slug": "csptcl-admit-card",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "helen mirren",
-      "slug": "helen-mirren",
+      "topic": "civil service world",
+      "slug": "civil-service-world",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jabatan perdana menteri",
-      "slug": "jabatan-perdana-menteri",
+      "topic": "hmrc cyber hack resignation call",
+      "slug": "hmrc-cyber-hack-resignation-call",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bn ministers resign asyraf",
+      "slug": "bn-ministers-resign-asyraf",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "cliff booth",
-      "slug": "cliff-booth",
-      "traffic": 500,
+      "topic": "arrival card",
+      "slug": "arrival-card",
+      "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bank investigator fraud ontario",
-      "slug": "bank-investigator-fraud-ontario",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -178,67 +201,51 @@
       ]
     },
     {
-      "topic": "bus",
-      "slug": "bus",
+      "topic": "stomp",
+      "slug": "stomp",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "shopping",
-      "slug": "shopping",
+      "topic": "schd dividend growth slowing",
+      "slug": "schd-dividend-growth-slowing",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miniseries",
+      "slug": "miniseries",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "discord downdetector",
+      "slug": "discord-downdetector",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "voyager 1",
+      "slug": "voyager-1",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wake",
+      "slug": "wake",
       "traffic": 500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "fidelity international data theft",
-      "slug": "fidelity-international-data-theft",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kiyomi mcmiller",
-      "slug": "kiyomi-mcmiller",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jaron keawe sagapolutele",
-      "slug": "jaron-keawe-sagapolutele",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "forex factory",
-      "slug": "forex-factory",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "curry barker",
-      "slug": "curry-barker",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bryce underwood qb future",
-      "slug": "bryce-underwood-qb-future",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     }
   ]
