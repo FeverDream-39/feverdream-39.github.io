@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:01:39+00:00",
+  "updated": "2026-12-23T19:01:46+00:00",
   "items": [
     {
       "topic": "dec 22 lotto max winning numbers",
@@ -20,11 +20,43 @@
       ]
     },
     {
+      "topic": "nigel farage",
+      "slug": "nigel-farage",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "iihf canada jerseys dispute",
+      "slug": "iihf-canada-jerseys-dispute",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
       "traffic": 10000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "steve harvey",
+      "slug": "steve-harvey",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "louisiana vs jax state",
+      "slug": "louisiana-vs-jax-state",
+      "traffic": 5000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -38,65 +70,49 @@
     {
       "topic": "galatasaray vs muş 1984 muşspor",
       "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 3000,
+      "traffic": 2200,
       "geos": [
         "IN",
         "CA",
-        "GB"
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "olympiacos vs aek",
-      "slug": "olympiacos-vs-aek",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "cte bus",
-      "slug": "cte-bus",
+      "topic": "cte accident",
+      "slug": "cte-accident",
       "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mike mccarthy",
-      "slug": "mike-mccarthy",
+      "topic": "uconn vs villanova",
+      "slug": "uconn-vs-villanova",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "galatasaray - muş 1984 muşspor",
-      "slug": "galatasaray-mus-1984-musspor",
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "prince harry",
+      "slug": "prince-harry",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brad gerstner",
-      "slug": "brad-gerstner",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joe russo",
-      "slug": "joe-russo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "professor x fate avengers doomsday",
-      "slug": "professor-x-fate-avengers-doomsday",
+      "topic": "wagner basketball",
+      "slug": "wagner-basketball",
       "traffic": 1000,
       "geos": [
         "US"
@@ -111,24 +127,32 @@
       ]
     },
     {
-      "topic": "karan johar",
-      "slug": "karan-johar",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "phil taylor",
-      "slug": "phil-taylor",
+      "topic": "red",
+      "slug": "red",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "clint eastwood décès",
-      "slug": "clint-eastwood-deces",
+      "topic": "arrival card",
+      "slug": "arrival-card",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "canadian building damaged in kyiv",
+      "slug": "canadian-building-damaged-in-kyiv",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mario lirette",
+      "slug": "mario-lirette",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -143,24 +167,16 @@
       ]
     },
     {
-      "topic": "iphone duo 2 leaks",
-      "slug": "iphone-duo-2-leaks",
+      "topic": "olympiacos fc",
+      "slug": "olympiacos-fc",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "david benedict",
-      "slug": "david-benedict",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wage",
-      "slug": "wage",
+      "topic": "pozole",
+      "slug": "pozole",
       "traffic": 500,
       "geos": [
         "US"
@@ -192,59 +208,43 @@
       ]
     },
     {
-      "topic": "ronaldo total goals",
-      "slug": "ronaldo-total-goals",
+      "topic": "emily in paris",
+      "slug": "emily-in-paris",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "keira knightley",
-      "slug": "keira-knightley",
+      "topic": "tamanna bhatia",
+      "slug": "tamanna-bhatia",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "anil kapoor",
+      "slug": "anil-kapoor",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sars-cov-2 variant vaccine updates",
+      "slug": "sars-cov-2-variant-vaccine-updates",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bn ministers resign asyraf",
-      "slug": "bn-ministers-resign-asyraf",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "arrival card",
-      "slug": "arrival-card",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "qatar airways",
-      "slug": "qatar-airways",
+      "topic": "finland drone",
+      "slug": "finland-drone",
       "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "stomp",
-      "slug": "stomp",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "heated rivalry season 2",
-      "slug": "heated-rivalry-season-2",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "GB"
       ]
     }
   ]
