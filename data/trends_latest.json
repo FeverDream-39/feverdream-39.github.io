@@ -1,23 +1,22 @@
 {
-  "updated": "2026-12-23T03:01:45+00:00",
+  "updated": "2026-12-23T04:01:42+00:00",
   "items": [
+    {
+      "topic": "weather storm forecast",
+      "slug": "weather-storm-forecast",
+      "traffic": 500000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 24000,
+      "traffic": 60000,
       "geos": [
         "GB",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "mavericks vs warriors",
-      "slug": "mavericks-vs-warriors",
-      "traffic": 10500,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -29,110 +28,94 @@
       ]
     },
     {
-      "topic": "cnn news",
-      "slug": "cnn-news",
+      "topic": "steph curry",
+      "slug": "steph-curry",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hacker",
-      "slug": "hacker",
+      "topic": "radar",
+      "slug": "radar",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vedanta aluminium share price",
+      "slug": "vedanta-aluminium-share-price",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "asic christmas break portal closure",
+      "slug": "asic-christmas-break-portal-closure",
       "traffic": 5000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bruce willis",
-      "slug": "bruce-willis",
+      "topic": "sheikh hasina",
+      "slug": "sheikh-hasina",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "columbus blue jackets",
-      "slug": "columbus-blue-jackets",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "woolworths australia",
-      "slug": "woolworths-australia",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "news on 6",
-      "slug": "news-on-6",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "aj dybantsa",
-      "slug": "aj-dybantsa",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "canadien de montreal",
-      "slug": "canadien-de-montreal",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ryan fitzpatrick",
-      "slug": "ryan-fitzpatrick",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nick saban",
-      "slug": "nick-saban",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "alisha wainwright",
-      "slug": "alisha-wainwright",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
       "topic": "thunder vs pistons",
       "slug": "thunder-vs-pistons",
-      "traffic": 400,
+      "traffic": 900,
       "geos": [
         "GB",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "kourtney kardashian",
+      "slug": "kourtney-kardashian",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bribery charges facilities firm coo",
+      "slug": "bribery-charges-facilities-firm-coo",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "warriors vs mavericks",
+      "slug": "warriors-vs-mavericks",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bank of maharashtra cyberattack",
+      "slug": "bank-of-maharashtra-cyberattack",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -144,81 +127,105 @@
       ]
     },
     {
-      "topic": "hamzah zainudin",
-      "slug": "hamzah-zainudin",
-      "traffic": 1000,
+      "topic": "vtac university offers",
+      "slug": "vtac-university-offers",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "pesawat",
-      "slug": "pesawat",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
+      "topic": "shai gilgeous-alexander",
+      "slug": "shai-gilgeous-alexander",
       "traffic": 300,
       "geos": [
         "CA",
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "uob kay hian data breach",
-      "slug": "uob-kay-hian-data-breach",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "george clooney",
-      "slug": "george-clooney",
+      "topic": "kendall jenner",
+      "slug": "kendall-jenner",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stock",
-      "slug": "stock",
+      "topic": "michael jordan daughter engaged",
+      "slug": "michael-jordan-daughter-engaged",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uc davis basketball",
+      "slug": "uc-davis-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "flash flood warning",
+      "slug": "flash-flood-warning",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bre tiesi before",
+      "slug": "bre-tiesi-before",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "apple hacked",
+      "slug": "apple-hacked",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "woodlands checkpoint",
+      "slug": "woodlands-checkpoint",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bosch share price",
+      "slug": "bosch-share-price",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "thailand vs uzbekistan",
-      "slug": "thailand-vs-uzbekistan",
+      "topic": "pm kisan samman nidhi",
+      "slug": "pm-kisan-samman-nidhi",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tv",
-      "slug": "tv",
+      "topic": "betway",
+      "slug": "betway",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 200,
       "geos": [
         "GB"
@@ -233,16 +240,8 @@
       ]
     },
     {
-      "topic": "trafic de stupéfiants",
-      "slug": "trafic-de-stupefiants",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "morgan barron",
-      "slug": "morgan-barron",
+      "topic": "frederik andersen",
+      "slug": "frederik-andersen",
       "traffic": 200,
       "geos": [
         "CA"
