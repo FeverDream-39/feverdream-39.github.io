@@ -1,52 +1,27 @@
 {
-  "updated": "2026-12-23T05:01:47+00:00",
+  "updated": "2026-12-23T06:01:51+00:00",
   "items": [
     {
       "topic": "clint eastwood",
       "slug": "clint-eastwood",
-      "traffic": 60000,
+      "traffic": 105000,
       "geos": [
         "GB",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "weather tornado",
-      "slug": "weather-tornado",
-      "traffic": 10000,
+      "topic": "sigourney weaver",
+      "slug": "sigourney-weaver",
+      "traffic": 20000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
       "topic": "full moon supermoon",
       "slug": "full-moon-supermoon",
       "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sigourney weaver",
-      "slug": "sigourney-weaver",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ttd",
-      "slug": "ttd",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 5000,
       "geos": [
         "GB"
       ]
@@ -60,25 +35,18 @@
       ]
     },
     {
-      "topic": "desjardins carte de crédit",
-      "slug": "desjardins-carte-de-credit",
-      "traffic": 5000,
+      "topic": "mohd shuhaily mohd zain",
+      "slug": "mohd-shuhaily-mohd-zain",
+      "traffic": 5100,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "apple cyber attack",
-      "slug": "apple-cyber-attack",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "warriors vs mavericks",
       "slug": "warriors-vs-mavericks",
-      "traffic": 1700,
+      "traffic": 2500,
       "geos": [
         "GB",
         "SG",
@@ -86,17 +54,57 @@
       ]
     },
     {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
+      "topic": "san jose sharks",
+      "slug": "san-jose-sharks",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "darts results",
+      "slug": "darts-results",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "alabama state basketball",
+      "slug": "alabama-state-basketball",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christmas eve",
+      "slug": "christmas-eve",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "uzbekistan vs thailand",
+      "slug": "uzbekistan-vs-thailand",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "india gold prices december 23",
+      "slug": "india-gold-prices-december-23",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
       "topic": "retail",
       "slug": "retail",
-      "traffic": 2000,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
@@ -104,119 +112,110 @@
     {
       "topic": "mers virus in china",
       "slug": "mers-virus-in-china",
-      "traffic": 2000,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bribery charges facilities firm coo",
-      "slug": "bribery-charges-facilities-firm-coo",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ireda share price",
-      "slug": "ireda-share-price",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mohd shuhaily mohd zain",
-      "slug": "mohd-shuhaily-mohd-zain",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "thunder vs pistons",
-      "slug": "thunder-vs-pistons",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "klay thompson",
-      "slug": "klay-thompson",
+      "topic": "usc basketball",
+      "slug": "usc-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "michael jordan",
-      "slug": "michael-jordan",
+      "topic": "snow storm calgary",
+      "slug": "snow-storm-calgary",
       "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "guardians of the galaxy vol. 3",
-      "slug": "guardians-of-the-galaxy-vol-3",
+      "topic": "eric winter the rookie",
+      "slug": "eric-winter-the-rookie",
       "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "meteorite",
-      "slug": "meteorite",
+      "topic": "bankruptcy",
+      "slug": "bankruptcy",
       "traffic": 500,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
+      "topic": "power outage",
+      "slug": "power-outage",
       "traffic": 500,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "laurus labs share price",
-      "slug": "laurus-labs-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "apple",
-      "slug": "apple",
+      "topic": "judge",
+      "slug": "judge",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "naji marshall",
-      "slug": "naji-marshall",
+      "topic": "rosalia",
+      "slug": "rosalia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "4029 weather",
-      "slug": "4029-weather",
+      "topic": "ky3 weather",
+      "slug": "ky3-weather",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gui santos",
-      "slug": "gui-santos",
+      "topic": "smiths",
+      "slug": "smiths",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "will smith",
+      "slug": "will-smith",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sj sharks",
+      "slug": "sj-sharks",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robert eggers",
+      "slug": "robert-eggers",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "santi aldama",
+      "slug": "santi-aldama",
       "traffic": 200,
       "geos": [
         "US"
@@ -231,19 +230,19 @@
       ]
     },
     {
-      "topic": "travancore devaswom board",
-      "slug": "travancore-devaswom-board",
+      "topic": "nz cricket team",
+      "slug": "nz-cricket-team",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "2027 budget income tax expectations",
-      "slug": "2027-budget-income-tax-expectations",
+      "topic": "betway",
+      "slug": "betway",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
