@@ -1,50 +1,18 @@
 {
-  "updated": "2026-12-22T23:01:49+00:00",
+  "updated": "2026-12-23T00:01:47+00:00",
   "items": [
     {
-      "topic": "sri lanka vs india",
-      "slug": "sri-lanka-vs-india",
+      "topic": "earthquake san ramon",
+      "slug": "earthquake-san-ramon",
       "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "weather forecast",
-      "slug": "weather-forecast",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sydney sweeney",
-      "slug": "sydney-sweeney",
-      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "december cold moon supermoon",
-      "slug": "december-cold-moon-supermoon",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ross smith",
-      "slug": "ross-smith",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dune",
-      "slug": "dune",
-      "traffic": 2000,
+      "topic": "ross smith darts",
+      "slug": "ross-smith-darts",
+      "traffic": 10000,
       "geos": [
         "GB"
       ]
@@ -52,67 +20,85 @@
     {
       "topic": "inter vs lazio",
       "slug": "inter-vs-lazio",
-      "traffic": 2500,
+      "traffic": 6000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "gta 6 story expansion rumors",
-      "slug": "gta-6-story-expansion-rumors",
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "villanova basketball",
+      "slug": "villanova-basketball",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rob owen",
-      "slug": "rob-owen",
-      "traffic": 1000,
+      "topic": "wizards vs raptors",
+      "slug": "wizards-vs-raptors",
+      "traffic": 700,
       "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "x",
-      "slug": "x",
-      "traffic": 1100,
+      "topic": "coles gains woolworths cyber disruption",
+      "slug": "coles-gains-woolworths-cyber-disruption",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kameron johnson",
+      "slug": "kameron-johnson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "william kennedy",
+      "slug": "william-kennedy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "craig melvin",
+      "slug": "craig-melvin",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zheng geping",
+      "slug": "zheng-geping",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "liverpool f.c.",
+      "slug": "liverpool-f-c",
+      "traffic": 700,
       "geos": [
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "bam margera",
-      "slug": "bam-margera",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tony stewart",
-      "slug": "tony-stewart",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is curry playing tonight",
-      "slug": "is-curry-playing-tonight",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cooper flagg stats",
-      "slug": "cooper-flagg-stats",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -124,68 +110,112 @@
       ]
     },
     {
-      "topic": "police officer",
-      "slug": "police-officer",
+      "topic": "al pacino",
+      "slug": "al-pacino",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "michael fassbender",
+      "slug": "michael-fassbender",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bam margera",
+      "slug": "bam-margera",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "south sydney rabbitohs",
+      "slug": "south-sydney-rabbitohs",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "liverpool f.c.",
-      "slug": "liverpool-f-c",
-      "traffic": 400,
+      "topic": "sporting vs estoril",
+      "slug": "sporting-vs-estoril",
+      "traffic": 300,
       "geos": [
-        "SG",
+        "IN",
         "MY"
       ]
     },
     {
-      "topic": "zheng geping",
-      "slug": "zheng-geping",
+      "topic": "weather forecast",
+      "slug": "weather-forecast",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "warabimochi kamakura singapore",
+      "slug": "warabimochi-kamakura-singapore",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "jon horst",
-      "slug": "jon-horst",
+      "topic": "wyoming basketball",
+      "slug": "wyoming-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "50 cent",
-      "slug": "50-cent",
+      "topic": "b-cu vs florida state",
+      "slug": "b-cu-vs-florida-state",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ole miss basketball",
-      "slug": "ole-miss-basketball",
+      "topic": "tyran stokes",
+      "slug": "tyran-stokes",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nick folk",
-      "slug": "nick-folk",
+      "topic": "fp-7",
+      "slug": "fp-7",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sporting vs estoril",
-      "slug": "sporting-vs-estoril",
+      "topic": "rj barrett",
+      "slug": "rj-barrett",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
@@ -197,11 +227,11 @@
       ]
     },
     {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
+      "topic": "mariah carey net worth",
+      "slug": "mariah-carey-net-worth",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -213,32 +243,8 @@
       ]
     },
     {
-      "topic": "matthew macfadyen",
-      "slug": "matthew-macfadyen",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "brittany bell",
-      "slug": "brittany-bell",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "robert bell",
-      "slug": "robert-bell",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "avengers doomsday audience scores drop",
-      "slug": "avengers-doomsday-audience-scores-drop",
+      "topic": "stan bowman",
+      "slug": "stan-bowman",
       "traffic": 200,
       "geos": [
         "CA"
