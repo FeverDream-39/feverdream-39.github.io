@@ -1,18 +1,10 @@
 {
-  "updated": "2026-12-23T19:01:46+00:00",
+  "updated": "2026-12-23T20:01:39+00:00",
   "items": [
-    {
-      "topic": "dec 22 lotto max winning numbers",
-      "slug": "dec-22-lotto-max-winning-numbers",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
     {
       "topic": "al-ahli vs al-nassr",
       "slug": "al-ahli-vs-al-nassr",
-      "traffic": 24000,
+      "traffic": 27000,
       "geos": [
         "AU",
         "SG",
@@ -20,43 +12,11 @@
       ]
     },
     {
-      "topic": "nigel farage",
-      "slug": "nigel-farage",
+      "topic": "kedudukan johor darul ta'zim f.c. lwn selangor f.c.",
+      "slug": "kedudukan-johor-darul-ta-zim-f-c-lwn-selangor-f-c",
       "traffic": 20000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "iihf canada jerseys dispute",
-      "slug": "iihf-canada-jerseys-dispute",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs adelaide strikers standings",
-      "slug": "sydney-thunder-vs-adelaide-strikers-standings",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "steve harvey",
-      "slug": "steve-harvey",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "louisiana vs jax state",
-      "slug": "louisiana-vs-jax-state",
-      "traffic": 5000,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -68,27 +28,16 @@
       ]
     },
     {
-      "topic": "galatasaray vs muş 1984 muşspor",
-      "slug": "galatasaray-vs-mus-1984-musspor",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cte accident",
-      "slug": "cte-accident",
+      "topic": "vehicle",
+      "slug": "vehicle",
       "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "uconn vs villanova",
-      "slug": "uconn-vs-villanova",
+      "topic": "jax state football",
+      "slug": "jax-state-football",
       "traffic": 2000,
       "geos": [
         "US"
@@ -103,16 +52,24 @@
       ]
     },
     {
-      "topic": "prince harry",
-      "slug": "prince-harry",
+      "topic": "steelers tight end contract ended",
+      "slug": "steelers-tight-end-contract-ended",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wagner basketball",
-      "slug": "wagner-basketball",
+      "topic": "arianna roberson",
+      "slug": "arianna-roberson",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lunch winfield",
+      "slug": "lunch-winfield",
       "traffic": 1000,
       "geos": [
         "US"
@@ -127,56 +84,48 @@
       ]
     },
     {
-      "topic": "red",
-      "slug": "red",
+      "topic": "snow storm weather forecast",
+      "slug": "snow-storm-weather-forecast",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arrival card",
-      "slug": "arrival-card",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "canadian building damaged in kyiv",
-      "slug": "canadian-building-damaged-in-kyiv",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mario lirette",
-      "slug": "mario-lirette",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "church",
-      "slug": "church",
+      "topic": "bhart bhushan bathla bid",
+      "slug": "bhart-bhushan-bathla-bid",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "olympiacos fc",
-      "slug": "olympiacos-fc",
+      "topic": "bears injury report",
+      "slug": "bears-injury-report",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pozole",
-      "slug": "pozole",
+      "topic": "joel huiqui",
+      "slug": "joel-huiqui",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ohio basketball",
+      "slug": "ohio-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cybercab",
+      "slug": "cybercab",
       "traffic": 500,
       "geos": [
         "US"
@@ -199,52 +148,101 @@
       ]
     },
     {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 700,
+      "topic": "dada movie review",
+      "slug": "dada-movie-review",
+      "traffic": 500,
       "geos": [
-        "SG",
+        "IN"
+      ]
+    },
+    {
+      "topic": "ayr vs greenock morton",
+      "slug": "ayr-vs-greenock-morton",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "arbroath vs inverness",
+      "slug": "arbroath-vs-inverness",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "catherine tyldesley",
+      "slug": "catherine-tyldesley",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bn ministers resign asyraf",
+      "slug": "bn-ministers-resign-asyraf",
+      "traffic": 1000,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "emily in paris",
-      "slug": "emily-in-paris",
+      "topic": "boston bruins",
+      "slug": "boston-bruins",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "tamanna bhatia",
-      "slug": "tamanna-bhatia",
+      "topic": "european central bank cyber warning",
+      "slug": "european-central-bank-cyber-warning",
       "traffic": 500,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "anil kapoor",
-      "slug": "anil-kapoor",
+      "topic": "tash peterson assets frozen",
+      "slug": "tash-peterson-assets-frozen",
       "traffic": 500,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "sars-cov-2 variant vaccine updates",
-      "slug": "sars-cov-2-variant-vaccine-updates",
-      "traffic": 500,
+      "topic": "olympiacos vs aek",
+      "slug": "olympiacos-vs-aek",
+      "traffic": 300,
       "geos": [
-        "GB"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "finland drone",
-      "slug": "finland-drone",
+      "topic": "jang dong-joo",
+      "slug": "jang-dong-joo",
       "traffic": 500,
       "geos": [
-        "GB"
+        "SG"
+      ]
+    },
+    {
+      "topic": "stomp",
+      "slug": "stomp",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "MY"
       ]
     }
   ]
