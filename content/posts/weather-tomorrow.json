@@ -11,6 +11,7 @@
     "forecast"
   ],
   "key_points": [
+    "A major cross-country storm brings blizzard warnings to the Midwest, tornado watches to the South, and threatens holiday travel.",
     "Seattle might see a glimpse of snow this weekend.",
     "An atmospheric river is set to drench western Oregon.",
     "A Winter Storm Warning has been issued for the Cascades."
@@ -36,6 +37,21 @@
   ],
   "traffic": 20000,
   "sources": [
+    {
+      "title": "Severe weather threatens busy US holiday travel",
+      "url": "https://www.bbc.com/news/articles/crn88j3z3w00o",
+      "source": "BBC"
+    },
+    {
+      "title": "Here's the timing of the major snowstorm in Minnesota | Dec. 22, 2023",
+      "url": "https://www.cbsnews.com/minnesota/video/heres-the-timing-of-the-major-snowstorm-in-minnesota-dec-22-2023/",
+      "source": "CBS News"
+    },
+    {
+      "title": "Blizzard warnings in the Midwest, tornado watches in the South as cross-country storm ramps up",
+      "url": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
+      "source": "CNN"
+    },
     {
       "title": "Seattle weather: A glimpse of snow this weekend is possible",
       "url": "https://www.seattletimes.com/seattle-news/seattle-weather-a-glimpse-of-snow-this-weekend-is-possible/",
@@ -64,8 +80,13 @@
     "credit_url": "https://www.flickr.com/photos/43296902@N00/32434001807"
   },
   "published": "2026-12-19T11:01:57+00:00",
-  "modified": "2026-12-19T11:01:57+00:00",
+  "modified": "2026-12-23T02:02:21+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-23T02:02:21+00:00",
+      "html": "<p>A massive cross-country storm system is currently threatening heavy holiday travel across the United States. In the Midwest, authorities have put blizzard warnings into effect. Meanwhile, the South is dealing with active tornado watches as the severe weather ramps up.</p><p>Specific regional impacts are already taking shape. CBS News reports that a major snowstorm is targeting Minnesota, with clear timing established for the incoming winter weather. Details are still emerging as the system progresses.</p>"
+    }
+  ]
 }
