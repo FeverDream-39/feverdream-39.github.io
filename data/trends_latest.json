@@ -1,30 +1,21 @@
 {
-  "updated": "2026-12-23T13:01:49+00:00",
+  "updated": "2026-12-23T14:01:43+00:00",
   "items": [
     {
-      "topic": "greg gutfeld",
-      "slug": "greg-gutfeld",
-      "traffic": 10000,
+      "topic": "johor darul ta'zim vs selangor",
+      "slug": "johor-darul-ta-zim-vs-selangor",
+      "traffic": 20500,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "sydney thunder vs adelaide strikers standings",
       "slug": "sydney-thunder-vs-adelaide-strikers-standings",
-      "traffic": 10200,
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 10500,
-      "geos": [
-        "SG",
-        "MY"
+        "AU"
       ]
     },
     {
@@ -36,161 +27,97 @@
       ]
     },
     {
-      "topic": "somali refugees",
-      "slug": "somali-refugees",
+      "topic": "pce report",
+      "slug": "pce-report",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eric winter the rookie",
-      "slug": "eric-winter-the-rookie",
+      "topic": "2027 prime-time tv lineup changes",
+      "slug": "2027-prime-time-tv-lineup-changes",
       "traffic": 2000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "moon",
-      "slug": "moon",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "eenadu",
-      "slug": "eenadu",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "alternative christmas message",
-      "slug": "alternative-christmas-message",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "johor darul ta'zim f.c. lwn selangor f.c.",
       "slug": "johor-darul-ta-zim-f-c-lwn-selangor-f-c",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "king movie",
+      "slug": "king-movie",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "december 26 snowfall locations uk",
+      "slug": "december-26-snowfall-locations-uk",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "prince harry uk residence switch",
+      "slug": "prince-harry-uk-residence-switch",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "plaques d immatriculation",
+      "slug": "plaques-d-immatriculation",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mdac",
+      "slug": "mdac",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "terengganu vs kuching",
+      "slug": "terengganu-vs-kuching",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "clima",
-      "slug": "clima",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "apple security flaw",
-      "slug": "apple-security-flaw",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "singapore companies cyber defence advice",
-      "slug": "singapore-companies-cyber-defence-advice",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "king movie review",
-      "slug": "king-movie-review",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sir edward troup",
-      "slug": "sir-edward-troup",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "richard taylor",
-      "slug": "richard-taylor",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "uk argentina trade dispute falklands",
-      "slug": "uk-argentina-trade-dispute-falklands",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "persib bandung vs bhayangkara fc",
       "slug": "persib-bandung-vs-bhayangkara-fc",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "kereta",
-      "slug": "kereta",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "acteur clint eastwood",
-      "slug": "acteur-clint-eastwood",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "costco wholesale corp",
-      "slug": "costco-wholesale-corp",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "super c",
-      "slug": "super-c",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
       "topic": "church",
       "slug": "church",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "carjacking",
-      "slug": "carjacking",
-      "traffic": 500,
+      "topic": "boxing day",
+      "slug": "boxing-day",
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
@@ -198,49 +125,121 @@
     {
       "topic": "vehicle",
       "slug": "vehicle",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jabatan perdana menteri",
+      "slug": "jabatan-perdana-menteri",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "supermoon christmas eve",
+      "slug": "supermoon-christmas-eve",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "musician",
+      "slug": "musician",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "leonardo dicaprio",
+      "slug": "leonardo-dicaprio",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cody fajardo",
+      "slug": "cody-fajardo",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "shopping",
+      "slug": "shopping",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "securities fraud",
-      "slug": "securities-fraud",
+      "topic": "tini stoessel",
+      "slug": "tini-stoessel",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
+      "topic": "economic calendar",
+      "slug": "economic-calendar",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "utsa vs air force prediction",
-      "slug": "utsa-vs-air-force-prediction",
+      "topic": "weather chicago",
+      "slug": "weather-chicago",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jabatan perdana menteri",
-      "slug": "jabatan-perdana-menteri",
-      "traffic": 500,
+      "topic": "nashville weather",
+      "slug": "nashville-weather",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "ind vs sl 2nd t20",
-      "slug": "ind-vs-sl-2nd-t20",
+      "topic": "furious",
+      "slug": "furious",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "monique worrell",
+      "slug": "monique-worrell",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is the stock market open on christmas eve",
+      "slug": "is-the-stock-market-open-on-christmas-eve",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
