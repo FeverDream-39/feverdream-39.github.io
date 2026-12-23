@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:01:45+00:00",
+  "updated": "2026-12-23T22:01:48+00:00",
   "items": [
     {
       "topic": "al-ahli vs al-nassr",
@@ -11,11 +11,11 @@
       ]
     },
     {
-      "topic": "lotto results",
-      "slug": "lotto-results",
+      "topic": "utsa vs air force",
+      "slug": "utsa-vs-air-force",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
@@ -27,6 +27,14 @@
       ]
     },
     {
+      "topic": "saquon barkley",
+      "slug": "saquon-barkley",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "judge halts somali refugee removal",
       "slug": "judge-halts-somali-refugee-removal",
       "traffic": 5000,
@@ -35,8 +43,8 @@
       ]
     },
     {
-      "topic": "cte accident",
-      "slug": "cte-accident",
+      "topic": "cte bus",
+      "slug": "cte-bus",
       "traffic": 10000,
       "geos": [
         "SG"
@@ -51,51 +59,36 @@
       ]
     },
     {
-      "topic": "data breach",
-      "slug": "data-breach",
+      "topic": "boston bruins",
+      "slug": "boston-bruins",
       "traffic": 5000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "boise state vs new mexico",
+      "slug": "boise-state-vs-new-mexico",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "poe2 patch notes",
+      "slug": "poe2-patch-notes",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "sydney storms",
+      "slug": "sydney-storms",
+      "traffic": 2000,
+      "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "georgetown vs uconn",
-      "slug": "georgetown-vs-uconn",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cooper rush",
-      "slug": "cooper-rush",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "love actually",
-      "slug": "love-actually",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pluie verglaçante",
-      "slug": "pluie-verglacante",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
-      "traffic": 2000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -107,32 +100,16 @@
       ]
     },
     {
-      "topic": "boise state vs new mexico",
-      "slug": "boise-state-vs-new-mexico",
-      "traffic": 1000,
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "uconn men's basketball",
-      "slug": "uconn-men-s-basketball",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "russo brothers avengers doomsday interview",
-      "slug": "russo-brothers-avengers-doomsday-interview",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bears injury report",
-      "slug": "bears-injury-report",
+      "topic": "tank bigsby",
+      "slug": "tank-bigsby",
       "traffic": 1000,
       "geos": [
         "US"
@@ -147,40 +124,48 @@
       ]
     },
     {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
+      "topic": "athimanoharam",
+      "slug": "athimanoharam",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "bhart bhushan bathla bid",
-      "slug": "bhart-bhushan-bathla-bid",
+      "topic": "love actually cast",
+      "slug": "love-actually-cast",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "tash peterson assets frozen",
-      "slug": "tash-peterson-assets-frozen",
-      "traffic": 1000,
+      "topic": "klasemen persib bandung vs bhayangkara fc",
+      "slug": "klasemen-persib-bandung-vs-bhayangkara-fc",
+      "traffic": 2000,
       "geos": [
-        "AU"
+        "MY"
       ]
     },
     {
-      "topic": "faizon brandon",
-      "slug": "faizon-brandon",
+      "topic": "bernie farber dead",
+      "slug": "bernie-farber-dead",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lawyer",
+      "slug": "lawyer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "country music groups breaking up 2026",
-      "slug": "country-music-groups-breaking-up-2026",
+      "topic": "why did taylor swift give cash gifts to arrowhead stadium workers",
+      "slug": "why-did-taylor-swift-give-cash-gifts-to-arrowhead-stadium-workers",
       "traffic": 500,
       "geos": [
         "US"
@@ -203,6 +188,14 @@
       ]
     },
     {
+      "topic": "shuhaily police force suspension",
+      "slug": "shuhaily-police-force-suspension",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "jang dong-joo",
       "slug": "jang-dong-joo",
       "traffic": 700,
@@ -212,35 +205,44 @@
       ]
     },
     {
-      "topic": "dada movie review",
-      "slug": "dada-movie-review",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "skyfall",
-      "slug": "skyfall",
+      "topic": "iphone duo 2 leaks",
+      "slug": "iphone-duo-2-leaks",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lotto result today",
-      "slug": "lotto-result-today",
-      "traffic": 500,
+      "topic": "singapore airlines",
+      "slug": "singapore-airlines",
+      "traffic": 400,
       "geos": [
-        "GB"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "bn ministers resign asyraf",
-      "slug": "bn-ministers-resign-asyraf",
-      "traffic": 1000,
+      "topic": "chow yun fat",
+      "slug": "chow-yun-fat",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "legend of vox machina season 5",
+      "slug": "legend-of-vox-machina-season-5",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "eagles depth chart 2026",
+      "slug": "eagles-depth-chart-2026",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
