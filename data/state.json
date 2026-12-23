@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/coe-price/",
+    "https://feverdream-39.github.io/apple-iphone-security/"
+  ],
   "daily": {
-    "2026-12-23": 14
+    "2026-12-23": 16
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
