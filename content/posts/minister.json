@@ -12,6 +12,7 @@
     "government"
   ],
   "key_points": [
+    "Malaysian king orders ministers to stay in the government, trapping UMNO between royal obedience and rebellion.",
     "Malaysiakini reports the Prime Minister confirmed a planned cabinet reshuffle is currently on hold.",
     "Several Umno ministers have agreed to remain in their posts and continue their service.",
     "NST Online reports Anwar accused Barisan Nasional (BN) of breaking a pledge to serve a full term.",
@@ -49,6 +50,21 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "Royal decree for return to Malaysia Cabinet traps UMNO between obedience and rebellion",
+      "url": "https://www.straitstimes.com/asia/se-asia/royal-decree-for-cabinet-return-traps-umno-between-obedience-and-rebellion",
+      "source": "The Straits Times"
+    },
+    {
+      "title": "Malaysian king orders ministers to remain in government despite UMNO's move to quit Anwar's Cabinet",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-king-rejects-umno-bn-cabinet-resignations-anwar-ibrahim-6735221",
+      "source": "CNA"
+    },
+    {
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+      "source": "Al Jazeera"
+    },
+    {
       "title": "PM: Cabinet reshuffle on hold, some Umno ministers agreed to continue service",
       "url": "https://www.malaysiakini.com/news/917003-pm-cabinet-reshuffle-on-hold-some-umno-ministers-agreed-to-continue-service",
       "source": "Malaysiakini"
@@ -76,8 +92,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Israel"
   },
   "published": "2026-12-22T08:04:41+00:00",
-  "modified": "2026-12-22T08:04:41+00:00",
+  "modified": "2026-12-24T06:02:11+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24T06:02:11+00:00",
+      "html": "<p>A royal decree mandating ministers to stay put has placed UMNO in a tight spot, forcing the party to weigh absolute obedience against open rebellion. According to reports, the Malaysian monarch stepped in to command government officials to keep their positions, complicating UMNO's planned exit from the current administration.</p><p>Even though Prime Minister Anwar Ibrahim managed to weather the Barisan Nasional departure, political observers warn that significant trials remain on the horizon. Details are still emerging regarding how these conflicting loyalties will ultimately shake out inside the ruling coalition.</p>"
+    }
+  ]
 }

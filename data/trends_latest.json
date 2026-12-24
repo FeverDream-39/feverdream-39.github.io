@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T05:01:39+00:00",
+  "updated": "2026-12-24T06:01:43+00:00",
   "items": [
+    {
+      "topic": "mavs game",
+      "slug": "mavs-game",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "asda",
+      "slug": "asda",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "minister",
       "slug": "minister",
@@ -10,18 +26,25 @@
       ]
     },
     {
-      "topic": "darius garland",
-      "slug": "darius-garland",
-      "traffic": 1200,
+      "topic": "mavericks",
+      "slug": "mavericks",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "lakers vs nuggets",
-      "slug": "lakers-vs-nuggets",
-      "traffic": 1500,
+      "topic": "22k gold rate december 24",
+      "slug": "22k-gold-rate-december-24",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "clippers vs warriors",
+      "slug": "clippers-vs-warriors",
+      "traffic": 1700,
       "geos": [
         "GB",
         "SG",
@@ -37,58 +60,24 @@
       ]
     },
     {
-      "topic": "alberta government data breach",
-      "slug": "alberta-government-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "prince harry news",
-      "slug": "prince-harry-news",
+      "topic": "woolies opening hours",
+      "slug": "woolies-opening-hours",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "flight",
-      "slug": "flight",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "kings",
+      "slug": "kings",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miami heat dancer seizure",
-      "slug": "miami-heat-dancer-seizure",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "keira knightley",
-      "slug": "keira-knightley",
+      "topic": "lakers score",
+      "slug": "lakers-score",
       "traffic": 1000,
       "geos": [
         "US"
@@ -103,27 +92,61 @@
       ]
     },
     {
-      "topic": "sultan ibrahim ministers remain government",
-      "slug": "sultan-ibrahim-ministers-remain-government",
-      "traffic": 2000,
+      "topic": "lakers vs nuggets",
+      "slug": "lakers-vs-nuggets",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "GB",
+        "SG"
       ]
     },
     {
-      "topic": "retirement",
-      "slug": "retirement",
+      "topic": "earthquake",
+      "slug": "earthquake",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "earthquake today",
+      "slug": "earthquake-today",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cyber attacks banks",
+      "slug": "cyber-attacks-banks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "vietjet",
+      "slug": "vietjet",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "blake griffin",
-      "slug": "blake-griffin",
+      "topic": "luka doncic",
+      "slug": "luka-doncic",
+      "traffic": 700,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "oracle",
+      "slug": "oracle",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -135,115 +158,92 @@
       ]
     },
     {
-      "topic": "amanda bynes canister",
-      "slug": "amanda-bynes-canister",
+      "topic": "jamal murray",
+      "slug": "jamal-murray",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "s&p/asx 200",
+      "slug": "s-p-asx-200",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "luka doncic injury",
-      "slug": "luka-doncic-injury",
+      "topic": "megaspeed",
+      "slug": "megaspeed",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore police stolen crypto recovery",
+      "slug": "singapore-police-stolen-crypto-recovery",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "matt damon",
+      "slug": "matt-damon",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "general hospital",
-      "slug": "general-hospital",
+      "topic": "caleb martin",
+      "slug": "caleb-martin",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "darius garland injury",
-      "slug": "darius-garland-injury",
+      "topic": "darius acuff",
+      "slug": "darius-acuff",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ziaire williams",
-      "slug": "ziaire-williams",
+      "topic": "brook lopez",
+      "slug": "brook-lopez",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "yanic konan niederhauser",
-      "slug": "yanic-konan-niederhauser",
+      "topic": "beast games",
+      "slug": "beast-games",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "puteri balqis",
-      "slug": "puteri-balqis",
+      "topic": "wyoming football",
+      "slug": "wyoming-football",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zahid hadi after bn exit",
+      "slug": "zahid-hadi-after-bn-exit",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "waaree energies share price",
-      "slug": "waaree-energies-share-price",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "vedanta aluminium share price",
-      "slug": "vedanta-aluminium-share-price",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "varun",
-      "slug": "varun",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "chama milind",
-      "slug": "chama-milind",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gas prices",
-      "slug": "gas-prices",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "betfred",
-      "slug": "betfred",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
