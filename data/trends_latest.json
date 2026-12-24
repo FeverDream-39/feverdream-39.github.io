@@ -1,47 +1,25 @@
 {
-  "updated": "2026-12-24T17:01:54+00:00",
+  "updated": "2026-12-24T18:01:44+00:00",
   "items": [
     {
-      "topic": "kamindu mendis",
-      "slug": "kamindu-mendis",
-      "traffic": 50900,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "kusal mendis",
-      "slug": "kusal-mendis",
-      "traffic": 20200,
-      "geos": [
-        "IN",
-        "CA"
-      ]
-    },
-    {
-      "topic": "temperature",
-      "slug": "temperature",
+      "topic": "emma heming willis",
+      "slug": "emma-heming-willis",
       "traffic": 20000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 12000,
+      "topic": "what football games are on today",
+      "slug": "what-football-games-are-on-today",
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "janith liyanage",
-      "slug": "janith-liyanage",
+      "topic": "varun chakaravarthy",
+      "slug": "varun-chakaravarthy",
       "traffic": 10000,
       "geos": [
         "IN"
@@ -57,159 +35,135 @@
       ]
     },
     {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 2500,
+      "topic": "27 year old quarterback retiring",
+      "slug": "27-year-old-quarterback-retiring",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "universal credit rates 2027",
+      "slug": "universal-credit-rates-2027",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "market close today",
+      "slug": "market-close-today",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "beşiktaş vs eskişehirspor",
+      "slug": "besiktas-vs-eskisehirspor",
+      "traffic": 700,
       "geos": [
         "US",
-        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "qazi touqeer bigg boss",
+      "slug": "qazi-touqeer-bigg-boss",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nta",
+      "slug": "nta",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "vijayakanth viyaskanth",
+      "slug": "vijayakanth-viyaskanth",
+      "traffic": 500,
+      "geos": [
+        "US",
         "CA",
         "MY"
       ]
     },
     {
-      "topic": "varun chakaravarthy",
-      "slug": "varun-chakaravarthy",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "earthquake chandigarh",
-      "slug": "earthquake-chandigarh",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "top instagram live views in india",
-      "slug": "top-instagram-live-views-in-india",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "moderna stock",
-      "slug": "moderna-stock",
+      "topic": "justin timberlake jessica biel",
+      "slug": "justin-timberlake-jessica-biel",
       "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "davidson shooting",
+      "slug": "davidson-shooting",
+      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "john wayne",
-      "slug": "john-wayne",
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the debut",
-      "slug": "the-debut",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "umno cabinet resignations malaysia",
-      "slug": "umno-cabinet-resignations-malaysia",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "musician",
-      "slug": "musician",
-      "traffic": 1000,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "sabarimala temple",
-      "slug": "sabarimala-temple",
-      "traffic": 1000,
+      "topic": "player",
+      "slug": "player",
+      "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lahiru udara",
-      "slug": "lahiru-udara",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "supre",
-      "slug": "supre",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "metro",
-      "slug": "metro",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "amandaland christmas special 2026",
-      "slug": "amandaland-christmas-special-2026",
+      "topic": "joe pesci",
+      "slug": "joe-pesci",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "carol vorderman",
-      "slug": "carol-vorderman",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pesawat",
-      "slug": "pesawat",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "robot",
-      "slug": "robot",
+      "topic": "mason mctavish",
+      "slug": "mason-mctavish",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "kayak",
-      "slug": "kayak",
+      "topic": "kamindu mendis",
+      "slug": "kamindu-mendis",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "coach",
+      "slug": "coach",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "christmas tree",
+      "slug": "christmas-tree",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "MY"
       ]
     },
     {
@@ -229,12 +183,27 @@
       ]
     },
     {
-      "topic": "christmas tree",
-      "slug": "christmas-tree",
-      "traffic": 300,
+      "topic": "santa tracker",
+      "slug": "santa-tracker",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "lindsay arnold",
+      "slug": "lindsay-arnold",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "john wick star netflix thriller",
+      "slug": "john-wick-star-netflix-thriller",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -246,11 +215,35 @@
       ]
     },
     {
-      "topic": "chris jericho",
-      "slug": "chris-jericho",
+      "topic": "trabzonspor vs sebat gençlikspor",
+      "slug": "trabzonspor-vs-sebat-genclikspor",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hanuman ansh",
+      "slug": "hanuman-ansh",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "breaking news",
+      "slug": "breaking-news",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "christmas images",
+      "slug": "christmas-images",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
