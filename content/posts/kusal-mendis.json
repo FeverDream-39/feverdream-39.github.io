@@ -11,6 +11,7 @@
     "cricket news"
   ],
   "key_points": [
+    "Sri Lanka wins the toss and opts to bowl first against India in the 2nd T20I at Cuttack amidst stadium controversy.",
     "Sri Lanka captain Kusal Mendis believes his squad has a good opportunity to capture an ODI series in India.",
     "Mendis acknowledged the challenge ahead, candidly noting that winning on Indian soil will not be easy.",
     "Praise from Ryan van Niekerk has highlighted Sri Lanka's potent 140 kph pace attack as a crucial weapon.",
@@ -46,6 +47,21 @@
   "traffic": 20000,
   "sources": [
     {
+      "title": "India vs Sri Lanka 2nd T20I: SL win toss, opt to bowl",
+      "url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-second-mens-t20i-cuttack-december-24-2026/article71853807.ece",
+      "source": "The Hindu"
+    },
+    {
+      "title": "‘No moral right to watch match when fans are deprived’: Cuttack mayor refuses pass",
+      "url": "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/24/no-moral-right-to-watch-match-when-fans-are-deprived-cuttack-mayor-refuses-pass",
+      "source": "The New Indian Express"
+    },
+    {
+      "title": "'Devine blessings before big clash': Netizens react to Cuttack pitch puja ahead of IND-SL T20I",
+      "url": "https://www.ap7am.com/en/142134/devine-blessings-before-big-clash-netizens-react-to-cuttack-pitch-puja-ahead-of-ind-sl-t20i",
+      "source": "AP7AM"
+    },
+    {
       "title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
       "url": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece",
       "source": "The Hindu"
@@ -73,8 +89,13 @@
     "credit_url": ""
   },
   "published": "2026-12-19T10:05:45+00:00",
-  "modified": "2026-12-19T10:05:45+00:00",
+  "modified": "2026-12-24T17:02:15+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-24T17:02:15+00:00",
+      "html": "<p>Action shifts to Cuttack for the second T20I encounter between India and Sri Lanka. At the toss, the visiting team chose to field first. This matchup marks a major milestone for the hosts, representing their 2,000th international cricket match.</p><p>Ahead of the game, attention turned away from the pitch itself. Social media buzzed following a traditional puja held at the venue. Meanwhile, local infrastructure drew heavy criticism. Reports highlighted poor stadium conditions at Barabati Stadium, featuring concrete stairs painted to mimic seats alongside stacked wedding chairs. Adding to the local friction, the Cuttack mayor declined a match pass, stating citizens deserved better access.</p><p>Despite the off-field scrutiny, Odisha Sports Minister Suryabanshi Suraj expressed support, hoping the team maintains its winning momentum.</p>"
+    }
+  ]
 }
