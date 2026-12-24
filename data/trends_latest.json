@@ -1,80 +1,54 @@
 {
-  "updated": "2026-12-24T19:01:42+00:00",
+  "updated": "2026-12-24T20:01:38+00:00",
   "items": [
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 15000,
+      "traffic": 5000,
       "geos": [
-        "AU",
         "SG"
       ]
     },
     {
-      "topic": "meghan markle princess lilibet video",
-      "slug": "meghan-markle-princess-lilibet-video",
-      "traffic": 2000,
+      "topic": "johari stays as minister",
+      "slug": "johari-stays-as-minister",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "standard deduction changes 2027",
-      "slug": "standard-deduction-changes-2027",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ceramica cleopatra vs al ahly",
-      "slug": "ceramica-cleopatra-vs-al-ahly",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "nba games today",
-      "slug": "nba-games-today",
+      "topic": "ford suv toxic fumes recall",
+      "slug": "ford-suv-toxic-fumes-recall",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "skye nicolson",
-      "slug": "skye-nicolson",
-      "traffic": 700,
+      "topic": "scarlett johansson netflix sci-fi movie",
+      "slug": "scarlett-johansson-netflix-sci-fi-movie",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "today",
-      "slug": "today",
+      "topic": "bitcoin zcash price rally anthropic",
+      "slug": "bitcoin-zcash-price-rally-anthropic",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "birthday wishes",
-      "slug": "birthday-wishes",
-      "traffic": 1000,
+      "topic": "trabzonspor vs sebat gençlikspor",
+      "slug": "trabzonspor-vs-sebat-genclikspor",
+      "traffic": 1200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "kate middleton",
-      "slug": "kate-middleton",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -86,27 +60,40 @@
       ]
     },
     {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 1100,
+      "topic": "full moon supermoon",
+      "slug": "full-moon-supermoon",
+      "traffic": 2000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "turkish cup",
-      "slug": "turkish-cup",
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "taser",
+      "slug": "taser",
       "traffic": 500,
       "geos": [
-        "IN",
-        "CA",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "xo kitty season 4",
-      "slug": "xo-kitty-season-4",
+      "topic": "bears injury report",
+      "slug": "bears-injury-report",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pete hegseth",
+      "slug": "pete-hegseth",
       "traffic": 500,
       "geos": [
         "US"
@@ -121,25 +108,56 @@
       ]
     },
     {
-      "topic": "catherine ohara",
-      "slug": "catherine-ohara",
+      "topic": "bank of india",
+      "slug": "bank-of-india",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "christmas tree",
-      "slug": "christmas-tree",
-      "traffic": 400,
+      "topic": "shimla weather",
+      "slug": "shimla-weather",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "full moon supermoon",
-      "slug": "full-moon-supermoon",
+      "topic": "windows smb flaw",
+      "slug": "windows-smb-flaw",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "électricité",
+      "slug": "electricite",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "christmas messages",
+      "slug": "christmas-messages",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand adelaide",
+      "slug": "australia-vs-new-zealand-adelaide",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "supermoon",
+      "slug": "supermoon",
       "traffic": 500,
       "geos": [
         "SG"
@@ -162,92 +180,67 @@
       ]
     },
     {
-      "topic": "bitcoin zcash price rally anthropic",
-      "slug": "bitcoin-zcash-price-rally-anthropic",
+      "topic": "weather atlanta",
+      "slug": "weather-atlanta",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pete hegseth",
-      "slug": "pete-hegseth",
+      "topic": "xo kitty cancelled",
+      "slug": "xo-kitty-cancelled",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "norad response to peta",
-      "slug": "norad-response-to-peta",
+      "topic": "dazn",
+      "slug": "dazn",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alex singleton",
-      "slug": "alex-singleton",
+      "topic": "national grid power outage",
+      "slug": "national-grid-power-outage",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 500,
+      "topic": "instagram video",
+      "slug": "instagram-video",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "christmas games",
-      "slug": "christmas-games",
+      "topic": "zooey deschanel",
+      "slug": "zooey-deschanel",
       "traffic": 200,
       "geos": [
-        "CA",
         "GB"
       ]
     },
     {
-      "topic": "dev",
-      "slug": "dev",
+      "topic": "gary oldman",
+      "slug": "gary-oldman",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "merry christmas song",
-      "slug": "merry-christmas-song",
+      "topic": "will ferrell",
+      "slug": "will-ferrell",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "horror movies",
-      "slug": "horror-movies",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "happy christmas day",
-      "slug": "happy-christmas-day",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sandeep reddy vanga",
-      "slug": "sandeep-reddy-vanga",
-      "traffic": 200,
-      "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
