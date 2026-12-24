@@ -1,175 +1,144 @@
 {
-  "updated": "2026-12-24T00:02:07+00:00",
+  "updated": "2026-12-24T01:01:54+00:00",
   "items": [
     {
-      "topic": "spurs vs nets",
-      "slug": "spurs-vs-nets",
-      "traffic": 10500,
+      "topic": "jason momoa",
+      "slug": "jason-momoa",
+      "traffic": 2200,
       "geos": [
         "US",
         "CA"
-      ]
-    },
-    {
-      "topic": "stanford vs oregon state",
-      "slug": "stanford-vs-oregon-state",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rockets vs 76ers",
-      "slug": "rockets-vs-76ers",
-      "traffic": 5200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cte accident",
-      "slug": "cte-accident",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mdac",
-      "slug": "mdac",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "trail blazers vs celtics",
-      "slug": "trail-blazers-vs-celtics",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "travis barker and kourtney kardashian",
-      "slug": "travis-barker-and-kourtney-kardashian",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "home alone streaming",
-      "slug": "home-alone-streaming",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "al-ahli vs al-nassr",
-      "slug": "al-ahli-vs-al-nassr",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "athimanoharam",
-      "slug": "athimanoharam",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jade chan blind one eye",
-      "slug": "jade-chan-blind-one-eye",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "chow yun fat",
       "slug": "chow-yun-fat",
+      "traffic": 2100,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "covid 19 vaccine",
+      "slug": "covid-19-vaccine",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "11 billion uk tunnel project",
-      "slug": "11-billion-uk-tunnel-project",
-      "traffic": 500,
-      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "paul giamatti",
-      "slug": "paul-giamatti",
-      "traffic": 300,
+      "topic": "the night before",
+      "slug": "the-night-before",
+      "traffic": 600,
       "geos": [
         "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "2027 international experience canada season",
-      "slug": "2027-international-experience-canada-season",
-      "traffic": 500,
-      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "cavaliers vs wizards",
-      "slug": "cavaliers-vs-wizards",
+      "topic": "jonathan kolb",
+      "slug": "jonathan-kolb",
       "traffic": 500,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "singapore airlines",
-      "slug": "singapore-airlines",
+      "topic": "incredible hulk coaster",
+      "slug": "incredible-hulk-coaster",
       "traffic": 500,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "kai trump",
+      "slug": "kai-trump",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zooey deschanel",
+      "slug": "zooey-deschanel",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
       "topic": "anwar ibrahim",
       "slug": "anwar-ibrahim",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "celtics vs trail blazers",
+      "slug": "celtics-vs-trail-blazers",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "somali refugees",
+      "slug": "somali-refugees",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "holiday cyber security travel tips",
+      "slug": "holiday-cyber-security-travel-tips",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "the legend of zelda",
+      "slug": "the-legend-of-zelda",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "harry potter coffee creamer",
+      "slug": "harry-potter-coffee-creamer",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sixers schedule",
+      "slug": "sixers-schedule",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dayton basketball",
+      "slug": "dayton-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "belichick dallas cowboys job rumor",
+      "slug": "belichick-dallas-cowboys-job-rumor",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -181,67 +150,100 @@
       ]
     },
     {
-      "topic": "emily blunt",
-      "slug": "emily-blunt",
+      "topic": "sydney sweeney",
+      "slug": "sydney-sweeney",
+      "traffic": 200,
+      "geos": [
+        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "nets vs spurs",
+      "slug": "nets-vs-spurs",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ryan gosling",
-      "slug": "ryan-gosling",
+      "topic": "paul giamatti",
+      "slug": "paul-giamatti",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "brittany bell",
-      "slug": "brittany-bell",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "albertans personal data leaked online",
-      "slug": "albertans-personal-data-leaked-online",
+      "topic": "timberwolves vs bucks",
+      "slug": "timberwolves-vs-bucks",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pistons vs hawks",
-      "slug": "pistons-vs-hawks",
+      "topic": "bulls vs heat",
+      "slug": "bulls-vs-heat",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "hornets vs magic",
-      "slug": "hornets-vs-magic",
+      "topic": "dakota johnson",
+      "slug": "dakota-johnson",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "collision",
-      "slug": "collision",
+      "topic": "nhl toronto maple leafs",
+      "slug": "nhl-toronto-maple-leafs",
       "traffic": 200,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "bucks vs timberwolves",
+      "slug": "bucks-vs-timberwolves",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "michael zerafa",
+      "slug": "michael-zerafa",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dazn leonard blavatnik sale options",
+      "slug": "dazn-leonard-blavatnik-sale-options",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "zohran mamdani",
+      "slug": "zohran-mamdani",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "heat vs bulls",
+      "slug": "heat-vs-bulls",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
