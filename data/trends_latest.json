@@ -1,55 +1,61 @@
 {
-  "updated": "2026-12-24T15:01:43+00:00",
+  "updated": "2026-12-24T16:01:39+00:00",
   "items": [
+    {
+      "topic": "sineth jayawardena",
+      "slug": "sineth-jayawardena",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
-      "traffic": 25000,
+      "traffic": 15000,
       "geos": [
-        "US",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
-      "traffic": 10000,
+      "topic": "football today",
+      "slug": "football-today",
+      "traffic": 5000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sylvester stallone",
-      "slug": "sylvester-stallone",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
       "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 3000,
+      "traffic": 5000,
       "geos": [
         "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "superintelligence",
-      "slug": "superintelligence",
-      "traffic": 1200,
+      "topic": "arshdeep singh",
+      "slug": "arshdeep-singh",
+      "traffic": 5000,
       "geos": [
-        "CA",
+        "IN"
+      ]
+    },
+    {
+      "topic": "avengers doomsday post credits scene",
+      "slug": "avengers-doomsday-post-credits-scene",
+      "traffic": 2000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "powerball numbers",
-      "slug": "powerball-numbers",
+      "topic": "musician",
+      "slug": "musician",
       "traffic": 1000,
       "geos": [
         "US"
@@ -64,21 +70,12 @@
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 800,
+      "topic": "hbo max",
+      "slug": "hbo-max",
+      "traffic": 600,
       "geos": [
-        "CA",
         "GB",
         "MY"
-      ]
-    },
-    {
-      "topic": "doomsday post credit scene",
-      "slug": "doomsday-post-credit-scene",
-      "traffic": 1000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -90,35 +87,92 @@
       ]
     },
     {
-      "topic": "ageing",
-      "slug": "ageing",
+      "topic": "terence crawford middleweight title offer",
+      "slug": "terence-crawford-middleweight-title-offer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mortgage rates",
-      "slug": "mortgage-rates",
+      "topic": "songwriter",
+      "slug": "songwriter",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "surf adaptado",
-      "slug": "surf-adaptado",
+      "topic": "kevin mccallister",
+      "slug": "kevin-mccallister",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sarkari wardi cm kamal payment status",
-      "slug": "sarkari-wardi-cm-kamal-payment-status",
+      "topic": "dunkin bears tote",
+      "slug": "dunkin-bears-tote",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robert downey jr avengers: doomsday",
+      "slug": "robert-downey-jr-avengers-doomsday",
       "traffic": 500,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "mahindra beacon",
+      "slug": "mahindra-beacon",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mauricio pochettino",
+      "slug": "mauricio-pochettino",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "pesawat",
+      "slug": "pesawat",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "turkey",
+      "slug": "turkey",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "jacques demers",
+      "slug": "jacques-demers",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -130,14 +184,6 @@
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "supermoon",
       "slug": "supermoon",
       "traffic": 500,
@@ -146,43 +192,51 @@
       ]
     },
     {
-      "topic": "500000 scratch off sold before christmas",
-      "slug": "500000-scratch-off-sold-before-christmas",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kelly ripa",
-      "slug": "kelly-ripa",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "horacio beamonte",
-      "slug": "horacio-beamonte",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gen x",
-      "slug": "gen-x",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pesawat",
-      "slug": "pesawat",
+      "topic": "dreame",
+      "slug": "dreame",
       "traffic": 500,
       "geos": [
-        "MY"
+        "SG"
+      ]
+    },
+    {
+      "topic": "santa tracker",
+      "slug": "santa-tracker",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nfl football today",
+      "slug": "nfl-football-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "stephanie vaquer",
+      "slug": "stephanie-vaquer",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "former raiders coach antonio pierce",
+      "slug": "former-raiders-coach-antonio-pierce",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "consejo mundial de boxeo",
+      "slug": "consejo-mundial-de-boxeo",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -191,62 +245,6 @@
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "rodri barcelona",
-      "slug": "rodri-barcelona",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ex-hr warns microsoft buyout rejection",
-      "slug": "ex-hr-warns-microsoft-buyout-rejection",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "toyota ebella discount",
-      "slug": "toyota-ebella-discount",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "itv news west country",
-      "slug": "itv-news-west-country",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "north korea",
-      "slug": "north-korea",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kyle sinckler",
-      "slug": "kyle-sinckler",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
