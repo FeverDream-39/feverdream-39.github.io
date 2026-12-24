@@ -1,112 +1,136 @@
 {
-  "updated": "2026-12-24T02:01:49+00:00",
+  "updated": "2026-12-24T03:01:47+00:00",
   "items": [
     {
-      "topic": "hayden panettiere",
-      "slug": "hayden-panettiere",
-      "traffic": 10000,
+      "topic": "southern ontario snow before christmas",
+      "slug": "southern-ontario-snow-before-christmas",
+      "traffic": 50000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "keyshawn hall",
-      "slug": "keyshawn-hall",
+      "topic": "nuggets vs lakers",
+      "slug": "nuggets-vs-lakers",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors vs clippers",
+      "slug": "warriors-vs-clippers",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "mavericks vs kings",
+      "slug": "mavericks-vs-kings",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ca final nov 2026 result date",
-      "slug": "ca-final-nov-2026-result-date",
+      "topic": "donald trump",
+      "slug": "donald-trump",
       "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "game",
+      "slug": "game",
+      "traffic": 2500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jude law",
+      "slug": "jude-law",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cyber defence",
+      "slug": "cyber-defence",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "robert eggers werwulf",
+      "slug": "robert-eggers-werwulf",
+      "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
+      "topic": "jake paul",
+      "slug": "jake-paul",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "george clooney",
-      "slug": "george-clooney",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tim allen",
-      "slug": "tim-allen",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "barisan nasional ministers withdraw cabinet",
-      "slug": "barisan-nasional-ministers-withdraw-cabinet",
-      "traffic": 2000,
-      "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
       "topic": "nets vs spurs",
       "slug": "nets-vs-spurs",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "GB",
         "MY"
       ]
     },
     {
-      "topic": "bucks vs timberwolves",
-      "slug": "bucks-vs-timberwolves",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "76ers vs rockets",
-      "slug": "76ers-vs-rockets",
-      "traffic": 400,
+      "topic": "lakers vs nuggets",
+      "slug": "lakers-vs-nuggets",
+      "traffic": 700,
       "geos": [
         "IN",
-        "GB",
+        "AU"
+      ]
+    },
+    {
+      "topic": "vince vaughn",
+      "slug": "vince-vaughn",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "manchester united f.c.",
+      "slug": "manchester-united-f-c",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "dada movie, balakrishna",
+      "slug": "dada-movie-balakrishna",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "barisan nasional ministers withdraw cabinet",
+      "slug": "barisan-nasional-ministers-withdraw-cabinet",
+      "traffic": 1000,
+      "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "shai gilgeous-alexander",
-      "slug": "shai-gilgeous-alexander",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "milwaukee brewers",
-      "slug": "milwaukee-brewers",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kieran culkin",
-      "slug": "kieran-culkin",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -118,131 +142,110 @@
       ]
     },
     {
-      "topic": "tasmania",
-      "slug": "tasmania",
+      "topic": "heat vs bulls",
+      "slug": "heat-vs-bulls",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "celtics vs trail blazers",
+      "slug": "celtics-vs-trail-blazers",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "76ers vs rockets",
+      "slug": "76ers-vs-rockets",
+      "traffic": 400,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "fortescue china iron ore dispute",
+      "slug": "fortescue-china-iron-ore-dispute",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "capital gain",
-      "slug": "capital-gain",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "manchester united f.c.",
-      "slug": "manchester-united-f-c",
+      "topic": "gdp per capita",
+      "slug": "gdp-per-capita",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "kareem abdul-jabbar",
-      "slug": "kareem-abdul-jabbar",
+      "topic": "jason eck",
+      "slug": "jason-eck",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "christine baranski",
-      "slug": "christine-baranski",
+      "topic": "hugh grant",
+      "slug": "hugh-grant",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lovb nebraska",
-      "slug": "lovb-nebraska",
+      "topic": "artificial intelligence labor market data",
+      "slug": "artificial-intelligence-labor-market-data",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "celtics vs trail blazers",
-      "slug": "celtics-vs-trail-blazers",
+      "topic": "nvidia 2030 stock valuation forecast",
+      "slug": "nvidia-2030-stock-valuation-forecast",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "suami",
+      "slug": "suami",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "bucks vs timberwolves",
+      "slug": "bucks-vs-timberwolves",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "nba schedule",
-      "slug": "nba-schedule",
+      "topic": "knicks vs jazz",
+      "slug": "knicks-vs-jazz",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "village illuminé",
+      "slug": "village-illumine",
       "traffic": 200,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "zohran mamdani",
-      "slug": "zohran-mamdani",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "pacers vs suns",
-      "slug": "pacers-vs-suns",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "elliotte friedman",
-      "slug": "elliotte-friedman",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "zach edey",
-      "slug": "zach-edey",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "suns vs pacers",
-      "slug": "suns-vs-pacers",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "grizzlies vs raptors",
-      "slug": "grizzlies-vs-raptors",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pelicans vs thunder",
-      "slug": "pelicans-vs-thunder",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "hong kong",
-      "slug": "hong-kong",
-      "traffic": 200,
-      "geos": [
-        "SG"
       ]
     }
   ]
