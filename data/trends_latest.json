@@ -1,21 +1,54 @@
 {
-  "updated": "2026-12-23T23:01:48+00:00",
+  "updated": "2026-12-24T00:02:07+00:00",
   "items": [
     {
-      "topic": "al-ahli vs al-nassr",
-      "slug": "al-ahli-vs-al-nassr",
-      "traffic": 22000,
+      "topic": "spurs vs nets",
+      "slug": "spurs-vs-nets",
+      "traffic": 10500,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "mers virus",
-      "slug": "mers-virus",
+      "topic": "stanford vs oregon state",
+      "slug": "stanford-vs-oregon-state",
       "traffic": 10000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "rockets vs 76ers",
+      "slug": "rockets-vs-76ers",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cte accident",
+      "slug": "cte-accident",
+      "traffic": 10000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -27,60 +60,43 @@
       ]
     },
     {
-      "topic": "ayr united f.c. vs greenock morton standings",
-      "slug": "ayr-united-f-c-vs-greenock-morton-standings",
+      "topic": "trail blazers vs celtics",
+      "slug": "trail-blazers-vs-celtics",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "sydney storms",
-      "slug": "sydney-storms",
+      "topic": "travis barker and kourtney kardashian",
+      "slug": "travis-barker-and-kourtney-kardashian",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "ratcliffe confronts pulte mar-a-lago",
-      "slug": "ratcliffe-confronts-pulte-mar-a-lago",
+      "topic": "home alone streaming",
+      "slug": "home-alone-streaming",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nasdaq composite",
-      "slug": "nasdaq-composite",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sophia wilson",
-      "slug": "sophia-wilson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malaysian defence minister khaled stepping down",
-      "slug": "malaysian-defence-minister-khaled-stepping-down",
+      "topic": "jang dong-joo",
+      "slug": "jang-dong-joo",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "jang dong-joo",
-      "slug": "jang-dong-joo",
-      "traffic": 1200,
+      "topic": "al-ahli vs al-nassr",
+      "slug": "al-ahli-vs-al-nassr",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -92,156 +108,140 @@
       ]
     },
     {
-      "topic": "ross county f.c. vs montrose f.c. standings",
-      "slug": "ross-county-f-c-vs-montrose-f-c-standings",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "saudi super cup",
-      "slug": "saudi-super-cup",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sydney",
-      "slug": "sydney",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "davante adams",
-      "slug": "davante-adams",
+      "topic": "jade chan blind one eye",
+      "slug": "jade-chan-blind-one-eye",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "liberty football",
-      "slug": "liberty-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shopping",
-      "slug": "shopping",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "johor darul ta'zim vs selangor",
-      "slug": "johor-darul-ta-zim-vs-selangor",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "shuhaily police force suspension",
-      "slug": "shuhaily-police-force-suspension",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "julia roberts",
-      "slug": "julia-roberts",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "homelessness",
-      "slug": "homelessness",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "king charles' christmas sandringham",
-      "slug": "king-charles-christmas-sandringham",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "zoe sugg",
-      "slug": "zoe-sugg",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
       "topic": "chow yun fat",
       "slug": "chow-yun-fat",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "11 billion uk tunnel project",
+      "slug": "11-billion-uk-tunnel-project",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "paul giamatti",
+      "slug": "paul-giamatti",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "2027 international experience canada season",
+      "slug": "2027-international-experience-canada-season",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cavaliers vs wizards",
+      "slug": "cavaliers-vs-wizards",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "singapore airlines",
+      "slug": "singapore-airlines",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "northern lights forecast wednesday",
-      "slug": "northern-lights-forecast-wednesday",
-      "traffic": 200,
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "ewan mcgregor",
-      "slug": "ewan-mcgregor",
-      "traffic": 200,
+      "topic": "galatasaray vs muş 1984 muşspor",
+      "slug": "galatasaray-vs-mus-1984-musspor",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "taylor sheridan landman season 3",
-      "slug": "taylor-sheridan-landman-season-3",
+      "topic": "emily blunt",
+      "slug": "emily-blunt",
       "traffic": 200,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "butler basketball",
-      "slug": "butler-basketball",
+      "topic": "ryan gosling",
+      "slug": "ryan-gosling",
       "traffic": 200,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "dustin poirier",
-      "slug": "dustin-poirier",
+      "topic": "brittany bell",
+      "slug": "brittany-bell",
       "traffic": 200,
       "geos": [
-        "CA",
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "avengers doomsday india box office",
-      "slug": "avengers-doomsday-india-box-office",
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "albertans personal data leaked online",
+      "slug": "albertans-personal-data-leaked-online",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pistons vs hawks",
+      "slug": "pistons-vs-hawks",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hornets vs magic",
+      "slug": "hornets-vs-magic",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "collision",
+      "slug": "collision",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
