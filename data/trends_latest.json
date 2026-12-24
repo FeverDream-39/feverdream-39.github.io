@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-24T21:01:43+00:00",
+  "updated": "2026-12-24T22:01:41+00:00",
   "items": [
-    {
-      "topic": "netflix r-rated thriller views",
-      "slug": "netflix-r-rated-thriller-views",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "johari stays as minister",
-      "slug": "johari-stays-as-minister",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
     {
       "topic": "india vs sri lanka",
       "slug": "india-vs-sri-lanka",
@@ -26,19 +10,35 @@
       ]
     },
     {
-      "topic": "delta plane off runway",
-      "slug": "delta-plane-off-runway",
+      "topic": "subway",
+      "slug": "subway",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
+      "topic": "bob mortimer",
+      "slug": "bob-mortimer",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "GB"
+      ]
+    },
+    {
+      "topic": "abc",
+      "slug": "abc",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "brooke rollins christmas message ruling",
+      "slug": "brooke-rollins-christmas-message-ruling",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -50,16 +50,8 @@
       ]
     },
     {
-      "topic": "calima lanzarote airport",
-      "slug": "calima-lanzarote-airport",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "set for life results",
-      "slug": "set-for-life-results",
+      "topic": "robert pattinson",
+      "slug": "robert-pattinson",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -76,31 +68,56 @@
     {
       "topic": "trabzonspor vs sebat gençlikspor",
       "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "latest news",
-      "slug": "latest-news",
+      "topic": "moon tonight",
+      "slug": "moon-tonight",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "liquidation",
+      "slug": "liquidation",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "caitlin clark",
-      "slug": "caitlin-clark",
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "michael lewis",
+      "slug": "michael-lewis",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dijon lee jr",
-      "slug": "dijon-lee-jr",
+      "topic": "openai rogue ai story debunked",
+      "slug": "openai-rogue-ai-story-debunked",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "apple emergency iphone security update",
+      "slug": "apple-emergency-iphone-security-update",
       "traffic": 500,
       "geos": [
         "US"
@@ -123,40 +140,40 @@
       ]
     },
     {
-      "topic": "keira knightley",
-      "slug": "keira-knightley",
+      "topic": "how is mark labbett",
+      "slug": "how-is-mark-labbett",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "claudia schiffer",
-      "slug": "claudia-schiffer",
+      "topic": "rachel riley",
+      "slug": "rachel-riley",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "william, prince of wales",
-      "slug": "william-prince-of-wales",
+      "topic": "saskatoon police service",
+      "slug": "saskatoon-police-service",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "windows smb flaw",
-      "slug": "windows-smb-flaw",
+      "topic": "travel",
+      "slug": "travel",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "christmas messages",
-      "slug": "christmas-messages",
+      "topic": "christmas ham",
+      "slug": "christmas-ham",
       "traffic": 500,
       "geos": [
         "AU"
@@ -179,48 +196,32 @@
       ]
     },
     {
-      "topic": "modern warfare 4 sales",
-      "slug": "modern-warfare-4-sales",
+      "topic": "ksenia rakhmanchik",
+      "slug": "ksenia-rakhmanchik",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nick saban",
-      "slug": "nick-saban",
+      "topic": "martin short",
+      "slug": "martin-short",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hegseth pentagon immigration enforcement support",
-      "slug": "hegseth-pentagon-immigration-enforcement-support",
+      "topic": "benihana",
+      "slug": "benihana",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stop and shop hours christmas eve",
-      "slug": "stop-and-shop-hours-christmas-eve",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brent moss",
-      "slug": "brent-moss",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "packers injury report",
-      "slug": "packers-injury-report",
+      "topic": "texas tornadoes",
+      "slug": "texas-tornadoes",
       "traffic": 200,
       "geos": [
         "US"
@@ -235,8 +236,8 @@
       ]
     },
     {
-      "topic": "gavaskar",
-      "slug": "gavaskar",
+      "topic": "srinagar weather",
+      "slug": "srinagar-weather",
       "traffic": 200,
       "geos": [
         "IN"
