@@ -1,21 +1,20 @@
 {
-  "updated": "2026-12-24T09:01:40+00:00",
+  "updated": "2026-12-24T10:01:40+00:00",
   "items": [
     {
-      "topic": "prince harry uk residency change",
-      "slug": "prince-harry-uk-residency-change",
+      "topic": "michael van gerwen world championship",
+      "slug": "michael-van-gerwen-world-championship",
       "traffic": 10000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bet365",
-      "slug": "bet365",
-      "traffic": 2500,
+      "topic": "zahid hadi after bn exit",
+      "slug": "zahid-hadi-after-bn-exit",
+      "traffic": 10000,
       "geos": [
-        "CA",
-        "GB"
+        "MY"
       ]
     },
     {
@@ -27,24 +26,16 @@
       ]
     },
     {
-      "topic": "2027 coe bidding schedule changes",
-      "slug": "2027-coe-bidding-schedule-changes",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "zahid hadi after bn exit",
-      "slug": "zahid-hadi-after-bn-exit",
+      "topic": "rhb",
+      "slug": "rhb",
       "traffic": 5000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "hur vs ren",
-      "slug": "hur-vs-ren",
+      "topic": "oracle co-ceo on job cuts",
+      "slug": "oracle-co-ceo-on-job-cuts",
       "traffic": 2000,
       "geos": [
         "IN"
@@ -59,16 +50,40 @@
       ]
     },
     {
-      "topic": "goa cricket team vs maharashtra cricket team match scorecard",
-      "slug": "goa-cricket-team-vs-maharashtra-cricket-team-match-scorecard",
+      "topic": "nhg data breach",
+      "slug": "nhg-data-breach",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singapore police stolen crypto recovery",
+      "slug": "singapore-police-stolen-crypto-recovery",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "king movie review in telugu",
+      "slug": "king-movie-review-in-telugu",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sir ben wallace",
-      "slug": "sir-ben-wallace",
+      "topic": "tottenham news",
+      "slug": "tottenham-news",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "incredible hulk coaster death",
+      "slug": "incredible-hulk-coaster-death",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -83,24 +98,16 @@
       ]
     },
     {
-      "topic": "rhb",
-      "slug": "rhb",
-      "traffic": 2000,
+      "topic": "perth wildcats",
+      "slug": "perth-wildcats",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "delta goodrem",
-      "slug": "delta-goodrem",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nhg health",
-      "slug": "nhg-health",
+      "topic": "2027 coe bidding schedule changes",
+      "slug": "2027-coe-bidding-schedule-changes",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -115,14 +122,6 @@
       ]
     },
     {
-      "topic": "singapore police stolen crypto recovery",
-      "slug": "singapore-police-stolen-crypto-recovery",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "yang di-pertuan agong",
       "slug": "yang-di-pertuan-agong",
       "traffic": 1000,
@@ -131,35 +130,67 @@
       ]
     },
     {
-      "topic": "clippers vs warriors",
-      "slug": "clippers-vs-warriors",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "rte",
-      "slug": "rte",
+      "topic": "nikhil chaudhary",
+      "slug": "nikhil-chaudhary",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "bet 365",
-      "slug": "bet-365",
+      "topic": "jon dahl tomasson",
+      "slug": "jon-dahl-tomasson",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mcg boxing day test forecast",
-      "slug": "mcg-boxing-day-test-forecast",
+      "topic": "emily in paris season 6",
+      "slug": "emily-in-paris-season-6",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "stake",
+      "slug": "stake",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bet365",
+      "slug": "bet365",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "compass",
+      "slug": "compass",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "history",
+      "slug": "history",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "power outage near me",
+      "slug": "power-outage-near-me",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -179,14 +210,6 @@
       ]
     },
     {
-      "topic": "perth wildcats",
-      "slug": "perth-wildcats",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "las vegas weather",
       "slug": "las-vegas-weather",
       "traffic": 200,
@@ -195,27 +218,11 @@
       ]
     },
     {
-      "topic": "friday",
-      "slug": "friday",
-      "traffic": 200,
+      "topic": "jatuh",
+      "slug": "jatuh",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "remodeling",
-      "slug": "remodeling",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "isabel may",
-      "slug": "isabel-may",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -232,14 +239,6 @@
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "adhure hum adhure tum",
-      "slug": "adhure-hum-adhure-tum",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
