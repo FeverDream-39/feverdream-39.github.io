@@ -1,249 +1,252 @@
 {
-  "updated": "2026-12-24T14:01:44+00:00",
+  "updated": "2026-12-24T15:01:43+00:00",
   "items": [
     {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 14000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 25000,
       "geos": [
         "US",
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "hotstar",
-      "slug": "hotstar",
-      "traffic": 20000,
+      "topic": "ishan kishan",
+      "slug": "ishan-kishan",
+      "traffic": 10000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 10000,
+      "topic": "sylvester stallone",
+      "slug": "sylvester-stallone",
+      "traffic": 2500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hobart hurricanes vs melbourne renegades standings",
-      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "india national cricket team",
-      "slug": "india-national-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nhg data breach",
-      "slug": "nhg-data-breach",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "canadian banks running out of cash",
-      "slug": "canadian-banks-running-out-of-cash",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "cuban military",
-      "slug": "cuban-military",
+      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
+      "traffic": 3000,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "superintelligence",
+      "slug": "superintelligence",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "powerball numbers",
+      "slug": "powerball-numbers",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "singer-songwriter",
-      "slug": "singer-songwriter",
-      "traffic": 1000,
+      "topic": "umno cabinet resignations malaysia",
+      "slug": "umno-cabinet-resignations-malaysia",
+      "traffic": 2000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
       "topic": "vaibhav sooryavanshi",
       "slug": "vaibhav-sooryavanshi",
-      "traffic": 400,
+      "traffic": 800,
       "geos": [
+        "CA",
         "GB",
         "MY"
       ]
     },
     {
+      "topic": "doomsday post credit scene",
+      "slug": "doomsday-post-credit-scene",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "supre",
       "slug": "supre",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ageing",
+      "slug": "ageing",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mortgage rates",
+      "slug": "mortgage-rates",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "surf adaptado",
+      "slug": "surf-adaptado",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sarkari wardi cm kamal payment status",
+      "slug": "sarkari-wardi-cm-kamal-payment-status",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "kayak",
+      "slug": "kayak",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "orchard road closure",
-      "slug": "orchard-road-closure",
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "karolyn grimes",
-      "slug": "karolyn-grimes",
+      "topic": "supermoon",
+      "slug": "supermoon",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "500000 scratch off sold before christmas",
+      "slug": "500000-scratch-off-sold-before-christmas",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rand paul festivus report",
-      "slug": "rand-paul-festivus-report",
+      "topic": "kelly ripa",
+      "slug": "kelly-ripa",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "angie lassman",
-      "slug": "angie-lassman",
+      "topic": "horacio beamonte",
+      "slug": "horacio-beamonte",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "local news",
-      "slug": "local-news",
+      "topic": "gen x",
+      "slug": "gen-x",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "live cricket scores",
-      "slug": "live-cricket-scores",
+      "topic": "pesawat",
+      "slug": "pesawat",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "pemandu bas",
+      "slug": "pemandu-bas",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "rodri barcelona",
+      "slug": "rodri-barcelona",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "the argus",
-      "slug": "the-argus",
+      "topic": "ex-hr warns microsoft buyout rejection",
+      "slug": "ex-hr-warns-microsoft-buyout-rejection",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "toyota ebella discount",
+      "slug": "toyota-ebella-discount",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "post-credits scene",
-      "slug": "post-credits-scene",
+      "topic": "itv news west country",
+      "slug": "itv-news-west-country",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sone aluko",
-      "slug": "sone-aluko",
+      "topic": "north korea",
+      "slug": "north-korea",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rory mcilroy golf handicap",
-      "slug": "rory-mcilroy-golf-handicap",
+      "topic": "kyle sinckler",
+      "slug": "kyle-sinckler",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "yorkdale",
-      "slug": "yorkdale",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kayak",
-      "slug": "kayak",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "childcare",
-      "slug": "childcare",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "whats open on christmas day",
-      "slug": "whats-open-on-christmas-day",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kim putin military cooperation slowdown",
-      "slug": "kim-putin-military-cooperation-slowdown",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fantasy football rankings",
-      "slug": "fantasy-football-rankings",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jenny marrs",
-      "slug": "jenny-marrs",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tormenta invernal en estados unidos",
-      "slug": "tormenta-invernal-en-estados-unidos",
-      "traffic": 100,
-      "geos": [
-        "US"
       ]
     }
   ]
