@@ -1,60 +1,53 @@
 {
-  "updated": "2026-12-24T12:01:38+00:00",
+  "updated": "2026-12-24T13:01:46+00:00",
   "items": [
     {
-      "topic": "gmc typhoon",
-      "slug": "gmc-typhoon",
+      "topic": "hobart hurricanes vs melbourne renegades standings",
+      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
       "traffic": 10000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "iowa road conditions",
-      "slug": "iowa-road-conditions",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "clint eastwood cause of passing",
-      "slug": "clint-eastwood-cause-of-passing",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cash withdrawal rush canada",
-      "slug": "cash-withdrawal-rush-canada",
-      "traffic": 2000,
+      "topic": "météo",
+      "slug": "meteo",
+      "traffic": 5000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "ikea canada data breach",
-      "slug": "ikea-canada-data-breach",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "snow totals mn",
-      "slug": "snow-totals-mn",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "nhg data breach",
       "slug": "nhg-data-breach",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "fidelity data breach cyberattack",
+      "slug": "fidelity-data-breach-cyberattack",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "imd",
+      "slug": "imd",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "santa claus",
+      "slug": "santa-claus",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "MY"
       ]
     },
     {
@@ -66,35 +59,27 @@
       ]
     },
     {
-      "topic": "hobart hurricanes vs melbourne renegades standings",
-      "slug": "hobart-hurricanes-vs-melbourne-renegades-standings",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "nick frost",
-      "slug": "nick-frost",
+      "topic": "ferrari legend on hamilton leclerc",
+      "slug": "ferrari-legend-on-hamilton-leclerc",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jatuh",
-      "slug": "jatuh",
+      "topic": "utem",
+      "slug": "utem",
       "traffic": 2000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "costco",
+      "slug": "costco",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -106,30 +91,6 @@
       ]
     },
     {
-      "topic": "essence",
-      "slug": "essence",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jake fraser-mcgurk",
-      "slug": "jake-fraser-mcgurk",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "2027 coe bidding schedule changes",
       "slug": "2027-coe-bidding-schedule-changes",
       "traffic": 1000,
@@ -138,24 +99,24 @@
       ]
     },
     {
-      "topic": "megaspeed",
-      "slug": "megaspeed",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "china mers virus",
-      "slug": "china-mers-virus",
+      "topic": "cheltenham festival",
+      "slug": "cheltenham-festival",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "stake",
-      "slug": "stake",
+      "topic": "spotify issues",
+      "slug": "spotify-issues",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "walmart christmas eve hours",
+      "slug": "walmart-christmas-eve-hours",
       "traffic": 500,
       "geos": [
         "CA"
@@ -170,24 +131,24 @@
       ]
     },
     {
-      "topic": "lando norris",
-      "slug": "lando-norris",
+      "topic": "orchard road closure",
+      "slug": "orchard-road-closure",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "cameron diaz",
-      "slug": "cameron-diaz",
-      "traffic": 500,
+      "topic": "donte divincenzo",
+      "slug": "donte-divincenzo",
+      "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "thời tiết",
-      "slug": "thoi-tiet",
+      "topic": "guardians of the galaxy vol 3",
+      "slug": "guardians-of-the-galaxy-vol-3",
       "traffic": 200,
       "geos": [
         "US"
@@ -202,24 +163,16 @@
       ]
     },
     {
-      "topic": "jackie chan klia airport",
-      "slug": "jackie-chan-klia-airport",
+      "topic": "sungai",
+      "slug": "sungai",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "maybank2u website",
-      "slug": "maybank2u-website",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "santa tracker",
-      "slug": "santa-tracker",
+      "topic": "supermoon",
+      "slug": "supermoon",
       "traffic": 300,
       "geos": [
         "SG",
@@ -227,19 +180,67 @@
       ]
     },
     {
-      "topic": "tripura cricket team vs odisha cricket team",
-      "slug": "tripura-cricket-team-vs-odisha-cricket-team",
+      "topic": "rvnl dividend eligibility date 2026",
+      "slug": "rvnl-dividend-eligibility-date-2026",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "madhya pradesh vs baroda",
-      "slug": "madhya-pradesh-vs-baroda",
+      "topic": "east",
+      "slug": "east",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "ryanair oslo gardermoen flight cuts",
+      "slug": "ryanair-oslo-gardermoen-flight-cuts",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kevin sinfield",
+      "slug": "kevin-sinfield",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "penny lancaster",
+      "slug": "penny-lancaster",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sussex police",
+      "slug": "sussex-police",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "what time does aldi close today",
+      "slug": "what-time-does-aldi-close-today",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "2027 ved rates older cars",
+      "slug": "2027-ved-rates-older-cars",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
