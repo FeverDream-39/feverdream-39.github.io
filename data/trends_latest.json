@@ -1,70 +1,47 @@
 {
-  "updated": "2026-12-25T17:01:56+00:00",
+  "updated": "2026-12-25T18:01:40+00:00",
   "items": [
     {
-      "topic": "66 goals boxing day 1963",
-      "slug": "66-goals-boxing-day-1963",
-      "traffic": 10000,
+      "topic": "angela rippon",
+      "slug": "angela-rippon",
+      "traffic": 20000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "netflix",
-      "slug": "netflix",
-      "traffic": 5000,
+      "topic": "packers vs bears",
+      "slug": "packers-vs-bears",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "myniise app foreigners digital id",
-      "slug": "myniise-app-foreigners-digital-id",
-      "traffic": 5000,
+      "topic": "malaysia",
+      "slug": "malaysia",
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "knicks vs spurs",
-      "slug": "knicks-vs-spurs",
-      "traffic": 1700,
-      "geos": [
-        "IN",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "earthquake san ramon",
-      "slug": "earthquake-san-ramon",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "russian cruise missiles",
-      "slug": "russian-cruise-missiles",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "nba",
       "slug": "nba",
-      "traffic": 2000,
+      "traffic": 2800,
       "geos": [
-        "CA"
+        "AU",
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "spurs vs knicks",
-      "slug": "spurs-vs-knicks",
+      "topic": "bijan robinson",
+      "slug": "bijan-robinson",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
@@ -76,8 +53,16 @@
       ]
     },
     {
-      "topic": "trump christmas post",
-      "slug": "trump-christmas-post",
+      "topic": "tobias harris",
+      "slug": "tobias-harris",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dylan harper",
+      "slug": "dylan-harper",
       "traffic": 1000,
       "geos": [
         "US"
@@ -92,56 +77,50 @@
       ]
     },
     {
-      "topic": "harry potter tv series",
-      "slug": "harry-potter-tv-series",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ludwig",
-      "slug": "ludwig",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "passenger train toilet",
-      "slug": "passenger-train-toilet",
+      "topic": "cimb transfer limit changes",
+      "slug": "cimb-transfer-limit-changes",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "temps",
-      "slug": "temps",
-      "traffic": 1000,
+      "topic": "knicks vs spurs",
+      "slug": "knicks-vs-spurs",
+      "traffic": 800,
       "geos": [
-        "CA"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "rhode",
-      "slug": "rhode",
+      "topic": "james wiseman",
+      "slug": "james-wiseman",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 1000,
+      "topic": "jordan clarkson",
+      "slug": "jordan-clarkson",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "richard curtis",
-      "slug": "richard-curtis",
+      "topic": "australian snowfall",
+      "slug": "australian-snowfall",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "famous people",
+      "slug": "famous-people",
       "traffic": 500,
       "geos": [
         "GB"
@@ -164,35 +143,75 @@
       ]
     },
     {
-      "topic": "draftkings",
-      "slug": "draftkings",
+      "topic": "who should i start",
+      "slug": "who-should-i-start",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tennis bracelet",
-      "slug": "tennis-bracelet",
+      "topic": "green bay packers schedule",
+      "slug": "green-bay-packers-schedule",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "shaq",
-      "slug": "shaq",
+      "topic": "tyler kolek",
+      "slug": "tyler-kolek",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "espn unlimited",
-      "slug": "espn-unlimited",
+      "topic": "qb rankings week 16",
+      "slug": "qb-rankings-week-16",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "netflix subscription",
+      "slug": "netflix-subscription",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "emma watson",
+      "slug": "emma-watson",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "real madrid champions league",
+      "slug": "real-madrid-champions-league",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "how old is angela rippon now",
+      "slug": "how-old-is-angela-rippon-now",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "victor wembanyama",
+      "slug": "victor-wembanyama",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -200,47 +219,31 @@
       "slug": "elizabeth-hurley",
       "traffic": 200,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "yew lee 82% stock drop",
-      "slug": "yew-lee-82-stock-drop",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sabarimala temple",
-      "slug": "sabarimala-temple",
+      "topic": "josh widdicombe",
+      "slug": "josh-widdicombe",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "shreyanka patil",
-      "slug": "shreyanka-patil",
+      "topic": "seth rollins",
+      "slug": "seth-rollins",
       "traffic": 200,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "vedanta limited",
-      "slug": "vedanta-limited",
+      "topic": "what grocery stores are open today",
+      "slug": "what-grocery-stores-are-open-today",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mahindra beacon 7 seater ev",
-      "slug": "mahindra-beacon-7-seater-ev",
-      "traffic": 200,
-      "geos": [
-        "IN"
+        "CA"
       ]
     }
   ]
