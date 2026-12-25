@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T02:01:48+00:00",
+  "updated": "2026-12-25T03:01:43+00:00",
   "items": [
     {
-      "topic": "stock market holidays",
-      "slug": "stock-market-holidays",
+      "topic": "coach",
+      "slug": "coach",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -18,35 +18,37 @@
       ]
     },
     {
-      "topic": "the rookie north",
-      "slug": "the-rookie-north",
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 2300,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "iran news",
+      "slug": "iran-news",
       "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jude law",
+      "slug": "jude-law",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the rookie season 9 return",
-      "slug": "the-rookie-season-9-return",
-      "traffic": 2000,
+      "topic": "mike mcdaniel",
+      "slug": "mike-mcdaniel",
+      "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "banking cyber attack",
-      "slug": "banking-cyber-attack",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "christmas tv christmas eve",
-      "slug": "christmas-tv-christmas-eve",
-      "traffic": 2000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -66,60 +68,84 @@
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kings",
-      "slug": "kings",
+      "topic": "artificial intelligence cyber threats australia",
+      "slug": "artificial-intelligence-cyber-threats-australia",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "greenland",
-      "slug": "greenland",
+      "topic": "galaxy s27 pro specs leak",
+      "slug": "galaxy-s27-pro-specs-leak",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "zach ertz",
+      "slug": "zach-ertz",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "foxnews",
-      "slug": "foxnews",
+      "topic": "chiquita canyon landfill",
+      "slug": "chiquita-canyon-landfill",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cooper dejean",
-      "slug": "cooper-dejean",
+      "topic": "kaimi fairbairn",
+      "slug": "kaimi-fairbairn",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "texans score",
-      "slug": "texans-score",
+      "topic": "pro bowl voting",
+      "slug": "pro-bowl-voting",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom welling",
-      "slug": "tom-welling",
+      "topic": "jean smart",
+      "slug": "jean-smart",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "waffle house near me",
+      "slug": "waffle-house-near-me",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cedric doumbe",
+      "slug": "cedric-doumbe",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "thailand vs uzbekistan",
+      "slug": "thailand-vs-uzbekistan",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -131,98 +157,48 @@
       ]
     },
     {
-      "topic": "iran news",
-      "slug": "iran-news",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "xo kitty season 4",
-      "slug": "xo-kitty-season-4",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "artificial intelligence cyber threats australia",
-      "slug": "artificial-intelligence-cyber-threats-australia",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "joe mixon",
-      "slug": "joe-mixon",
+      "topic": "britain covey",
+      "slug": "britain-covey",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "will anderson jr",
-      "slug": "will-anderson-jr",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "drew barrymore",
-      "slug": "drew-barrymore",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "didi astillah",
-      "slug": "didi-astillah",
+      "topic": "jake paul",
+      "slug": "jake-paul",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "emma watson",
-      "slug": "emma-watson",
-      "traffic": 200,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "weather at my location",
-      "slug": "weather-at-my-location",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "countdown to christmas",
-      "slug": "countdown-to-christmas",
+      "topic": "eastenders lauren",
+      "slug": "eastenders-lauren",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "divorce",
-      "slug": "divorce",
+      "topic": "nike",
+      "slug": "nike",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "playstation",
+      "slug": "playstation",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "tesla",
+      "slug": "tesla",
       "traffic": 200,
       "geos": [
         "SG",
@@ -230,19 +206,43 @@
       ]
     },
     {
-      "topic": "jude law",
-      "slug": "jude-law",
+      "topic": "nosferatu",
+      "slug": "nosferatu",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
+      "topic": "love actually cast",
+      "slug": "love-actually-cast",
       "traffic": 200,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "foster moreau",
+      "slug": "foster-moreau",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kpmg australia bailout approval",
+      "slug": "kpmg-australia-bailout-approval",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kings",
+      "slug": "kings",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
