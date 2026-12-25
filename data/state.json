@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/canada-banks/",
+    "https://feverdream-39.github.io/aerial-operations-over-united-kingdom/"
+  ],
   "daily": {
-    "2026-12-25": 10
+    "2026-12-25": 12
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
