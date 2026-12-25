@@ -1,12 +1,20 @@
 {
-  "updated": "2026-12-25T07:01:42+00:00",
+  "updated": "2026-12-25T08:01:50+00:00",
   "items": [
     {
       "topic": "rain",
       "slug": "rain",
-      "traffic": 20000,
+      "traffic": 50000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "snow ontario",
+      "slug": "snow-ontario",
+      "traffic": 20000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -26,11 +34,44 @@
       ]
     },
     {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
+      "topic": "uzbekistan vs thailand",
+      "slug": "uzbekistan-vs-thailand",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bowl game",
+      "slug": "bowl-game",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "nintendo",
+      "slug": "nintendo",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "mo salah",
+      "slug": "mo-salah",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "roblox",
+      "slug": "roblox",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -42,36 +83,19 @@
       ]
     },
     {
-      "topic": "roblox",
-      "slug": "roblox",
-      "traffic": 1200,
+      "topic": "grocery stores open on christmas day",
+      "slug": "grocery-stores-open-on-christmas-day",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "bowl game",
-      "slug": "bowl-game",
-      "traffic": 1000,
+      "topic": "domestic worker",
+      "slug": "domestic-worker",
+      "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nintendo",
-      "slug": "nintendo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "miami heat dancer collapse",
-      "slug": "miami-heat-dancer-collapse",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -83,22 +107,6 @@
       ]
     },
     {
-      "topic": "zohran mamdani",
-      "slug": "zohran-mamdani",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "latest news",
-      "slug": "latest-news",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "gaji",
       "slug": "gaji",
       "traffic": 2000,
@@ -107,33 +115,16 @@
       ]
     },
     {
-      "topic": "elon musk",
-      "slug": "elon-musk",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "GB"
-      ]
-    },
-    {
-      "topic": "boxing day test 2026",
-      "slug": "boxing-day-test-2026",
+      "topic": "frank ocean",
+      "slug": "frank-ocean",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "australian cyber attacks",
-      "slug": "australian-cyber-attacks",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "gabriel iglesias",
-      "slug": "gabriel-iglesias",
+      "topic": "merry xmas",
+      "slug": "merry-xmas",
       "traffic": 500,
       "geos": [
         "US"
@@ -148,35 +139,19 @@
       ]
     },
     {
-      "topic": "domestic worker",
-      "slug": "domestic-worker",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bbc iplayer",
-      "slug": "bbc-iplayer",
+      "topic": "celtic f.c.",
+      "slug": "celtic-f-c",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "sabah",
-      "slug": "sabah",
+      "topic": "singapore changi airport",
+      "slug": "singapore-changi-airport",
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "frank ocean",
-      "slug": "frank-ocean",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -188,20 +163,19 @@
       ]
     },
     {
-      "topic": "kate middleton",
-      "slug": "kate-middleton",
+      "topic": "boxing day test start time",
+      "slug": "boxing-day-test-start-time",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 400,
+      "topic": "johor",
+      "slug": "johor",
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -210,6 +184,22 @@
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "chris henchy arrested",
+      "slug": "chris-henchy-arrested",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "emma watson",
+      "slug": "emma-watson",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -237,11 +227,19 @@
       ]
     },
     {
-      "topic": "fireworks",
-      "slug": "fireworks",
-      "traffic": 200,
+      "topic": "priest",
+      "slug": "priest",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
+      ]
+    },
+    {
+      "topic": "agensi keselamatan siber negara",
+      "slug": "agensi-keselamatan-siber-negara",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
