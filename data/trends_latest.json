@@ -1,44 +1,20 @@
 {
-  "updated": "2026-12-25T08:01:50+00:00",
+  "updated": "2026-12-25T09:01:51+00:00",
   "items": [
-    {
-      "topic": "rain",
-      "slug": "rain",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "snow ontario",
-      "slug": "snow-ontario",
-      "traffic": 20000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "police",
-      "slug": "police",
-      "traffic": 20000,
-      "geos": [
-        "SG"
-      ]
-    },
     {
       "topic": "canada banks",
       "slug": "canada-banks",
-      "traffic": 10000,
+      "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "uzbekistan vs thailand",
-      "slug": "uzbekistan-vs-thailand",
-      "traffic": 5000,
+      "topic": "terremoto",
+      "slug": "terremoto",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
@@ -52,18 +28,9 @@
     {
       "topic": "nintendo",
       "slug": "nintendo",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "mo salah",
-      "slug": "mo-salah",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
@@ -83,6 +50,14 @@
       ]
     },
     {
+      "topic": "nbl",
+      "slug": "nbl",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
       "topic": "grocery stores open on christmas day",
       "slug": "grocery-stores-open-on-christmas-day",
       "traffic": 2000,
@@ -99,14 +74,6 @@
       ]
     },
     {
-      "topic": "jake paul",
-      "slug": "jake-paul",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "gaji",
       "slug": "gaji",
       "traffic": 2000,
@@ -115,16 +82,24 @@
       ]
     },
     {
-      "topic": "frank ocean",
-      "slug": "frank-ocean",
+      "topic": "chatgpt",
+      "slug": "chatgpt",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "merry xmas",
-      "slug": "merry-xmas",
+      "topic": "meta glasses",
+      "slug": "meta-glasses",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris henchy arrested",
+      "slug": "chris-henchy-arrested",
       "traffic": 500,
       "geos": [
         "US"
@@ -139,11 +114,27 @@
       ]
     },
     {
-      "topic": "celtic f.c.",
-      "slug": "celtic-f-c",
+      "topic": "ps5",
+      "slug": "ps5",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "jd",
+      "slug": "jd",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lebuh raya",
+      "slug": "lebuh-raya",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -163,8 +154,8 @@
       ]
     },
     {
-      "topic": "boxing day test start time",
-      "slug": "boxing-day-test-start-time",
+      "topic": "finnish air force shot down drone",
+      "slug": "finnish-air-force-shot-down-drone",
       "traffic": 500,
       "geos": [
         "AU"
@@ -187,8 +178,8 @@
       ]
     },
     {
-      "topic": "chris henchy arrested",
-      "slug": "chris-henchy-arrested",
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
       "traffic": 200,
       "geos": [
         "US"
@@ -197,30 +188,6 @@
     {
       "topic": "emma watson",
       "slug": "emma-watson",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "celine dion",
-      "slug": "celine-dion",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jorge ortiz de pinedo",
-      "slug": "jorge-ortiz-de-pinedo",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "power outage nyc",
-      "slug": "power-outage-nyc",
       "traffic": 200,
       "geos": [
         "US"
@@ -240,6 +207,38 @@
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "west bengal truck accident",
+      "slug": "west-bengal-truck-accident",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ipl vs psl big offers",
+      "slug": "ipl-vs-psl-big-offers",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nocturne episode 10",
+      "slug": "nocturne-episode-10",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gta vi",
+      "slug": "gta-vi",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
