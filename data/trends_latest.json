@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T06:02:01+00:00",
+  "updated": "2026-12-25T07:01:42+00:00",
   "items": [
+    {
+      "topic": "rain",
+      "slug": "rain",
+      "traffic": 20000,
+      "geos": [
+        "AU"
+      ]
+    },
     {
       "topic": "police",
       "slug": "police",
@@ -10,28 +18,11 @@
       ]
     },
     {
-      "topic": "roblox",
-      "slug": "roblox",
-      "traffic": 5500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "canada cash",
-      "slug": "canada-cash",
+      "topic": "canada banks",
+      "slug": "canada-banks",
       "traffic": 10000,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "hacker",
-      "slug": "hacker",
-      "traffic": 10000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -43,22 +34,6 @@
       ]
     },
     {
-      "topic": "norad santa tracker christmas eve",
-      "slug": "norad-santa-tracker-christmas-eve",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "eagles vs texans",
-      "slug": "eagles-vs-texans",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "apple tv shows cancelled",
       "slug": "apple-tv-shows-cancelled",
       "traffic": 2000,
@@ -67,16 +42,57 @@
       ]
     },
     {
-      "topic": "chicago weather",
-      "slug": "chicago-weather",
+      "topic": "roblox",
+      "slug": "roblox",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bowl game",
+      "slug": "bowl-game",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "nintendo",
+      "slug": "nintendo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miami heat dancer collapse",
+      "slug": "miami-heat-dancer-collapse",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jake paul",
+      "slug": "jake-paul",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "zohran mamdani",
+      "slug": "zohran-mamdani",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "latest news",
+      "slug": "latest-news",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -93,26 +109,42 @@
     {
       "topic": "elon musk",
       "slug": "elon-musk",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "CA",
         "GB"
       ]
     },
     {
-      "topic": "miami heat dancer collapse",
-      "slug": "miami-heat-dancer-collapse",
+      "topic": "boxing day test 2026",
+      "slug": "boxing-day-test-2026",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australian cyber attacks",
+      "slug": "australian-cyber-attacks",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "gabriel iglesias",
+      "slug": "gabriel-iglesias",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "countdown to christmas",
-      "slug": "countdown-to-christmas",
-      "traffic": 500,
+      "topic": "cleaver",
+      "slug": "cleaver",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -124,37 +156,19 @@
       ]
     },
     {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 500,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "hero",
-      "slug": "hero",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "atal bihari vajpayee birth anniversary",
-      "slug": "atal-bihari-vajpayee-birth-anniversary",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "eastenders lauren",
-      "slug": "eastenders-lauren",
+      "topic": "bbc iplayer",
+      "slug": "bbc-iplayer",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "sabah",
+      "slug": "sabah",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -174,11 +188,20 @@
       ]
     },
     {
-      "topic": "cleaver",
-      "slug": "cleaver",
+      "topic": "kate middleton",
+      "slug": "kate-middleton",
       "traffic": 500,
       "geos": [
-        "SG"
+        "AU"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -187,6 +210,22 @@
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "celine dion",
+      "slug": "celine-dion",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jorge ortiz de pinedo",
+      "slug": "jorge-ortiz-de-pinedo",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -203,46 +242,6 @@
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "gabriel iglesias",
-      "slug": "gabriel-iglesias",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brooke shields",
-      "slug": "brooke-shields",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "flight attendant assists united landing",
-      "slug": "flight-attendant-assists-united-landing",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "agensi keselamatan siber negara",
-      "slug": "agensi-keselamatan-siber-negara",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sabah",
-      "slug": "sabah",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
