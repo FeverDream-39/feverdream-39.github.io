@@ -1,95 +1,101 @@
 {
-  "updated": "2026-12-24T23:01:42+00:00",
+  "updated": "2026-12-25T00:01:49+00:00",
   "items": [
     {
-      "topic": "tesla",
-      "slug": "tesla",
-      "traffic": 5000,
+      "topic": "johari stays as minister",
+      "slug": "johari-stays-as-minister",
+      "traffic": 10000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "actor clint eastwood cause of death",
-      "slug": "actor-clint-eastwood-cause-of-death",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "grinch",
-      "slug": "grinch",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "panda",
-      "slug": "panda",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "home alone cast",
-      "slug": "home-alone-cast",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dazn",
-      "slug": "dazn",
-      "traffic": 1200,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "arbys",
-      "slug": "arbys",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "umno cabinet resignations malaysia",
-      "slug": "umno-cabinet-resignations-malaysia",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "trabzonspor vs sebat gençlikspor",
-      "slug": "trabzonspor-vs-sebat-genclikspor",
-      "traffic": 1200,
-      "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "carl alty",
-      "slug": "carl-alty",
+      "topic": "karl anthony towns",
+      "slug": "karl-anthony-towns",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christine baranski",
+      "slug": "christine-baranski",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ksi",
+      "slug": "ksi",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "kat",
+      "slug": "kat",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "christmas songs",
+      "slug": "christmas-songs",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mothership",
+      "slug": "mothership",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "new york weather storm",
+      "slug": "new-york-weather-storm",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kate beckinsale",
+      "slug": "kate-beckinsale",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "todd murphy",
+      "slug": "todd-murphy",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "car",
+      "slug": "car",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australia snow christmas eve",
+      "slug": "australia-snow-christmas-eve",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -101,72 +107,65 @@
       ]
     },
     {
-      "topic": "new tesla models 2027",
-      "slug": "new-tesla-models-2027",
+      "topic": "bob woodward",
+      "slug": "bob-woodward",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "seattle airport ice detention ruling",
-      "slug": "seattle-airport-ice-detention-ruling",
+      "topic": "weather in philadelphia for eagles game",
+      "slug": "weather-in-philadelphia-for-eagles-game",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "purple alert",
-      "slug": "purple-alert",
+      "topic": "texas vs georgia",
+      "slug": "texas-vs-georgia",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vince young",
-      "slug": "vince-young",
+      "topic": "weather amritsar",
+      "slug": "weather-amritsar",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "jack smith",
-      "slug": "jack-smith",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "jason manford",
-      "slug": "jason-manford",
+      "topic": "shah rukh khan",
+      "slug": "shah-rukh-khan",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "subway",
-      "slug": "subway",
+      "topic": "tesla",
+      "slug": "tesla",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "ryan reynolds",
+      "slug": "ryan-reynolds",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "ford",
-      "slug": "ford",
+      "topic": "wendys",
+      "slug": "wendys",
       "traffic": 500,
       "geos": [
         "CA"
@@ -181,24 +180,33 @@
       ]
     },
     {
-      "topic": "ps5",
-      "slug": "ps5",
-      "traffic": 500,
+      "topic": "jake paul vs cedric doumbe",
+      "slug": "jake-paul-vs-cedric-doumbe",
+      "traffic": 300,
       "geos": [
-        "AU"
+        "IN",
+        "SG"
       ]
     },
     {
-      "topic": "christmas ham",
-      "slug": "christmas-ham",
-      "traffic": 500,
+      "topic": "police dog auction backlash nebraska",
+      "slug": "police-dog-auction-backlash-nebraska",
+      "traffic": 200,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "kieran culkin",
-      "slug": "kieran-culkin",
+      "topic": "amazon driver saves christmas surprise",
+      "slug": "amazon-driver-saves-christmas-surprise",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "study resistance ai slop content",
+      "slug": "study-resistance-ai-slop-content",
       "traffic": 200,
       "geos": [
         "US"
@@ -213,35 +221,27 @@
       ]
     },
     {
-      "topic": "s",
-      "slug": "s",
+      "topic": "weather jammu",
+      "slug": "weather-jammu",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "manali weather",
-      "slug": "manali-weather",
+      "topic": "sam allardyce",
+      "slug": "sam-allardyce",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "srinagar weather",
-      "slug": "srinagar-weather",
+      "topic": "lea seydoux",
+      "slug": "lea-seydoux",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gavaskar",
-      "slug": "gavaskar",
-      "traffic": 200,
-      "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
