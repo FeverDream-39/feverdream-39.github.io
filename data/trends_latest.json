@@ -1,21 +1,29 @@
 {
-  "updated": "2026-12-25T13:01:36+00:00",
+  "updated": "2026-12-25T14:01:38+00:00",
   "items": [
     {
-      "topic": "apple iphone update security",
-      "slug": "apple-iphone-update-security",
-      "traffic": 2000,
+      "topic": "flash flooding",
+      "slug": "flash-flooding",
+      "traffic": 500000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "foreign visitors digital identity malaysia",
-      "slug": "foreign-visitors-digital-identity-malaysia",
-      "traffic": 2100,
+      "topic": "nfl games today",
+      "slug": "nfl-games-today",
+      "traffic": 20200,
       "geos": [
-        "SG",
-        "MY"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "arrival card",
+      "slug": "arrival-card",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -27,32 +35,40 @@
       ]
     },
     {
-      "topic": "christmas day parade",
-      "slug": "christmas-day-parade",
+      "topic": "hank williams jr fan prayers",
+      "slug": "hank-williams-jr-fan-prayers",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cleaver",
-      "slug": "cleaver",
-      "traffic": 2000,
+      "topic": "is giant eagle open on christmas",
+      "slug": "is-giant-eagle-open-on-christmas",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "pope leo",
-      "slug": "pope-leo",
+      "topic": "jb gill",
+      "slug": "jb-gill",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ci holdings bhd",
-      "slug": "ci-holdings-bhd",
+      "topic": "victoria secret",
+      "slug": "victoria-secret",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "passenger train toilet",
+      "slug": "passenger-train-toilet",
       "traffic": 2000,
       "geos": [
         "MY"
@@ -75,6 +91,22 @@
       ]
     },
     {
+      "topic": "russia serbia",
+      "slug": "russia-serbia",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "flight to delhi returns changi",
+      "slug": "flight-to-delhi-returns-changi",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "harry potter tv series",
       "slug": "harry-potter-tv-series",
       "traffic": 1000,
@@ -83,48 +115,24 @@
       ]
     },
     {
-      "topic": "bhagwant mann",
-      "slug": "bhagwant-mann",
+      "topic": "npci dbt",
+      "slug": "npci-dbt",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jb gill",
-      "slug": "jb-gill",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "victoria secret",
-      "slug": "victoria-secret",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "passenger train toilet",
-      "slug": "passenger-train-toilet",
+      "topic": "ci holdings bhd",
+      "slug": "ci-holdings-bhd",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "julianne moore",
-      "slug": "julianne-moore",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "511",
-      "slug": "511",
+      "topic": "nba games today",
+      "slug": "nba-games-today",
       "traffic": 500,
       "geos": [
         "CA"
@@ -147,56 +155,24 @@
       ]
     },
     {
-      "topic": "sea of japan heavy snow",
-      "slug": "sea-of-japan-heavy-snow",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "johor",
-      "slug": "johor",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "denver weather",
-      "slug": "denver-weather",
+      "topic": "fox news politics",
+      "slug": "fox-news-politics",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "xbox",
-      "slug": "xbox",
+      "topic": "the hacker news",
+      "slug": "the-hacker-news",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "floyd mayweather jr",
-      "slug": "floyd-mayweather-jr",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "survivor 51",
-      "slug": "survivor-51",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "google play",
-      "slug": "google-play",
+      "topic": "manny manuel",
+      "slug": "manny-manuel",
       "traffic": 200,
       "geos": [
         "US"
@@ -219,27 +195,51 @@
       ]
     },
     {
-      "topic": "amnesty",
-      "slug": "amnesty",
+      "topic": "bajaj pulsar 220f 2027 launch",
+      "slug": "bajaj-pulsar-220f-2027-launch",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "james martin",
-      "slug": "james-martin",
+      "topic": "multibagger stock",
+      "slug": "multibagger-stock",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arjun erigaisi",
+      "slug": "arjun-erigaisi",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "landlord",
+      "slug": "landlord",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "star wars old republic remake",
-      "slug": "star-wars-old-republic-remake",
+      "topic": "films to watch on tv",
+      "slug": "films-to-watch-on-tv",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "pitcher",
+      "slug": "pitcher",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
