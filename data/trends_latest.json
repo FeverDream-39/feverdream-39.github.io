@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T09:01:51+00:00",
+  "updated": "2026-12-25T10:01:52+00:00",
   "items": [
+    {
+      "topic": "terremoto",
+      "slug": "terremoto",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "colston loveland",
+      "slug": "colston-loveland",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "canada banks",
       "slug": "canada-banks",
@@ -10,24 +26,8 @@
       ]
     },
     {
-      "topic": "terremoto",
-      "slug": "terremoto",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bowl game",
-      "slug": "bowl-game",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nintendo",
-      "slug": "nintendo",
+      "topic": "coach",
+      "slug": "coach",
       "traffic": 2000,
       "geos": [
         "US"
@@ -50,19 +50,35 @@
       ]
     },
     {
-      "topic": "nbl",
-      "slug": "nbl",
+      "topic": "full moon supermoon tonight",
+      "slug": "full-moon-supermoon-tonight",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "grocery stores open on christmas day",
-      "slug": "grocery-stores-open-on-christmas-day",
+      "topic": "iraq",
+      "slug": "iraq",
       "traffic": 2000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "meta glasses",
+      "slug": "meta-glasses",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cleaver",
+      "slug": "cleaver",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -74,11 +90,46 @@
       ]
     },
     {
+      "topic": "bel powley",
+      "slug": "bel-powley",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "cain dingle",
+      "slug": "cain-dingle",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "what time is eastenders on christmas day",
+      "slug": "what-time-is-eastenders-on-christmas-day",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "gaji",
       "slug": "gaji",
       "traffic": 2000,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "nick frost",
+      "slug": "nick-frost",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "AU"
       ]
     },
     {
@@ -90,40 +141,40 @@
       ]
     },
     {
-      "topic": "meta glasses",
-      "slug": "meta-glasses",
+      "topic": "history",
+      "slug": "history",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chris henchy arrested",
-      "slug": "chris-henchy-arrested",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cleaver",
-      "slug": "cleaver",
+      "topic": "foreign visitors digital identity malaysia",
+      "slug": "foreign-visitors-digital-identity-malaysia",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "ps5",
-      "slug": "ps5",
+      "topic": "maldives bans christmas celebrations",
+      "slug": "maldives-bans-christmas-celebrations",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ukrainian marine corps",
+      "slug": "ukrainian-marine-corps",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jd",
-      "slug": "jd",
+      "topic": "liverpool transfer news",
+      "slug": "liverpool-transfer-news",
       "traffic": 500,
       "geos": [
         "GB"
@@ -146,16 +197,8 @@
       ]
     },
     {
-      "topic": "holiday food hardship after bills",
-      "slug": "holiday-food-hardship-after-bills",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "finnish air force shot down drone",
-      "slug": "finnish-air-force-shot-down-drone",
+      "topic": "cliff booth movie",
+      "slug": "cliff-booth-movie",
       "traffic": 500,
       "geos": [
         "AU"
@@ -170,72 +213,32 @@
       ]
     },
     {
-      "topic": "fadillah yusof",
-      "slug": "fadillah-yusof",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
+      "topic": "prison break",
+      "slug": "prison-break",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "emma watson",
-      "slug": "emma-watson",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "priest",
-      "slug": "priest",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "agensi keselamatan siber negara",
-      "slug": "agensi-keselamatan-siber-negara",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "west bengal truck accident",
-      "slug": "west-bengal-truck-accident",
+      "topic": "mekedatu",
+      "slug": "mekedatu",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ipl vs psl big offers",
-      "slug": "ipl-vs-psl-big-offers",
+      "topic": "pizza",
+      "slug": "pizza",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nocturne episode 10",
-      "slug": "nocturne-episode-10",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gta vi",
-      "slug": "gta-vi",
+      "topic": "hmrc overdue tax debt",
+      "slug": "hmrc-overdue-tax-debt",
       "traffic": 200,
       "geos": [
         "GB"
