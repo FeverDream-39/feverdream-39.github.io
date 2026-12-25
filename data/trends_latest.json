@@ -1,77 +1,53 @@
 {
-  "updated": "2026-12-25T05:01:47+00:00",
+  "updated": "2026-12-25T06:02:01+00:00",
   "items": [
-    {
-      "topic": "sydney flooding",
-      "slug": "sydney-flooding",
-      "traffic": 50000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nfl standings eagles",
-      "slug": "nfl-standings-eagles",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "texans nfl standings",
-      "slug": "texans-nfl-standings",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 10100,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
     {
       "topic": "police",
       "slug": "police",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "coach",
-      "slug": "coach",
-      "traffic": 5000,
+      "topic": "roblox",
+      "slug": "roblox",
+      "traffic": 5500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "canada cash",
+      "slug": "canada-cash",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hacker",
+      "slug": "hacker",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "florence pugh",
+      "slug": "florence-pugh",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "norad santa tracker christmas eve",
+      "slug": "norad-santa-tracker-christmas-eve",
+      "traffic": 2000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "nfl draft order",
-      "slug": "nfl-draft-order",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "newsom chiquita canyon state emergency",
-      "slug": "newsom-chiquita-canyon-state-emergency",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "will anderson jr.",
-      "slug": "will-anderson-jr",
-      "traffic": 2000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -83,27 +59,27 @@
       ]
     },
     {
-      "topic": "australian snowfall",
-      "slug": "australian-snowfall",
+      "topic": "apple tv shows cancelled",
+      "slug": "apple-tv-shows-cancelled",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "herbie farnworth",
-      "slug": "herbie-farnworth",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "rrb ntpc ug exam city intimation slip",
-      "slug": "rrb-ntpc-ug-exam-city-intimation-slip",
+      "topic": "chicago weather",
+      "slug": "chicago-weather",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
+      ]
+    },
+    {
+      "topic": "stock market today",
+      "slug": "stock-market-today",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -115,35 +91,62 @@
       ]
     },
     {
-      "topic": "marshawn lynch",
-      "slug": "marshawn-lynch",
+      "topic": "elon musk",
+      "slug": "elon-musk",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "miami heat dancer collapse",
+      "slug": "miami-heat-dancer-collapse",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom brady",
-      "slug": "tom-brady",
+      "topic": "countdown to christmas",
+      "slug": "countdown-to-christmas",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aot",
-      "slug": "aot",
+      "topic": "domestic worker",
+      "slug": "domestic-worker",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "donald trump",
+      "slug": "donald-trump",
+      "traffic": 500,
+      "geos": [
+        "IN",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "hero",
+      "slug": "hero",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "atal bihari vajpayee birth anniversary",
+      "slug": "atal-bihari-vajpayee-birth-anniversary",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
@@ -155,44 +158,19 @@
       ]
     },
     {
-      "topic": "christmas tree",
-      "slug": "christmas-tree",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "philadelphia eagles standings",
-      "slug": "philadelphia-eagles-standings",
+      "topic": "frank ocean",
+      "slug": "frank-ocean",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "cat food recall",
-      "slug": "cat-food-recall",
+      "topic": "holiday food hardship after bills",
+      "slug": "holiday-food-hardship-after-bills",
       "traffic": 500,
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "topic": "nrl news",
-      "slug": "nrl-news",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "donald trump",
-      "slug": "donald-trump",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
       ]
     },
     {
@@ -204,35 +182,59 @@
       ]
     },
     {
-      "topic": "domestic worker",
-      "slug": "domestic-worker",
+      "topic": "fadillah yusof",
+      "slug": "fadillah-yusof",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "pope leo",
-      "slug": "pope-leo",
+      "topic": "power outage nyc",
+      "slug": "power-outage-nyc",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "billie jean king",
-      "slug": "billie-jean-king",
+      "topic": "fireworks",
+      "slug": "fireworks",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "devin ratray",
-      "slug": "devin-ratray",
+      "topic": "gabriel iglesias",
+      "slug": "gabriel-iglesias",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "brooke shields",
+      "slug": "brooke-shields",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "flight attendant assists united landing",
+      "slug": "flight-attendant-assists-united-landing",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "agensi keselamatan siber negara",
+      "slug": "agensi-keselamatan-siber-negara",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
