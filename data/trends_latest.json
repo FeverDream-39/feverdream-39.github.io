@@ -1,51 +1,84 @@
 {
-  "updated": "2026-12-25T00:01:49+00:00",
+  "updated": "2026-12-25T01:02:08+00:00",
   "items": [
     {
-      "topic": "johari stays as minister",
-      "slug": "johari-stays-as-minister",
-      "traffic": 10000,
+      "topic": "holiday winter storm blackouts america",
+      "slug": "holiday-winter-storm-blackouts-america",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "christmas tv christmas eve",
+      "slug": "christmas-tv-christmas-eve",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "texans vs eagles",
+      "slug": "texans-vs-eagles",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "christmas",
+      "slug": "christmas",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "karl anthony towns",
-      "slug": "karl-anthony-towns",
-      "traffic": 2000,
+      "topic": "eagles vs texans",
+      "slug": "eagles-vs-texans",
+      "traffic": 700,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christine baranski",
-      "slug": "christine-baranski",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ksi",
-      "slug": "ksi",
-      "traffic": 1200,
-      "geos": [
-        "CA",
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "kat",
-      "slug": "kat",
+      "topic": "netflix cancelled xo kitty",
+      "slug": "netflix-cancelled-xo-kitty",
       "traffic": 1000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "christmas songs",
-      "slug": "christmas-songs",
+      "topic": "arnold schwarzenegger",
+      "slug": "arnold-schwarzenegger",
       "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "givespree lucy guo",
+      "slug": "givespree-lucy-guo",
+      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -53,81 +86,9 @@
     {
       "topic": "mothership",
       "slug": "mothership",
-      "traffic": 2000,
+      "traffic": 1000,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "new york weather storm",
-      "slug": "new-york-weather-storm",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kate beckinsale",
-      "slug": "kate-beckinsale",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "todd murphy",
-      "slug": "todd-murphy",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "australia snow christmas eve",
-      "slug": "australia-snow-christmas-eve",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "david jones",
-      "slug": "david-jones",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bob woodward",
-      "slug": "bob-woodward",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather in philadelphia for eagles game",
-      "slug": "weather-in-philadelphia-for-eagles-game",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "texas vs georgia",
-      "slug": "texas-vs-georgia",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -139,109 +100,147 @@
       ]
     },
     {
-      "topic": "shah rukh khan",
-      "slug": "shah-rukh-khan",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tesla",
-      "slug": "tesla",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "ryan reynolds",
-      "slug": "ryan-reynolds",
+      "topic": "cédric doumbé",
+      "slug": "cedric-doumbe",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "wendys",
-      "slug": "wendys",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tariff",
-      "slug": "tariff",
+      "topic": "air canada",
+      "slug": "air-canada",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jake paul vs cedric doumbe",
-      "slug": "jake-paul-vs-cedric-doumbe",
-      "traffic": 300,
+      "topic": "sydney to hobart",
+      "slug": "sydney-to-hobart",
+      "traffic": 500,
       "geos": [
-        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 500,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "police dog auction backlash nebraska",
-      "slug": "police-dog-auction-backlash-nebraska",
+      "topic": "dennis rodman",
+      "slug": "dennis-rodman",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "amazon driver saves christmas surprise",
-      "slug": "amazon-driver-saves-christmas-surprise",
+      "topic": "falkland islands",
+      "slug": "falkland-islands",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "study resistance ai slop content",
-      "slug": "study-resistance-ai-slop-content",
+      "topic": "ryan fitzpatrick",
+      "slug": "ryan-fitzpatrick",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "netflix",
-      "slug": "netflix",
+      "topic": "richard sherman",
+      "slug": "richard-sherman",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "xavier hutchinson",
+      "slug": "xavier-hutchinson",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "laura bozzo",
+      "slug": "laura-bozzo",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "are the texans eliminated from the playoffs",
+      "slug": "are-the-texans-eliminated-from-the-playoffs",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chinese new year 2027",
+      "slug": "chinese-new-year-2027",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "didi astillah",
+      "slug": "didi-astillah",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "weather jammu",
-      "slug": "weather-jammu",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sam allardyce",
-      "slug": "sam-allardyce",
+      "topic": "christmas tree",
+      "slug": "christmas-tree",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lea seydoux",
-      "slug": "lea-seydoux",
+      "topic": "countdown to christmas",
+      "slug": "countdown-to-christmas",
       "traffic": 200,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "the odyssey",
+      "slug": "the-odyssey",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "iphone",
+      "slug": "iphone",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "newcastle knights",
+      "slug": "newcastle-knights",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]

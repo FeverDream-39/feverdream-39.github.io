@@ -11,6 +11,7 @@
     "trending"
   ],
   "key_points": [
+    "Healthcare workers on the NHS front line share their experiences of spending the festive shift caring for patients.",
     "Reflective discussions across media highlight why Christmas felt warmer and more magical in the 1980s and 1990s.",
     "Modern parents are actively seeking ways to bring that retro holiday wonder back for their own children.",
     "Christmas remains an essential religious and cultural holiday celebrated by billions on December 25.",
@@ -51,6 +52,21 @@
   "traffic": 2000,
   "sources": [
     {
+      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "source": "BBC"
+    },
+    {
+      "title": "‘This could be someone’s last Christmas’ – the healthcare workers spending festive season on front line",
+      "url": "https://www.independent.ie/irish-news/this-could-be-someones-last-christmas-the-healthcare-workers-spending-festive-season-on-front-line/a/165818172.html",
+      "source": "Irish Independent"
+    },
+    {
+      "title": "'Illness doesn't take a holiday': Meet the staff putting patients first on Christmas Day",
+      "url": "https://www.belfastlive.co.uk/news/northern-ireland/illness-doesnt-take-holiday-meet-35099287",
+      "source": "Belfast Live"
+    },
+    {
       "title": "You're Not Imagining It: This Is Why Christmas Looked More Warm And Magical In The '90s",
       "url": "https://www.huffpost.com/entry/christmas-90s-lights-nostalgia_l_6b060ea8e4b01a3571b8ca8b",
       "source": "HuffPost"
@@ -78,8 +94,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Christmas"
   },
   "published": "2026-12-15T10:05:50+00:00",
-  "modified": "2026-12-15T10:05:50+00:00",
+  "modified": "2026-12-25T01:03:02+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-25T01:03:02+00:00",
+      "html": "<p>While cultural conversations focus on retro holiday wonder, healthcare professionals are preparing to spend the festive period on the front lines. Staff across the NHS emphasize that illness does not take a holiday. Workers managing Christmas shifts face poignant realities, noting that the season could mark a final Christmas for certain patients.</p><p>These dedicated teams continue to put patients first on December 25, balancing personal sacrifice with professional duty in hospitals and care settings.</p>"
+    }
+  ]
 }
