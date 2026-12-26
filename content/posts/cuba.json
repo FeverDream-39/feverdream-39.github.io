@@ -11,6 +11,7 @@
     "politics"
   ],
   "key_points": [
+    "Air-raid sirens and school drills signal active preparations in Cuba amid escalating US military exercises and threats.",
     "A top Democrat called potential US military action in Cuba an invitation to disaster.",
     "Observers note a lack of clear planning for a post-regime-change scenario.",
     "The US Southern Command confirmed ongoing military training near the island nation.",
@@ -39,6 +40,21 @@
   "traffic": 500,
   "sources": [
     {
+      "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+      "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+      "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+      "title": "Watch 9News Latest Stories - Season 2026 - Cuba campaign intensifies",
+      "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy3j2rue001d0htcwwst5a5z",
+      "source": "9Now"
+    },
+    {
+      "title": "Cuba braces for possible US strike with air-raid sirens and school drills",
+      "url": "https://www.theaustralian.com.au/world/cuba-braces-for-possible-us-strike-with-airraid-sirens-and-school-drills/news-story/7aa96baa512b460a5c3fda8b341e5fab",
+      "source": "The Australian"
+    },
+    {
       "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
       "url": "https://www.bbc.com/news/articles/ckddd7d41nljo",
       "source": "BBC"
@@ -66,8 +82,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Cuba"
   },
   "published": "2026-12-22T12:06:04+00:00",
-  "modified": "2026-12-22T12:06:04+00:00",
+  "modified": "2026-12-26T06:02:51+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-26T06:02:51+00:00",
+      "html": "<p>Tensions surrounding Havana have escalated sharply following threats from Donald Trump to seize the Caribbean nation. Months after those initial warnings, the United States has officially launched military exercises in the region, intensifying a campaign that has left residents bracing for potential conflict.</p><p>Reports indicate that the island is actively preparing for a possible strike. Air-raid sirens and school safety drills have been initiated as talk of armed intervention grows louder across international media. Analysts suggest the administration may view a move against the Cuban government as a quick victory, though commentators warn the local population faces severe hardship regardless of the outcome.</p>"
+    }
+  ]
 }

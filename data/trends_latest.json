@@ -1,52 +1,10 @@
 {
-  "updated": "2026-12-26T05:01:46+00:00",
+  "updated": "2026-12-26T06:01:39+00:00",
   "items": [
-    {
-      "topic": "melbourne to hobart weather cancellation",
-      "slug": "melbourne-to-hobart-weather-cancellation",
-      "traffic": 20000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "accessibility",
-      "slug": "accessibility",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "marvin bagley",
-      "slug": "marvin-bagley",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nikola jokic",
-      "slug": "nikola-jokic",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "timberwolves vs thunder",
-      "slug": "timberwolves-vs-thunder",
-      "traffic": 1700,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
     {
       "topic": "warriors vs nuggets",
       "slug": "warriors-vs-nuggets",
-      "traffic": 2000,
+      "traffic": 2500,
       "geos": [
         "GB",
         "SG",
@@ -54,48 +12,65 @@
       ]
     },
     {
-      "topic": "meghan markle news",
-      "slug": "meghan-markle-news",
+      "topic": "anya taylor-joy",
+      "slug": "anya-taylor-joy",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "yaxel lendeborg",
-      "slug": "yaxel-lendeborg",
+      "topic": "jokic",
+      "slug": "jokic",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "entertainment",
-      "slug": "entertainment",
+      "topic": "masked singer",
+      "slug": "masked-singer",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rsaf maritime medevac december 25",
+      "slug": "rsaf-maritime-medevac-december-25",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "chandigarh mc election result 2026",
-      "slug": "chandigarh-mc-election-result-2026",
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "indigo",
+      "slug": "indigo",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "pasukan bola sepak kebangsaan afrika selatan",
-      "slug": "pasukan-bola-sepak-kebangsaan-afrika-selatan",
-      "traffic": 2000,
+      "topic": "electrolux australian websites payment breach",
+      "slug": "electrolux-australian-websites-payment-breach",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "clint eastwood funeral",
-      "slug": "clint-eastwood-funeral",
+      "topic": "scott eastwood remembers father clint",
+      "slug": "scott-eastwood-remembers-father-clint",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -110,92 +85,43 @@
       ]
     },
     {
-      "topic": "masked singer",
-      "slug": "masked-singer",
+      "topic": "stephen amell",
+      "slug": "stephen-amell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "masked singer season 15",
-      "slug": "masked-singer-season-15",
-      "traffic": 500,
+      "topic": "mount alvernia hospital",
+      "slug": "mount-alvernia-hospital",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "jokic",
-      "slug": "jokic",
+      "topic": "stock market today",
+      "slug": "stock-market-today",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jenny mccarthy",
-      "slug": "jenny-mccarthy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christian braun",
-      "slug": "christian-braun",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sabarimala darshan",
-      "slug": "sabarimala-darshan",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pokemon winds waves",
-      "slug": "pokemon-winds-waves",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "pokemon leaks",
-      "slug": "pokemon-leaks",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cameron green",
-      "slug": "cameron-green",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 300,
-      "geos": [
-        "AU",
         "GB"
       ]
     },
     {
-      "topic": "republic of singapore air force",
-      "slug": "republic-of-singapore-air-force",
+      "topic": "malaysia",
+      "slug": "malaysia",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "golden state warriors",
+      "slug": "golden-state-warriors",
       "traffic": 500,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
@@ -207,11 +133,51 @@
       ]
     },
     {
+      "topic": "julian strawther",
+      "slug": "julian-strawther",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "martin short",
+      "slug": "martin-short",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "anderson cooper",
+      "slug": "anderson-cooper",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors game today",
+      "slug": "warriors-game-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "iren",
       "slug": "iren",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "cristiano ronaldo",
+      "slug": "cristiano-ronaldo",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -231,19 +197,52 @@
       ]
     },
     {
-      "topic": "kelantan",
-      "slug": "kelantan",
-      "traffic": 500,
+      "topic": "storm",
+      "slug": "storm",
+      "traffic": 200,
       "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "rte",
-      "slug": "rte",
+      "topic": "pink",
+      "slug": "pink",
       "traffic": 200,
       "geos": [
-        "IN"
+        "CA"
+      ]
+    },
+    {
+      "topic": "jd",
+      "slug": "jd",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lotto max numbers",
+      "slug": "lotto-max-numbers",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "golden state warriors vs denver nuggets match player stats",
+      "slug": "golden-state-warriors-vs-denver-nuggets-match-player-stats",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "seahawks standings",
+      "slug": "seahawks-standings",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
