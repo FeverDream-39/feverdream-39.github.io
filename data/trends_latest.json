@@ -1,77 +1,10 @@
 {
-  "updated": "2026-12-26T02:02:05+00:00",
+  "updated": "2026-12-26T03:01:45+00:00",
   "items": [
     {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "heat",
-      "slug": "heat",
+      "topic": "mixon",
+      "slug": "mixon",
       "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lamelo ball",
-      "slug": "lamelo-ball",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "scarlett johansson",
-      "slug": "scarlett-johansson",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "myles garrett",
-      "slug": "myles-garrett",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jaxon smith njigba",
-      "slug": "jaxon-smith-njigba",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "president trump",
-      "slug": "president-trump",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "timberwolves vs thunder",
-      "slug": "timberwolves-vs-thunder",
-      "traffic": 900,
-      "geos": [
-        "IN",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
@@ -79,6 +12,72 @@
     {
       "topic": "accessibility",
       "slug": "accessibility",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ty okada",
+      "slug": "ty-okada",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris shula",
+      "slug": "chris-shula",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "peso mexicano",
+      "slug": "peso-mexicano",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "robotaxi",
+      "slug": "robotaxi",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "timberwolves vs thunder",
+      "slug": "timberwolves-vs-thunder",
+      "traffic": 1300,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "andrew tate",
+      "slug": "andrew-tate",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cam skattebo",
+      "slug": "cam-skattebo",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "entertainment",
+      "slug": "entertainment",
       "traffic": 2000,
       "geos": [
         "SG"
@@ -93,51 +92,67 @@
       ]
     },
     {
-      "topic": "cuaca hari ini",
-      "slug": "cuaca-hari-ini",
-      "traffic": 2000,
+      "topic": "cm kamal.up",
+      "slug": "cm-kamal-up",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "seahawks vs rams",
-      "slug": "seahawks-vs-rams",
+      "topic": "coinbase hacked",
+      "slug": "coinbase-hacked",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "royal christmas message",
+      "slug": "royal-christmas-message",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "rudy gobert",
-      "slug": "rudy-gobert",
+      "topic": "scott caan",
+      "slug": "scott-caan",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "aday mara",
-      "slug": "aday-mara",
+      "topic": "jackie chan",
+      "slug": "jackie-chan",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "white",
+      "slug": "white",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "entertainment",
-      "slug": "entertainment",
-      "traffic": 1000,
+      "topic": "boxing day snowfall regions uk",
+      "slug": "boxing-day-snowfall-regions-uk",
+      "traffic": 500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
-      "traffic": 1000,
-      "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
@@ -149,32 +164,64 @@
       ]
     },
     {
-      "topic": "iran news al jazeera",
-      "slug": "iran-news-al-jazeera",
+      "topic": "pasukan bola sepak kebangsaan afrika selatan",
+      "slug": "pasukan-bola-sepak-kebangsaan-afrika-selatan",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kematian",
+      "slug": "kematian",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "nuggets vs warriors",
+      "slug": "nuggets-vs-warriors",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "aj barner",
+      "slug": "aj-barner",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "warriors vs nuggets",
+      "slug": "warriors-vs-nuggets",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "pamela anderson",
-      "slug": "pamela-anderson",
+      "topic": "meghan markle",
+      "slug": "meghan-markle",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jason myers",
+      "slug": "jason-myers",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wolves",
-      "slug": "wolves",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "daniel rigby",
-      "slug": "daniel-rigby",
+      "topic": "quenton nelson",
+      "slug": "quenton-nelson",
       "traffic": 200,
       "geos": [
         "US"
@@ -189,60 +236,11 @@
       ]
     },
     {
-      "topic": "kematian",
-      "slug": "kematian",
+      "topic": "aus vs nz",
+      "slug": "aus-vs-nz",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "dean wade",
-      "slug": "dean-wade",
-      "traffic": 200,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "full moon supermoon 2026",
-      "slug": "full-moon-supermoon-2026",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "food places open near me",
-      "slug": "food-places-open-near-me",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "boxing day snowfall regions uk",
-      "slug": "boxing-day-snowfall-regions-uk",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "boxing day sales uk",
-      "slug": "boxing-day-sales-uk",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pat bryant",
-      "slug": "pat-bryant",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]

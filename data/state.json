@@ -1,7 +1,9 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/ty-okada/"
+  ],
   "daily": {
-    "2026-12-26": 2
+    "2026-12-26": 3
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
