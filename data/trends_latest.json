@@ -1,24 +1,22 @@
 {
-  "updated": "2026-12-26T13:01:53+00:00",
+  "updated": "2026-12-26T14:01:50+00:00",
   "items": [
     {
       "topic": "aston villa vs leeds",
       "slug": "aston-villa-vs-leeds",
-      "traffic": 10000,
+      "traffic": 17000,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "lance morris",
-      "slug": "lance-morris",
-      "traffic": 1200,
+      "topic": "is walmart open today",
+      "slug": "is-walmart-open-today",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "AU"
+        "CA"
       ]
     },
     {
@@ -30,53 +28,35 @@
       ]
     },
     {
-      "topic": "neet pg",
-      "slug": "neet-pg",
+      "topic": "8th pay commission",
+      "slug": "8th-pay-commission",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sky bet",
-      "slug": "sky-bet",
+      "topic": "sikkim state lottery",
+      "slug": "sikkim-state-lottery",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "shooting",
+      "slug": "shooting",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "malaysia immigration system outage",
-      "slug": "malaysia-immigration-system-outage",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sheffield united vs middlesbrough",
-      "slug": "sheffield-united-vs-middlesbrough",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nuclear test",
-      "slug": "nuclear-test",
+      "topic": "lotto max jackpot",
+      "slug": "lotto-max-jackpot",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "aston villa",
-      "slug": "aston-villa",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -88,161 +68,178 @@
       ]
     },
     {
-      "topic": "club brugge vs charleroi",
-      "slug": "club-brugge-vs-charleroi",
-      "traffic": 400,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "iqoo 16r",
-      "slug": "iqoo-16r",
+      "topic": "sheffield united vs middlesbrough",
+      "slug": "sheffield-united-vs-middlesbrough",
       "traffic": 500,
       "geos": [
-        "IN"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "manzambi",
-      "slug": "manzambi",
+      "topic": "tesla uk home energy launch",
+      "slug": "tesla-uk-home-energy-launch",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "racing results",
-      "slug": "racing-results",
+      "topic": "unai emery",
+      "slug": "unai-emery",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "david strelec",
-      "slug": "david-strelec",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "data breach",
-      "slug": "data-breach",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "x men",
-      "slug": "x-men",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ford",
-      "slug": "ford",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "pengantin",
       "slug": "pengantin",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "buriram united vs bangkok united",
-      "slug": "buriram-united-vs-bangkok-united",
+      "topic": "rob manfred",
+      "slug": "rob-manfred",
       "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "menteri besar selangor",
-      "slug": "menteri-besar-selangor",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "emily in paris reviews",
-      "slug": "emily-in-paris-reviews",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bolton vs burnley",
-      "slug": "bolton-vs-burnley",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "stv news",
-      "slug": "stv-news",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rugby today",
-      "slug": "rugby-today",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ross barkley",
-      "slug": "ross-barkley",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dustin hoffman",
-      "slug": "dustin-hoffman",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "heart of midlothian f.c.",
-      "slug": "heart-of-midlothian-f-c",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "journal de québec",
-      "slug": "journal-de-quebec",
-      "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "air canada",
-      "slug": "air-canada",
+      "topic": "ouverture des magasins le 26 décembre",
+      "slug": "ouverture-des-magasins-le-26-decembre",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mitch marsh",
+      "slug": "mitch-marsh",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "glenn maxwell",
+      "slug": "glenn-maxwell",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bengals game today",
+      "slug": "bengals-game-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "world juniors 2027",
+      "slug": "world-juniors-2027",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "marisol vista apartments",
+      "slug": "marisol-vista-apartments",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "penn state football",
+      "slug": "penn-state-football",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "covid symptoms",
+      "slug": "covid-symptoms",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pss vs persija jakarta",
+      "slug": "pss-vs-persija-jakarta",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "india sri lanka t20",
+      "slug": "india-sri-lanka-t20",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ilia gruev",
+      "slug": "ilia-gruev",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "daniel ricciardo",
+      "slug": "daniel-ricciardo",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "celtic game",
+      "slug": "celtic-game",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jarell quansah",
+      "slug": "jarell-quansah",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "roberto de zerbi",
+      "slug": "roberto-de-zerbi",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "carey hart",
+      "slug": "carey-hart",
       "traffic": 200,
       "geos": [
         "CA"
