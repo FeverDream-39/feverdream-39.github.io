@@ -1,25 +1,14 @@
 {
-  "updated": "2026-12-26T08:01:41+00:00",
+  "updated": "2026-12-26T09:01:45+00:00",
   "items": [
     {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
-      "traffic": 27900,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 12500,
       "geos": [
-        "US",
-        "IN",
-        "CA",
         "AU",
-        "GB",
+        "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 50000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -31,11 +20,54 @@
       ]
     },
     {
-      "topic": "anya taylor-joy",
-      "slug": "anya-taylor-joy",
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 2000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "kick",
+      "slug": "kick",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs newcastle jets",
+      "slug": "western-sydney-wanderers-fc-vs-newcastle-jets",
+      "traffic": 2200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "gus atkinson",
+      "slug": "gus-atkinson",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jofra archer",
+      "slug": "jofra-archer",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "donald trump cuba",
+      "slug": "donald-trump-cuba",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -55,19 +87,11 @@
       ]
     },
     {
-      "topic": "six vs hea",
-      "slug": "six-vs-hea",
+      "topic": "clint eastwood actor",
+      "slug": "clint-eastwood-actor",
       "traffic": 2000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "kick",
-      "slug": "kick",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -79,18 +103,20 @@
       ]
     },
     {
-      "topic": "is aldi open today",
-      "slug": "is-aldi-open-today",
+      "topic": "sone aluko",
+      "slug": "sone-aluko",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 2000,
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 800,
       "geos": [
+        "US",
+        "SG",
         "MY"
       ]
     },
@@ -103,19 +129,11 @@
       ]
     },
     {
-      "topic": "jockey",
-      "slug": "jockey",
+      "topic": "shane van gisbergen",
+      "slug": "shane-van-gisbergen",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "julian strawther",
-      "slug": "julian-strawther",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -127,35 +145,51 @@
       ]
     },
     {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "is next open on boxing day",
-      "slug": "is-next-open-on-boxing-day",
+      "topic": "football games today",
+      "slug": "football-games-today",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "berita",
-      "slug": "berita",
+      "topic": "hbo harry potter series",
+      "slug": "hbo-harry-potter-series",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "shane van gisbergen",
-      "slug": "shane-van-gisbergen",
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "flights canceled",
+      "slug": "flights-canceled",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "michael hussey",
+      "slug": "michael-hussey",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "clavicular",
+      "slug": "clavicular",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -175,73 +209,40 @@
       ]
     },
     {
-      "topic": "seth meyers",
-      "slug": "seth-meyers",
+      "topic": "911",
+      "slug": "911",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "martin short",
-      "slug": "martin-short",
+      "topic": "seattle mariners",
+      "slug": "seattle-mariners",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anderson cooper",
-      "slug": "anderson-cooper",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
+      "topic": "norman hakim",
+      "slug": "norman-hakim",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "artificial intelligence",
-      "slug": "artificial-intelligence",
-      "traffic": 300,
+      "topic": "arif aiman hanapi",
+      "slug": "arif-aiman-hanapi",
+      "traffic": 500,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "shaheen afridi",
-      "slug": "shaheen-afridi",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sa बनाम eng",
-      "slug": "sa-eng",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "umar khalid",
-      "slug": "umar-khalid",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "australia christmas day weather",
-      "slug": "australia-christmas-day-weather",
+      "topic": "eviction",
+      "slug": "eviction",
       "traffic": 200,
       "geos": [
         "GB"
