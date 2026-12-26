@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/aston-villa-vs-leeds/",
+    "https://feverdream-39.github.io/donald-trump-cuba/"
+  ],
   "daily": {
-    "2026-12-26": 10
+    "2026-12-26": 12
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
