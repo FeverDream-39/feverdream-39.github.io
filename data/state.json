@@ -1,7 +1,9 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/ipswich-town-vs-brentford/"
+  ],
   "daily": {
-    "2026-12-26": 12
+    "2026-12-26": 13
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
