@@ -1,14 +1,25 @@
 {
-  "updated": "2026-12-26T07:01:46+00:00",
+  "updated": "2026-12-26T08:01:41+00:00",
   "items": [
     {
-      "topic": "stephen curry",
-      "slug": "stephen-curry",
-      "traffic": 5400,
+      "topic": "sa vs eng",
+      "slug": "sa-vs-eng",
+      "traffic": 27900,
       "geos": [
         "US",
+        "IN",
         "CA",
-        "AU"
+        "AU",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 50000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -28,20 +39,35 @@
       ]
     },
     {
-      "topic": "warriors vs nuggets",
-      "slug": "warriors-vs-nuggets",
+      "topic": "indigo",
+      "slug": "indigo",
       "traffic": 2000,
       "geos": [
-        "GB",
-        "SG"
+        "CA"
       ]
     },
     {
-      "topic": "electrolux australian websites payment breach",
-      "slug": "electrolux-australian-websites-payment-breach",
+      "topic": "qantas flights",
+      "slug": "qantas-flights",
       "traffic": 2000,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "six vs hea",
+      "slug": "six-vs-hea",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "kick",
+      "slug": "kick",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -53,12 +79,11 @@
       ]
     },
     {
-      "topic": "six vs hea",
-      "slug": "six-vs-hea",
+      "topic": "is aldi open today",
+      "slug": "is-aldi-open-today",
       "traffic": 1000,
       "geos": [
-        "IN",
-        "AU"
+        "GB"
       ]
     },
     {
@@ -70,11 +95,19 @@
       ]
     },
     {
-      "topic": "indigo",
-      "slug": "indigo",
+      "topic": "cyber attacks",
+      "slug": "cyber-attacks",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "jockey",
+      "slug": "jockey",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -86,60 +119,59 @@
       ]
     },
     {
-      "topic": "warriors game today",
-      "slug": "warriors-game-today",
-      "traffic": 500,
+      "topic": "warriors vs nuggets",
+      "slug": "warriors-vs-nuggets",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "paddy pimblett",
-      "slug": "paddy-pimblett",
+      "topic": "jamie smith",
+      "slug": "jamie-smith",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "stephen amell",
-      "slug": "stephen-amell",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "is next open on boxing day",
+      "slug": "is-next-open-on-boxing-day",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
+      "topic": "berita",
+      "slug": "berita",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "jockey",
-      "slug": "jockey",
+      "topic": "shane van gisbergen",
+      "slug": "shane-van-gisbergen",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "cuba",
-      "slug": "cuba",
-      "traffic": 300,
+      "topic": "noah jupe",
+      "slug": "noah-jupe",
+      "traffic": 200,
       "geos": [
-        "GB",
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "the rookie",
+      "slug": "the-rookie",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -167,84 +199,52 @@
       ]
     },
     {
-      "topic": "iren",
-      "slug": "iren",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "berita",
-      "slug": "berita",
+      "topic": "retirement",
+      "slug": "retirement",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "hyundai ioniq p cabin spotted",
-      "slug": "hyundai-ioniq-p-cabin-spotted",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "indian national cricket team",
-      "slug": "indian-national-cricket-team",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jumanji open world movie",
-      "slug": "jumanji-open-world-movie",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "snow.forecast",
-      "slug": "snow-forecast",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "tfl",
-      "slug": "tfl",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "trafford centre",
-      "slug": "trafford-centre",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 200,
+      "topic": "artificial intelligence",
+      "slug": "artificial-intelligence",
+      "traffic": 300,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "vans",
-      "slug": "vans",
+      "topic": "shaheen afridi",
+      "slug": "shaheen-afridi",
       "traffic": 200,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "sa बनाम eng",
+      "slug": "sa-eng",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "umar khalid",
+      "slug": "umar-khalid",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "australia christmas day weather",
+      "slug": "australia-christmas-day-weather",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
