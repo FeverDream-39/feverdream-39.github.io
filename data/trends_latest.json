@@ -1,70 +1,40 @@
 {
-  "updated": "2026-12-26T17:01:44+00:00",
+  "updated": "2026-12-26T18:01:51+00:00",
   "items": [
-    {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 204700,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "virginia vs northwestern",
-      "slug": "virginia-vs-northwestern",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 7700,
+      "traffic": 33000,
       "geos": [
-        "US",
         "IN",
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ind vs sa w",
-      "slug": "ind-vs-sa-w",
-      "traffic": 5000,
+      "topic": "trail blazers vs wizards",
+      "slug": "trail-blazers-vs-wizards",
+      "traffic": 20500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "spurs vs bournemouth",
-      "slug": "spurs-vs-bournemouth",
-      "traffic": 4000,
-      "geos": [
-        "AU",
-        "SG"
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "cte bus rampage driver father",
       "slug": "cte-bus-rampage-driver-father",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "anthropic ai biology hypotheses criticism",
-      "slug": "anthropic-ai-biology-hypotheses-criticism",
-      "traffic": 2000,
+      "topic": "prema rawat",
+      "slug": "prema-rawat",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -76,27 +46,30 @@
       ]
     },
     {
-      "topic": "prema rawat",
-      "slug": "prema-rawat",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "marizanne kapp",
-      "slug": "marizanne-kapp",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tribute",
-      "slug": "tribute",
+      "topic": "flights canceled",
+      "slug": "flights-canceled",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "everton vs sunderland",
+      "slug": "everton-vs-sunderland",
+      "traffic": 2000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "ipswich town vs brentford",
+      "slug": "ipswich-town-vs-brentford",
+      "traffic": 1700,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -109,148 +82,171 @@
       ]
     },
     {
-      "topic": "everton vs sunderland",
-      "slug": "everton-vs-sunderland",
-      "traffic": 1500,
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 1300,
       "geos": [
         "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jason statham",
+      "slug": "jason-statham",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chip kelly",
+      "slug": "chip-kelly",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "taylor sheridan tulsa king season 5",
+      "slug": "taylor-sheridan-tulsa-king-season-5",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the debut movie",
+      "slug": "the-debut-movie",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "spurs vs bournemouth",
+      "slug": "spurs-vs-bournemouth",
+      "traffic": 2000,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "luton town fc",
-      "slug": "luton-town-fc",
+      "topic": "cyber attacks banks",
+      "slug": "cyber-attacks-banks",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mansfield town vs barnsley f.c. standings",
+      "slug": "mansfield-town-vs-barnsley-f-c-standings",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "melbourne stars vs perth scorchers standings",
-      "slug": "melbourne-stars-vs-perth-scorchers-standings",
+      "topic": "partick thistle vs queen's park f.c. standings",
+      "slug": "partick-thistle-vs-queen-s-park-f-c-standings",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "west ham vs norwich city",
-      "slug": "west-ham-vs-norwich-city",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jon gruden",
-      "slug": "jon-gruden",
+      "topic": "virginia tech football",
+      "slug": "virginia-tech-football",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kaley cuoco",
-      "slug": "kaley-cuoco",
+      "topic": "grupo bronco",
+      "slug": "grupo-bronco",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is chase brown playing today",
-      "slug": "is-chase-brown-playing-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gagan chinnappa",
-      "slug": "gagan-chinnappa",
+      "topic": "gate",
+      "slug": "gate",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "celtic fixtures",
-      "slug": "celtic-fixtures",
+      "topic": "ahmedabad weather",
+      "slug": "ahmedabad-weather",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "rio ngumoha",
+      "slug": "rio-ngumoha",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ludwig",
-      "slug": "ludwig",
+      "topic": "chesterfield f.c. vs northampton town f.c. standings",
+      "slug": "chesterfield-f-c-vs-northampton-town-f-c-standings",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "klasemen pss sleman vs persija jakarta",
-      "slug": "klasemen-pss-sleman-vs-persija-jakarta",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "sheffield united vs middlesbrough",
-      "slug": "sheffield-united-vs-middlesbrough",
-      "traffic": 300,
+      "topic": "west ham vs norwich city",
+      "slug": "west-ham-vs-norwich-city",
+      "traffic": 400,
       "geos": [
         "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "black clover final season announcement",
-      "slug": "black-clover-final-season-announcement",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shooting",
-      "slug": "shooting",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "xrp ledger",
-      "slug": "xrp-ledger",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jk rowling",
-      "slug": "jk-rowling",
-      "traffic": 500,
-      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "tottenham hotspur f.c. lwn afc bournemouth",
-      "slug": "tottenham-hotspur-f-c-lwn-afc-bournemouth",
-      "traffic": 500,
+      "topic": "chase brown injury update",
+      "slug": "chase-brown-injury-update",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "naga chaitanya",
-      "slug": "naga-chaitanya",
+      "topic": "frank seravalli",
+      "slug": "frank-seravalli",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gulmarg weather",
+      "slug": "gulmarg-weather",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "charalampos kostoulas",
+      "slug": "charalampos-kostoulas",
       "traffic": 200,
       "geos": [
         "IN"
