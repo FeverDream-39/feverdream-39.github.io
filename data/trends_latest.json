@@ -1,22 +1,26 @@
 {
-  "updated": "2026-12-25T23:01:43+00:00",
+  "updated": "2026-12-26T00:01:48+00:00",
   "items": [
     {
-      "topic": "aus vs nz",
-      "slug": "aus-vs-nz",
-      "traffic": 15000,
+      "topic": "flights canceled",
+      "slug": "flights-canceled",
+      "traffic": 500000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "nba",
-      "slug": "nba",
-      "traffic": 4500,
+      "topic": "aus vs nz",
+      "slug": "aus-vs-nz",
+      "traffic": 50000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 21000,
       "geos": [
         "IN",
         "SG",
@@ -24,17 +28,101 @@
       ]
     },
     {
-      "topic": "storm",
-      "slug": "storm",
-      "traffic": 5000,
+      "topic": "kerala lottery results suvarna keralam",
+      "slug": "kerala-lottery-results-suvarna-keralam",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "IN"
+      ]
+    },
+    {
+      "topic": "jake weatherald",
+      "slug": "jake-weatherald",
+      "traffic": 7000,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lakers vs 76ers",
+      "slug": "lakers-vs-76ers",
+      "traffic": 2000,
+      "geos": [
+        "IN",
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "ahmad zahid hamidi",
       "slug": "ahmad-zahid-hamidi",
-      "traffic": 5200,
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tyrese maxey",
+      "slug": "tyrese-maxey",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "missile",
+      "slug": "missile",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hola",
+      "slug": "hola",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "tacko fall",
+      "slug": "tacko-fall",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kevin hart",
+      "slug": "kevin-hart",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nba",
+      "slug": "nba",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "china",
+      "slug": "china",
+      "traffic": 700,
       "geos": [
         "SG",
         "MY"
@@ -43,173 +131,34 @@
     {
       "topic": "dj moore",
       "slug": "dj-moore",
-      "traffic": 2000,
+      "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "flight",
-      "slug": "flight",
-      "traffic": 2000,
+      "topic": "sia delhi flight return",
+      "slug": "sia-delhi-flight-return",
+      "traffic": 1000,
       "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "adem bona",
+      "slug": "adem-bona",
+      "traffic": 300,
+      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "russell crowe",
-      "slug": "russell-crowe",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lakers vs 76ers",
-      "slug": "lakers-vs-76ers",
-      "traffic": 900,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "joel embiid",
-      "slug": "joel-embiid",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "austin reaves",
-      "slug": "austin-reaves",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "weather",
-      "slug": "weather",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "punjab congress candidates",
-      "slug": "punjab-congress-candidates",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "epfo provident fund amnesty extension",
-      "slug": "epfo-provident-fund-amnesty-extension",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bradley walsh",
-      "slug": "bradley-walsh",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "trump chips",
-      "slug": "trump-chips",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "quentin grimes",
-      "slug": "quentin-grimes",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "peyton manning",
-      "slug": "peyton-manning",
+      "topic": "joe brady",
+      "slug": "joe-brady",
       "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jaylen brown",
-      "slug": "jaylen-brown",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "broncos owner",
-      "slug": "broncos-owner",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dawson knox",
-      "slug": "dawson-knox",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hugh grant",
-      "slug": "hugh-grant",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "line of duty",
-      "slug": "line-of-duty",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "prue leith",
-      "slug": "prue-leith",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "elizabeth hurley",
-      "slug": "elizabeth-hurley",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
@@ -221,35 +170,84 @@
       ]
     },
     {
-      "topic": "reston hospital center",
-      "slug": "reston-hospital-center",
+      "topic": "kate hudson",
+      "slug": "kate-hudson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "collin sexton",
-      "slug": "collin-sexton",
+      "topic": "club américa",
+      "slug": "club-america",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "asyraf wajdi dusuki",
-      "slug": "asyraf-wajdi-dusuki",
-      "traffic": 500,
+      "topic": "timothy olyphant",
+      "slug": "timothy-olyphant",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "nfl",
-      "slug": "nfl",
+      "topic": "druski",
+      "slug": "druski",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jake laravia",
+      "slug": "jake-laravia",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jaylen brown",
+      "slug": "jaylen-brown",
+      "traffic": 200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "jack clayton",
+      "slug": "jack-clayton",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "whoopi goldberg",
+      "slug": "whoopi-goldberg",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lakers vs 76ers match player stats",
+      "slug": "lakers-vs-76ers-match-player-stats",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "la lakers",
+      "slug": "la-lakers",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]

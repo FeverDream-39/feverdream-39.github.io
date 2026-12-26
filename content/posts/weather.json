@@ -11,6 +11,7 @@
     "winter"
   ],
   "key_points": [
+    "Japan's Meteorological Agency issues first foreign forecasting licenses to Apple and Microsoft following unauthorized app warnings.",
     "A sharp pre-holiday cooldown is heading for the Prairies.",
     "Up to 40 cm of heavy snow is forecast to wallop parts of Alberta.",
     "Calgary is bracing for significant snowfall this weekend."
@@ -43,6 +44,21 @@
   "traffic": 10000,
   "sources": [
     {
+      "title": "Apple Weather forecasts in Japan were issued without a license, until now",
+      "url": "https://appleinsider.com/articles/26/12/24/apple-weather-forecasts-in-japan-were-issued-without-a-license-until-now",
+      "source": "AppleInsider"
+    },
+    {
+      "title": "Japan's Weather Agency Flags Apple, Microsoft iPhone Weather Apps as \"Unauthorized\"; First Foreign Corporate Licenses Issued After Japan Meteorological Agency Correction Order",
+      "url": "https://finance.biggo.com/news/6a1e8d84-1463-44ed-a3b4-e370b460c49a",
+      "source": "BigGo Finance"
+    },
+    {
+      "title": "Apple Weather Gets Forecasting License in Japan After Regulator Raises Concerns",
+      "url": "https://www.iclarified.com/104742/apple-weather-gets-forecasting-license-in-japan-after-regulator-raises-concerns",
+      "source": "iClarified"
+    },
+    {
       "title": "Sharp pre-holiday cooldown and snow set to overtake Prairies",
       "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/sharp-pre-holiday-cooldown-snow-set-to-overtake-prairies",
       "source": "The Weather Network"
@@ -70,8 +86,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Weather"
   },
   "published": "2026-12-20T12:01:56+00:00",
-  "modified": "2026-12-20T12:01:56+00:00",
+  "modified": "2026-12-26T00:02:56+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-26T00:02:56+00:00",
+      "html": "<p>While residents across the Prairies brace for heavy weekend snow and dropping temperatures, international tech news has shifted focus toward mobile forecasting.</p><p>Japan's regulatory authorities recently flagged prominent weather applications from Apple and Microsoft for operating without proper local clearance. Following official correction orders from the Japan Meteorological Agency, foreign corporate licenses have now been issued to bring these platforms into compliance.</p><p>Details are still emerging regarding how these regulatory changes might affect app functionality abroad, while Canadian weather alerts remain strictly focused on the approaching winter storm.</p>"
+    }
+  ]
 }
