@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-26T21:01:43+00:00",
+  "updated": "2026-12-26T22:01:45+00:00",
   "items": [
-    {
-      "topic": "newcastle vs man city",
-      "slug": "newcastle-vs-man-city",
-      "traffic": 28000,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
@@ -22,8 +11,18 @@
       ]
     },
     {
-      "topic": "bengals schedule",
-      "slug": "bengals-schedule",
+      "topic": "newcastle vs man city",
+      "slug": "newcastle-vs-man-city",
+      "traffic": 12000,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nfl plus",
+      "slug": "nfl-plus",
       "traffic": 10000,
       "geos": [
         "US"
@@ -38,13 +37,44 @@
       ]
     },
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
+      "topic": "bengals vs colts",
+      "slug": "bengals-vs-colts",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "anthony richardson",
+      "slug": "anthony-richardson",
       "traffic": 2200,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "banks cyber attacks",
+      "slug": "banks-cyber-attacks",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "norway world junior hockey",
+      "slug": "norway-world-junior-hockey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "retail",
+      "slug": "retail",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -56,6 +86,15 @@
       ]
     },
     {
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
       "topic": "amitabh bachchan",
       "slug": "amitabh-bachchan",
       "traffic": 1000,
@@ -64,65 +103,80 @@
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
+      "topic": "liz hurley",
+      "slug": "liz-hurley",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jk rowling",
-      "slug": "jk-rowling",
-      "traffic": 700,
+      "topic": "ted lasso",
+      "slug": "ted-lasso",
+      "traffic": 1000,
       "geos": [
-        "IN",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "retail",
-      "slug": "retail",
+      "topic": "robert eggers werwulf review",
+      "slug": "robert-eggers-werwulf-review",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "2027",
+      "slug": "2027",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "man city",
+      "slug": "man-city",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nathan cleary",
+      "slug": "nathan-cleary",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "donnarumma",
-      "slug": "donnarumma",
+      "topic": "daniel jones",
+      "slug": "daniel-jones",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jonathan taylor",
-      "slug": "jonathan-taylor",
+      "topic": "joe burrow girlfriend",
+      "slug": "joe-burrow-girlfriend",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nascar race",
-      "slug": "nascar-race",
+      "topic": "colts qb",
+      "slug": "colts-qb",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jordan shipp",
-      "slug": "jordan-shipp",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "david braun",
-      "slug": "david-braun",
+      "topic": "louis riddick",
+      "slug": "louis-riddick",
       "traffic": 500,
       "geos": [
         "US"
@@ -145,8 +199,24 @@
       ]
     },
     {
-      "topic": "jacob murphy",
-      "slug": "jacob-murphy",
+      "topic": "elizabeth debicki",
+      "slug": "elizabeth-debicki",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "apple iphone 18",
+      "slug": "apple-iphone-18",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "enzo maresca",
+      "slug": "enzo-maresca",
       "traffic": 500,
       "geos": [
         "GB"
@@ -161,91 +231,19 @@
       ]
     },
     {
-      "topic": "bengals vs colts",
-      "slug": "bengals-vs-colts",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "hornets vs hawks",
-      "slug": "hornets-vs-hawks",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kilmarnock vs rangers",
-      "slug": "kilmarnock-vs-rangers",
+      "topic": "colts vs bengals",
+      "slug": "colts-vs-bengals",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "wizards vs trail blazers",
-      "slug": "wizards-vs-trail-blazers",
+      "topic": "property",
+      "slug": "property",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "ipswich town vs brentford",
-      "slug": "ipswich-town-vs-brentford",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "dane eisenmenger",
-      "slug": "dane-eisenmenger",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mina kimes",
-      "slug": "mina-kimes",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bret bielema",
-      "slug": "bret-bielema",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "enzo fernández",
-      "slug": "enzo-fernandez",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "erling haaland",
-      "slug": "erling-haaland",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "matias fernandez-pardo",
-      "slug": "matias-fernandez-pardo",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
