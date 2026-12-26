@@ -1,71 +1,45 @@
 {
-  "updated": "2026-12-26T15:01:41+00:00",
+  "updated": "2026-12-26T16:01:46+00:00",
   "items": [
     {
-      "topic": "telstra nsw act data issue",
-      "slug": "telstra-nsw-act-data-issue",
+      "topic": "south africa women's national cricket team vs india women's national cricket team match scorecard",
+      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
+      "traffic": 50200,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "bill parcells",
+      "slug": "bill-parcells",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "melbourne stars vs perth scorchers standings",
+      "slug": "melbourne-stars-vs-perth-scorchers-standings",
       "traffic": 20000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jk rowling harry potter series",
-      "slug": "jk-rowling-harry-potter-series",
-      "traffic": 10000,
+      "topic": "dan lawrence",
+      "slug": "dan-lawrence",
+      "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "spurs vs bournemouth",
-      "slug": "spurs-vs-bournemouth",
-      "traffic": 4000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
       "topic": "everton vs sunderland",
       "slug": "everton-vs-sunderland",
-      "traffic": 2400,
+      "traffic": 3500,
       "geos": [
-        "IN",
-        "CA",
         "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ipswich town vs brentford",
-      "slug": "ipswich-town-vs-brentford",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "aston villa vs leeds",
-      "slug": "aston-villa-vs-leeds",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "fulham vs brighton",
-      "slug": "fulham-vs-brighton",
-      "traffic": 1900,
-      "geos": [
-        "IN",
-        "CA",
         "SG",
         "MY"
       ]
@@ -79,66 +53,28 @@
       ]
     },
     {
-      "topic": "king charles prince louis christmas",
-      "slug": "king-charles-prince-louis-christmas",
-      "traffic": 2000,
+      "topic": "spurs vs bournemouth",
+      "slug": "spurs-vs-bournemouth",
+      "traffic": 3000,
       "geos": [
-        "US"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "marco jansen",
-      "slug": "marco-jansen",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "anthropic",
-      "slug": "anthropic",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stoke city vs wrexham",
-      "slug": "stoke-city-vs-wrexham",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "west ham vs norwich city",
-      "slug": "west-ham-vs-norwich-city",
-      "traffic": 400,
+      "topic": "sa-w vs indw",
+      "slug": "sa-w-vs-indw",
+      "traffic": 1500,
       "geos": [
         "US",
-        "IN"
+        "CA",
+        "GB"
       ]
     },
     {
-      "topic": "is the stock market open today",
-      "slug": "is-the-stock-market-open-today",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rasean dinkins",
-      "slug": "rasean-dinkins",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sheffield united vs middlesbrough",
-      "slug": "sheffield-united-vs-middlesbrough",
-      "traffic": 500,
+      "topic": "fulham vs brighton",
+      "slug": "fulham-vs-brighton",
+      "traffic": 2700,
       "geos": [
         "AU",
         "SG",
@@ -146,8 +82,102 @@
       ]
     },
     {
-      "topic": "bc ferries",
-      "slug": "bc-ferries",
+      "topic": "ipswich town",
+      "slug": "ipswich-town",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "celtic vs motherwell",
+      "slug": "celtic-vs-motherwell",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "ipswich town vs brentford",
+      "slug": "ipswich-town-vs-brentford",
+      "traffic": 1000,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "anthropic ai biology hypotheses criticism",
+      "slug": "anthropic-ai-biology-hypotheses-criticism",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "james maddison",
+      "slug": "james-maddison",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "sports today",
+      "slug": "sports-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "simple flying",
+      "slug": "simple-flying",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ted danson",
+      "slug": "ted-danson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "itfc",
+      "slug": "itfc",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "klasemen pss sleman vs persija jakarta",
+      "slug": "klasemen-pss-sleman-vs-persija-jakarta",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "championship",
+      "slug": "championship",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "stoke city vs wrexham",
+      "slug": "stoke-city-vs-wrexham",
       "traffic": 500,
       "geos": [
         "CA"
@@ -162,100 +192,70 @@
       ]
     },
     {
-      "topic": "glenn maxwell",
-      "slug": "glenn-maxwell",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "celtic vs motherwell",
-      "slug": "celtic-vs-motherwell",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "football today on tv",
-      "slug": "football-today-on-tv",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wolves vs swansea",
-      "slug": "wolves-vs-swansea",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bolton vs burnley",
-      "slug": "bolton-vs-burnley",
+      "topic": "west ham vs norwich city",
+      "slug": "west-ham-vs-norwich-city",
       "traffic": 300,
       "geos": [
-        "SG",
+        "CA",
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "kerala lottery karunya kr 781",
-      "slug": "kerala-lottery-karunya-kr-781",
+      "topic": "sheffield united vs middlesbrough",
+      "slug": "sheffield-united-vs-middlesbrough",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "indonesia",
+      "slug": "indonesia",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "leicester city vs afc wimbledon",
+      "slug": "leicester-city-vs-afc-wimbledon",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jk rowling",
+      "slug": "jk-rowling",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "tottenham hotspur f.c. lwn afc bournemouth",
+      "slug": "tottenham-hotspur-f-c-lwn-afc-bournemouth",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "inigo martinez",
+      "slug": "inigo-martinez",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "luka vušković",
-      "slug": "luka-vuskovic",
+      "topic": "bigg boss kannada season 13 winner",
+      "slug": "bigg-boss-kannada-season-13-winner",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "mumbai",
-      "slug": "mumbai",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "notts county vs cambridge united",
-      "slug": "notts-county-vs-cambridge-united",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "peterborough vs wycombe",
-      "slug": "peterborough-vs-wycombe",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stevenage vs reading",
-      "slug": "stevenage-vs-reading",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dragons vs cardiff rugby",
-      "slug": "dragons-vs-cardiff-rugby",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
