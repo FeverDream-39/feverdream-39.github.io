@@ -1,24 +1,14 @@
 {
-  "updated": "2026-12-26T18:01:51+00:00",
+  "updated": "2026-12-26T19:01:54+00:00",
   "items": [
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 33000,
+      "traffic": 17000,
       "geos": [
-        "IN",
         "AU",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "trail blazers vs wizards",
-      "slug": "trail-blazers-vs-wizards",
-      "traffic": 20500,
-      "geos": [
-        "US",
-        "CA"
       ]
     },
     {
@@ -30,27 +20,35 @@
       ]
     },
     {
-      "topic": "prema rawat",
-      "slug": "prema-rawat",
-      "traffic": 5000,
+      "topic": "retirement benefits social security",
+      "slug": "retirement-benefits-social-security",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "salman khan",
-      "slug": "salman-khan",
+      "topic": "jessica biel",
+      "slug": "jessica-biel",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "flights canceled",
-      "slug": "flights-canceled",
+      "topic": "walter payton",
+      "slug": "walter-payton",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "impuesto",
+      "slug": "impuesto",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -84,7 +82,7 @@
     {
       "topic": "south africa vs india",
       "slug": "south-africa-vs-india",
-      "traffic": 1300,
+      "traffic": 1400,
       "geos": [
         "AU",
         "SG",
@@ -92,161 +90,163 @@
       ]
     },
     {
-      "topic": "anthony davis",
-      "slug": "anthony-davis",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jason statham",
-      "slug": "jason-statham",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chip kelly",
-      "slug": "chip-kelly",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "taylor sheridan tulsa king season 5",
-      "slug": "taylor-sheridan-tulsa-king-season-5",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the debut movie",
-      "slug": "the-debut-movie",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "spurs vs bournemouth",
-      "slug": "spurs-vs-bournemouth",
+      "topic": "tottenham vs afc bournemouth standings",
+      "slug": "tottenham-vs-afc-bournemouth-standings",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "cyber attacks banks",
-      "slug": "cyber-attacks-banks",
+      "topic": "alexis mac allister",
+      "slug": "alexis-mac-allister",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "live cricket match sri lanka",
+      "slug": "live-cricket-match-sri-lanka",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mansfield town vs barnsley f.c. standings",
-      "slug": "mansfield-town-vs-barnsley-f-c-standings",
+      "topic": "sheheryar munawar",
+      "slug": "sheheryar-munawar",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jude law",
+      "slug": "jude-law",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "partick thistle vs queen's park f.c. standings",
-      "slug": "partick-thistle-vs-queen-s-park-f-c-standings",
+      "topic": "masked singer christmas special 2026",
+      "slug": "masked-singer-christmas-special-2026",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "virginia tech football",
-      "slug": "virginia-tech-football",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "grupo bronco",
-      "slug": "grupo-bronco",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gate",
-      "slug": "gate",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ahmedabad weather",
-      "slug": "ahmedabad-weather",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rio ngumoha",
-      "slug": "rio-ngumoha",
-      "traffic": 500,
+      "topic": "eastenders boxing day",
+      "slug": "eastenders-boxing-day",
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "chesterfield f.c. vs northampton town f.c. standings",
-      "slug": "chesterfield-f-c-vs-northampton-town-f-c-standings",
-      "traffic": 500,
+      "topic": "2026 world juniors",
+      "slug": "2026-world-juniors",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
       "topic": "west ham vs norwich city",
       "slug": "west-ham-vs-norwich-city",
-      "traffic": 400,
+      "traffic": 700,
       "geos": [
         "AU",
         "MY"
       ]
     },
     {
-      "topic": "chase brown injury update",
-      "slug": "chase-brown-injury-update",
+      "topic": "submarine",
+      "slug": "submarine",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "deportation",
+      "slug": "deportation",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "demi moore christmas family photos",
+      "slug": "demi-moore-christmas-family-photos",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "air france boeing 777",
+      "slug": "air-france-boeing-777",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sophie willan",
+      "slug": "sophie-willan",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "garnacho",
+      "slug": "garnacho",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wizards vs trail blazers",
+      "slug": "wizards-vs-trail-blazers",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "rabais boxing day 2026",
+      "slug": "rabais-boxing-day-2026",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "celtic fc",
+      "slug": "celtic-fc",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "walter payton man of the year",
+      "slug": "walter-payton-man-of-the-year",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "frank seravalli",
-      "slug": "frank-seravalli",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gulmarg weather",
-      "slug": "gulmarg-weather",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "charalampos kostoulas",
-      "slug": "charalampos-kostoulas",
+      "topic": "kashmir weather",
+      "slug": "kashmir-weather",
       "traffic": 200,
       "geos": [
         "IN"
