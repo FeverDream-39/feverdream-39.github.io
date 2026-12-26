@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-26T22:01:45+00:00",
+  "updated": "2026-12-26T23:01:56+00:00",
   "items": [
+    {
+      "topic": "cricket start time today",
+      "slug": "cricket-start-time-today",
+      "traffic": 100000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "newcastle vs man city",
+      "slug": "newcastle-vs-man-city",
+      "traffic": 32000,
+      "geos": [
+        "IN",
+        "SG",
+        "MY"
+      ]
+    },
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
@@ -11,21 +29,12 @@
       ]
     },
     {
-      "topic": "newcastle vs man city",
-      "slug": "newcastle-vs-man-city",
-      "traffic": 12000,
+      "topic": "pelicans vs nets",
+      "slug": "pelicans-vs-nets",
+      "traffic": 10200,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nfl plus",
-      "slug": "nfl-plus",
-      "traffic": 10000,
-      "geos": [
-        "US"
+        "US",
+        "CA"
       ]
     },
     {
@@ -37,44 +46,53 @@
       ]
     },
     {
-      "topic": "bengals vs colts",
-      "slug": "bengals-vs-colts",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "anthony richardson",
-      "slug": "anthony-richardson",
-      "traffic": 2200,
+      "topic": "lightning vs panthers",
+      "slug": "lightning-vs-panthers",
+      "traffic": 3000,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "banks cyber attacks",
-      "slug": "banks-cyber-attacks",
+      "topic": "nick sirianni",
+      "slug": "nick-sirianni",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "banking cyber attacks",
+      "slug": "banking-cyber-attacks",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "norway world junior hockey",
-      "slug": "norway-world-junior-hockey",
+      "topic": "national lottery lotto results",
+      "slug": "national-lottery-lotto-results",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "retail",
-      "slug": "retail",
+      "topic": "amitabh bachchan",
+      "slug": "amitabh-bachchan",
+      "traffic": 1100,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
@@ -95,88 +113,40 @@
       ]
     },
     {
-      "topic": "amitabh bachchan",
-      "slug": "amitabh-bachchan",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "liz hurley",
-      "slug": "liz-hurley",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ted lasso",
-      "slug": "ted-lasso",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "robert eggers werwulf review",
-      "slug": "robert-eggers-werwulf-review",
+      "topic": "air france boeing 777",
+      "slug": "air-france-boeing-777",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "2027",
-      "slug": "2027",
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "man city",
-      "slug": "man-city",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nathan cleary",
-      "slug": "nathan-cleary",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "daniel jones",
-      "slug": "daniel-jones",
+      "topic": "streaming movies",
+      "slug": "streaming-movies",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joe burrow girlfriend",
-      "slug": "joe-burrow-girlfriend",
+      "topic": "boye mafe",
+      "slug": "boye-mafe",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "colts qb",
-      "slug": "colts-qb",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "louis riddick",
-      "slug": "louis-riddick",
+      "topic": "steelers lineup changes before panthers",
+      "slug": "steelers-lineup-changes-before-panthers",
       "traffic": 500,
       "geos": [
         "US"
@@ -199,24 +169,8 @@
       ]
     },
     {
-      "topic": "elizabeth debicki",
-      "slug": "elizabeth-debicki",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "apple iphone 18",
-      "slug": "apple-iphone-18",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "enzo maresca",
-      "slug": "enzo-maresca",
+      "topic": "rockstar games",
+      "slug": "rockstar-games",
       "traffic": 500,
       "geos": [
         "GB"
@@ -231,19 +185,68 @@
       ]
     },
     {
-      "topic": "colts vs bengals",
-      "slug": "colts-vs-bengals",
+      "topic": "jazz vs pacers",
+      "slug": "jazz-vs-pacers",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "anthony richardson",
+      "slug": "anthony-richardson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "fire",
+      "slug": "fire",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "property",
-      "slug": "property",
+      "topic": "no-ball",
+      "slug": "no-ball",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "ipswich town vs brentford",
+      "slug": "ipswich-town-vs-brentford",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jessica simpson",
+      "slug": "jessica-simpson",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al golden",
+      "slug": "al-golden",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ginny and georgia season 4 release date",
+      "slug": "ginny-and-georgia-season-4-release-date",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
