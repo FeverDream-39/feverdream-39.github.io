@@ -1,14 +1,12 @@
 {
-  "updated": "2026-12-26T20:01:42+00:00",
+  "updated": "2026-12-26T21:01:43+00:00",
   "items": [
     {
       "topic": "newcastle vs man city",
       "slug": "newcastle-vs-man-city",
-      "traffic": 34000,
+      "traffic": 28000,
       "geos": [
-        "US",
         "IN",
-        "CA",
         "AU",
         "SG",
         "MY"
@@ -17,27 +15,18 @@
     {
       "topic": "hull vs liverpool",
       "slug": "hull-vs-liverpool",
-      "traffic": 30000,
+      "traffic": 25000,
       "geos": [
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "illinois vs unc",
-      "slug": "illinois-vs-unc",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "harry potter series hbo",
-      "slug": "harry-potter-series-hbo",
+      "topic": "bengals schedule",
+      "slug": "bengals-schedule",
       "traffic": 10000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
@@ -49,73 +38,9 @@
       ]
     },
     {
-      "topic": "hornets vs hawks",
-      "slug": "hornets-vs-hawks",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nascar",
-      "slug": "nascar",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "wasabi fenway bowl",
-      "slug": "wasabi-fenway-bowl",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anthropic claude biological hypotheses flaws",
-      "slug": "anthropic-claude-biological-hypotheses-flaws",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "king movie time",
-      "slug": "king-movie-time",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "harmanpreet kaur",
-      "slug": "harmanpreet-kaur",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "luton town f.c. vs bromley f.c.",
-      "slug": "luton-town-f-c-vs-bromley-f-c",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hull city owner",
-      "slug": "hull-city-owner",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "south africa vs india",
       "slug": "south-africa-vs-india",
-      "traffic": 1700,
+      "traffic": 2200,
       "geos": [
         "AU",
         "SG",
@@ -131,49 +56,73 @@
       ]
     },
     {
-      "topic": "prince william",
-      "slug": "prince-william",
+      "topic": "amitabh bachchan",
+      "slug": "amitabh-bachchan",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "patrick stewart",
+      "slug": "patrick-stewart",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "dominik szoboszlai",
-      "slug": "dominik-szoboszlai",
+      "topic": "jk rowling",
+      "slug": "jk-rowling",
       "traffic": 700,
       "geos": [
         "IN",
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "trae young",
-      "slug": "trae-young",
+      "topic": "retail",
+      "slug": "retail",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "donnarumma",
+      "slug": "donnarumma",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jevon kearse",
-      "slug": "jevon-kearse",
+      "topic": "jonathan taylor",
+      "slug": "jonathan-taylor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chiquita canyon landfill state emergency",
-      "slug": "chiquita-canyon-landfill-state-emergency",
+      "topic": "nascar race",
+      "slug": "nascar-race",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "walter payton man of the year",
-      "slug": "walter-payton-man-of-the-year",
+      "topic": "jordan shipp",
+      "slug": "jordan-shipp",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "david braun",
+      "slug": "david-braun",
       "traffic": 500,
       "geos": [
         "US"
@@ -196,24 +145,8 @@
       ]
     },
     {
-      "topic": "zac efron",
-      "slug": "zac-efron",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "apple iphone air 2",
-      "slug": "apple-iphone-air-2",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kate winslet",
-      "slug": "kate-winslet",
+      "topic": "jacob murphy",
+      "slug": "jacob-murphy",
       "traffic": 500,
       "geos": [
         "GB"
@@ -228,28 +161,91 @@
       ]
     },
     {
-      "topic": "wizards vs trail blazers",
-      "slug": "wizards-vs-trail-blazers",
-      "traffic": 400,
+      "topic": "bengals vs colts",
+      "slug": "bengals-vs-colts",
+      "traffic": 500,
       "geos": [
-        "IN",
+        "CA"
+      ]
+    },
+    {
+      "topic": "hornets vs hawks",
+      "slug": "hornets-vs-hawks",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kilmarnock vs rangers",
+      "slug": "kilmarnock-vs-rangers",
+      "traffic": 500,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "maddox schultz",
-      "slug": "maddox-schultz",
+      "topic": "wizards vs trail blazers",
+      "slug": "wizards-vs-trail-blazers",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "rabais boxing day 2026",
-      "slug": "rabais-boxing-day-2026",
+      "topic": "ipswich town vs brentford",
+      "slug": "ipswich-town-vs-brentford",
       "traffic": 500,
       "geos": [
-        "CA"
+        "SG"
+      ]
+    },
+    {
+      "topic": "dane eisenmenger",
+      "slug": "dane-eisenmenger",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mina kimes",
+      "slug": "mina-kimes",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bret bielema",
+      "slug": "bret-bielema",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "enzo fernández",
+      "slug": "enzo-fernandez",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "erling haaland",
+      "slug": "erling-haaland",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "matias fernandez-pardo",
+      "slug": "matias-fernandez-pardo",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
