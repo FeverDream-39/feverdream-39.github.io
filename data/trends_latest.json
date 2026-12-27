@@ -1,100 +1,18 @@
 {
-  "updated": "2026-12-27T09:01:44+00:00",
+  "updated": "2026-12-27T10:01:43+00:00",
   "items": [
     {
-      "topic": "is aldi open today",
-      "slug": "is-aldi-open-today",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sa vs eng",
-      "slug": "sa-vs-eng",
+      "topic": "resident loses suit against mcst",
+      "slug": "resident-loses-suit-against-mcst",
       "traffic": 10000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "jessica biel and justin timberlake",
-      "slug": "jessica-biel-and-justin-timberlake",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "house",
-      "slug": "house",
+      "topic": "kerala jackpot result",
+      "slug": "kerala-jackpot-result",
       "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "the rookie",
-      "slug": "the-rookie",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "are shops open today",
-      "slug": "are-shops-open-today",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "billy loughnane",
-      "slug": "billy-loughnane",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 2000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "data breach",
-      "slug": "data-breach",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 1000,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "kagiso rabada",
-      "slug": "kagiso-rabada",
-      "traffic": 1000,
       "geos": [
         "IN"
       ]
@@ -102,38 +20,89 @@
     {
       "topic": "adelaide united vs central coast mariners",
       "slug": "adelaide-united-vs-central-coast-mariners",
-      "traffic": 1000,
+      "traffic": 2400,
       "geos": [
-        "AU"
+        "IN",
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "swimming",
-      "slug": "swimming",
-      "traffic": 1000,
+      "topic": "lawsuit",
+      "slug": "lawsuit",
+      "traffic": 3000,
       "geos": [
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "israeli military",
-      "slug": "israeli-military",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs melbourne renegades match scorecard",
-      "slug": "sydney-thunder-vs-melbourne-renegades-match-scorecard",
-      "traffic": 500,
+      "topic": "exam city intimation slip rrb ntpc ug",
+      "slug": "exam-city-intimation-slip-rrb-ntpc-ug",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "universal credit rates 2027",
-      "slug": "universal-credit-rates-2027",
+      "topic": "sydney thunder vs renegades",
+      "slug": "sydney-thunder-vs-renegades",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "david warner",
+      "slug": "david-warner",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "csa police ai data breaches",
+      "slug": "csa-police-ai-data-breaches",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "train",
+      "slug": "train",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "train disruption northern england scotland",
+      "slug": "train-disruption-northern-england-scotland",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jessica biel and justin timberlake",
+      "slug": "jessica-biel-and-justin-timberlake",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "a league",
+      "slug": "a-league",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "russian il-20 baltic sea interception",
+      "slug": "russian-il-20-baltic-sea-interception",
       "traffic": 500,
       "geos": [
         "GB"
@@ -148,11 +117,12 @@
       ]
     },
     {
-      "topic": "zahid",
-      "slug": "zahid",
-      "traffic": 1000,
+      "topic": "yakuza",
+      "slug": "yakuza",
+      "traffic": 400,
       "geos": [
-        "MY"
+        "AU",
+        "SG"
       ]
     },
     {
@@ -172,27 +142,28 @@
       ]
     },
     {
-      "topic": "beefeater aeg unilux data leak",
-      "slug": "beefeater-aeg-unilux-data-leak",
+      "topic": "cliff booth movie",
+      "slug": "cliff-booth-movie",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "clavicular",
-      "slug": "clavicular",
+      "topic": "cameron bancroft",
+      "slug": "cameron-bancroft",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "thu vs ren",
-      "slug": "thu-vs-ren",
-      "traffic": 500,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 400,
       "geos": [
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -204,17 +175,24 @@
       ]
     },
     {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 300,
+      "topic": "khloe kardashian new kittens",
+      "slug": "khloe-kardashian-new-kittens",
+      "traffic": 200,
       "geos": [
-        "AU",
-        "SG"
+        "US"
       ]
     },
     {
       "topic": "pluto tv",
       "slug": "pluto-tv",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the rookie",
+      "slug": "the-rookie",
       "traffic": 200,
       "geos": [
         "US"
@@ -229,16 +207,40 @@
       ]
     },
     {
-      "topic": "eid 2027",
-      "slug": "eid-2027",
+      "topic": "noah jupe",
+      "slug": "noah-jupe",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "devdutt padikkal",
-      "slug": "devdutt-padikkal",
+      "topic": "countries",
+      "slug": "countries",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "khairul aming",
+      "slug": "khairul-aming",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "zahid",
+      "slug": "zahid",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "rld",
+      "slug": "rld",
       "traffic": 200,
       "geos": [
         "IN"
