@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:01:40+00:00",
+  "updated": "2026-12-27T20:01:36+00:00",
   "items": [
     {
       "topic": "man utd vs nottm forest",
@@ -12,58 +12,48 @@
       ]
     },
     {
+      "topic": "patriots",
+      "slug": "patriots",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 19000,
+      "traffic": 29000,
       "geos": [
         "IN",
-        "CA",
         "AU",
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "will howard",
+      "slug": "will-howard",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "thunder vs rockets",
+      "slug": "thunder-vs-rockets",
+      "traffic": 5500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "al-nassr vs al wasl",
       "slug": "al-nassr-vs-al-wasl",
-      "traffic": 13000,
+      "traffic": 11000,
       "geos": [
-        "AU",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "geno smith",
-      "slug": "geno-smith",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 10000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "cade klubnik",
-      "slug": "cade-klubnik",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 5000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -75,49 +65,33 @@
       ]
     },
     {
-      "topic": "derrick henry",
-      "slug": "derrick-henry",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "prem table",
-      "slug": "prem-table",
+      "topic": "ratajski",
+      "slug": "ratajski",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "news today",
-      "slug": "news-today",
+      "topic": "al-nassr vs al wasl f.c. standings",
+      "slug": "al-nassr-vs-al-wasl-f-c-standings",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "zion young",
-      "slug": "zion-young",
+      "topic": "russia ukraine war",
+      "slug": "russia-ukraine-war",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fabrizio romano man utd transfer news",
-      "slug": "fabrizio-romano-man-utd-transfer-news",
+      "topic": "jake moody",
+      "slug": "jake-moody",
       "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "breece hall",
-      "slug": "breece-hall",
-      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -125,30 +99,70 @@
     {
       "topic": "maybank cyber attack",
       "slug": "maybank-cyber-attack",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "asiya firdose",
-      "slug": "asiya-firdose",
-      "traffic": 500,
+      "topic": "japan smfg yes bank",
+      "slug": "japan-smfg-yes-bank",
+      "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tom holland",
-      "slug": "tom-holland",
-      "traffic": 500,
+      "topic": "mmff awards",
+      "slug": "mmff-awards",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "shea lacey",
-      "slug": "shea-lacey",
+      "topic": "flyers vs blackhawks",
+      "slug": "flyers-vs-blackhawks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ukraine ballistic missile",
+      "slug": "ukraine-ballistic-missile",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "weather forecasting",
+      "slug": "weather-forecasting",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "darío osorio",
+      "slug": "dario-osorio",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "germie bernard",
+      "slug": "germie-bernard",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "princess eugenie",
+      "slug": "princess-eugenie",
       "traffic": 500,
       "geos": [
         "GB"
@@ -157,14 +171,31 @@
     {
       "topic": "premier league stats",
       "slug": "premier-league-stats",
-      "traffic": 1000,
+      "traffic": 400,
       "geos": [
+        "IN",
         "MY"
       ]
     },
     {
-      "topic": "cardinals vs saints",
-      "slug": "cardinals-vs-saints",
+      "topic": "american dream",
+      "slug": "american-dream",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "steelers",
+      "slug": "steelers",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "chuba hubbard",
+      "slug": "chuba-hubbard",
       "traffic": 500,
       "geos": [
         "CA"
@@ -187,64 +218,32 @@
       ]
     },
     {
-      "topic": "juwan johnson",
-      "slug": "juwan-johnson",
+      "topic": "if the patriots lose today are they out of the playoffs",
+      "slug": "if-the-patriots-lose-today-are-they-out-of-the-playoffs",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "devin lloyd",
-      "slug": "devin-lloyd",
+      "topic": "kyle pitts",
+      "slug": "kyle-pitts",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kenyon sadiq",
-      "slug": "kenyon-sadiq",
+      "topic": "david howard thornton",
+      "slug": "david-howard-thornton",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "tampa bay buccaneers vs atlanta falcons match player stats",
-      "slug": "tampa-bay-buccaneers-vs-atlanta-falcons-match-player-stats",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kingsley enagbare",
-      "slug": "kingsley-enagbare",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "max dowman",
-      "slug": "max-dowman",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     },
     {
       "topic": "patrick dorgu",
       "slug": "patrick-dorgu",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "wwe smackdown",
-      "slug": "wwe-smackdown",
       "traffic": 200,
       "geos": [
         "IN"
