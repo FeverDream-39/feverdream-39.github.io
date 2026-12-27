@@ -1,17 +1,33 @@
 {
-  "updated": "2026-12-27T04:02:03+00:00",
+  "updated": "2026-12-27T05:01:50+00:00",
   "items": [
+    {
+      "topic": "vikings nfl standings",
+      "slug": "vikings-nfl-standings",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
     {
       "topic": "maple leafs – canadiens de montréal",
       "slug": "maple-leafs-canadiens-de-montreal",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "aaron taylor johnson",
-      "slug": "aaron-taylor-johnson",
+      "topic": "playoff picture",
+      "slug": "playoff-picture",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "powerball numbers",
+      "slug": "powerball-numbers",
       "traffic": 2000,
       "geos": [
         "US"
@@ -26,123 +42,105 @@
       ]
     },
     {
-      "topic": "dakota johnson",
-      "slug": "dakota-johnson",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "la havane",
-      "slug": "la-havane",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "frankie luvu",
-      "slug": "frankie-luvu",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "vikings vs commanders",
       "slug": "vikings-vs-commanders",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "raja permaisuri agong",
-      "slug": "raja-permaisuri-agong",
+      "topic": "how many episodes of harry potter season 1",
+      "slug": "how-many-episodes-of-harry-potter-season-1",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
+      "topic": "john mulaney",
+      "slug": "john-mulaney",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "scott caan",
-      "slug": "scott-caan",
-      "traffic": 500,
-      "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "quentin tarantino",
-      "slug": "quentin-tarantino",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mariska hargitay",
-      "slug": "mariska-hargitay",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael jai white",
-      "slug": "michael-jai-white",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "simone biles",
-      "slug": "simone-biles",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mavericks vs suns",
-      "slug": "mavericks-vs-suns",
-      "traffic": 400,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "clippers vs grizzlies",
-      "slug": "clippers-vs-grizzlies",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
       "topic": "house",
       "slug": "house",
-      "traffic": 500,
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
+      "topic": "san jose sharks",
+      "slug": "san-jose-sharks",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "david fincher",
+      "slug": "david-fincher",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "certificate of entitlement",
       "slug": "certificate-of-entitlement",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hawks vs breakers",
+      "slug": "hawks-vs-breakers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "tom latham",
+      "slug": "tom-latham",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "clippers vs grizzlies",
+      "slug": "clippers-vs-grizzlies",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "retirement",
+      "slug": "retirement",
       "traffic": 500,
       "geos": [
         "SG"
@@ -165,19 +163,59 @@
       ]
     },
     {
-      "topic": "odafe oweh",
-      "slug": "odafe-oweh",
+      "topic": "moon jupiter and mars",
+      "slug": "moon-jupiter-and-mars",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bradley cooper",
-      "slug": "bradley-cooper",
+      "topic": "peter thiel",
+      "slug": "peter-thiel",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "macklin celebrini",
+      "slug": "macklin-celebrini",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dylan larkin",
+      "slug": "dylan-larkin",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zach edey",
+      "slug": "zach-edey",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "waran tangkap",
+      "slug": "waran-tangkap",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kematian",
+      "slug": "kematian",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -189,59 +227,20 @@
       ]
     },
     {
-      "topic": "laluan rel pantai timur",
-      "slug": "laluan-rel-pantai-timur",
-      "traffic": 500,
+      "topic": "mavericks vs suns",
+      "slug": "mavericks-vs-suns",
+      "traffic": 300,
       "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "scorpio horoscope today",
-      "slug": "scorpio-horoscope-today",
+      "topic": "बिहार बोर्ड 12वीं",
+      "slug": "12",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "up vs kar",
-      "slug": "up-vs-kar",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sheikh hasina",
-      "slug": "sheikh-hasina",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "history",
-      "slug": "history",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "todd murphy",
-      "slug": "todd-murphy",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bulls vs pistons",
-      "slug": "bulls-vs-pistons",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
