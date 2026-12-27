@@ -1,31 +1,10 @@
 {
-  "updated": "2026-12-27T14:01:39+00:00",
+  "updated": "2026-12-27T15:01:42+00:00",
   "items": [
-    {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 25000,
-      "geos": [
-        "US",
-        "CA",
-        "GB"
-      ]
-    },
     {
       "topic": "coventry vs chelsea",
       "slug": "coventry-vs-chelsea",
-      "traffic": 10000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 12000,
+      "traffic": 27000,
       "geos": [
         "AU",
         "SG",
@@ -33,65 +12,83 @@
       ]
     },
     {
-      "topic": "nuwan thushara",
-      "slug": "nuwan-thushara",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hotstar",
-      "slug": "hotstar",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "india national cricket team",
-      "slug": "india-national-cricket-team",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lawsuit",
-      "slug": "lawsuit",
-      "traffic": 2200,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
-      "traffic": 2000,
+      "topic": "ind vs sl",
+      "slug": "ind-vs-sl",
+      "traffic": 20000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "tropical cyclone north queensland",
-      "slug": "tropical-cyclone-north-queensland",
-      "traffic": 2000,
+      "topic": "high wind gusts snow storm",
+      "slug": "high-wind-gusts-snow-storm",
+      "traffic": 10000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "vaibhav suryavanshi",
-      "slug": "vaibhav-suryavanshi",
-      "traffic": 1000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 15000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "tilak varma",
+      "slug": "tilak-varma",
+      "traffic": 10000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "dominic mclaughlin",
-      "slug": "dominic-mclaughlin",
+      "topic": "india national cricket team vs sri lanka national cricket team",
+      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
+      "traffic": 2500,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "car",
+      "slug": "car",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "vodafone data breach",
+      "slug": "vodafone-data-breach",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "neige",
+      "slug": "neige",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "harry potter and the philosopher's stone",
+      "slug": "harry-potter-and-the-philosopher-s-stone",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -106,19 +103,27 @@
       ]
     },
     {
-      "topic": "espncricinfo",
-      "slug": "espncricinfo",
+      "topic": "gretchen whitmer",
+      "slug": "gretchen-whitmer",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 1000,
+      "topic": "jack nicklaus",
+      "slug": "jack-nicklaus",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "joni ernst",
+      "slug": "joni-ernst",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -130,19 +135,67 @@
       ]
     },
     {
-      "topic": "jay shah",
-      "slug": "jay-shah",
+      "topic": "bhel",
+      "slug": "bhel",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "gawlas vs wattimena live updates",
-      "slug": "gawlas-vs-wattimena-live-updates",
+      "topic": "live score cricket",
+      "slug": "live-score-cricket",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "live",
+      "slug": "live",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "horse racing results",
+      "slug": "horse-racing-results",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "ryanair oslo gardermoen flight cuts",
+      "slug": "ryanair-oslo-gardermoen-flight-cuts",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "exeter vs saracens",
+      "slug": "exeter-vs-saracens",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cor dekker",
+      "slug": "cor-dekker",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kuching city",
+      "slug": "kuching-city",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -154,20 +207,36 @@
       ]
     },
     {
-      "topic": "vaibhav sooryavanshi",
-      "slug": "vaibhav-sooryavanshi",
-      "traffic": 400,
+      "topic": "persib bandung vs psim",
+      "slug": "persib-bandung-vs-psim",
+      "traffic": 1000,
       "geos": [
-        "GB",
         "MY"
       ]
     },
     {
-      "topic": "musician",
-      "slug": "musician",
+      "topic": "joão pedro",
+      "slug": "joao-pedro",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chamindu wickramasinghe",
+      "slug": "chamindu-wickramasinghe",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "hearts vs hibernian",
+      "slug": "hearts-vs-hibernian",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -176,78 +245,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "gio lopez",
-      "slug": "gio-lopez",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kuching city fc",
-      "slug": "kuching-city-fc",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kashmir",
-      "slug": "kashmir",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kecederaan",
-      "slug": "kecederaan",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "persib bandung vs psim",
-      "slug": "persib-bandung-vs-psim",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "star sports",
-      "slug": "star-sports",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ronnie o'sullivan",
-      "slug": "ronnie-o-sullivan",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fabrizio romano",
-      "slug": "fabrizio-romano",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
