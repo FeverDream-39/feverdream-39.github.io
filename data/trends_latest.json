@@ -1,191 +1,96 @@
 {
-  "updated": "2026-12-27T15:01:42+00:00",
+  "updated": "2026-12-27T16:01:41+00:00",
   "items": [
     {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 27000,
+      "topic": "weather tomorrow",
+      "slug": "weather-tomorrow",
+      "traffic": 200000,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "man utd vs nottm forest",
+      "slug": "man-utd-vs-nottm-forest",
+      "traffic": 20500,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ind vs sl",
-      "slug": "ind-vs-sl",
-      "traffic": 20000,
+      "topic": "al-nassr vs al wasl",
+      "slug": "al-nassr-vs-al-wasl",
+      "traffic": 14000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "high wind gusts snow storm",
-      "slug": "high-wind-gusts-snow-storm",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
-      "traffic": 15000,
-      "geos": [
+        "US",
+        "CA",
+        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "tilak varma",
-      "slug": "tilak-varma",
-      "traffic": 10000,
+      "topic": "coventry vs chelsea",
+      "slug": "coventry-vs-chelsea",
+      "traffic": 30000,
       "geos": [
-        "IN"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "india national cricket team vs sri lanka national cricket team",
       "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 2500,
+      "traffic": 10000,
       "geos": [
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "car",
-      "slug": "car",
-      "traffic": 2000,
+      "topic": "rob cross",
+      "slug": "rob-cross",
+      "traffic": 5000,
       "geos": [
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "vodafone data breach",
-      "slug": "vodafone-data-breach",
-      "traffic": 1000,
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
       "topic": "vaibhav sooryavanshi",
       "slug": "vaibhav-sooryavanshi",
-      "traffic": 1000,
+      "traffic": 2700,
       "geos": [
         "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "neige",
-      "slug": "neige",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "harry potter and the philosopher's stone",
-      "slug": "harry-potter-and-the-philosopher-s-stone",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "electrolux",
-      "slug": "electrolux",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "gretchen whitmer",
-      "slug": "gretchen-whitmer",
-      "traffic": 500,
+      "topic": "william shatner",
+      "slug": "william-shatner",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jack nicklaus",
-      "slug": "jack-nicklaus",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joni ernst",
-      "slug": "joni-ernst",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "yakuza",
-      "slug": "yakuza",
+      "topic": "eddie howe",
+      "slug": "eddie-howe",
       "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bhel",
-      "slug": "bhel",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "live score cricket",
-      "slug": "live-score-cricket",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "live",
-      "slug": "live",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "horse racing results",
-      "slug": "horse-racing-results",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ryanair oslo gardermoen flight cuts",
-      "slug": "ryanair-oslo-gardermoen-flight-cuts",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "exeter vs saracens",
-      "slug": "exeter-vs-saracens",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cor dekker",
-      "slug": "cor-dekker",
-      "traffic": 500,
       "geos": [
         "GB"
       ]
@@ -193,7 +98,7 @@
     {
       "topic": "kuching city",
       "slug": "kuching-city",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
@@ -201,31 +106,120 @@
     {
       "topic": "neelofa",
       "slug": "neelofa",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "persib bandung vs psim",
-      "slug": "persib-bandung-vs-psim",
+      "topic": "autoroute laurentienne",
+      "slug": "autoroute-laurentienne",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "CA"
+      ]
+    },
+    {
+      "topic": "dominic mclaughlin",
+      "slug": "dominic-mclaughlin",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "joao pedro injury",
+      "slug": "joao-pedro-injury",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "dave canales",
+      "slug": "dave-canales",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "100 million credit score settlement",
+      "slug": "100-million-credit-score-settlement",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "taraji p henson",
+      "slug": "taraji-p-henson",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sineth jayawardena",
+      "slug": "sineth-jayawardena",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mumbai temperature",
+      "slug": "mumbai-temperature",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "boxing day sales nintendo switch games",
+      "slug": "boxing-day-sales-nintendo-switch-games",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wesley fofana",
+      "slug": "wesley-fofana",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "harry potter series voldemort actor",
+      "slug": "harry-potter-series-voldemort-actor",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "danny welbeck",
+      "slug": "danny-welbeck",
+      "traffic": 500,
+      "geos": [
+        "GB"
       ]
     },
     {
       "topic": "joão pedro",
       "slug": "joao-pedro",
-      "traffic": 400,
+      "traffic": 600,
       "geos": [
-        "US",
+        "CA",
         "MY"
       ]
     },
     {
-      "topic": "chamindu wickramasinghe",
-      "slug": "chamindu-wickramasinghe",
+      "topic": "canada lottery big winners dec 26",
+      "slug": "canada-lottery-big-winners-dec-26",
       "traffic": 500,
       "geos": [
         "CA"
@@ -240,11 +234,27 @@
       ]
     },
     {
+      "topic": "maybank singapore",
+      "slug": "maybank-singapore",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "ahmad zahid hamidi",
       "slug": "ahmad-zahid-hamidi",
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "buccaneers bucky irving",
+      "slug": "buccaneers-bucky-irving",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]

@@ -11,6 +11,7 @@
     "forecast"
   ],
   "key_points": [
+    "Cold weather is set to ease in Telangana while fog and dry conditions persist.",
     "A major cross-country storm brings blizzard warnings to the Midwest, tornado watches to the South, and threatens holiday travel.",
     "Seattle might see a glimpse of snow this weekend.",
     "An atmospheric river is set to drench western Oregon.",
@@ -37,6 +38,21 @@
   ],
   "traffic": 20000,
   "sources": [
+    {
+      "title": "Cold weather to ease across Telangana from December 27; fog to persist in eastern, central districts",
+      "url": "https://dailypioneer.com/weather/cold-weather-to-ease-across-telangana-from-december-27-fog-to-persist-in-eastern-central-districts",
+      "source": "The Pioneer"
+    },
+    {
+      "title": "Hyderabad wakes up to misty morning as temperatures remain pleasant",
+      "url": "https://telanganatoday.com/hyderabad-wakes-up-to-misty-morning-as-temperatures-remain-pleasant",
+      "source": "Telangana Today"
+    },
+    {
+      "title": "Hyderabad Weather Today, December 27: IMD Forecasts Fog and Dry Weather for Telangana",
+      "url": "https://hyderabadmail.com/hyderabad-weather-today-december-27-imd-forecasts-fog-and-dry-weather-for-telangana/",
+      "source": "Hyderabad Mail"
+    },
     {
       "title": "Severe weather threatens busy US holiday travel",
       "url": "https://www.bbc.com/news/articles/crn88j3z3w00o",
@@ -80,10 +96,14 @@
     "credit_url": "https://www.flickr.com/photos/43296902@N00/32434001807"
   },
   "published": "2026-12-19T11:01:57+00:00",
-  "modified": "2026-12-23T02:02:21+00:00",
+  "modified": "2026-12-27T16:01:42+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-27T16:01:42+00:00",
+      "html": "<p>While heavy winter weather impacts parts of the country, regional forecasts show distinct changes abroad. According to reports from The Pioneer and the India Meteorological Department, cold conditions are projected to begin easing across Telangana starting December 27. At the same time, lingering fog is expected to continue affecting the central and eastern districts.</p><p>In Hyderabad, residents greeted a misty morning as temperatures held steady at pleasant levels. The local forecast calls for dry weather accompanied by persistent morning fog throughout the region. Details are still emerging regarding how long these misty conditions will linger into the coming week.</p>"
+    },
     {
       "date": "2026-12-23T02:02:21+00:00",
       "html": "<p>A massive cross-country storm system is currently threatening heavy holiday travel across the United States. In the Midwest, authorities have put blizzard warnings into effect. Meanwhile, the South is dealing with active tornado watches as the severe weather ramps up.</p><p>Specific regional impacts are already taking shape. CBS News reports that a major snowstorm is targeting Minnesota, with clear timing established for the incoming winter weather. Details are still emerging as the system progresses.</p>"
