@@ -1,48 +1,29 @@
 {
-  "updated": "2026-12-27T17:01:47+00:00",
+  "updated": "2026-12-27T18:01:40+00:00",
   "items": [
-    {
-      "topic": "dasun shanaka",
-      "slug": "dasun-shanaka",
-      "traffic": 1002400,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB"
-      ]
-    },
     {
       "topic": "man utd vs nottm forest",
       "slug": "man-utd-vs-nottm-forest",
-      "traffic": 42000,
+      "traffic": 35000,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "sunday football games",
-      "slug": "sunday-football-games",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "coventry vs chelsea",
-      "slug": "coventry-vs-chelsea",
-      "traffic": 25000,
+      "topic": "al-nassr vs al wasl",
+      "slug": "al-nassr-vs-al-wasl",
+      "traffic": 12000,
       "geos": [
         "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "india vs sri lanka",
-      "slug": "india-vs-sri-lanka",
+      "topic": "chamindu wickramasinghe",
+      "slug": "chamindu-wickramasinghe",
       "traffic": 15000,
       "geos": [
         "SG",
@@ -50,130 +31,77 @@
       ]
     },
     {
-      "topic": "janith liyanage",
-      "slug": "janith-liyanage",
+      "topic": "coventry vs chelsea",
+      "slug": "coventry-vs-chelsea",
       "traffic": 10000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al wasl",
-      "slug": "al-nassr-vs-al-wasl",
-      "traffic": 7000,
-      "geos": [
         "AU",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "varun chakaravarthy",
-      "slug": "varun-chakaravarthy",
+      "topic": "india vs sri lanka",
+      "slug": "india-vs-sri-lanka",
       "traffic": 5000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team",
-      "traffic": 4000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "chicago bears football",
-      "slug": "chicago-bears-football",
+      "topic": "chuba hubbard",
+      "slug": "chuba-hubbard",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "chamindu wickramasinghe",
-      "slug": "chamindu-wickramasinghe",
-      "traffic": 1700,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "casper kjølmoen injury",
-      "slug": "casper-kjlmoen-injury",
+      "topic": "steelers qb",
+      "slug": "steelers-qb",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "slug": "india-national-cricket-team-vs-sri-lanka-national-cricket-team-match-s",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "joão pedro",
-      "slug": "joao-pedro",
-      "traffic": 1300,
-      "geos": [
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ahmedabad weather",
-      "slug": "ahmedabad-weather",
+      "topic": "tommy tremble",
+      "slug": "tommy-tremble",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "serginho",
-      "slug": "serginho",
+      "topic": "howie long",
+      "slug": "howie-long",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "who won indian idol legends return",
-      "slug": "who-won-indian-idol-legends-return",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "varun chakravarthy",
-      "slug": "varun-chakravarthy",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bath vs leicester",
-      "slug": "bath-vs-leicester",
+      "topic": "betsy swain coronation street",
+      "slug": "betsy-swain-coronation-street",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kuching city",
-      "slug": "kuching-city",
-      "traffic": 2000,
+      "topic": "joão pedro",
+      "slug": "joao-pedro",
+      "traffic": 1100,
       "geos": [
+        "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "patriots vs jets",
+      "slug": "patriots-vs-jets",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -185,54 +113,85 @@
       ]
     },
     {
-      "topic": "is amon ra st brown playing",
-      "slug": "is-amon-ra-st-brown-playing",
+      "topic": "vaibhav sooryavanshi",
+      "slug": "vaibhav-sooryavanshi",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "pedro montero",
+      "slug": "pedro-montero",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "coventry city fc vs chelsea f.c. standings",
-      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
-      "traffic": 1000,
+      "topic": "will howard steelers",
+      "slug": "will-howard-steelers",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "maybank",
-      "slug": "maybank",
-      "traffic": 1000,
+      "topic": "michael strahan",
+      "slug": "michael-strahan",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "morgan gibbs-white",
-      "slug": "morgan-gibbs-white",
-      "traffic": 400,
+      "topic": "israel protests",
+      "slug": "israel-protests",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "maybank cyber attack",
+      "slug": "maybank-cyber-attack",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
       "topic": "marcus rashford",
       "slug": "marcus-rashford",
-      "traffic": 300,
+      "traffic": 400,
       "geos": [
-        "US",
+        "IN",
         "MY"
       ]
     },
     {
-      "topic": "six kings slam 2026",
-      "slug": "six-kings-slam-2026",
-      "traffic": 300,
+      "topic": "chargers vs dolphins",
+      "slug": "chargers-vs-dolphins",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "panthers vs steelers",
+      "slug": "panthers-vs-steelers",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "browns vs ravens",
+      "slug": "browns-vs-ravens",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -244,19 +203,51 @@
       ]
     },
     {
-      "topic": "palantir ceo alex karp",
-      "slug": "palantir-ceo-alex-karp",
+      "topic": "dissolution of parliament",
+      "slug": "dissolution-of-parliament",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "is bijan robinson playing this week",
+      "slug": "is-bijan-robinson-playing-this-week",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vbl codes",
-      "slug": "vbl-codes",
+      "topic": "harrison wallace",
+      "slug": "harrison-wallace",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "mu",
+      "slug": "mu",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "asiya firdose",
+      "slug": "asiya-firdose",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dhanush manjunath",
+      "slug": "dhanush-manjunath",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
