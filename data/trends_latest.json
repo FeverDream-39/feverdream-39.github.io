@@ -1,59 +1,63 @@
 {
-  "updated": "2026-12-27T20:01:36+00:00",
+  "updated": "2026-12-27T21:01:39+00:00",
   "items": [
     {
       "topic": "man utd vs nottm forest",
       "slug": "man-utd-vs-nottm-forest",
-      "traffic": 70000,
+      "traffic": 60000,
       "geos": [
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "patriots",
-      "slug": "patriots",
-      "traffic": 50000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "palace vs arsenal",
-      "slug": "palace-vs-arsenal",
-      "traffic": 29000,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "will howard",
-      "slug": "will-howard",
+      "topic": "allar",
+      "slug": "allar",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "thunder vs rockets",
-      "slug": "thunder-vs-rockets",
-      "traffic": 5500,
+      "topic": "montreal canadiens dylan larkin",
+      "slug": "montreal-canadiens-dylan-larkin",
+      "traffic": 20000,
       "geos": [
-        "US",
         "CA"
+      ]
+    },
+    {
+      "topic": "palace vs arsenal",
+      "slug": "palace-vs-arsenal",
+      "traffic": 12000,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "al-nassr vs al wasl",
       "slug": "al-nassr-vs-al-wasl",
-      "traffic": 11000,
+      "traffic": 12000,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "winter storm warnings snow gusts",
+      "slug": "winter-storm-warnings-snow-gusts",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "harry potter and the philosopher's stone 2026",
+      "slug": "harry-potter-and-the-philosopher-s-stone-2026",
+      "traffic": 5000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -65,32 +69,49 @@
       ]
     },
     {
-      "topic": "ratajski",
-      "slug": "ratajski",
-      "traffic": 2000,
+      "topic": "chamindu wickramasinghe",
+      "slug": "chamindu-wickramasinghe",
+      "traffic": 5000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "al-nassr vs al wasl f.c. standings",
-      "slug": "al-nassr-vs-al-wasl-f-c-standings",
+      "topic": "behren morton",
+      "slug": "behren-morton",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cyclone qld",
+      "slug": "cyclone-qld",
       "traffic": 2000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "russia ukraine war",
-      "slug": "russia-ukraine-war",
+      "topic": "drew allar",
+      "slug": "drew-allar",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "nfl draft order 2027",
+      "slug": "nfl-draft-order-2027",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jake moody",
-      "slug": "jake-moody",
+      "topic": "ne patriots",
+      "slug": "ne-patriots",
       "traffic": 1000,
       "geos": [
         "US"
@@ -113,140 +134,116 @@
       ]
     },
     {
-      "topic": "mmff awards",
-      "slug": "mmff-awards",
+      "topic": "snow forecast uk",
+      "slug": "snow-forecast-uk",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "chiefs vs 49ers",
+      "slug": "chiefs-vs-49ers",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "49ers vs chiefs",
+      "slug": "49ers-vs-chiefs",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "flyers vs blackhawks",
-      "slug": "flyers-vs-blackhawks",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ukraine ballistic missile",
-      "slug": "ukraine-ballistic-missile",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "weather forecasting",
-      "slug": "weather-forecasting",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "darío osorio",
-      "slug": "dario-osorio",
+      "topic": "asante samuel",
+      "slug": "asante-samuel",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "germie bernard",
-      "slug": "germie-bernard",
+      "topic": "kai havertz",
+      "slug": "kai-havertz",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "princess eugenie",
-      "slug": "princess-eugenie",
+      "topic": "arsenal f.c. standings",
+      "slug": "arsenal-f-c-standings",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "premier league stats",
-      "slug": "premier-league-stats",
-      "traffic": 400,
+      "topic": "cliff booth movie",
+      "slug": "cliff-booth-movie",
+      "traffic": 500,
       "geos": [
-        "IN",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "american dream",
-      "slug": "american-dream",
+      "topic": "madueke",
+      "slug": "madueke",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "titans vs raiders",
+      "slug": "titans-vs-raiders",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "steelers",
-      "slug": "steelers",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "chuba hubbard",
-      "slug": "chuba-hubbard",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dominic mclaughlin",
-      "slug": "dominic-mclaughlin",
+      "topic": "karl stefanovic",
+      "slug": "karl-stefanovic",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dissolution of parliament",
-      "slug": "dissolution-of-parliament",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "if the patriots lose today are they out of the playoffs",
-      "slug": "if-the-patriots-lose-today-are-they-out-of-the-playoffs",
+      "topic": "pittsburgh steelers quarterback",
+      "slug": "pittsburgh-steelers-quarterback",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kyle pitts",
-      "slug": "kyle-pitts",
+      "topic": "cupertino",
+      "slug": "cupertino",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "david howard thornton",
-      "slug": "david-howard-thornton",
+      "topic": "steelers coach",
+      "slug": "steelers-coach",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "patrick dorgu",
-      "slug": "patrick-dorgu",
+      "topic": "dolphins game today",
+      "slug": "dolphins-game-today",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     }
   ]
