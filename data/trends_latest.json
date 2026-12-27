@@ -1,62 +1,38 @@
 {
-  "updated": "2026-12-27T10:01:43+00:00",
+  "updated": "2026-12-27T11:01:45+00:00",
   "items": [
     {
       "topic": "resident loses suit against mcst",
       "slug": "resident-loses-suit-against-mcst",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "kerala jackpot result",
-      "slug": "kerala-jackpot-result",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "adelaide united vs central coast mariners",
-      "slug": "adelaide-united-vs-central-coast-mariners",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "AU",
         "SG"
       ]
     },
     {
       "topic": "lawsuit",
       "slug": "lawsuit",
-      "traffic": 3000,
+      "traffic": 4000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "exam city intimation slip rrb ntpc ug",
-      "slug": "exam-city-intimation-slip-rrb-ntpc-ug",
-      "traffic": 2000,
+      "topic": "will sutherland",
+      "slug": "will-sutherland",
+      "traffic": 2100,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs renegades",
-      "slug": "sydney-thunder-vs-renegades",
-      "traffic": 2000,
-      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 2000,
+      "topic": "frank ocean",
+      "slug": "frank-ocean",
+      "traffic": 1000,
       "geos": [
+        "US",
         "AU"
       ]
     },
@@ -69,40 +45,90 @@
       ]
     },
     {
-      "topic": "train",
-      "slug": "train",
+      "topic": "india vs sri lanka (dec 27, 2026) international cricket council pre match breakdown and analysis",
+      "slug": "india-vs-sri-lanka-dec-27-2026-international-cricket-council-pre-match",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "train disruption northern england scotland",
-      "slug": "train-disruption-northern-england-scotland",
+      "topic": "nikin jose",
+      "slug": "nikin-jose",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "jessica biel and justin timberlake",
-      "slug": "jessica-biel-and-justin-timberlake",
+      "topic": "snow storm montreal",
+      "slug": "snow-storm-montreal",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "a league",
-      "slug": "a-league",
+      "topic": "harry potter and the philosopher's stone",
+      "slug": "harry-potter-and-the-philosopher-s-stone",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "russian il-20 baltic sea interception",
-      "slug": "russian-il-20-baltic-sea-interception",
+      "topic": "cliff booth movie",
+      "slug": "cliff-booth-movie",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "nvidia stocks",
+      "slug": "nvidia-stocks",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "yakuza",
+      "slug": "yakuza",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "weather varanasi",
+      "slug": "weather-varanasi",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "man utd transfer news",
+      "slug": "man-utd-transfer-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "emmerdale spoilers",
+      "slug": "emmerdale-spoilers",
       "traffic": 500,
       "geos": [
         "GB"
@@ -114,15 +140,6 @@
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "yakuza",
-      "slug": "yakuza",
-      "traffic": 400,
-      "geos": [
-        "AU",
-        "SG"
       ]
     },
     {
@@ -142,28 +159,11 @@
       ]
     },
     {
-      "topic": "cliff booth movie",
-      "slug": "cliff-booth-movie",
+      "topic": "josh brown",
+      "slug": "josh-brown",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "cameron bancroft",
-      "slug": "cameron-bancroft",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
       ]
     },
     {
@@ -175,6 +175,14 @@
       ]
     },
     {
+      "topic": "elizabeth holmes attorneys drop case",
+      "slug": "elizabeth-holmes-attorneys-drop-case",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "khloe kardashian new kittens",
       "slug": "khloe-kardashian-new-kittens",
       "traffic": 200,
@@ -183,43 +191,11 @@
       ]
     },
     {
-      "topic": "pluto tv",
-      "slug": "pluto-tv",
-      "traffic": 200,
+      "topic": "yacht",
+      "slug": "yacht",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the rookie",
-      "slug": "the-rookie",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ai mathematics",
-      "slug": "ai-mathematics",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "noah jupe",
-      "slug": "noah-jupe",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "countries",
-      "slug": "countries",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -239,11 +215,35 @@
       ]
     },
     {
-      "topic": "rld",
-      "slug": "rld",
+      "topic": "pasukan bola sepak kebangsaan portugal",
+      "slug": "pasukan-bola-sepak-kebangsaan-portugal",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "pension",
+      "slug": "pension",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "gold price forecast 2027",
+      "slug": "gold-price-forecast-2027",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "andy woodman",
+      "slug": "andy-woodman",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
