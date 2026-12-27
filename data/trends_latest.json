@@ -1,132 +1,83 @@
 {
-  "updated": "2026-12-27T22:01:40+00:00",
+  "updated": "2026-12-27T23:01:43+00:00",
   "items": [
     {
-      "topic": "steelers nfl standings",
-      "slug": "steelers-nfl-standings",
-      "traffic": 100000,
+      "topic": "farmers' almanac",
+      "slug": "farmers-almanac",
+      "traffic": 20000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "wizards vs cavaliers",
+      "slug": "wizards-vs-cavaliers",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "cuba donald trump",
+      "slug": "cuba-donald-trump",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 5000,
+      "geos": [
+        "SG"
       ]
     },
     {
       "topic": "palace vs arsenal",
       "slug": "palace-vs-arsenal",
-      "traffic": 15000,
+      "traffic": 5000,
       "geos": [
-        "SG",
+        "SG"
+      ]
+    },
+    {
+      "topic": "coventry city fc vs chelsea f.c. standings",
+      "slug": "coventry-city-fc-vs-chelsea-f-c-standings",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jason kelce",
+      "slug": "jason-kelce",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "idris elba",
+      "slug": "idris-elba",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "maybank",
+      "slug": "maybank",
+      "traffic": 5000,
+      "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "demarcus robinson",
-      "slug": "demarcus-robinson",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "browns schedule",
-      "slug": "browns-schedule",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "man utd vs nottm forest",
-      "slug": "man-utd-vs-nottm-forest",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chamindu wickramasinghe",
-      "slug": "chamindu-wickramasinghe",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "boomer esiason",
-      "slug": "boomer-esiason",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kennedy center honors",
-      "slug": "kennedy-center-honors",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ravens",
-      "slug": "ravens",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cyclone cairns",
-      "slug": "cyclone-cairns",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "is taylor swift at the game today",
-      "slug": "is-taylor-swift-at-the-game-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "maybank cyber attack",
-      "slug": "maybank-cyber-attack",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al wasl",
-      "slug": "al-nassr-vs-al-wasl",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "new england patriots standings",
-      "slug": "new-england-patriots-standings",
-      "traffic": 1000,
-      "geos": [
-        "CA",
-        "GB"
       ]
     },
     {
       "topic": "japan smfg yes bank",
       "slug": "japan-smfg-yes-bank",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
@@ -134,113 +85,163 @@
     {
       "topic": "kevin keegan",
       "slug": "kevin-keegan",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cricket start time today",
+      "slug": "cricket-start-time-today",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "luke littler girlfriend",
+      "slug": "luke-littler-girlfriend",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "are shops open tomorrow",
-      "slug": "are-shops-open-tomorrow",
+      "topic": "world darts prize money",
+      "slug": "world-darts-prize-money",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cleveland browns",
-      "slug": "cleveland-browns",
+      "topic": "asyraf wajdi dusuki",
+      "slug": "asyraf-wajdi-dusuki",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "star wars: knights of the old republic remake",
+      "slug": "star-wars-knights-of-the-old-republic-remake",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "weather singapore",
+      "slug": "weather-singapore",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
-      "topic": "attaque cuba trump",
-      "slug": "attaque-cuba-trump",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "xavier worthy",
-      "slug": "xavier-worthy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kansas city weather",
-      "slug": "kansas-city-weather",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "afc playoff standings",
-      "slug": "afc-playoff-standings",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "king movie worldwide collection",
-      "slug": "king-movie-worldwide-collection",
+      "topic": "harry potter and the philosopher's stone 2026",
+      "slug": "harry-potter-and-the-philosopher-s-stone-2026",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "lee mack",
-      "slug": "lee-mack",
+      "topic": "+82",
+      "slug": "82",
       "traffic": 500,
       "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "klasemen manchester united f.c. vs nottingham forest",
+      "slug": "klasemen-manchester-united-f-c-vs-nottingham-forest",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "knicks vs nets",
+      "slug": "knicks-vs-nets",
+      "traffic": 400,
+      "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "scott williams darts",
-      "slug": "scott-williams-darts",
-      "traffic": 500,
+      "topic": "epl results",
+      "slug": "epl-results",
+      "traffic": 600,
       "geos": [
-        "GB"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "rangers vs blues",
-      "slug": "rangers-vs-blues",
+      "topic": "nets vs knicks",
+      "slug": "nets-vs-knicks",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pittsburgh steelers standings",
-      "slug": "pittsburgh-steelers-standings",
+      "topic": "emma raducanu",
+      "slug": "emma-raducanu",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "classement crystal palace – arsenal",
-      "slug": "classement-crystal-palace-arsenal",
-      "traffic": 500,
+      "topic": "gervonta davis",
+      "slug": "gervonta-davis",
+      "traffic": 200,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "dissolution of parliament",
-      "slug": "dissolution-of-parliament",
-      "traffic": 500,
+      "topic": "nakobe dean",
+      "slug": "nakobe-dean",
+      "traffic": 200,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "justin tucker news",
+      "slug": "justin-tucker-news",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tony romo",
+      "slug": "tony-romo",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockets vs thunder",
+      "slug": "rockets-vs-thunder",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jk rowling",
+      "slug": "jk-rowling",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
