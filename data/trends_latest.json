@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-28T14:01:42+00:00",
+  "updated": "2026-12-28T15:01:50+00:00",
   "items": [
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 50000,
+      "topic": "singer",
+      "slug": "singer",
+      "traffic": 20000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "montreal canadiens larkin slafkovsky update",
-      "slug": "montreal-canadiens-larkin-slafkovsky-update",
-      "traffic": 10000,
+      "topic": "brisbane heat vs adelaide strikers standings",
+      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
+      "traffic": 20000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
@@ -26,91 +26,51 @@
       ]
     },
     {
-      "topic": "frank ocean music",
-      "slug": "frank-ocean-music",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ustaz",
-      "slug": "ustaz",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "shadow fleet",
-      "slug": "shadow-fleet",
+      "topic": "poundstretcher news",
+      "slug": "poundstretcher-news",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cuba nouvelles",
-      "slug": "cuba-nouvelles",
-      "traffic": 2000,
+      "topic": "spy stock",
+      "slug": "spy-stock",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "gold price forecast 2027",
-      "slug": "gold-price-forecast-2027",
+      "topic": "oppo oneplus coloros 17 rollout",
+      "slug": "oppo-oneplus-coloros-17-rollout",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "fabrizio romano",
-      "slug": "fabrizio-romano",
+      "topic": "school holiday",
+      "slug": "school-holiday",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "carlisle vs hartlepool",
+      "slug": "carlisle-vs-hartlepool",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "empoisonnement",
-      "slug": "empoisonnement",
+      "topic": "china",
+      "slug": "china",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vaccin",
-      "slug": "vaccin",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mark chapman",
-      "slug": "mark-chapman",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jeff ross",
-      "slug": "jeff-ross",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us cuban airspace closure",
-      "slug": "us-cuban-airspace-closure",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -122,25 +82,40 @@
       ]
     },
     {
-      "topic": "ayden sng tc candler 2026",
-      "slug": "ayden-sng-tc-candler-2026",
+      "topic": "singapore data breaches cybersecurity workload",
+      "slug": "singapore-data-breaches-cybersecurity-workload",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 700,
+      "topic": "sutton united vs southend utd",
+      "slug": "sutton-united-vs-southend-utd",
+      "traffic": 500,
       "geos": [
-        "SG",
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "mateo kovačić",
-      "slug": "mateo-kovacic",
+      "topic": "bobby kerr",
+      "slug": "bobby-kerr",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "van dijk trabzonspor agreement",
+      "slug": "van-dijk-trabzonspor-agreement",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "horse racing results",
+      "slug": "horse-racing-results",
       "traffic": 500,
       "geos": [
         "GB"
@@ -155,16 +130,8 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jean-charles lajoie",
-      "slug": "jean-charles-lajoie",
+      "topic": "bitcoin price usd",
+      "slug": "bitcoin-price-usd",
       "traffic": 500,
       "geos": [
         "CA"
@@ -179,68 +146,99 @@
       ]
     },
     {
-      "topic": "perthnow",
-      "slug": "perthnow",
+      "topic": "perth now",
+      "slug": "perth-now",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "echuca",
-      "slug": "echuca",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "alex carey broken finger catches",
-      "slug": "alex-carey-broken-finger-catches",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "david bedingham",
-      "slug": "david-bedingham",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "singapore data breaches cybersecurity workload",
-      "slug": "singapore-data-breaches-cybersecurity-workload",
+      "topic": "yang di-pertuan agong",
+      "slug": "yang-di-pertuan-agong",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "camryn manheim",
-      "slug": "camryn-manheim",
+      "topic": "wet start to 2027",
+      "slug": "wet-start-to-2027",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "trump speech",
+      "slug": "trump-speech",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "emma raducanu",
-      "slug": "emma-raducanu",
+      "topic": "pltr",
+      "slug": "pltr",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "secretary of state",
-      "slug": "secretary-of-state",
+      "topic": "tgl broadcast error charlie woods",
+      "slug": "tgl-broadcast-error-charlie-woods",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "white house",
+      "slug": "white-house",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "duke blue devils rankings projection",
+      "slug": "duke-blue-devils-rankings-projection",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "usar stock",
+      "slug": "usar-stock",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mp stock",
+      "slug": "mp-stock",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gustavo petro",
+      "slug": "gustavo-petro",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "penang testing server breach",
+      "slug": "penang-testing-server-breach",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
