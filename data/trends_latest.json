@@ -1,27 +1,49 @@
 {
-  "updated": "2026-12-28T00:01:46+00:00",
+  "updated": "2026-12-28T01:01:46+00:00",
   "items": [
     {
-      "topic": "hawks vs spurs",
-      "slug": "hawks-vs-spurs",
-      "traffic": 20500,
+      "topic": "raiders nfl standings",
+      "slug": "raiders-nfl-standings",
+      "traffic": 20000,
       "geos": [
-        "US",
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "crystal palace f.c. vs arsenal f.c. standings",
-      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
-      "traffic": 25000,
+      "topic": "titans nfl standings",
+      "slug": "titans-nfl-standings",
+      "traffic": 20000,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "christian mccaffrey",
-      "slug": "christian-mccaffrey",
+      "topic": "today weather",
+      "slug": "today-weather",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "delhi weather today",
+      "slug": "delhi-weather-today",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "weather",
+      "slug": "weather",
+      "traffic": 20000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "timberwolves vs warriors",
+      "slug": "timberwolves-vs-warriors",
       "traffic": 5200,
       "geos": [
         "US",
@@ -29,43 +51,43 @@
       ]
     },
     {
-      "topic": "rachin ravindra",
-      "slug": "rachin-ravindra",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "stars vs canadiens",
-      "slug": "stars-vs-canadiens",
+      "topic": "super bowl 2027",
+      "slug": "super-bowl-2027",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather",
-      "slug": "weather",
+      "topic": "crystal palace f.c. vs arsenal f.c. standings",
+      "slug": "crystal-palace-f-c-vs-arsenal-f-c-standings",
       "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "george kittle",
-      "slug": "george-kittle",
+      "topic": "old farmer's almanac",
+      "slug": "old-farmer-s-almanac",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nancy guthrie disappearance",
-      "slug": "nancy-guthrie-disappearance",
+      "topic": "weather today",
+      "slug": "weather-today",
       "traffic": 2000,
       "geos": [
-        "US"
+        "IN"
+      ]
+    },
+    {
+      "topic": "glasgow news",
+      "slug": "glasgow-news",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -77,176 +99,148 @@
       ]
     },
     {
-      "topic": "epl results",
-      "slug": "epl-results",
-      "traffic": 1300,
-      "geos": [
-        "IN",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "olivia culpo",
-      "slug": "olivia-culpo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gunnar helm",
-      "slug": "gunnar-helm",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chandigarh weather",
-      "slug": "chandigarh-weather",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "russia covid news",
-      "slug": "russia-covid-news",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mathrubhumi",
-      "slug": "mathrubhumi",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ishan kishan",
-      "slug": "ishan-kishan",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "maybank",
-      "slug": "maybank",
+      "topic": "tropical cyclone queensland",
+      "slug": "tropical-cyclone-queensland",
       "traffic": 2000,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "michael rae",
-      "slug": "michael-rae",
-      "traffic": 1000,
-      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "tony popovic",
-      "slug": "tony-popovic",
+      "topic": "byd stock",
+      "slug": "byd-stock",
       "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "golden globes 2027",
-      "slug": "golden-globes-2027",
-      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "david boreanaz",
-      "slug": "david-boreanaz",
-      "traffic": 500,
+      "topic": "today's weather",
+      "slug": "today-s-weather",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
       "topic": "iranian embassy siege",
       "slug": "iranian-embassy-siege",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "anthony hill jr",
+      "slug": "anthony-hill-jr",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "heat vs hornets",
-      "slug": "heat-vs-hornets",
-      "traffic": 400,
+      "topic": "spacex investment news",
+      "slug": "spacex-investment-news",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "j. k. rowling",
-      "slug": "j-k-rowling",
-      "traffic": 300,
+      "topic": "ryan fitzpatrick",
+      "slug": "ryan-fitzpatrick",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "taiwan",
-      "slug": "taiwan",
+      "topic": "singapore weather",
+      "slug": "singapore-weather",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "asyraf wajdi dusuki",
+      "slug": "asyraf-wajdi-dusuki",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "klasemen crystal palace vs arsenal",
+      "slug": "klasemen-crystal-palace-vs-arsenal",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kansas city chiefs standings",
+      "slug": "kansas-city-chiefs-standings",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rockets vs thunder",
-      "slug": "rockets-vs-thunder",
-      "traffic": 300,
+      "topic": "2026 house price drop",
+      "slug": "2026-house-price-drop",
+      "traffic": 500,
       "geos": [
-        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "taiwan",
+      "slug": "taiwan",
+      "traffic": 400,
+      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "cricket",
-      "slug": "cricket",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "weather singapore",
-      "slug": "weather-singapore",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "golden globes",
-      "slug": "golden-globes",
+      "topic": "somalia",
+      "slug": "somalia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "klasemen crystal palace vs arsenal",
-      "slug": "klasemen-crystal-palace-vs-arsenal",
-      "traffic": 500,
+      "topic": "tom blundell",
+      "slug": "tom-blundell",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "spurs vs hawks",
+      "slug": "spurs-vs-hawks",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pokemon winds",
+      "slug": "pokemon-winds",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "emily blunt",
+      "slug": "emily-blunt",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
