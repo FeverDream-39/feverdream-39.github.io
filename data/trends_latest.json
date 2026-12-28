@@ -1,196 +1,113 @@
 {
-  "updated": "2026-12-28T07:02:05+00:00",
+  "updated": "2026-12-28T08:01:45+00:00",
   "items": [
     {
-      "topic": "mauricio pochettino",
-      "slug": "mauricio-pochettino",
-      "traffic": 2000,
+      "topic": "us cuba",
+      "slug": "us-cuba",
+      "traffic": 6000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lakers vs grizzlies",
-      "slug": "lakers-vs-grizzlies",
-      "traffic": 1500,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sikh temple shooting",
-      "slug": "sikh-temple-shooting",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kate beckinsale grief",
-      "slug": "kate-beckinsale-grief",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "beach",
-      "slug": "beach",
-      "traffic": 2000,
-      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "weather los angeles",
-      "slug": "weather-los-angeles",
-      "traffic": 1000,
+      "topic": "cuba news",
+      "slug": "cuba-news",
+      "traffic": 5000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singapore",
-      "slug": "singapore",
-      "traffic": 2000,
-      "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
       "topic": "scoot sia power bank ban",
       "slug": "scoot-sia-power-bank-ban",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "harry potter series hbo max",
-      "slug": "harry-potter-series-hbo-max",
-      "traffic": 1000,
+      "topic": "mount fuji",
+      "slug": "mount-fuji",
+      "traffic": 2200,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "m",
-      "slug": "m",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "perkahwinan",
-      "slug": "perkahwinan",
-      "traffic": 2000,
-      "geos": [
+        "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "clippers vs 76ers",
-      "slug": "clippers-vs-76ers",
-      "traffic": 700,
+      "topic": "cuba",
+      "slug": "cuba",
+      "traffic": 2500,
       "geos": [
-        "GB",
-        "SG"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "travis kelce taylor swift",
-      "slug": "travis-kelce-taylor-swift",
-      "traffic": 1000,
+      "topic": "bbc",
+      "slug": "bbc",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "sky news",
+      "slug": "sky-news",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sikh temple shooting california",
+      "slug": "sikh-temple-shooting-california",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "cyber attacks",
-      "slug": "cyber-attacks",
+      "topic": "megaspeed",
+      "slug": "megaspeed",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
       "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "brad pitt",
-      "slug": "brad-pitt",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sam elliott",
-      "slug": "sam-elliott",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blueface",
-      "slug": "blueface",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joe biden",
-      "slug": "joe-biden",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brad pitt streaming movie number one",
-      "slug": "brad-pitt-streaming-movie-number-one",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hdfc bank shares ytd drop",
-      "slug": "hdfc-bank-shares-ytd-drop",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "twitter",
-      "slug": "twitter",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "IN",
+        "CA"
       ]
     },
     {
       "topic": "cabinet reshuffle",
       "slug": "cabinet-reshuffle",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "tinju",
-      "slug": "tinju",
-      "traffic": 1000,
+      "topic": "darjah kebesaran negeri negeri sembilan",
+      "slug": "darjah-kebesaran-negeri-negeri-sembilan",
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
@@ -198,50 +115,141 @@
     {
       "topic": "immigration",
       "slug": "immigration",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "tsn",
-      "slug": "tsn",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "vodafone cyber attack",
-      "slug": "vodafone-cyber-attack",
-      "traffic": 500,
+      "topic": "sydney fc vs macarthur",
+      "slug": "sydney-fc-vs-macarthur",
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "stay inside horse",
-      "slug": "stay-inside-horse",
-      "traffic": 500,
+      "topic": "government payment increases january 2027",
+      "slug": "government-payment-increases-january-2027",
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "brad pitt new movie",
-      "slug": "brad-pitt-new-movie",
-      "traffic": 300,
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 700,
       "geos": [
         "CA",
         "AU"
       ]
     },
     {
-      "topic": "mount fuji",
-      "slug": "mount-fuji",
+      "topic": "al jazeera",
+      "slug": "al-jazeera",
+      "traffic": 300,
+      "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "bbc presenters leaving",
+      "slug": "bbc-presenters-leaving",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pokemon winds and waves gameplay leaks",
+      "slug": "pokemon-winds-and-waves-gameplay-leaks",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hea vs str",
+      "slug": "hea-vs-str",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "brad pitt new movie",
+      "slug": "brad-pitt-new-movie",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "amos yee",
+      "slug": "amos-yee",
       "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "lakers vs grizzlies",
+      "slug": "lakers-vs-grizzlies",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "msnbc",
+      "slug": "msnbc",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "san francisco weather",
+      "slug": "san-francisco-weather",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "when is gta 6 online coming out",
+      "slug": "when-is-gta-6-online-coming-out",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cubs",
+      "slug": "cubs",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "reuters",
+      "slug": "reuters",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "proton ama02 january launch",
+      "slug": "proton-ama02-january-launch",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
