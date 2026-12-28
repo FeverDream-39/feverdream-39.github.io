@@ -1,10 +1,26 @@
 {
-  "updated": "2026-12-28T04:01:39+00:00",
+  "updated": "2026-12-28T05:01:51+00:00",
   "items": [
     {
-      "topic": "pdc world darts championship",
-      "slug": "pdc-world-darts-championship",
-      "traffic": 100000,
+      "topic": "netflix, prime video, jiohotstar releases",
+      "slug": "netflix-prime-video-jiohotstar-releases",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gerard gallant",
+      "slug": "gerard-gallant",
+      "traffic": 20000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "donald trump cuba news",
+      "slug": "donald-trump-cuba-news",
+      "traffic": 10000,
       "geos": [
         "GB"
       ]
@@ -18,144 +34,33 @@
       ]
     },
     {
-      "topic": "french camp",
-      "slug": "french-camp",
+      "topic": "jetstar seoul flight technical issue",
+      "slug": "jetstar-seoul-flight-technical-issue",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jim hiller",
+      "slug": "jim-hiller",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jetstar",
-      "slug": "jetstar",
+      "topic": "nhl news",
+      "slug": "nhl-news",
       "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "martha stewart",
-      "slug": "martha-stewart",
-      "traffic": 2200,
-      "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "angie harmon",
-      "slug": "angie-harmon",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "josh cameron",
-      "slug": "josh-cameron",
+      "topic": "is amon ra playing this week",
+      "slug": "is-amon-ra-playing-this-week",
       "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "yes bank share",
-      "slug": "yes-bank-share",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lakers vs grizzlies",
-      "slug": "lakers-vs-grizzlies",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "warriors vs timberwolves",
-      "slug": "warriors-vs-timberwolves",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "lnh",
-      "slug": "lnh",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "david jones stores closing",
-      "slug": "david-jones-stores-closing",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "infotrack matty j sydney hobart",
-      "slug": "infotrack-matty-j-sydney-hobart",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "singapore labour rules 2027",
-      "slug": "singapore-labour-rules-2027",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cash",
-      "slug": "cash",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "axis bank cyber attack",
-      "slug": "axis-bank-cyber-attack",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cowboys vs jaguars",
-      "slug": "cowboys-vs-jaguars",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "robert eggers werwulf movie",
-      "slug": "robert-eggers-werwulf-movie",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "life after winning huge jackpot",
-      "slug": "life-after-winning-huge-jackpot",
-      "traffic": 500,
       "geos": [
         "US"
       ]
@@ -163,9 +68,69 @@
     {
       "topic": "megaspeed",
       "slug": "megaspeed",
+      "traffic": 2200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "lakers vs grizzlies",
+      "slug": "lakers-vs-grizzlies",
       "traffic": 1000,
       "geos": [
+        "GB",
         "SG"
+      ]
+    },
+    {
+      "topic": "carlsberg share price",
+      "slug": "carlsberg-share-price",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "m",
+      "slug": "m",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "travis kelce taylor swift",
+      "slug": "travis-kelce-taylor-swift",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "shane warne",
+      "slug": "shane-warne",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "clippers vs 76ers",
+      "slug": "clippers-vs-76ers",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "keaton wagler",
+      "slug": "keaton-wagler",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -177,73 +142,106 @@
       ]
     },
     {
-      "topic": "jetstar emergency return after takeoff",
-      "slug": "jetstar-emergency-return-after-takeoff",
-      "traffic": 500,
+      "topic": "bola sepak",
+      "slug": "bola-sepak",
+      "traffic": 1000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "speed limit",
-      "slug": "speed-limit",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "clippers vs 76ers",
-      "slug": "clippers-vs-76ers",
-      "traffic": 300,
-      "geos": [
-        "GB",
         "MY"
       ]
     },
     {
-      "topic": "taiwan",
-      "slug": "taiwan",
+      "topic": "victoria total fire ban heatwave",
+      "slug": "victoria-total-fire-ban-heatwave",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sheikh hasina",
+      "slug": "sheikh-hasina",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "brevyn spann-ford",
+      "slug": "brevyn-spann-ford",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "scoot sia power bank ban",
+      "slug": "scoot-sia-power-bank-ban",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "drug",
-      "slug": "drug",
+      "topic": "warriors vs timberwolves",
+      "slug": "warriors-vs-timberwolves",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "jason bateman",
-      "slug": "jason-bateman",
+      "topic": "brook lopez",
+      "slug": "brook-lopez",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jarrett allen",
-      "slug": "jarrett-allen",
+      "topic": "sunrise on the reaping digital release date",
+      "slug": "sunrise-on-the-reaping-digital-release-date",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cameron boozer",
-      "slug": "cameron-boozer",
+      "topic": "tom felton",
+      "slug": "tom-felton",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "yellowstone cast member boots southerland",
-      "slug": "yellowstone-cast-member-boots-southerland",
+      "topic": "warriors game today",
+      "slug": "warriors-game-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "why is the moon so big tonight",
+      "slug": "why-is-the-moon-so-big-tonight",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "steph curry injury",
+      "slug": "steph-curry-injury",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "handels",
+      "slug": "handels",
       "traffic": 200,
       "geos": [
         "US"
