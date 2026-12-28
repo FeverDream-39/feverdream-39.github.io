@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-28T05:01:51+00:00",
+  "updated": "2026-12-28T06:01:45+00:00",
   "items": [
     {
-      "topic": "netflix, prime video, jiohotstar releases",
-      "slug": "netflix-prime-video-jiohotstar-releases",
-      "traffic": 20000,
+      "topic": "nfl standings cowboys",
+      "slug": "nfl-standings-cowboys",
+      "traffic": 50000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
       "topic": "gerard gallant",
       "slug": "gerard-gallant",
-      "traffic": 20000,
+      "traffic": 50000,
       "geos": [
         "CA"
       ]
@@ -26,69 +26,72 @@
       ]
     },
     {
-      "topic": "met office snow forecast",
-      "slug": "met-office-snow-forecast",
+      "topic": "crystal palace f.c. vs arsenal f.c.",
+      "slug": "crystal-palace-f-c-vs-arsenal-f-c",
       "traffic": 10000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jetstar seoul flight technical issue",
-      "slug": "jetstar-seoul-flight-technical-issue",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "jim hiller",
-      "slug": "jim-hiller",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nhl news",
-      "slug": "nhl-news",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "is amon ra playing this week",
-      "slug": "is-amon-ra-playing-this-week",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
       "topic": "megaspeed",
       "slug": "megaspeed",
-      "traffic": 2200,
+      "traffic": 2500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "glenn phillips",
+      "slug": "glenn-phillips",
+      "traffic": 1500,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
       "topic": "lakers vs grizzlies",
       "slug": "lakers-vs-grizzlies",
-      "traffic": 1000,
+      "traffic": 1500,
       "geos": [
         "GB",
         "SG"
       ]
     },
     {
-      "topic": "carlsberg share price",
-      "slug": "carlsberg-share-price",
-      "traffic": 1000,
+      "topic": "clippers vs 76ers",
+      "slug": "clippers-vs-76ers",
+      "traffic": 1200,
       "geos": [
-        "IN"
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "kate beckinsale grief",
+      "slug": "kate-beckinsale-grief",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "scoot sia power bank ban",
+      "slug": "scoot-sia-power-bank-ban",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -100,11 +103,27 @@
       ]
     },
     {
+      "topic": "sikh temple shooting",
+      "slug": "sikh-temple-shooting",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "travis kelce taylor swift",
       "slug": "travis-kelce-taylor-swift",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
+      "traffic": 1000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -116,21 +135,19 @@
       ]
     },
     {
-      "topic": "clippers vs 76ers",
-      "slug": "clippers-vs-76ers",
+      "topic": "vaibhav sooryavanshi t20i records",
+      "slug": "vaibhav-sooryavanshi-t20i-records",
       "traffic": 500,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "keaton wagler",
-      "slug": "keaton-wagler",
+      "topic": "indian gold rates december 28",
+      "slug": "indian-gold-rates-december-28",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -142,16 +159,24 @@
       ]
     },
     {
-      "topic": "bola sepak",
-      "slug": "bola-sepak",
-      "traffic": 1000,
+      "topic": "electric vehicle",
+      "slug": "electric-vehicle",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "victoria total fire ban heatwave",
-      "slug": "victoria-total-fire-ban-heatwave",
+      "topic": "beach",
+      "slug": "beach",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "newcastle man christmas lottery win",
+      "slug": "newcastle-man-christmas-lottery-win",
       "traffic": 500,
       "geos": [
         "AU"
@@ -167,23 +192,6 @@
       ]
     },
     {
-      "topic": "brevyn spann-ford",
-      "slug": "brevyn-spann-ford",
-      "traffic": 300,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "scoot sia power bank ban",
-      "slug": "scoot-sia-power-bank-ban",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "warriors vs timberwolves",
       "slug": "warriors-vs-timberwolves",
       "traffic": 500,
@@ -192,56 +200,48 @@
       ]
     },
     {
-      "topic": "brook lopez",
-      "slug": "brook-lopez",
+      "topic": "blueface",
+      "slug": "blueface",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sunrise on the reaping digital release date",
-      "slug": "sunrise-on-the-reaping-digital-release-date",
+      "topic": "brad pitt streaming movie number one",
+      "slug": "brad-pitt-streaming-movie-number-one",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom felton",
-      "slug": "tom-felton",
+      "topic": "joe biden",
+      "slug": "joe-biden",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "warriors game today",
-      "slug": "warriors-game-today",
+      "topic": "weather los angeles",
+      "slug": "weather-los-angeles",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "why is the moon so big tonight",
-      "slug": "why-is-the-moon-so-big-tonight",
+      "topic": "joe russo doomsday credits scene",
+      "slug": "joe-russo-doomsday-credits-scene",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "steph curry injury",
-      "slug": "steph-curry-injury",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "handels",
-      "slug": "handels",
+      "topic": "isaiah likely",
+      "slug": "isaiah-likely",
       "traffic": 200,
       "geos": [
         "US"
