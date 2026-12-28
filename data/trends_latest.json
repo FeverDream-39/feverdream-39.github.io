@@ -1,62 +1,44 @@
 {
-  "updated": "2026-12-28T21:01:43+00:00",
+  "updated": "2026-12-28T22:01:54+00:00",
   "items": [
     {
-      "topic": "gary anderson world darts championship",
-      "slug": "gary-anderson-world-darts-championship",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gta patch",
-      "slug": "gta-patch",
-      "traffic": 4200,
-      "geos": [
-        "US",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "porto vs nacional",
-      "slug": "porto-vs-nacional",
-      "traffic": 2900,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "is amon ra st brown playing tonight",
-      "slug": "is-amon-ra-st-brown-playing-tonight",
-      "traffic": 5000,
+      "topic": "duke vs arizona",
+      "slug": "duke-vs-arizona",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "luke humphries",
-      "slug": "luke-humphries",
-      "traffic": 5000,
+      "topic": "pendakwah",
+      "slug": "pendakwah",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "russian ukraine war",
-      "slug": "russian-ukraine-war",
-      "traffic": 5000,
+      "topic": "porto vs nacional",
+      "slug": "porto-vs-nacional",
+      "traffic": 1800,
       "geos": [
-        "CA"
+        "IN",
+        "CA",
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "kate middleton surprise beauty christmas",
-      "slug": "kate-middleton-surprise-beauty-christmas",
+      "topic": "mn wild",
+      "slug": "mn-wild",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "national grid power outage",
+      "slug": "national-grid-power-outage",
       "traffic": 2000,
       "geos": [
         "US"
@@ -72,66 +54,129 @@
       ]
     },
     {
-      "topic": "vancouver international airport",
-      "slug": "vancouver-international-airport",
-      "traffic": 1500,
+      "topic": "zac brown",
+      "slug": "zac-brown",
+      "traffic": 2000,
       "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "roma",
-      "slug": "roma",
-      "traffic": 1200,
+      "topic": "julian quiñones",
+      "slug": "julian-quinones",
+      "traffic": 1000,
       "geos": [
-        "IN",
+        "US"
+      ]
+    },
+    {
+      "topic": "justin reid",
+      "slug": "justin-reid",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trump homelessness program overhaul scotus",
+      "slug": "trump-homelessness-program-overhaul-scotus",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fc porto",
+      "slug": "fc-porto",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nocturne",
+      "slug": "nocturne",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "alexandra palace",
+      "slug": "alexandra-palace",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gian van veen",
+      "slug": "gian-van-veen",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "mexico",
+      "slug": "mexico",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "michael garron hospital",
+      "slug": "michael-garron-hospital",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "gta patch",
+      "slug": "gta-patch",
+      "traffic": 1000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "rieger lorenz",
-      "slug": "rieger-lorenz",
-      "traffic": 1000,
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
+      "traffic": 700,
       "geos": [
-        "US"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "giga chikadze",
-      "slug": "giga-chikadze",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ahaan panday cousin passed away",
-      "slug": "ahaan-panday-cousin-passed-away",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kent state vs kentucky",
-      "slug": "kent-state-vs-kentucky",
+      "topic": "kentucky women's basketball",
+      "slug": "kentucky-women-s-basketball",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lao huo tang founder lawsuit",
-      "slug": "lao-huo-tang-founder-lawsuit",
+      "topic": "stock market index",
+      "slug": "stock-market-index",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "standard chartered online banking",
+      "slug": "standard-chartered-online-banking",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "standard chartered online banking disruption",
-      "slug": "standard-chartered-online-banking-disruption",
+      "topic": "lao huo tang founder lawsuit",
+      "slug": "lao-huo-tang-founder-lawsuit",
       "traffic": 1000,
       "geos": [
         "SG"
@@ -155,24 +200,40 @@
       ]
     },
     {
-      "topic": "tony robinson",
-      "slug": "tony-robinson",
+      "topic": "elizabeth holmes",
+      "slug": "elizabeth-holmes",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "zac brown",
-      "slug": "zac-brown",
+      "topic": "cuban airspace closures flight disruptions",
+      "slug": "cuban-airspace-closures-flight-disruptions",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "west aussie millionaire medley winner",
-      "slug": "west-aussie-millionaire-medley-winner",
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "2026",
+      "slug": "2026",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "connections hint",
+      "slug": "connections-hint",
       "traffic": 500,
       "geos": [
         "AU"
@@ -184,70 +245,6 @@
       "traffic": 500,
       "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "wet start to 2027",
-      "slug": "wet-start-to-2027",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "karl-anthony towns victor wembanyama defense",
-      "slug": "karl-anthony-towns-victor-wembanyama-defense",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "homelessness",
-      "slug": "homelessness",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "penang testing server breach",
-      "slug": "penang-testing-server-breach",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "viral video",
-      "slug": "viral-video",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "debbie coronation street",
-      "slug": "debbie-coronation-street",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "porto fc",
-      "slug": "porto-fc",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "clima para amanhã",
-      "slug": "clima-para-amanha",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
