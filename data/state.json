@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/crystal-palace-f-c-vs-arsenal-f-c-standings/",
+    "https://feverdream-39.github.io/warriors-vs-timberwolves/"
+  ],
   "daily": {
-    "2026-12-28": 2
+    "2026-12-28": 4
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
