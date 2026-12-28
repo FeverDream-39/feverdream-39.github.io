@@ -11,11 +11,11 @@
     "winter"
   ],
   "key_points": [
+    "Sunday rain and potential flooding prompt travel warnings in eastern North Carolina.",
     "New Mexico and other regions experience sunny, warm weather and dry conditions through the end of the year.",
     "Japan's Meteorological Agency issues first foreign forecasting licenses to Apple and Microsoft following unauthorized app warnings.",
     "A sharp pre-holiday cooldown is heading for the Prairies.",
-    "Up to 40 cm of heavy snow is forecast to wallop parts of Alberta.",
-    "Calgary is bracing for significant snowfall this weekend."
+    "Up to 40 cm of heavy snow is forecast to wallop parts of Alberta."
   ],
   "body_html": "<p>If you are tracking the latest weather news today, you already know that winter is about to make a dramatic entrance across parts of Canada, bringing a sharp pre-holiday cooldown and heavy snowfall that has everyone talking.</p><h2>Tracking the local weather news and weekend storm</h2><p>Residents across the Prairies are bracing for a major shift in atmospheric conditions as a sharp pre-holiday cooldown arrives. According to updates from the weather network, a significant system is sweeping across the region, bringing wintry hazards just ahead of the holidays. Forecasters warn that up to 40 cm of heavy snow is set to wallop certain areas of Alberta. Meanwhile, specific local forecasts show that snowfall is headed straight for Calgary this weekend, prompting many to check their preferred weather app or local updates before making travel plans.</p><h2>Understanding atmospheric conditions and daily forecasts</h2><p>When people search for weather today or look up conditions for tomorrow, they are examining the short-term state of Earth's atmosphere at a specific place and time. Typically described by temperature, humidity, cloud cover, and overall stability, these day-to-day changes happen in the lowest layer of our atmosphere known as the troposphere. While climate looks at long-term atmospheric averages over extended periods, weather keeps us on our toes with daily shifts in precipitation and temperature. Whether you live in Vancouver, Toronto, Montreal, Edmonton, Ottawa, or Calgary, keeping an eye on your daily report helps you navigate these shifting patterns.</p><h2>Why everyone is searching for weather reports right now</h2><p>Search interest is spiking dramatically because people want to know what weather tomorrow will bring, especially with a major winter wallop on the horizon. Digital queries are surging as residents across the region rush to check up-to-the-minute details. With up to 40 cm of snow predicted for parts of Alberta and a biting pre-holiday cooldown settling in, homeowners and commuters alike are turning to online reports to stay ahead of hazardous travel conditions and plummeting temperatures.</p><h2>What happens next with the approaching storm</h2><p>Details are still emerging regarding the exact accumulation totals as the system progresses. Residents should keep a close eye on incoming forecasts for any warnings or advisories. If you are planning to travel through the Prairies this weekend, expect winter driving conditions and potential delays as the snow settles in.</p><h2>Frequently Asked Questions</h2><ul><li><strong>What is weather today?</strong> Weather is the short-term state of the atmosphere at a specific place and time, characterized by temperature, precipitation, and cloud cover.</li><li><strong>What is weather tomorrow?</strong> Tomorrow's weather will feature a sharp pre-holiday cooldown and heavy snow for parts of the Prairies and Alberta.</li></ul>",
   "secondary_keywords": [
@@ -44,6 +44,21 @@
   ],
   "traffic": 10000,
   "sources": [
+    {
+      "title": "Technical Discussion: Quiet today, then a First Alert Weather Day as wind and rain return",
+      "url": "https://www.wfsb.com/2026/12/27/technical-discussion-quiet-tomorrow-then-first-alert-weather-day-wind-rain-return/",
+      "source": "WFSB"
+    },
+    {
+      "title": "Rainy days ahead, Sunday December 27th forecast",
+      "url": "https://keyt.com/weather/local-forecast/2026/12/26/rainy-days-ahead-sunday-december-27th-forecast/",
+      "source": "News Channel 3-12"
+    },
+    {
+      "title": "Sunday flooding possible in eastern NC; travelers warned to be cautious",
+      "url": "https://www.wunc.org/news/2026-12-27/noreaster-flooding-north-carolina-raleigh-durham",
+      "source": "WUNC News"
+    },
     {
       "title": "Sunny skies, warming temperatures expected this weekend in New Mexico",
       "url": "https://www.kob.com/weather-stories/sunny-skies-warming-temperatures-expected-this-weekend-in-new-mexico/",
@@ -102,10 +117,14 @@
     "credit_url": "https://en.wikipedia.org/wiki/Weather"
   },
   "published": "2026-12-20T12:01:56+00:00",
-  "modified": "2026-12-27T03:01:40+00:00",
+  "modified": "2026-12-28T00:02:55+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-28T00:02:55+00:00",
+      "html": "<p>Fresh meteorological updates point to changing conditions across multiple areas as the weekend approaches. While parts of the country prepare for calm conditions before wind and rain make a comeback, other regions face the threat of rising water. Specifically, eastern North Carolina is under a potential flooding alert for Sunday, prompting safety warnings for anyone on the roads.</p><p>At the same time, a separate rainy forecast is locked in for Sunday, December 27th, bringing wet weather to additional communities. Travelers navigating these systems are urged to exercise caution while details are still emerging.</p>"
+    },
     {
       "date": "2026-12-27T03:01:40+00:00",
       "html": "<p>While heavy snow and dropping temperatures grip western regions like Alberta, completely different conditions are unfolding elsewhere. New Mexico is looking forward to plenty of sunshine and a noticeable warm-up as the weekend approaches. According to recent forecasts, dry and mild conditions are set to persist through the final days of the year.</p><p>Meanwhile, residents in other areas enjoyed a gorgeous Christmas afternoon under pleasant skies. Details are still emerging on how long these milder trends will last, but current regional reports point to a calm finish to the holiday season outside of the northern snow zones.</p>"
