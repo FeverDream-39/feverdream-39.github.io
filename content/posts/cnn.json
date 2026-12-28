@@ -11,6 +11,7 @@
     "politics"
   ],
   "key_points": [
+    "The U.S. carried out a precision military strike destroying a facility in Havana, which the Cuban government calls a violation of international law.",
     "Donald Trump lashed out at CNN anchor Kaitlan Collins during a recent exchange.",
     "The confrontation centered on questions regarding hosting the G20 at his resort.",
     "Trump firmly denied any wrongdoing, stating he is not a corrupt person.",
@@ -39,6 +40,21 @@
   ],
   "traffic": 2100,
   "sources": [
+    {
+      "title": "US attacks Cuba, Trump says, 'destroying' military facility in Havana - live updates",
+      "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+      "source": "BBC"
+    },
+    {
+      "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
+      "url": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509",
+      "source": "CBC"
+    },
+    {
+      "title": "Live: US strikes 'violate international law', says Cuban government",
+      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+      "source": "France 24"
+    },
     {
       "title": "Trump’s angry comments about corruption betray a major GOP problem",
       "url": "https://www.cnn.com/2026/12/16/politics/trump-corruption-comments-gop-2028",
@@ -77,8 +93,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/CNN"
   },
   "published": "2026-12-17T06:01:57+00:00",
-  "modified": "2026-12-17T06:01:57+00:00",
+  "modified": "2026-12-28T11:05:44+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-28T11:05:44+00:00",
+      "html": "<p>While recent discussions focused on media confrontations over resort hosting and accusations of corruption, the national conversation has shifted dramatically following major international developments.</p><p>Donald Trump announced that the United States executed a targeted military operation in Havana, describing the action as a precision strike that destroyed a facility belonging to the Cuban military.</p><p>Live updates tracking the situation indicate that the Cuban government has strongly condemned the action, asserting that the American military intervention violates international law. Details are still emerging as the situation unfolds.</p>"
+    }
+  ]
 }
