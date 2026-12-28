@@ -1,21 +1,63 @@
 {
-  "updated": "2026-12-28T09:01:46+00:00",
+  "updated": "2026-12-28T10:01:53+00:00",
   "items": [
+    {
+      "topic": "andy burnham",
+      "slug": "andy-burnham",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "cuba",
       "slug": "cuba",
-      "traffic": 6000,
+      "traffic": 7000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "deborra-lee furness",
-      "slug": "deborra-lee-furness",
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mount fuji",
+      "slug": "mount-fuji",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "cabinet reshuffle",
+      "slug": "cabinet-reshuffle",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "us cuba",
+      "slug": "us-cuba",
       "traffic": 5000,
       "geos": [
-        "AU"
+        "CA"
+      ]
+    },
+    {
+      "topic": "sikh temple shooting california",
+      "slug": "sikh-temple-shooting-california",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -35,99 +77,40 @@
       ]
     },
     {
-      "topic": "nothing",
-      "slug": "nothing",
+      "topic": "gold silver prices 28 december",
+      "slug": "gold-silver-prices-28-december",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "hea vs str",
-      "slug": "hea-vs-str",
+      "topic": "woolworths free produce meat clearance",
+      "slug": "woolworths-free-produce-meat-clearance",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "call the midwife sisters",
-      "slug": "call-the-midwife-sisters",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "best overlooked tv shows 2026",
-      "slug": "best-overlooked-tv-shows-2026",
-      "traffic": 1500,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "mount fuji",
-      "slug": "mount-fuji",
-      "traffic": 2200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "us cuba",
-      "slug": "us-cuba",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sikh temple shooting california",
-      "slug": "sikh-temple-shooting-california",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "the guardian",
-      "slug": "the-guardian",
-      "traffic": 700,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "suzlon inox wind stock news",
-      "slug": "suzlon-inox-wind-stock-news",
+      "topic": "ataque a cuba",
+      "slug": "ataque-a-cuba",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "scorpio horoscope today",
-      "slug": "scorpio-horoscope-today",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cabinet reshuffle",
-      "slug": "cabinet-reshuffle",
+      "topic": "razarudin husain",
+      "slug": "razarudin-husain",
       "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
+      "topic": "news",
+      "slug": "news",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -150,19 +133,11 @@
       ]
     },
     {
-      "topic": "rba warning fake banknotes",
-      "slug": "rba-warning-fake-banknotes",
+      "topic": "a league",
+      "slug": "a-league",
       "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "ataque a cuba",
-      "slug": "ataque-a-cuba",
-      "traffic": 500,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -174,16 +149,8 @@
       ]
     },
     {
-      "topic": "aston villa f.c.",
-      "slug": "aston-villa-f-c",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "razarudin husain",
-      "slug": "razarudin-husain",
+      "topic": "ustaz wan hizam",
+      "slug": "ustaz-wan-hizam",
       "traffic": 1000,
       "geos": [
         "MY"
@@ -198,32 +165,16 @@
       ]
     },
     {
-      "topic": "umno anwar ibrahim strained ties",
-      "slug": "umno-anwar-ibrahim-strained-ties",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "news",
-      "slug": "news",
+      "topic": "brad pitt",
+      "slug": "brad-pitt",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "brad pitt new movie",
-      "slug": "brad-pitt-new-movie",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "a league",
-      "slug": "a-league",
+      "topic": "david bedingham",
+      "slug": "david-bedingham",
       "traffic": 500,
       "geos": [
         "AU"
@@ -238,11 +189,59 @@
       ]
     },
     {
-      "topic": "bangladesh prime minister sheikh hasina",
-      "slug": "bangladesh-prime-minister-sheikh-hasina",
-      "traffic": 500,
+      "topic": "brad pitt movies cliff booth",
+      "slug": "brad-pitt-movies-cliff-booth",
+      "traffic": 200,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "the guardian",
+      "slug": "the-guardian",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oscar piastri",
+      "slug": "oscar-piastri",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "2027 games",
+      "slug": "2027-games",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "art",
+      "slug": "art",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "claire sweeney",
+      "slug": "claire-sweeney",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cnn news",
+      "slug": "cnn-news",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
