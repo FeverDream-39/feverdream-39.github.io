@@ -1,60 +1,49 @@
 {
-  "updated": "2026-12-28T20:01:42+00:00",
+  "updated": "2026-12-28T21:01:43+00:00",
   "items": [
     {
-      "topic": "lindsay and craig foreman",
-      "slug": "lindsay-and-craig-foreman",
-      "traffic": 50000,
+      "topic": "gary anderson world darts championship",
+      "slug": "gary-anderson-world-darts-championship",
+      "traffic": 10000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "brisbane heat vs adelaide strikers standings",
-      "slug": "brisbane-heat-vs-adelaide-strikers-standings",
-      "traffic": 20000,
+      "topic": "gta patch",
+      "slug": "gta-patch",
+      "traffic": 4200,
       "geos": [
+        "US",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "porto vs nacional",
+      "slug": "porto-vs-nacional",
+      "traffic": 2900,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "ross smith",
-      "slug": "ross-smith",
-      "traffic": 10000,
+      "topic": "is amon ra st brown playing tonight",
+      "slug": "is-amon-ra-st-brown-playing-tonight",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "luke humphries",
+      "slug": "luke-humphries",
+      "traffic": 5000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "delta mid air collision",
-      "slug": "delta-mid-air-collision",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "demar derozan",
-      "slug": "demar-derozan",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "zac brown",
-      "slug": "zac-brown",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "st. brown availability lions giants",
-      "slug": "st-brown-availability-lions-giants",
-      "traffic": 5000,
-      "geos": [
-        "US"
       ]
     },
     {
@@ -66,81 +55,67 @@
       ]
     },
     {
-      "topic": "rose bowl",
-      "slug": "rose-bowl",
+      "topic": "kate middleton surprise beauty christmas",
+      "slug": "kate-middleton-surprise-beauty-christmas",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "judge",
-      "slug": "judge",
-      "traffic": 2000,
+      "topic": "china",
+      "slug": "china",
+      "traffic": 2500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cholangiocarcinoma",
-      "slug": "cholangiocarcinoma",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "channel 5",
-      "slug": "channel-5",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "standard chartered online banking",
-      "slug": "standard-chartered-online-banking",
-      "traffic": 2000,
-      "geos": [
+        "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "vancouver international airport",
+      "slug": "vancouver-international-airport",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
       "topic": "roma",
       "slug": "roma",
-      "traffic": 700,
+      "traffic": 1200,
       "geos": [
         "IN",
         "AU"
       ]
     },
     {
-      "topic": "gta patch",
-      "slug": "gta-patch",
+      "topic": "rieger lorenz",
+      "slug": "rieger-lorenz",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "giga chikadze",
+      "slug": "giga-chikadze",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ahaan panday cousin passed away",
+      "slug": "ahaan-panday-cousin-passed-away",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "pop tart bowl",
-      "slug": "pop-tart-bowl",
+      "topic": "kent state vs kentucky",
+      "slug": "kent-state-vs-kentucky",
       "traffic": 500,
       "geos": [
         "US"
@@ -180,32 +155,24 @@
       ]
     },
     {
-      "topic": "ralph fiennes",
-      "slug": "ralph-fiennes",
+      "topic": "tony robinson",
+      "slug": "tony-robinson",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "voldemort actor",
-      "slug": "voldemort-actor",
+      "topic": "zac brown",
+      "slug": "zac-brown",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "roberto fernández",
-      "slug": "roberto-fernandez",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "the times of india",
-      "slug": "the-times-of-india",
+      "topic": "west aussie millionaire medley winner",
+      "slug": "west-aussie-millionaire-medley-winner",
       "traffic": 500,
       "geos": [
         "AU"
@@ -228,19 +195,59 @@
       ]
     },
     {
-      "topic": "joe mixon seahawks debut",
-      "slug": "joe-mixon-seahawks-debut",
+      "topic": "karl-anthony towns victor wembanyama defense",
+      "slug": "karl-anthony-towns-victor-wembanyama-defense",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fireworks",
-      "slug": "fireworks",
+      "topic": "homelessness",
+      "slug": "homelessness",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "penang testing server breach",
+      "slug": "penang-testing-server-breach",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "viral video",
+      "slug": "viral-video",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "debbie coronation street",
+      "slug": "debbie-coronation-street",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "porto fc",
+      "slug": "porto-fc",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "clima para amanhã",
+      "slug": "clima-para-amanha",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
