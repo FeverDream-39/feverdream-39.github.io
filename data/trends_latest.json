@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-28T19:01:43+00:00",
+  "updated": "2026-12-28T20:01:42+00:00",
   "items": [
+    {
+      "topic": "lindsay and craig foreman",
+      "slug": "lindsay-and-craig-foreman",
+      "traffic": 50000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "brisbane heat vs adelaide strikers standings",
       "slug": "brisbane-heat-vs-adelaide-strikers-standings",
@@ -10,28 +18,11 @@
       ]
     },
     {
-      "topic": "afl player missing",
-      "slug": "afl-player-missing",
-      "traffic": 20000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "golden knights vs wild",
-      "slug": "golden-knights-vs-wild",
-      "traffic": 7000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "noovo info",
-      "slug": "noovo-info",
+      "topic": "ross smith",
+      "slug": "ross-smith",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
@@ -43,58 +34,72 @@
       ]
     },
     {
+      "topic": "demar derozan",
+      "slug": "demar-derozan",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zac brown",
+      "slug": "zac-brown",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "st. brown availability lions giants",
       "slug": "st-brown-availability-lions-giants",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "russian ukraine war",
+      "slug": "russian-ukraine-war",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "rose bowl",
+      "slug": "rose-bowl",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "china",
-      "slug": "china",
-      "traffic": 2500,
+      "topic": "judge",
+      "slug": "judge",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "robinhood",
-      "slug": "robinhood",
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cholangiocarcinoma",
+      "slug": "cholangiocarcinoma",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jauan jennings",
-      "slug": "jauan-jennings",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "marítimo vs braga",
-      "slug": "maritimo-vs-braga",
-      "traffic": 600,
-      "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "cristiano ronaldo",
-      "slug": "cristiano-ronaldo",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gta",
-      "slug": "gta",
+      "topic": "channel 5",
+      "slug": "channel-5",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -109,24 +114,17 @@
       ]
     },
     {
-      "topic": "i miss you vintage",
-      "slug": "i-miss-you-vintage",
-      "traffic": 1000,
+      "topic": "roma",
+      "slug": "roma",
+      "traffic": 700,
       "geos": [
-        "CA"
+        "IN",
+        "AU"
       ]
     },
     {
       "topic": "gta patch",
       "slug": "gta-patch",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "impôt",
-      "slug": "impot",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -141,32 +139,8 @@
       ]
     },
     {
-      "topic": "afl player death",
-      "slug": "afl-player-death",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "michael hawkins jr",
-      "slug": "michael-hawkins-jr",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "shedeur sanders stays in bounds",
-      "slug": "shedeur-sanders-stays-in-bounds",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the irishman",
-      "slug": "the-irishman",
+      "topic": "pop tart bowl",
+      "slug": "pop-tart-bowl",
       "traffic": 500,
       "geos": [
         "US"
@@ -197,43 +171,36 @@
       ]
     },
     {
-      "topic": "daniel radcliffe",
-      "slug": "daniel-radcliffe",
+      "topic": "andy lau saves jj lin",
+      "slug": "andy-lau-saves-jj-lin",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "ralph fiennes",
+      "slug": "ralph-fiennes",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "aljaz",
-      "slug": "aljaz",
+      "topic": "voldemort actor",
+      "slug": "voldemort-actor",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "maggie smith",
-      "slug": "maggie-smith",
+      "topic": "roberto fernández",
+      "slug": "roberto-fernandez",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "iihf schedule",
-      "slug": "iihf-schedule",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "2027 horoscopes",
-      "slug": "2027-horoscopes",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -242,6 +209,38 @@
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "yang di-pertuan agong",
+      "slug": "yang-di-pertuan-agong",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "wet start to 2027",
+      "slug": "wet-start-to-2027",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "joe mixon seahawks debut",
+      "slug": "joe-mixon-seahawks-debut",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fireworks",
+      "slug": "fireworks",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
