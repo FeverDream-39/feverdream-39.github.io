@@ -1,76 +1,52 @@
 {
-  "updated": "2026-12-28T12:01:47+00:00",
+  "updated": "2026-12-28T13:01:44+00:00",
   "items": [
     {
-      "topic": "maybank singapore cyber breach",
-      "slug": "maybank-singapore-cyber-breach",
-      "traffic": 20000,
+      "topic": "snow",
+      "slug": "snow",
+      "traffic": 10000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "gerry adams",
-      "slug": "gerry-adams",
+      "topic": "afl player missing",
+      "slug": "afl-player-missing",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "alan soutar",
+      "slug": "alan-soutar",
       "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "neige",
-      "slug": "neige",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "morgan eastwood",
-      "slug": "morgan-eastwood",
+      "topic": "49ers loss impacts detroit lions",
+      "slug": "49ers-loss-impacts-detroit-lions",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "how can steelers make playoffs",
-      "slug": "how-can-steelers-make-playoffs",
+      "topic": "is amon ra st brown playing today",
+      "slug": "is-amon-ra-st-brown-playing-today",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "ferry",
-      "slug": "ferry",
+      "topic": "tottenham transfer news",
+      "slug": "tottenham-transfer-news",
       "traffic": 2000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "cbc news",
-      "slug": "cbc-news",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cuba états-unis",
-      "slug": "cuba-etats-unis",
-      "traffic": 2000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -82,32 +58,32 @@
       ]
     },
     {
-      "topic": "quentin tarantino netflix release update",
-      "slug": "quentin-tarantino-netflix-release-update",
+      "topic": "military bowl",
+      "slug": "military-bowl",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ustaz wan hizam",
-      "slug": "ustaz-wan-hizam",
-      "traffic": 2000,
+      "topic": "lok sabha reply 8th pay",
+      "slug": "lok-sabha-reply-8th-pay",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "razarudin husain",
-      "slug": "razarudin-husain",
-      "traffic": 2000,
+      "topic": "the times of india",
+      "slug": "the-times-of-india",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "AU"
       ]
     },
     {
-      "topic": "herald sun",
-      "slug": "herald-sun",
+      "topic": "mark chapman",
+      "slug": "mark-chapman",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -122,43 +98,84 @@
       ]
     },
     {
-      "topic": "skyfall",
-      "slug": "skyfall",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "army football",
-      "slug": "army-football",
+      "topic": "cbs sunday morning",
+      "slug": "cbs-sunday-morning",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "irctc dividend payout news",
-      "slug": "irctc-dividend-payout-news",
+      "topic": "waymo cars lined up florida",
+      "slug": "waymo-cars-lined-up-florida",
       "traffic": 500,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "cinema",
-      "slug": "cinema",
+      "topic": "standard chartered online banking disruption",
+      "slug": "standard-chartered-online-banking-disruption",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ayden sng tc candler 2026",
+      "slug": "ayden-sng-tc-candler-2026",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "carlos corberán",
+      "slug": "carlos-corberan",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tottenham hotspur f.c.",
-      "slug": "tottenham-hotspur-f-c",
+      "topic": "kematian",
+      "slug": "kematian",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "david bedingham",
+      "slug": "david-bedingham",
+      "traffic": 400,
+      "geos": [
+        "US",
+        "MY"
+      ]
+    },
+    {
+      "topic": "television show",
+      "slug": "television-show",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "cancer",
+      "slug": "cancer",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "perth now",
+      "slug": "perth-now",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -170,73 +187,57 @@
       ]
     },
     {
-      "topic": "ben stokes",
-      "slug": "ben-stokes",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ayden sng tc candler 2026",
-      "slug": "ayden-sng-tc-candler-2026",
+      "topic": "singapore data breaches cybersecurity workload",
+      "slug": "singapore-data-breaches-cybersecurity-workload",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "ntuc fairprice",
-      "slug": "ntuc-fairprice",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nj state of emergency",
-      "slug": "nj-state-of-emergency",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tell me about the latest news on the deadly snowfall and avalanches in kashmir.",
-      "slug": "tell-me-about-the-latest-news-on-the-deadly-snowfall-and-avalanches-in",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
+      "topic": "china",
+      "slug": "china",
       "traffic": 300,
       "geos": [
         "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "bills playoffs",
+      "slug": "bills-playoffs",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malaysian tourists stranded kashmir snow",
+      "slug": "malaysian-tourists-stranded-kashmir-snow",
+      "traffic": 500,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "2027 budget income tax expectations",
-      "slug": "2027-budget-income-tax-expectations",
+      "topic": "jk rowling",
+      "slug": "jk-rowling",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tom allen",
-      "slug": "tom-allen",
+      "topic": "sonamarg",
+      "slug": "sonamarg",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "poundstretcher",
+      "slug": "poundstretcher",
       "traffic": 200,
       "geos": [
         "GB"
