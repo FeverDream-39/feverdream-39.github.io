@@ -1,30 +1,20 @@
 {
-  "updated": "2026-12-29T09:02:03+00:00",
+  "updated": "2026-12-29T10:01:44+00:00",
   "items": [
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
+      "topic": "new covid variant pj 2.1",
+      "slug": "new-covid-variant-pj-2-1",
       "traffic": 5000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "cuban donald trump",
-      "slug": "cuban-donald-trump",
-      "traffic": 5000,
+      "topic": "agensi kerajaan",
+      "slug": "agensi-kerajaan",
+      "traffic": 10000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "melbourne victory vs wellington phoenix",
-      "slug": "melbourne-victory-vs-wellington-phoenix",
-      "traffic": 2400,
-      "geos": [
-        "IN",
-        "AU",
-        "SG"
+        "MY"
       ]
     },
     {
@@ -36,35 +26,35 @@
       ]
     },
     {
-      "topic": "anwar accepts appointees resignations",
-      "slug": "anwar-accepts-appointees-resignations",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "india gold rate forecast 2027",
-      "slug": "india-gold-rate-forecast-2027",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ftse 100",
-      "slug": "ftse-100",
+      "topic": "spike in heart attacks",
+      "slug": "spike-in-heart-attacks",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "joseph zada",
-      "slug": "joseph-zada",
+      "topic": "julián quiñones",
+      "slug": "julian-quinones",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "lake tahoe weather",
+      "slug": "lake-tahoe-weather",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "nicole seah",
+      "slug": "nicole-seah",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -84,19 +74,27 @@
       ]
     },
     {
-      "topic": "endowus data breach singapore",
-      "slug": "endowus-data-breach-singapore",
-      "traffic": 2000,
+      "topic": "kagiso rabada",
+      "slug": "kagiso-rabada",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "IN"
       ]
     },
     {
-      "topic": "set for life results",
-      "slug": "set-for-life-results",
+      "topic": "2026 small boat crossings drop",
+      "slug": "2026-small-boat-crossings-drop",
       "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "zahid stepped down before reshuffle",
+      "slug": "zahid-stepped-down-before-reshuffle",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -108,16 +106,16 @@
       ]
     },
     {
-      "topic": "bryan ng police report asyraf",
-      "slug": "bryan-ng-police-report-asyraf",
-      "traffic": 2000,
+      "topic": "star trek actress dies",
+      "slug": "star-trek-actress-dies",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "star trek actress dies",
-      "slug": "star-trek-actress-dies",
+      "topic": "roma",
+      "slug": "roma",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -140,8 +138,16 @@
       ]
     },
     {
-      "topic": "sta vs hur",
-      "slug": "sta-vs-hur",
+      "topic": "shoplifting",
+      "slug": "shoplifting",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "will cherry?",
+      "slug": "will-cherry",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -156,43 +162,27 @@
       ]
     },
     {
-      "topic": "rolls royce share price",
-      "slug": "rolls-royce-share-price",
+      "topic": "jee main",
+      "slug": "jee-main",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "patrick dorgu",
+      "slug": "patrick-dorgu",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ftse100",
-      "slug": "ftse100",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lloyds share price",
-      "slug": "lloyds-share-price",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "speed",
-      "slug": "speed",
+      "topic": "jj lin",
+      "slug": "jj-lin",
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "roma",
-      "slug": "roma",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -212,11 +202,19 @@
       ]
     },
     {
-      "topic": "finn allen",
-      "slug": "finn-allen",
+      "topic": "a league",
+      "slug": "a-league",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "glenn yong 49th handsome 2026",
+      "slug": "glenn-yong-49th-handsome-2026",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -228,16 +226,16 @@
       ]
     },
     {
-      "topic": "sofia vergara",
-      "slug": "sofia-vergara",
+      "topic": "joseph zada",
+      "slug": "joseph-zada",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ali larter",
-      "slug": "ali-larter",
+      "topic": "daredevil",
+      "slug": "daredevil",
       "traffic": 200,
       "geos": [
         "US"
