@@ -1,29 +1,28 @@
 {
-  "updated": "2026-12-29T00:01:47+00:00",
+  "updated": "2026-12-29T01:02:03+00:00",
   "items": [
     {
-      "topic": "pelicans vs raptors",
-      "slug": "pelicans-vs-raptors",
-      "traffic": 7000,
+      "topic": "russian missile finland",
+      "slug": "russian-missile-finland",
+      "traffic": 10000,
       "geos": [
-        "US",
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "when is super bowl 2027",
-      "slug": "when-is-super-bowl-2027",
-      "traffic": 5000,
+      "topic": "cricket score",
+      "slug": "cricket-score",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 2500,
+      "topic": "doughnut",
+      "slug": "doughnut",
+      "traffic": 6000,
       "geos": [
-        "US",
+        "AU",
         "SG"
       ]
     },
@@ -33,6 +32,14 @@
       "traffic": 5000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "jj mccarthy",
+      "slug": "jj-mccarthy",
+      "traffic": 2000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -52,43 +59,53 @@
       ]
     },
     {
-      "topic": "grand theft auto",
-      "slug": "grand-theft-auto",
-      "traffic": 1000,
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2100,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "2027 haircut trends",
-      "slug": "2027-haircut-trends",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malayalam",
-      "slug": "malayalam",
-      "traffic": 1000,
-      "geos": [
-        "IN"
+        "SG",
+        "MY"
       ]
     },
     {
       "topic": "ana gabriela",
       "slug": "ana-gabriela",
-      "traffic": 1000,
+      "traffic": 1100,
       "geos": [
+        "IN",
         "GB"
       ]
     },
     {
-      "topic": "julian quiñones",
-      "slug": "julian-quinones",
+      "topic": "upcoming australian law changes 1 january",
+      "slug": "upcoming-australian-law-changes-1-january",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cam skattebo",
+      "slug": "cam-skattebo",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
+      ]
+    },
+    {
+      "topic": "fox news cuba",
+      "slug": "fox-news-cuba",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dianna russini",
+      "slug": "dianna-russini",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -100,32 +117,57 @@
       ]
     },
     {
-      "topic": "beckett hamilton",
-      "slug": "beckett-hamilton",
+      "topic": "raptors vs pelicans",
+      "slug": "raptors-vs-pelicans",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "giants vs lions",
+      "slug": "giants-vs-lions",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lions injury report",
-      "slug": "lions-injury-report",
+      "topic": "donna mills",
+      "slug": "donna-mills",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wcco on-air staff exits",
-      "slug": "wcco-on-air-staff-exits",
+      "topic": "goliath on netflix",
+      "slug": "goliath-on-netflix",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eagles coach leaves late season",
-      "slug": "eagles-coach-leaves-late-season",
+      "topic": "notre dame vs pittsburgh",
+      "slug": "notre-dame-vs-pittsburgh",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cheesehead tv",
+      "slug": "cheesehead-tv",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "digger",
+      "slug": "digger",
       "traffic": 500,
       "geos": [
         "US"
@@ -140,110 +182,67 @@
       ]
     },
     {
-      "topic": "parkinson",
-      "slug": "parkinson",
+      "topic": "mosam",
+      "slug": "mosam",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "roma",
+      "slug": "roma",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "porto vs nacional",
-      "slug": "porto-vs-nacional",
-      "traffic": 600,
+      "topic": "maybank cyber attack",
+      "slug": "maybank-cyber-attack",
+      "traffic": 1000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "vancouver airport us customs refusal",
-      "slug": "vancouver-airport-us-customs-refusal",
+      "topic": "caleb malhotra",
+      "slug": "caleb-malhotra",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lightning vs hurricanes",
-      "slug": "lightning-vs-hurricanes",
+      "topic": "macklin celebrini",
+      "slug": "macklin-celebrini",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "maddox schultz",
-      "slug": "maddox-schultz",
+      "topic": "manny malhotra",
+      "slug": "manny-malhotra",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "zac brown",
-      "slug": "zac-brown",
+      "topic": "celtics vs cavaliers",
+      "slug": "celtics-vs-cavaliers",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "virgil van dijk",
-      "slug": "virgil-van-dijk",
-      "traffic": 400,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sultan ibrahim anwar ibrahim meeting",
-      "slug": "sultan-ibrahim-anwar-ibrahim-meeting",
+      "topic": "kyle jamieson",
+      "slug": "kyle-jamieson",
       "traffic": 500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "knicks pelicans trade talks",
-      "slug": "knicks-pelicans-trade-talks",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "riley burruss",
-      "slug": "riley-burruss",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fabian rieder",
-      "slug": "fabian-rieder",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "AU"
       ]
     }
   ]
