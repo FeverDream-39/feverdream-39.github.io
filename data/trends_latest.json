@@ -1,95 +1,23 @@
 {
-  "updated": "2026-12-29T19:01:44+00:00",
+  "updated": "2026-12-29T20:01:45+00:00",
   "items": [
+    {
+      "topic": "everton vs man city",
+      "slug": "everton-vs-man-city",
+      "traffic": 19200,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
     {
       "topic": "spurs vs brighton",
       "slug": "spurs-vs-brighton",
-      "traffic": 9200,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nba trades",
-      "slug": "nba-trades",
-      "traffic": 15000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "hull vs leeds",
-      "slug": "hull-vs-leeds",
-      "traffic": 6900,
-      "geos": [
-        "US",
-        "IN",
-        "CA",
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "singapore pools data breach",
-      "slug": "singapore-pools-data-breach",
-      "traffic": 20000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "nicole seah",
-      "slug": "nicole-seah",
-      "traffic": 20000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "anthony davis",
-      "slug": "anthony-davis",
-      "traffic": 6400,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "south africa cricket team",
-      "slug": "south-africa-cricket-team",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "smriti mandhana",
-      "slug": "smriti-mandhana",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "donald trump cuban",
-      "slug": "donald-trump-cuban",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 1300,
+      "traffic": 4500,
       "geos": [
         "AU",
         "SG",
@@ -97,11 +25,46 @@
       ]
     },
     {
-      "topic": "warriors schedule",
-      "slug": "warriors-schedule",
+      "topic": "hull vs leeds",
+      "slug": "hull-vs-leeds",
+      "traffic": 1700,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "premalu",
+      "slug": "premalu",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "omar marmoush",
+      "slug": "omar-marmoush",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "premier league schedule",
+      "slug": "premier-league-schedule",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 2000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -113,115 +76,52 @@
       ]
     },
     {
-      "topic": "jeremy clarkson james blunt",
-      "slug": "jeremy-clarkson-james-blunt",
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "pl",
+      "slug": "pl",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "montreal car accident",
-      "slug": "montreal-car-accident",
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "benyamin netanyahou",
+      "slug": "benyamin-netanyahou",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "radar",
-      "slug": "radar",
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bom",
-      "slug": "bom",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "trae young",
-      "slug": "trae-young",
+      "topic": "southampton vs west ham",
+      "slug": "southampton-vs-west-ham",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "when does jimmy butler come back",
-      "slug": "when-does-jimmy-butler-come-back",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "selena gomez",
-      "slug": "selena-gomez",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "when is jimmy butler coming back",
-      "slug": "when-is-jimmy-butler-coming-back",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nba trade deadline",
-      "slug": "nba-trade-deadline",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "windroid",
-      "slug": "windroid",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "who is the cricketer in the news",
-      "slug": "who-is-the-cricketer-in-the-news",
-      "traffic": 500,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -233,28 +133,123 @@
       ]
     },
     {
-      "topic": "alina fernández",
-      "slug": "alina-fernandez",
+      "topic": "bbc football",
+      "slug": "bbc-football",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "wrexham vs blackburn rovers",
-      "slug": "wrexham-vs-blackburn-rovers",
-      "traffic": 300,
-      "geos": [
-        "IN",
         "AU"
       ]
     },
     {
-      "topic": "tamago-en nex outlet closing",
-      "slug": "tamago-en-nex-outlet-closing",
+      "topic": "donnarumma",
+      "slug": "donnarumma",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "middlesbrough vs bolton",
+      "slug": "middlesbrough-vs-bolton",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "leyton orient vs leicester city",
+      "slug": "leyton-orient-vs-leicester-city",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "houston christian vs oklahoma st",
+      "slug": "houston-christian-vs-oklahoma-st",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "uniuni",
+      "slug": "uniuni",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lance bass",
+      "slug": "lance-bass",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "electricity",
+      "slug": "electricity",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
+      ]
+    },
+    {
+      "topic": "berita",
+      "slug": "berita",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "gerónimo rulli",
+      "slug": "geronimo-rulli",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "philly",
+      "slug": "philly",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ahmedabad weather",
+      "slug": "ahmedabad-weather",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "temperature in delhi",
+      "slug": "temperature-in-delhi",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "dominic calvert-lewin",
+      "slug": "dominic-calvert-lewin",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "linfield vs coleraine",
+      "slug": "linfield-vs-coleraine",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
