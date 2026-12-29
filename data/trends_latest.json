@@ -1,21 +1,13 @@
 {
-  "updated": "2026-12-29T13:01:50+00:00",
+  "updated": "2026-12-29T14:01:54+00:00",
   "items": [
     {
       "topic": "nicole seah",
       "slug": "nicole-seah",
-      "traffic": 10500,
+      "traffic": 20500,
       "geos": [
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "melbourne stars vs hobart hurricanes standings",
-      "slug": "melbourne-stars-vs-hobart-hurricanes-standings",
-      "traffic": 10000,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -27,91 +19,116 @@
       ]
     },
     {
-      "topic": "toronto maple leafs jim hiller",
-      "slug": "toronto-maple-leafs-jim-hiller",
+      "topic": "gary anderson short press conference",
+      "slug": "gary-anderson-short-press-conference",
       "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "h-1b visa",
+      "slug": "h-1b-visa",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "motorola razr flex",
+      "slug": "motorola-razr-flex",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cam crabtree",
+      "slug": "cam-crabtree",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wtc points table",
+      "slug": "wtc-points-table",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "south africa women's national cricket team vs india women's national cricket team players",
+      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "van gerwen greaves littler darts",
+      "slug": "van-gerwen-greaves-littler-darts",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "johan manzambi",
+      "slug": "johan-manzambi",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "niagara falls gorge trail collapse",
+      "slug": "niagara-falls-gorge-trail-collapse",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "flight",
-      "slug": "flight",
-      "traffic": 2000,
+      "topic": "arrest",
+      "slug": "arrest",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "anrich nortje",
-      "slug": "anrich-nortje",
-      "traffic": 2000,
+      "topic": "putin finland",
+      "slug": "putin-finland",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
-      "traffic": 2000,
+      "topic": "south africa vs england",
+      "slug": "south-africa-vs-england",
+      "traffic": 700,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "welsh grand national",
-      "slug": "welsh-grand-national",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuba us military action trump",
-      "slug": "cuba-us-military-action-trump",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mount elizabeth",
-      "slug": "mount-elizabeth",
-      "traffic": 2000,
-      "geos": [
+        "CA",
         "SG"
       ]
     },
     {
-      "topic": "sthree sakthi kerala lottery results",
-      "slug": "sthree-sakthi-kerala-lottery-results",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "scuderia ferrari",
-      "slug": "scuderia-ferrari",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nvidia stock forecast 2027",
-      "slug": "nvidia-stock-forecast-2027",
+      "topic": "redeem costco citi rewards certificate",
+      "slug": "redeem-costco-citi-rewards-certificate",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ryan seacrest",
-      "slug": "ryan-seacrest",
-      "traffic": 500,
+      "topic": "action for aids",
+      "slug": "action-for-aids",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -131,27 +148,27 @@
       ]
     },
     {
-      "topic": "perobohan",
-      "slug": "perobohan",
+      "topic": "wayne rooney",
+      "slug": "wayne-rooney",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ayie elham",
+      "slug": "ayie-elham",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "niagara falls rock slide",
-      "slug": "niagara-falls-rock-slide",
-      "traffic": 500,
+      "topic": "formula satu",
+      "slug": "formula-satu",
+      "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "boots sutherland",
-      "slug": "boots-sutherland",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -179,67 +196,51 @@
       ]
     },
     {
-      "topic": "steve gleason",
-      "slug": "steve-gleason",
+      "topic": "flood damage restoration near me",
+      "slug": "flood-damage-restoration-near-me",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "weather miami",
-      "slug": "weather-miami",
+      "topic": "brian schottenheimer message nfc east",
+      "slug": "brian-schottenheimer-message-nfc-east",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bronco sport carbon monoxide risk",
-      "slug": "bronco-sport-carbon-monoxide-risk",
+      "topic": "eric schmidt",
+      "slug": "eric-schmidt",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "formula satu",
-      "slug": "formula-satu",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "safwan mazlan",
-      "slug": "safwan-mazlan",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "yogi adityanath",
-      "slug": "yogi-adityanath",
+      "topic": "supreme court reform in the united states",
+      "slug": "supreme-court-reform-in-the-united-states",
       "traffic": 200,
       "geos": [
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "wayne rooney",
-      "slug": "wayne-rooney",
+      "topic": "mongolia",
+      "slug": "mongolia",
       "traffic": 200,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "bomb threat",
-      "slug": "bomb-threat",
+      "topic": "western north carolina",
+      "slug": "western-north-carolina",
       "traffic": 200,
       "geos": [
-        "GB"
+        "US"
       ]
     }
   ]
