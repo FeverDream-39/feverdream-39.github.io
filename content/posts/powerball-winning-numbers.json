@@ -11,6 +11,7 @@
     "news"
   ],
   "key_points": [
+    "Powerball jackpots climbed to $116 million on December 26 and $128 million by December 28, 2026.",
     "Powerball drawings draw massive attention as players check recent winning numbers.",
     "Recent draws include a $113 million Saturday drawing and an $89 million jackpot on Dec. 23, 2026.",
     "Players across states like Ohio and Indiana eagerly look up results to see if they won prizes."
@@ -51,6 +52,21 @@
   "traffic": 5000,
   "sources": [
     {
+      "title": "Winning Powerball numbers for the $116 million jackpot on Saturday, Dec. 26, 2026: See all the prizes hit in Ohio",
+      "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-116-million-jackpot-saturday-dec-26-2026-all-prizes-ohio-lottery-results/95-3daf3df5-6860-43f4-920a-6bc6fa050a26",
+      "source": "WKYC"
+    },
+    {
+      "title": "Powerball results for Dec. 28: Did anyone win $128M?",
+      "url": "https://www.usatoday.com/story/money/lottery/2026/12/28/powerball-winning-numbers-december-28-2026-jackpot/93396307007/",
+      "source": "USA Today"
+    },
+    {
+      "title": "Powerball numbers last night. Did anyone win lottery jackpot Dec. 26?",
+      "url": "https://www.beaconjournal.com/story/news/lottery/2026/12/27/did-anyone-win-powerball-last-night-see-december-26-powerball-numbers/93386823007/",
+      "source": "Akron Beacon Journal"
+    },
+    {
       "title": "Powerball: See the winning numbers in Saturday’s $113 million drawing",
       "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-045052250.html",
       "source": "Yahoo"
@@ -73,8 +89,13 @@
     "credit_url": ""
   },
   "published": "2026-12-27T06:02:05+00:00",
-  "modified": "2026-12-27T06:02:05+00:00",
+  "modified": "2026-12-29T06:03:09+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-29T06:03:09+00:00",
+      "html": "<p>Excitement builds around the latest lottery drawings as players check their tickets. Following earlier December prizes, attention shifted to the weekend results.</p><p>On Saturday, December 26, 2026, the estimated jackpot reached $116 million. Participants across Ohio checked to see if they claimed any of the available prizes from that drawing. Meanwhile, details are still emerging regarding whether anyone successfully matched all the digits to claim the even higher $128 million prize pool from the December 28 drawing.</p>"
+    }
+  ]
 }

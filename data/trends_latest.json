@@ -1,83 +1,25 @@
 {
-  "updated": "2026-12-29T05:01:45+00:00",
+  "updated": "2026-12-29T06:01:48+00:00",
   "items": [
     {
-      "topic": "giants standings nfl",
-      "slug": "giants-standings-nfl",
+      "topic": "denver nuggets",
+      "slug": "denver-nuggets",
       "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "commanders schedule",
-      "slug": "commanders-schedule",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nfc east standings",
-      "slug": "nfc-east-standings",
+      "topic": "british seniors open snooker results",
+      "slug": "british-seniors-open-snooker-results",
       "traffic": 5000,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "warren buffett",
-      "slug": "warren-buffett",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cody williams",
-      "slug": "cody-williams",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lukanisman awang sauni",
-      "slug": "lukanisman-awang-sauni",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 1400,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ram raiding",
-      "slug": "ram-raiding",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "janus electric battery fire australia",
-      "slug": "janus-electric-battery-fire-australia",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "week 17 nfl schedule",
-      "slug": "week-17-nfl-schedule",
+      "topic": "powerball winning numbers",
+      "slug": "powerball-winning-numbers",
       "traffic": 1000,
       "geos": [
         "US"
@@ -100,54 +42,21 @@
       ]
     },
     {
-      "topic": "celtics vs cavaliers",
-      "slug": "celtics-vs-cavaliers",
-      "traffic": 800,
+      "topic": "data breach",
+      "slug": "data-breach",
+      "traffic": 2000,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 1000,
-      "geos": [
-        "GB",
         "SG"
       ]
     },
     {
-      "topic": "irctc share price",
-      "slug": "irctc-share-price",
-      "traffic": 1000,
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 900,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ruturaj gaikwad",
-      "slug": "ruturaj-gaikwad",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "steve smith catch",
-      "slug": "steve-smith-catch",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dwp payments",
-      "slug": "dwp-payments",
-      "traffic": 1000,
-      "geos": [
-        "GB"
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
@@ -159,94 +68,183 @@
       ]
     },
     {
-      "topic": "cedrick wilson jr.",
-      "slug": "cedrick-wilson-jr",
+      "topic": "anwar offers zahid minister role",
+      "slug": "anwar-offers-zahid-minister-role",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "actor sues rockstar games",
+      "slug": "actor-sues-rockstar-games",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rudy gobert",
-      "slug": "rudy-gobert",
+      "topic": "detroit lions standings",
+      "slug": "detroit-lions-standings",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "wirrina cove",
+      "slug": "wirrina-cove",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cameron green",
+      "slug": "cameron-green",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jack black",
+      "slug": "jack-black",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "incarnate word cardinals men's basketball vs arizona wildcats men's basketball",
-      "slug": "incarnate-word-cardinals-men-s-basketball-vs-arizona-wildcats-men-s-ba",
+      "topic": "when does spider man brand new day come to netflix",
+      "slug": "when-does-spider-man-brand-new-day-come-to-netflix",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lions standings",
-      "slug": "lions-standings",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "week 17 fantasy rankings",
-      "slug": "week-17-fantasy-rankings",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "a hot hideout ntu closure",
-      "slug": "a-hot-hideout-ntu-closure",
+      "topic": "budget 2027",
+      "slug": "budget-2027",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "oswal cables ipo",
-      "slug": "oswal-cables-ipo",
+      "topic": "anne hathaway",
+      "slug": "anne-hathaway",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "december 29 gold silver rates",
+      "slug": "december-29-gold-silver-rates",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "prithvi shaw",
-      "slug": "prithvi-shaw",
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
       "traffic": 500,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hakeem jeffries",
+      "slug": "hakeem-jeffries",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kevin caton",
+      "slug": "kevin-caton",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "engagement",
+      "slug": "engagement",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "twitch",
+      "slug": "twitch",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
       ]
     },
     {
       "topic": "samsung s27 ultra release timeline",
       "slug": "samsung-s27-ultra-release-timeline",
-      "traffic": 400,
+      "traffic": 300,
       "geos": [
-        "IN",
-        "CA"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "nuggets vs timberwolves",
-      "slug": "nuggets-vs-timberwolves",
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
       "traffic": 400,
       "geos": [
-        "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "detroit lions standings",
-      "slug": "detroit-lions-standings",
-      "traffic": 500,
+      "topic": "druski",
+      "slug": "druski",
+      "traffic": 200,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "waves",
+      "slug": "waves",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justin hartley",
+      "slug": "justin-hartley",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "when is new years",
+      "slug": "when-is-new-years",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     }
   ]
