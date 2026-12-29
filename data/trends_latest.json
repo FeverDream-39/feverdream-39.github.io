@@ -1,49 +1,47 @@
 {
-  "updated": "2026-12-29T03:01:53+00:00",
+  "updated": "2026-12-29T04:01:41+00:00",
   "items": [
     {
-      "topic": "timberwolves vs nuggets",
-      "slug": "timberwolves-vs-nuggets",
-      "traffic": 5200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "nfc east",
-      "slug": "nfc-east",
-      "traffic": 5000,
+      "topic": "cedrick wilson jr.",
+      "slug": "cedrick-wilson-jr",
+      "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "suns vs warriors",
-      "slug": "suns-vs-warriors",
-      "traffic": 2600,
+      "topic": "why is teslaa inactive",
+      "slug": "why-is-teslaa-inactive",
+      "traffic": 20000,
       "geos": [
-        "AU",
-        "GB",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "forces armées canadiennes",
-      "slug": "forces-armees-canadiennes",
-      "traffic": 5000,
+      "topic": "canadian man killed in mexico",
+      "slug": "canadian-man-killed-in-mexico",
+      "traffic": 10000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lions vs giants",
-      "slug": "lions-vs-giants",
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 2600,
+      "geos": [
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "star trek actress dies",
+      "slug": "star-trek-actress-dies",
       "traffic": 2000,
       "geos": [
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
@@ -55,19 +53,63 @@
       ]
     },
     {
-      "topic": "doughnut",
-      "slug": "doughnut",
+      "topic": "montréal",
+      "slug": "montreal",
       "traffic": 2000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nuggets vs timberwolves",
+      "slug": "nuggets-vs-timberwolves",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "kayvon thibodeaux",
+      "slug": "kayvon-thibodeaux",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "celtics vs cavaliers",
+      "slug": "celtics-vs-cavaliers",
+      "traffic": 800,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 1000,
+      "geos": [
+        "GB",
         "SG"
       ]
     },
     {
-      "topic": "retirement",
-      "slug": "retirement",
-      "traffic": 2000,
+      "topic": "prabhsimran singh",
+      "slug": "prabhsimran-singh",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "IN"
+      ]
+    },
+    {
+      "topic": "lions vs giants",
+      "slug": "lions-vs-giants",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -79,64 +121,56 @@
       ]
     },
     {
-      "topic": "jim maxwell",
-      "slug": "jim-maxwell",
+      "topic": "lukanisman awang sauni",
+      "slug": "lukanisman-awang-sauni",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "collision",
+      "slug": "collision",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "janus electric battery fire australia",
+      "slug": "janus-electric-battery-fire-australia",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ram-raiding",
-      "slug": "ram-raiding",
+      "topic": "ben stokes",
+      "slug": "ben-stokes",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jack clayton",
-      "slug": "jack-clayton",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lions halftime show today",
-      "slug": "lions-halftime-show-today",
+      "topic": "jordan walsh",
+      "slug": "jordan-walsh",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "oregon ducks football",
-      "slug": "oregon-ducks-football",
+      "topic": "neemias queta",
+      "slug": "neemias-queta",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "primetime",
-      "slug": "primetime",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ben johnson lineup change impact",
-      "slug": "ben-johnson-lineup-change-impact",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "the rookie north",
-      "slug": "the-rookie-north",
+      "topic": "katherine timmerman",
+      "slug": "katherine-timmerman",
       "traffic": 500,
       "geos": [
         "US"
@@ -151,36 +185,51 @@
       ]
     },
     {
-      "topic": "aadhar app",
-      "slug": "aadhar-app",
-      "traffic": 500,
+      "topic": "a hot hideout ntu closure",
+      "slug": "a-hot-hideout-ntu-closure",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "SG"
       ]
     },
     {
-      "topic": "lukanisman awang sauni",
-      "slug": "lukanisman-awang-sauni",
+      "topic": "raptors vs pelicans",
+      "slug": "raptors-vs-pelicans",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "fadillah yusof",
+      "slug": "fadillah-yusof",
       "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "raptors vs pelicans",
-      "slug": "raptors-vs-pelicans",
-      "traffic": 400,
+      "topic": "plane crash imo state",
+      "slug": "plane-crash-imo-state",
+      "traffic": 500,
       "geos": [
-        "GB",
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "travel",
-      "slug": "travel",
+      "topic": "eve brenner star trek actress",
+      "slug": "eve-brenner-star-trek-actress",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "endowus",
+      "slug": "endowus",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -192,59 +241,11 @@
       ]
     },
     {
-      "topic": "is cam skattebo playing today",
-      "slug": "is-cam-skattebo-playing-today",
+      "topic": "unicornio negro",
+      "slug": "unicornio-negro",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "mvp race nfl",
-      "slug": "mvp-race-nfl",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "u of a basketball",
-      "slug": "u-of-a-basketball",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "white",
-      "slug": "white",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "celtics vs cavaliers",
-      "slug": "celtics-vs-cavaliers",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "stephen bunting",
-      "slug": "stephen-bunting",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "jakob chychrun",
-      "slug": "jakob-chychrun",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]

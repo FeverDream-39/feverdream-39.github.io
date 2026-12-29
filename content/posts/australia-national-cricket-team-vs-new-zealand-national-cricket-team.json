@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Australia faces pressure on day four of the third Test amid a brutal blow to Head, team illness, and mounting speculation over Smith's potential retirement in Sydney.",
     "Australia fought back with late wickets on Day 2 of the Boxing Day Test.",
     "Pat Cummins starred with a fighting fifty and led by example.",
     "Rachin Ravindra claimed four wickets to put New Zealand in control.",
@@ -47,6 +48,21 @@
   "traffic": 21000,
   "sources": [
     {
+      "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 3rd Test",
+      "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary",
+      "source": "Cricinfo"
+    },
+    {
+      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Recent Match Report - Australia vs New Zealand, New Zealand tour of Australia, 3rd Test | ESPN.com",
+      "url": "https://www.espn.com/cricket/series/19430/report/1528713/day/4/australia-vs-new-zealand-3rd-test-19430",
+      "source": "ESPN"
+    },
+    {
       "title": "Late Aussie fightback with ball masks more batting frailty",
       "url": "https://www.cricket.com.au/news/4628415/boxing-day-test-match-report-day-two-australia-new-zealand-mcg-news-highlights-scores-rachin-ravindra-cummins-smith-phillips-catch",
       "source": "cricket.com.au"
@@ -79,8 +95,13 @@
     "credit_url": ""
   },
   "published": "2026-12-27T08:02:06+00:00",
-  "modified": "2026-12-27T08:02:06+00:00",
+  "modified": "2026-12-29T04:02:49+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-29T04:02:49+00:00",
+      "html": "<p>As the men's Test series between Australia and New Zealand reaches day four, fresh developments have cast a shadow over the hosts. Australia finds itself under heavy pressure following a difficult period that included a severe blow to Travis Head. Meanwhile, an illness has swept through the camp, leaving the Test future of a recently recalled player hanging in the balance.</p><p>Beyond the immediate on-field struggles at the crease, significant off-field speculation has emerged surrounding veteran batter Steve Smith. Whispers of a potential retirement in Sydney are growing louder, sparking widespread discussion about the iconic player's future and raising fresh concerns at the Melbourne Cricket Ground as details are still emerging.</p>"
+    }
+  ]
 }
