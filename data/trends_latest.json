@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-29T01:02:03+00:00",
+  "updated": "2026-12-29T02:01:47+00:00",
   "items": [
     {
-      "topic": "russian missile finland",
-      "slug": "russian-missile-finland",
-      "traffic": 10000,
+      "topic": "jahmyr gibbs",
+      "slug": "jahmyr-gibbs",
+      "traffic": 5000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jake weatherald",
+      "slug": "jake-weatherald",
+      "traffic": 4000,
+      "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "cricket score",
-      "slug": "cricket-score",
-      "traffic": 10000,
+      "topic": "upcoming australian law changes 1 january",
+      "slug": "upcoming-australian-law-changes-1-january",
+      "traffic": 5000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "doughnut",
-      "slug": "doughnut",
-      "traffic": 6000,
-      "geos": [
-        "AU",
-        "SG"
       ]
     },
     {
@@ -35,11 +35,19 @@
       ]
     },
     {
-      "topic": "jj mccarthy",
-      "slug": "jj-mccarthy",
+      "topic": "ben sauls",
+      "slug": "ben-sauls",
       "traffic": 2000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "dwp payments",
+      "slug": "dwp-payments",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -51,123 +59,117 @@
       ]
     },
     {
-      "topic": "patrick stewart",
-      "slug": "patrick-stewart",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "retirement",
       "slug": "retirement",
-      "traffic": 2100,
+      "traffic": 2200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "ana gabriela",
-      "slug": "ana-gabriela",
-      "traffic": 1100,
-      "geos": [
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "upcoming australian law changes 1 january",
-      "slug": "upcoming-australian-law-changes-1-january",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cam skattebo",
-      "slug": "cam-skattebo",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fox news cuba",
-      "slug": "fox-news-cuba",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dianna russini",
-      "slug": "dianna-russini",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "menteri",
-      "slug": "menteri",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "raptors vs pelicans",
-      "slug": "raptors-vs-pelicans",
-      "traffic": 700,
+      "topic": "lions vs giants",
+      "slug": "lions-vs-giants",
+      "traffic": 1500,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "giants vs lions",
-      "slug": "giants-vs-lions",
+      "topic": "celtics vs cavaliers",
+      "slug": "celtics-vs-cavaliers",
+      "traffic": 1200,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "the spot hulu",
+      "slug": "the-spot-hulu",
       "traffic": 1000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jim harbaugh",
+      "slug": "jim-harbaugh",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "james harden",
+      "slug": "james-harden",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "harvard vs texas",
+      "slug": "harvard-vs-texas",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "doughnut",
+      "slug": "doughnut",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "roma",
+      "slug": "roma",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ronaldo",
+      "slug": "ronaldo",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kings vs canucks",
+      "slug": "kings-vs-canucks",
+      "traffic": 700,
+      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "donna mills",
-      "slug": "donna-mills",
-      "traffic": 500,
+      "topic": "suns vs warriors",
+      "slug": "suns-vs-warriors",
+      "traffic": 700,
       "geos": [
-        "US"
+        "IN",
+        "AU"
       ]
     },
     {
-      "topic": "goliath on netflix",
-      "slug": "goliath-on-netflix",
-      "traffic": 500,
+      "topic": "jack clayton",
+      "slug": "jack-clayton",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "notre dame vs pittsburgh",
-      "slug": "notre-dame-vs-pittsburgh",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cheesehead tv",
-      "slug": "cheesehead-tv",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "digger",
-      "slug": "digger",
+      "topic": "michael porter jr",
+      "slug": "michael-porter-jr",
       "traffic": 500,
       "geos": [
         "US"
@@ -182,67 +184,69 @@
       ]
     },
     {
-      "topic": "mosam",
-      "slug": "mosam",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "roma",
-      "slug": "roma",
+      "topic": "white",
+      "slug": "white",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "maybank cyber attack",
-      "slug": "maybank-cyber-attack",
-      "traffic": 1000,
+      "topic": "météo demain",
+      "slug": "meteo-demain",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "raptors vs pelicans",
+      "slug": "raptors-vs-pelicans",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "giants kicker",
+      "slug": "giants-kicker",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nick cannon tax debt",
+      "slug": "nick-cannon-tax-debt",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "politik",
+      "slug": "politik",
+      "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "caleb malhotra",
-      "slug": "caleb-malhotra",
-      "traffic": 500,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 300,
       "geos": [
-        "CA"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "macklin celebrini",
-      "slug": "macklin-celebrini",
-      "traffic": 500,
+      "topic": "el nino western disturbances 2026",
+      "slug": "el-nino-western-disturbances-2026",
+      "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "manny malhotra",
-      "slug": "manny-malhotra",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "celtics vs cavaliers",
-      "slug": "celtics-vs-cavaliers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "kyle jamieson",
-      "slug": "kyle-jamieson",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "IN"
       ]
     }
   ]
