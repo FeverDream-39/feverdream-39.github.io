@@ -1,24 +1,38 @@
 {
-  "updated": "2026-12-29T18:01:55+00:00",
+  "updated": "2026-12-29T19:01:44+00:00",
   "items": [
     {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 501200,
+      "topic": "spurs vs brighton",
+      "slug": "spurs-vs-brighton",
+      "traffic": 9200,
       "geos": [
+        "US",
         "IN",
-        "SG",
+        "CA",
+        "AU",
+        "GB",
         "MY"
       ]
     },
     {
-      "topic": "wrexham vs blackburn rovers",
-      "slug": "wrexham-vs-blackburn-rovers",
-      "traffic": 7200,
+      "topic": "nba trades",
+      "slug": "nba-trades",
+      "traffic": 15000,
       "geos": [
         "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "hull vs leeds",
+      "slug": "hull-vs-leeds",
+      "traffic": 6900,
+      "geos": [
+        "US",
+        "IN",
         "CA",
-        "GB"
+        "GB",
+        "MY"
       ]
     },
     {
@@ -38,67 +52,56 @@
       ]
     },
     {
-      "topic": "virginia vs clemson",
-      "slug": "virginia-vs-clemson",
-      "traffic": 5000,
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
+      "traffic": 6400,
       "geos": [
-        "US"
+        "IN",
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "shree charani",
-      "slug": "shree-charani",
+      "topic": "south africa cricket team",
+      "slug": "south-africa-cricket-team",
+      "traffic": 10000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "smriti mandhana",
+      "slug": "smriti-mandhana",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ken anderson",
-      "slug": "ken-anderson",
-      "traffic": 2000,
+      "topic": "donald trump cuban",
+      "slug": "donald-trump-cuban",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "rachael ray",
-      "slug": "rachael-ray",
-      "traffic": 2000,
+      "topic": "south africa vs india",
+      "slug": "south-africa-vs-india",
+      "traffic": 1300,
       "geos": [
-        "US"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "deepti sharma",
-      "slug": "deepti-sharma",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bowl game schedule",
-      "slug": "bowl-game-schedule",
+      "topic": "warriors schedule",
+      "slug": "warriors-schedule",
       "traffic": 1000,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 2000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -110,72 +113,112 @@
       ]
     },
     {
-      "topic": "world blitz chess championship 2026",
-      "slug": "world-blitz-chess-championship-2026",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "indw vs saw",
-      "slug": "indw-vs-saw",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "ftse 250 index",
-      "slug": "ftse-250-index",
+      "topic": "jeremy clarkson james blunt",
+      "slug": "jeremy-clarkson-james-blunt",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "muhamad akmal saleh",
-      "slug": "muhamad-akmal-saleh",
-      "traffic": 2000,
+      "topic": "montreal car accident",
+      "slug": "montreal-car-accident",
+      "traffic": 1000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "russian",
-      "slug": "russian",
+      "topic": "radar",
+      "slug": "radar",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "george kittle on kyle shanahan",
-      "slug": "george-kittle-on-kyle-shanahan",
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "bom",
+      "slug": "bom",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "trae young",
+      "slug": "trae-young",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "trump administration electricity grid orders",
-      "slug": "trump-administration-electricity-grid-orders",
+      "topic": "when does jimmy butler come back",
+      "slug": "when-does-jimmy-butler-come-back",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the queen",
-      "slug": "the-queen",
+      "topic": "selena gomez",
+      "slug": "selena-gomez",
       "traffic": 500,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "admiral nakhimov sea trials russia",
-      "slug": "admiral-nakhimov-sea-trials-russia",
+      "topic": "when is jimmy butler coming back",
+      "slug": "when-is-jimmy-butler-coming-back",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nba trade deadline",
+      "slug": "nba-trade-deadline",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "windroid",
+      "slug": "windroid",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "who is the cricketer in the news",
+      "slug": "who-is-the-cricketer-in-the-news",
       "traffic": 500,
       "geos": [
         "GB"
@@ -190,16 +233,16 @@
       ]
     },
     {
-      "topic": "lobbying",
-      "slug": "lobbying",
-      "traffic": 1000,
+      "topic": "alina fernández",
+      "slug": "alina-fernandez",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "digger",
-      "slug": "digger",
+      "topic": "wrexham vs blackburn rovers",
+      "slug": "wrexham-vs-blackburn-rovers",
       "traffic": 300,
       "geos": [
         "IN",
@@ -207,43 +250,11 @@
       ]
     },
     {
-      "topic": "sherritt international",
-      "slug": "sherritt-international",
+      "topic": "tamago-en nex outlet closing",
+      "slug": "tamago-en-nex-outlet-closing",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "william lacelle",
-      "slug": "william-lacelle",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "emilie kiser",
-      "slug": "emilie-kiser",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "sydney weather",
-      "slug": "sydney-weather",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bom",
-      "slug": "bom",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "SG"
       ]
     }
   ]
