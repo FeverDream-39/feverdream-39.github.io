@@ -1,123 +1,123 @@
 {
-  "updated": "2026-12-29T14:01:54+00:00",
+  "updated": "2026-12-29T15:01:53+00:00",
   "items": [
     {
-      "topic": "nicole seah",
-      "slug": "nicole-seah",
-      "traffic": 20500,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "singapore pools data breach",
-      "slug": "singapore-pools-data-breach",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "gary anderson short press conference",
-      "slug": "gary-anderson-short-press-conference",
-      "traffic": 5000,
+      "topic": "met office snow warnings scotland",
+      "slug": "met-office-snow-warnings-scotland",
+      "traffic": 20000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "h-1b visa",
-      "slug": "h-1b-visa",
+      "topic": "singapore pools data breach",
+      "slug": "singapore-pools-data-breach",
+      "traffic": 20000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nicole seah",
+      "slug": "nicole-seah",
+      "traffic": 20000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "sitcom",
+      "slug": "sitcom",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "ticketmaster",
+      "slug": "ticketmaster",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "motorola razr flex",
-      "slug": "motorola-razr-flex",
+      "topic": "dwp benefit payment dates change",
+      "slug": "dwp-benefit-payment-dates-change",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cam crabtree",
-      "slug": "cam-crabtree",
+      "topic": "arrest",
+      "slug": "arrest",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "wtc points table",
-      "slug": "wtc-points-table",
+      "topic": "cyberattack",
+      "slug": "cyberattack",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "ispl",
+      "slug": "ispl",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "south africa women's national cricket team vs india women's national cricket team players",
-      "slug": "south-africa-women-s-national-cricket-team-vs-india-women-s-national-c",
+      "topic": "sbi po result",
+      "slug": "sbi-po-result",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "van gerwen greaves littler darts",
-      "slug": "van-gerwen-greaves-littler-darts",
-      "traffic": 1000,
+      "topic": "blizzard",
+      "slug": "blizzard",
+      "traffic": 700,
       "geos": [
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "johan manzambi",
-      "slug": "johan-manzambi",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "niagara falls gorge trail collapse",
-      "slug": "niagara-falls-gorge-trail-collapse",
+      "topic": "south africa",
+      "slug": "south-africa",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
+      "topic": "adam grogan",
+      "slug": "adam-grogan",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "putin finland",
-      "slug": "putin-finland",
-      "traffic": 1000,
+      "topic": "car chase",
+      "slug": "car-chase",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "south africa vs england",
-      "slug": "south-africa-vs-england",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "redeem costco citi rewards certificate",
-      "slug": "redeem-costco-citi-rewards-certificate",
+      "topic": "jonathan haight",
+      "slug": "jonathan-haight",
       "traffic": 500,
       "geos": [
         "US"
@@ -132,14 +132,6 @@
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "glenn yong 49th handsome 2026",
       "slug": "glenn-yong-49th-handsome-2026",
       "traffic": 1000,
@@ -148,8 +140,24 @@
       ]
     },
     {
-      "topic": "wayne rooney",
-      "slug": "wayne-rooney",
+      "topic": "इंडिया नेशनल अंडर-19 क्रिकेट टीम",
+      "slug": "19",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "arsenal transfer news",
+      "slug": "arsenal-transfer-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "paul nicholls",
+      "slug": "paul-nicholls",
       "traffic": 500,
       "geos": [
         "GB"
@@ -164,11 +172,19 @@
       ]
     },
     {
-      "topic": "formula satu",
-      "slug": "formula-satu",
-      "traffic": 1000,
+      "topic": "te waihou blue spring",
+      "slug": "te-waihou-blue-spring",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "AU"
+      ]
+    },
+    {
+      "topic": "putin finland",
+      "slug": "putin-finland",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -180,6 +196,14 @@
       ]
     },
     {
+      "topic": "tamago-en nex outlet closing",
+      "slug": "tamago-en-nex-outlet-closing",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
       "topic": "suntec city ceiling collapse",
       "slug": "suntec-city-ceiling-collapse",
       "traffic": 500,
@@ -188,56 +212,32 @@
       ]
     },
     {
-      "topic": "news",
-      "slug": "news",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "flood damage restoration near me",
-      "slug": "flood-damage-restoration-near-me",
+      "topic": "rich reese minnesota twins veteran",
+      "slug": "rich-reese-minnesota-twins-veteran",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "brian schottenheimer message nfc east",
-      "slug": "brian-schottenheimer-message-nfc-east",
+      "topic": "francesca eastwood tribute clint eastwood",
+      "slug": "francesca-eastwood-tribute-clint-eastwood",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "eric schmidt",
-      "slug": "eric-schmidt",
+      "topic": "is drew mestemaker playing in the bowl game",
+      "slug": "is-drew-mestemaker-playing-in-the-bowl-game",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "supreme court reform in the united states",
-      "slug": "supreme-court-reform-in-the-united-states",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "mongolia",
-      "slug": "mongolia",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "western north carolina",
-      "slug": "western-north-carolina",
+      "topic": "today show",
+      "slug": "today-show",
       "traffic": 200,
       "geos": [
         "US"
