@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-29T22:01:41+00:00",
+  "updated": "2026-12-29T23:01:48+00:00",
   "items": [
     {
-      "topic": "oklahoma st vs clemson",
-      "slug": "oklahoma-st-vs-clemson",
-      "traffic": 50000,
+      "topic": "government",
+      "slug": "government",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "billy evans",
+      "slug": "billy-evans",
+      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south africa cricket",
-      "slug": "south-africa-cricket",
-      "traffic": 10000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "everton vs man city",
-      "slug": "everton-vs-man-city",
+      "topic": "hull city vs leeds united f.c. standings",
+      "slug": "hull-city-vs-leeds-united-f-c-standings",
       "traffic": 7000,
       "geos": [
         "SG",
@@ -27,61 +27,60 @@
       ]
     },
     {
-      "topic": "spurs vs brighton",
-      "slug": "spurs-vs-brighton",
-      "traffic": 6000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "hull vs leeds",
-      "slug": "hull-vs-leeds",
-      "traffic": 3000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "tottenham vs brighton & hove albion f.c. standings",
-      "slug": "tottenham-vs-brighton-hove-albion-f-c-standings",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
       "topic": "pl",
       "slug": "pl",
+      "traffic": 2100,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "blake miller",
+      "slug": "blake-miller",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "luke littler",
+      "slug": "luke-littler",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "delhi temperature",
+      "slug": "delhi-temperature",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "un security council cuba strike",
-      "slug": "un-security-council-cuba-strike",
+      "topic": "york city f.c. vs fleetwood town f.c. standings",
+      "slug": "york-city-f-c-vs-fleetwood-town-f-c-standings",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "toronto maple leafs coach",
-      "slug": "toronto-maple-leafs-coach",
+      "topic": "tommy bleyl",
+      "slug": "tommy-bleyl",
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "everton fc contra manchester city",
+      "slug": "everton-fc-contra-manchester-city",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -93,157 +92,158 @@
       ]
     },
     {
-      "topic": "action for aids",
-      "slug": "action-for-aids",
+      "topic": "everton vs man city",
+      "slug": "everton-vs-man-city",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "dhurandhar 2",
-      "slug": "dhurandhar-2",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "quadrantids meteor shower",
-      "slug": "quadrantids-meteor-shower",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "grand unified theory of mathematics",
-      "slug": "grand-unified-theory-of-mathematics",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "south africa vs india",
-      "slug": "south-africa-vs-india",
-      "traffic": 1200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "royal ottawa hospital",
-      "slug": "royal-ottawa-hospital",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cj carr",
-      "slug": "cj-carr",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cyberattack",
-      "slug": "cyberattack",
-      "traffic": 1000,
+      "topic": "spurs vs brighton",
+      "slug": "spurs-vs-brighton",
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
+      "topic": "benfica vs sporting",
+      "slug": "benfica-vs-sporting",
+      "traffic": 600,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "where is the pop tart bowl",
+      "slug": "where-is-the-pop-tart-bowl",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is wemby playing tonight",
+      "slug": "is-wemby-playing-tonight",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "gamecube emulator ai coding backlash",
+      "slug": "gamecube-emulator-ai-coding-backlash",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "diddy",
+      "slug": "diddy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tata safari ev",
+      "slug": "tata-safari-ev",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mcfc",
+      "slug": "mcfc",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "is it going to snow in toronto this year",
+      "slug": "is-it-going-to-snow-in-toronto-this-year",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "classement everton – manchester city",
+      "slug": "classement-everton-manchester-city",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "playstation 5",
+      "slug": "playstation-5",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "google gemini ai",
       "slug": "google-gemini-ai",
-      "traffic": 400,
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "topic": "james maddison",
-      "slug": "james-maddison",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "anton stach",
-      "slug": "anton-stach",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "harbour bridge",
-      "slug": "harbour-bridge",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "laguardia airport",
-      "slug": "laguardia-airport",
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "osu football",
+      "slug": "osu-football",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new taylor sheridan thriller streaming",
-      "slug": "new-taylor-sheridan-thriller-streaming",
+      "topic": "liga portugal",
+      "slug": "liga-portugal",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lakers rumors",
-      "slug": "lakers-rumors",
+      "topic": "southampton vs west ham",
+      "slug": "southampton-vs-west-ham",
       "traffic": 200,
       "geos": [
-        "US"
+        "IN",
+        "MY"
       ]
     },
     {
-      "topic": "dallas cowboys news",
-      "slug": "dallas-cowboys-news",
+      "topic": "bobby george",
+      "slug": "bobby-george",
       "traffic": 200,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "riley green meets elderly fan",
-      "slug": "riley-green-meets-elderly-fan",
+      "topic": "hogmanay",
+      "slug": "hogmanay",
       "traffic": 200,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chicago budget",
-      "slug": "chicago-budget",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fetterman",
-      "slug": "fetterman",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "GB"
       ]
     }
   ]
