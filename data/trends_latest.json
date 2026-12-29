@@ -1,27 +1,19 @@
 {
-  "updated": "2026-12-29T12:01:44+00:00",
+  "updated": "2026-12-29T13:01:50+00:00",
   "items": [
     {
       "topic": "nicole seah",
       "slug": "nicole-seah",
-      "traffic": 10200,
+      "traffic": 10500,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "météo",
-      "slug": "meteo",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "robbie williams denosh bennett tribute",
-      "slug": "robbie-williams-denosh-bennett-tribute",
-      "traffic": 5000,
+      "topic": "melbourne stars vs hobart hurricanes standings",
+      "slug": "melbourne-stars-vs-hobart-hurricanes-standings",
+      "traffic": 10000,
       "geos": [
         "AU"
       ]
@@ -29,25 +21,57 @@
     {
       "topic": "singapore pools data breach",
       "slug": "singapore-pools-data-breach",
-      "traffic": 5000,
+      "traffic": 10000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "ohio lottery",
-      "slug": "ohio-lottery",
+      "topic": "toronto maple leafs jim hiller",
+      "slug": "toronto-maple-leafs-jim-hiller",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "flight",
+      "slug": "flight",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bbl table",
-      "slug": "bbl-table",
+      "topic": "anrich nortje",
+      "slug": "anrich-nortje",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "IN"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "welsh grand national",
+      "slug": "welsh-grand-national",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cuba us military action trump",
+      "slug": "cuba-us-military-action-trump",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -59,67 +83,51 @@
       ]
     },
     {
-      "topic": "ab de villiers",
-      "slug": "ab-de-villiers",
+      "topic": "sthree sakthi kerala lottery results",
+      "slug": "sthree-sakthi-kerala-lottery-results",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "scuderia ferrari",
+      "slug": "scuderia-ferrari",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "retraite",
-      "slug": "retraite",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tva nouvelles",
-      "slug": "tva-nouvelles",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nb power outages",
-      "slug": "nb-power-outages",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "michael hawkins west virginia football",
-      "slug": "michael-hawkins-west-virginia-football",
+      "topic": "nvidia stock forecast 2027",
+      "slug": "nvidia-stock-forecast-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "passport",
-      "slug": "passport",
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bank",
+      "slug": "bank",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "the argus",
-      "slug": "the-argus",
-      "traffic": 500,
+      "topic": "glenn yong 49th handsome 2026",
+      "slug": "glenn-yong-49th-handsome-2026",
+      "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "gate",
-      "slug": "gate",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "SG"
       ]
     },
     {
@@ -131,32 +139,32 @@
       ]
     },
     {
-      "topic": "jamie smith",
-      "slug": "jamie-smith",
+      "topic": "niagara falls rock slide",
+      "slug": "niagara-falls-rock-slide",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "boots sutherland",
+      "slug": "boots-sutherland",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "goldie hawn",
+      "slug": "goldie-hawn",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "suntec city ceiling collapse",
       "slug": "suntec-city-ceiling-collapse",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "glenn yong 49th handsome 2026",
-      "slug": "glenn-yong-49th-handsome-2026",
       "traffic": 500,
       "geos": [
         "SG"
@@ -171,16 +179,24 @@
       ]
     },
     {
-      "topic": "nieve",
-      "slug": "nieve",
+      "topic": "steve gleason",
+      "slug": "steve-gleason",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wmur",
-      "slug": "wmur",
+      "topic": "weather miami",
+      "slug": "weather-miami",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bronco sport carbon monoxide risk",
+      "slug": "bronco-sport-carbon-monoxide-risk",
       "traffic": 200,
       "geos": [
         "US"
@@ -195,48 +211,32 @@
       ]
     },
     {
-      "topic": "tamil nadu vs vidarbha",
-      "slug": "tamil-nadu-vs-vidarbha",
+      "topic": "safwan mazlan",
+      "slug": "safwan-mazlan",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "yogi adityanath",
+      "slug": "yogi-adityanath",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "tim allen",
-      "slug": "tim-allen",
+      "topic": "wayne rooney",
+      "slug": "wayne-rooney",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ibrahima konaté",
-      "slug": "ibrahima-konate",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sony january 2027 ps plus",
-      "slug": "sony-january-2027-ps-plus",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ex rangers forward leaving team",
-      "slug": "ex-rangers-forward-leaving-team",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "rob brydon",
-      "slug": "rob-brydon",
+      "topic": "bomb threat",
+      "slug": "bomb-threat",
       "traffic": 200,
       "geos": [
         "GB"
