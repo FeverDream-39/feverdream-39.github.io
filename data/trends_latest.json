@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-29T17:01:52+00:00",
+  "updated": "2026-12-29T18:01:55+00:00",
   "items": [
     {
       "topic": "south africa vs india",
       "slug": "south-africa-vs-india",
-      "traffic": 202700,
+      "traffic": 501200,
       "geos": [
-        "US",
         "IN",
-        "CA",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "sa-w vs indw",
-      "slug": "sa-w-vs-indw",
-      "traffic": 50000,
+      "topic": "wrexham vs blackburn rovers",
+      "slug": "wrexham-vs-blackburn-rovers",
+      "traffic": 7200,
       "geos": [
-        "IN"
+        "US",
+        "CA",
+        "GB"
       ]
     },
     {
@@ -38,60 +38,43 @@
       ]
     },
     {
-      "topic": "renuka singh",
-      "slug": "renuka-singh",
+      "topic": "virginia vs clemson",
+      "slug": "virginia-vs-clemson",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "shree charani",
+      "slug": "shree-charani",
       "traffic": 5000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "rrb",
-      "slug": "rrb",
-      "traffic": 5000,
+      "topic": "ken anderson",
+      "slug": "ken-anderson",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rachael ray",
+      "slug": "rachael-ray",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "deepti sharma",
+      "slug": "deepti-sharma",
+      "traffic": 2000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "canelo unfinished business rematch",
-      "slug": "canelo-unfinished-business-rematch",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "topic": "fidel castro daughter",
-      "slug": "fidel-castro-daughter",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ncis",
-      "slug": "ncis",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "yellowstone actor dies",
-      "slug": "yellowstone-actor-dies",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sangster international airport",
-      "slug": "sangster-international-airport",
-      "traffic": 2000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -103,8 +86,8 @@
       ]
     },
     {
-      "topic": "ricky morton",
-      "slug": "ricky-morton",
+      "topic": "bowl game schedule",
+      "slug": "bowl-game-schedule",
       "traffic": 1000,
       "geos": [
         "US"
@@ -119,6 +102,22 @@
       ]
     },
     {
+      "topic": "action for aids",
+      "slug": "action-for-aids",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "world blitz chess championship 2026",
+      "slug": "world-blitz-chess-championship-2026",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "indw vs saw",
       "slug": "indw-vs-saw",
       "traffic": 1000,
@@ -127,27 +126,19 @@
       ]
     },
     {
-      "topic": "coronation street spoilers",
-      "slug": "coronation-street-spoilers",
+      "topic": "ftse 250 index",
+      "slug": "ftse-250-index",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cillian murphy",
-      "slug": "cillian-murphy",
-      "traffic": 1000,
+      "topic": "muhamad akmal saleh",
+      "slug": "muhamad-akmal-saleh",
+      "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "playstation plus january 2027 games",
-      "slug": "playstation-plus-january-2027-games",
-      "traffic": 1000,
-      "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -159,40 +150,32 @@
       ]
     },
     {
-      "topic": "bowl game schedule",
-      "slug": "bowl-game-schedule",
+      "topic": "george kittle on kyle shanahan",
+      "slug": "george-kittle-on-kyle-shanahan",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "rachael ray",
-      "slug": "rachael-ray",
+      "topic": "trump administration electricity grid orders",
+      "slug": "trump-administration-electricity-grid-orders",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mike waltz",
-      "slug": "mike-waltz",
+      "topic": "the queen",
+      "slug": "the-queen",
       "traffic": 500,
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "topic": "action for aids",
-      "slug": "action-for-aids",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "ryanair pulling out of oslo",
-      "slug": "ryanair-pulling-out-of-oslo",
+      "topic": "admiral nakhimov sea trials russia",
+      "slug": "admiral-nakhimov-sea-trials-russia",
       "traffic": 500,
       "geos": [
         "GB"
@@ -215,6 +198,23 @@
       ]
     },
     {
+      "topic": "digger",
+      "slug": "digger",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "sherritt international",
+      "slug": "sherritt-international",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
       "topic": "william lacelle",
       "slug": "william-lacelle",
       "traffic": 500,
@@ -223,27 +223,27 @@
       ]
     },
     {
-      "topic": "te waihou blue spring",
-      "slug": "te-waihou-blue-spring",
+      "topic": "emilie kiser",
+      "slug": "emilie-kiser",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "sydney weather",
+      "slug": "sydney-weather",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "goldie hawn",
-      "slug": "goldie-hawn",
+      "topic": "bom",
+      "slug": "bom",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "tamago-en nex outlet closing",
-      "slug": "tamago-en-nex-outlet-closing",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     }
   ]

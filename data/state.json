@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/south-africa-vs-india/",
+    "https://feverdream-39.github.io/ken-anderson/"
+  ],
   "daily": {
-    "2026-12-29": 17
+    "2026-12-29": 19
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
