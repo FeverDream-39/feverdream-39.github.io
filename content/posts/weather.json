@@ -11,11 +11,11 @@
     "winter"
   ],
   "key_points": [
+    "Singapore experiences persistent rain and cooler holiday weather heading into the New Year.",
     "Sunday rain and potential flooding prompt travel warnings in eastern North Carolina.",
     "New Mexico and other regions experience sunny, warm weather and dry conditions through the end of the year.",
     "Japan's Meteorological Agency issues first foreign forecasting licenses to Apple and Microsoft following unauthorized app warnings.",
-    "A sharp pre-holiday cooldown is heading for the Prairies.",
-    "Up to 40 cm of heavy snow is forecast to wallop parts of Alberta."
+    "A sharp pre-holiday cooldown is heading for the Prairies."
   ],
   "body_html": "<p>If you are tracking the latest weather news today, you already know that winter is about to make a dramatic entrance across parts of Canada, bringing a sharp pre-holiday cooldown and heavy snowfall that has everyone talking.</p><h2>Tracking the local weather news and weekend storm</h2><p>Residents across the Prairies are bracing for a major shift in atmospheric conditions as a sharp pre-holiday cooldown arrives. According to updates from the weather network, a significant system is sweeping across the region, bringing wintry hazards just ahead of the holidays. Forecasters warn that up to 40 cm of heavy snow is set to wallop certain areas of Alberta. Meanwhile, specific local forecasts show that snowfall is headed straight for Calgary this weekend, prompting many to check their preferred weather app or local updates before making travel plans.</p><h2>Understanding atmospheric conditions and daily forecasts</h2><p>When people search for weather today or look up conditions for tomorrow, they are examining the short-term state of Earth's atmosphere at a specific place and time. Typically described by temperature, humidity, cloud cover, and overall stability, these day-to-day changes happen in the lowest layer of our atmosphere known as the troposphere. While climate looks at long-term atmospheric averages over extended periods, weather keeps us on our toes with daily shifts in precipitation and temperature. Whether you live in Vancouver, Toronto, Montreal, Edmonton, Ottawa, or Calgary, keeping an eye on your daily report helps you navigate these shifting patterns.</p><h2>Why everyone is searching for weather reports right now</h2><p>Search interest is spiking dramatically because people want to know what weather tomorrow will bring, especially with a major winter wallop on the horizon. Digital queries are surging as residents across the region rush to check up-to-the-minute details. With up to 40 cm of snow predicted for parts of Alberta and a biting pre-holiday cooldown settling in, homeowners and commuters alike are turning to online reports to stay ahead of hazardous travel conditions and plummeting temperatures.</p><h2>What happens next with the approaching storm</h2><p>Details are still emerging regarding the exact accumulation totals as the system progresses. Residents should keep a close eye on incoming forecasts for any warnings or advisories. If you are planning to travel through the Prairies this weekend, expect winter driving conditions and potential delays as the snow settles in.</p><h2>Frequently Asked Questions</h2><ul><li><strong>What is weather today?</strong> Weather is the short-term state of the atmosphere at a specific place and time, characterized by temperature, precipitation, and cloud cover.</li><li><strong>What is weather tomorrow?</strong> Tomorrow's weather will feature a sharp pre-holiday cooldown and heavy snow for parts of the Prairies and Alberta.</li></ul>",
   "secondary_keywords": [
@@ -44,6 +44,21 @@
   ],
   "traffic": 10000,
   "sources": [
+    {
+      "title": "Heading out to celebrate the New Year? Expect a rainy start to 2027",
+      "url": "https://www.straitstimes.com/singapore/heading-out-to-celebrate-the-new-year-expect-a-rainy-start-to-2027",
+      "source": "The Straits Times"
+    },
+    {
+      "title": "Persistent Sunday rain brings cooler weather to Singapore for the year-end holidays",
+      "url": "https://www.zaobao.com.sg/en/news/singapore/persistent-sunday-rain-brings-cooler-weather-singapore-year-end-holidays",
+      "source": "联合早报"
+    },
+    {
+      "title": "Persistent rain on Dec 28 brings cool weather across Singapore, with thundery showers expected until Jan 1",
+      "url": "https://www.asiaone.com/singapore/singapore-weather-till-new-year-day",
+      "source": "AsiaOne.com"
+    },
     {
       "title": "Technical Discussion: Quiet today, then a First Alert Weather Day as wind and rain return",
       "url": "https://www.wfsb.com/2026/12/27/technical-discussion-quiet-tomorrow-then-first-alert-weather-day-wind-rain-return/",
@@ -117,10 +132,14 @@
     "credit_url": "https://en.wikipedia.org/wiki/Weather"
   },
   "published": "2026-12-20T12:01:56+00:00",
-  "modified": "2026-12-28T00:02:55+00:00",
+  "modified": "2026-12-29T00:02:29+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2026-12-29T00:02:29+00:00",
+      "html": "<p>New Year's Eve plans may require an umbrella as damp conditions move into the forecast. Recent reports point to a rainy beginning for 2027.</p><p>Meanwhile, holiday celebrations in Singapore are seeing a cooler shift due to steady weekend rainfall. Meteorological updates indicate that wet weather and occasional thundery showers are likely to persist through the first day of January, bringing a chilly end to the year.</p>"
+    },
     {
       "date": "2026-12-28T00:02:55+00:00",
       "html": "<p>Fresh meteorological updates point to changing conditions across multiple areas as the weekend approaches. While parts of the country prepare for calm conditions before wind and rain make a comeback, other regions face the threat of rising water. Specifically, eastern North Carolina is under a potential flooding alert for Sunday, prompting safety warnings for anyone on the roads.</p><p>At the same time, a separate rainy forecast is locked in for Sunday, December 27th, bringing wet weather to additional communities. Travelers navigating these systems are urged to exercise caution while details are still emerging.</p>"

@@ -1,44 +1,43 @@
 {
-  "updated": "2026-12-28T23:01:47+00:00",
+  "updated": "2026-12-29T00:01:47+00:00",
   "items": [
     {
-      "topic": "julián quiñones' wife",
-      "slug": "julian-quinones-wife",
+      "topic": "pelicans vs raptors",
+      "slug": "pelicans-vs-raptors",
+      "traffic": 7000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "when is super bowl 2027",
+      "slug": "when-is-super-bowl-2027",
       "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the onion",
-      "slug": "the-onion",
-      "traffic": 2000,
+      "topic": "retirement",
+      "slug": "retirement",
+      "traffic": 2500,
       "geos": [
-        "US"
+        "US",
+        "SG"
       ]
     },
     {
-      "topic": "menteri",
-      "slug": "menteri",
+      "topic": "weather",
+      "slug": "weather",
       "traffic": 5000,
       "geos": [
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "porto vs nacional",
-      "slug": "porto-vs-nacional",
-      "traffic": 1300,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "snooker",
-      "slug": "snooker",
+      "topic": "darts results today",
+      "slug": "darts-results-today",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -53,19 +52,35 @@
       ]
     },
     {
-      "topic": "canadian blood services",
-      "slug": "canadian-blood-services",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "world juniors",
-      "slug": "world-juniors",
+      "topic": "grand theft auto",
+      "slug": "grand-theft-auto",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "2027 haircut trends",
+      "slug": "2027-haircut-trends",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malayalam",
+      "slug": "malayalam",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ana gabriela",
+      "slug": "ana-gabriela",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -77,65 +92,40 @@
       ]
     },
     {
-      "topic": "andy lau saves jj lin",
-      "slug": "andy-lau-saves-jj-lin",
-      "traffic": 1000,
+      "topic": "menteri",
+      "slug": "menteri",
+      "traffic": 2000,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "canada game",
-      "slug": "canada-game",
+      "topic": "beckett hamilton",
+      "slug": "beckett-hamilton",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pologne",
-      "slug": "pologne",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kit harington",
-      "slug": "kit-harington",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nocturne sydney sweeney hbo max",
-      "slug": "nocturne-sydney-sweeney-hbo-max",
+      "topic": "lions injury report",
+      "slug": "lions-injury-report",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "old dominion basketball",
-      "slug": "old-dominion-basketball",
+      "topic": "wcco on-air staff exits",
+      "slug": "wcco-on-air-staff-exits",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "clemson football",
-      "slug": "clemson-football",
+      "topic": "eagles coach leaves late season",
+      "slug": "eagles-coach-leaves-late-season",
       "traffic": 500,
       "geos": [
         "US"
@@ -150,14 +140,6 @@
       ]
     },
     {
-      "topic": "standard chartered online banking",
-      "slug": "standard-chartered-online-banking",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "parkinson",
       "slug": "parkinson",
       "traffic": 500,
@@ -166,19 +148,53 @@
       ]
     },
     {
-      "topic": "usa vs slovakia",
-      "slug": "usa-vs-slovakia",
+      "topic": "porto vs nacional",
+      "slug": "porto-vs-nacional",
+      "traffic": 600,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "vancouver airport us customs refusal",
+      "slug": "vancouver-airport-us-customs-refusal",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "boots southerland",
-      "slug": "boots-southerland",
+      "topic": "lightning vs hurricanes",
+      "slug": "lightning-vs-hurricanes",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "maddox schultz",
+      "slug": "maddox-schultz",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "zac brown",
+      "slug": "zac-brown",
       "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "virgil van dijk",
+      "slug": "virgil-van-dijk",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -190,59 +206,44 @@
       ]
     },
     {
-      "topic": "what is the onion",
-      "slug": "what-is-the-onion",
+      "topic": "knicks pelicans trade talks",
+      "slug": "knicks-pelicans-trade-talks",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "manny diaz",
-      "slug": "manny-diaz",
+      "topic": "riley burruss",
+      "slug": "riley-burruss",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mason west",
-      "slug": "mason-west",
-      "traffic": 200,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael c hall dexter update",
-      "slug": "michael-c-hall-dexter-update",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "penang testing server breach",
-      "slug": "penang-testing-server-breach",
-      "traffic": 500,
-      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "weather bareilly",
-      "slug": "weather-bareilly",
+      "topic": "stephen bunting",
+      "slug": "stephen-bunting",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "mammootty",
-      "slug": "mammootty",
+      "topic": "fabian rieder",
+      "slug": "fabian-rieder",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     }
   ]
