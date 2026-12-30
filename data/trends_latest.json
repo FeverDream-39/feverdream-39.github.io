@@ -1,87 +1,137 @@
 {
-  "updated": "2026-12-30T04:02:02+00:00",
+  "updated": "2026-12-30T05:01:44+00:00",
   "items": [
     {
-      "topic": "grizzlies vs spurs",
-      "slug": "grizzlies-vs-spurs",
-      "traffic": 2200,
+      "topic": "world darts championship darts results",
+      "slug": "world-darts-championship-darts-results",
+      "traffic": 100000,
       "geos": [
-        "GB",
-        "SG"
+        "GB"
       ]
     },
     {
-      "topic": "lakers vs rockets",
-      "slug": "lakers-vs-rockets",
-      "traffic": 1600,
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
+      "traffic": 23500,
       "geos": [
+        "IN",
+        "CA",
         "AU",
-        "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "aus vs nz live",
-      "slug": "aus-vs-nz-live",
+      "topic": "leafs",
+      "slug": "leafs",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "josh hazlewood",
+      "slug": "josh-hazlewood",
+      "traffic": 2500,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "california storms flooding",
+      "slug": "california-storms-flooding",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "yes bank share price",
+      "slug": "yes-bank-share-price",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 1200,
+      "topic": "cupid share price",
+      "slug": "cupid-share-price",
+      "traffic": 2000,
       "geos": [
-        "CA",
-        "AU",
+        "IN"
+      ]
+    },
+    {
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 2000,
+      "geos": [
         "GB"
       ]
     },
     {
-      "topic": "haaland",
-      "slug": "haaland",
-      "traffic": 1000,
+      "topic": "lakers vs rockets",
+      "slug": "lakers-vs-rockets",
+      "traffic": 1500,
       "geos": [
-        "US"
+        "GB",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "san francisco weather",
-      "slug": "san-francisco-weather",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "samford vs alabama",
-      "slug": "samford-vs-alabama",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tim hardaway jr",
-      "slug": "tim-hardaway-jr",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "marvel avengers doomsday",
-      "slug": "marvel-avengers-doomsday",
-      "traffic": 1000,
+      "topic": "fighter jets collide",
+      "slug": "fighter-jets-collide",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
+      "topic": "property",
+      "slug": "property",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "devon conway",
+      "slug": "devon-conway",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "mavericks vs heat",
       "slug": "mavericks-vs-heat",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "paula bennett",
+      "slug": "paula-bennett",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "wayne gretzky",
+      "slug": "wayne-gretzky",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
       "traffic": 500,
       "geos": [
         "GB",
@@ -90,100 +140,16 @@
       ]
     },
     {
-      "topic": "carter bryant",
-      "slug": "carter-bryant",
+      "topic": "sagar defence share price",
+      "slug": "sagar-defence-share-price",
       "traffic": 500,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "makhi hughes",
-      "slug": "makhi-hughes",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jared mccain",
-      "slug": "jared-mccain",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dave ramsey",
-      "slug": "dave-ramsey",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "SG"
-      ]
-    },
-    {
-      "topic": "kailum graves",
-      "slug": "kailum-graves",
-      "traffic": 700,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "alexandr wang",
-      "slug": "alexandr-wang",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sindiket",
-      "slug": "sindiket",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "savings",
-      "slug": "savings",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "avengers doomsday ending",
-      "slug": "avengers-doomsday-ending",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nathan smith",
-      "slug": "nathan-smith",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "trail blazers vs nets",
-      "slug": "trail-blazers-vs-nets",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "sports",
-      "slug": "sports",
+      "topic": "scott boland",
+      "slug": "scott-boland",
       "traffic": 500,
       "geos": [
         "AU"
@@ -199,60 +165,92 @@
       ]
     },
     {
-      "topic": "seth rogen",
-      "slug": "seth-rogen",
+      "topic": "travel",
+      "slug": "travel",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jebtsundamba khutuktu",
+      "slug": "jebtsundamba-khutuktu",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "brad keselowski",
+      "slug": "brad-keselowski",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ralph fiennes",
-      "slug": "ralph-fiennes",
+      "topic": "zach lavine",
+      "slug": "zach-lavine",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vanderbilt basketball",
-      "slug": "vanderbilt-basketball",
+      "topic": "fred vanvleet",
+      "slug": "fred-vanvleet",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "zambry pledge after cabinet departure",
-      "slug": "zambry-pledge-after-cabinet-departure",
+      "topic": "darius acuff jr.",
+      "slug": "darius-acuff-jr",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "san jose weather",
+      "slug": "san-jose-weather",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "burt reynolds",
+      "slug": "burt-reynolds",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "diogenes vinicius",
+      "slug": "diogenes-vinicius",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "sengun",
+      "slug": "sengun",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "simpanan",
+      "slug": "simpanan",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "mumbai",
-      "slug": "mumbai",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "pacers vs clippers",
-      "slug": "pacers-vs-clippers",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
