@@ -1,42 +1,10 @@
 {
-  "updated": "2026-12-30T14:01:45+00:00",
+  "updated": "2026-12-30T15:01:47+00:00",
   "items": [
-    {
-      "topic": "cam crabtree darts",
-      "slug": "cam-crabtree-darts",
-      "traffic": 100000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "90 million lottery winner canada",
-      "slug": "90-million-lottery-winner-canada",
-      "traffic": 50000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "west bromwich albion f.c.",
-      "slug": "west-bromwich-albion-f-c",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "oliver skipp",
-      "slug": "oliver-skipp",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 10000,
+      "traffic": 20000,
       "geos": [
         "AU"
       ]
@@ -50,32 +18,64 @@
       ]
     },
     {
-      "topic": "rob gronkowski",
-      "slug": "rob-gronkowski",
-      "traffic": 5000,
+      "topic": "denosh bennett",
+      "slug": "denosh-bennett",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "cam crabtree",
-      "slug": "cam-crabtree",
-      "traffic": 5000,
+      "topic": "estados unidos",
+      "slug": "estados-unidos",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fast ds extension",
+      "slug": "fast-ds-extension",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gucci owner",
+      "slug": "gucci-owner",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "malaysia",
-      "slug": "malaysia",
-      "traffic": 5000,
+      "topic": "the chase death bambi",
+      "slug": "the-chase-death-bambi",
+      "traffic": 2000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "kelce swift first married christmas",
-      "slug": "kelce-swift-first-married-christmas",
+      "topic": "gilding darts",
+      "slug": "gilding-darts",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "free games playstation plus january 2027",
+      "slug": "free-games-playstation-plus-january-2027",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "crwd stock",
+      "slug": "crwd-stock",
       "traffic": 1000,
       "geos": [
         "US"
@@ -106,6 +106,30 @@
       ]
     },
     {
+      "topic": "fraud",
+      "slug": "fraud",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "andrew gilding",
+      "slug": "andrew-gilding",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kuching city f.c. lwn penang f.c.",
+      "slug": "kuching-city-f-c-lwn-penang-f-c",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "corey rocchiccioli",
       "slug": "corey-rocchiccioli",
       "traffic": 1000,
@@ -114,19 +138,27 @@
       ]
     },
     {
-      "topic": "rose bowl weather forecast",
-      "slug": "rose-bowl-weather-forecast",
+      "topic": "andy kim",
+      "slug": "andy-kim",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pro bowl 2027",
-      "slug": "pro-bowl-2027",
-      "traffic": 500,
+      "topic": "donation box theft sticky rod",
+      "slug": "donation-box-theft-sticky-rod",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
+      ]
+    },
+    {
+      "topic": "zambry abdul kadir",
+      "slug": "zambry-abdul-kadir",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -138,43 +170,27 @@
       ]
     },
     {
-      "topic": "madras high court",
-      "slug": "madras-high-court",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "harry potter hbo series",
-      "slug": "harry-potter-hbo-series",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rabby nzingoula",
-      "slug": "rabby-nzingoula",
+      "topic": "amad diallo",
+      "slug": "amad-diallo",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "united",
-      "slug": "united",
+      "topic": "martin schindler",
+      "slug": "martin-schindler",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "femme",
-      "slug": "femme",
-      "traffic": 500,
+      "topic": "zarina zainuddin",
+      "slug": "zarina-zainuddin",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -186,59 +202,43 @@
       ]
     },
     {
-      "topic": "donation box theft sticky rod",
-      "slug": "donation-box-theft-sticky-rod",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "zambry abdul kadir",
-      "slug": "zambry-abdul-kadir",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "secretary of state",
-      "slug": "secretary-of-state",
+      "topic": "meghan markle",
+      "slug": "meghan-markle",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "today show",
-      "slug": "today-show",
+      "topic": "apple tv sci-fi series axed",
+      "slug": "apple-tv-sci-fi-series-axed",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gma",
-      "slug": "gma",
+      "topic": "panw stock",
+      "slug": "panw-stock",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "trump promenade construction plan review",
-      "slug": "trump-promenade-construction-plan-review",
+      "topic": "líder espiritual",
+      "slug": "lider-espiritual",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pencen",
-      "slug": "pencen",
-      "traffic": 500,
+      "topic": "heyward reacts steelers culture talk",
+      "slug": "heyward-reacts-steelers-culture-talk",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     }
   ]
