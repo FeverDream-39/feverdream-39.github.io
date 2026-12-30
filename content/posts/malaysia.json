@@ -11,6 +11,7 @@
     "border updates"
   ],
   "key_points": [
+    "Bursa Malaysia extends winning streak and closes higher on December 30, 2026.",
     "Foreigners must use the MyNIISe app for biometric digital IDs starting January 1.",
     "Singapore passport holders are required to submit a Malaysia Digital Arrival Card.",
     "A broader rollout via MyNIISe 2.0 is slated to require arrival cards for all foreign travellers by January 1, 2027.",
@@ -34,6 +35,21 @@
   ],
   "traffic": 10000,
   "sources": [
+    {
+      "title": "Bursa Malaysia extends winning streak for sixth day, closes at intraday high",
+      "url": "https://www.thestar.com.my/business/2026/12/30/bursa-malaysia-extends-winning-streak-for-sixth-day-closes-at-intraday-high",
+      "source": "The Star"
+    },
+    {
+      "title": "FBM KLCI edges up 0.41% to 1,582.98 on Dec 30, 2026",
+      "url": "https://theedgemalaysia.com/node/831489",
+      "source": "The Edge Malaysia"
+    },
+    {
+      "title": "Bursa Malaysia's key index turns higher at midday on mild buying interest",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1609086/bursa-malaysias-key-index-turns-higher-midday-mild-buying",
+      "source": "NST Online"
+    },
     {
       "title": "Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1",
       "url": "https://www.channelnewsasia.com/asia/malaysia-issue-biometric-digital-id-foreigners-immigration-app-6736871",
@@ -62,8 +78,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Malaysia"
   },
   "published": "2026-12-25T18:02:11+00:00",
-  "modified": "2026-12-25T18:02:11+00:00",
+  "modified": "2026-12-30T13:05:15+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-30T13:05:15+00:00",
+      "html": "<p>Financial markets in the country have shown positive movement ahead of the new year. Bursa Malaysia extended its winning streak for a sixth consecutive day, closing at its intraday high. On December 30, 2026, the FBM KLCI index edged up 0.41 percent to finish at 1,582.98. Market activity picked up further as the key index turned higher during the midday session, driven by mild buying interest among investors.</p>"
+    }
+  ]
 }
