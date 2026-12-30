@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-30T19:01:42+00:00",
+  "updated": "2026-12-30T20:01:44+00:00",
   "items": [
     {
-      "topic": "new year's eve",
-      "slug": "new-year-s-eve",
-      "traffic": 45000,
+      "topic": "ipswich town vs chelsea",
+      "slug": "ipswich-town-vs-chelsea",
+      "traffic": 16700,
       "geos": [
+        "US",
         "IN",
+        "CA",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "aston villa vs liverpool",
+      "slug": "aston-villa-vs-liverpool",
+      "traffic": 11500,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
         "AU",
         "SG",
         "MY"
@@ -15,173 +29,159 @@
     {
       "topic": "fulham vs arsenal",
       "slug": "fulham-vs-arsenal",
-      "traffic": 19700,
+      "traffic": 12500,
       "geos": [
-        "US",
         "IN",
-        "CA",
-        "AU",
-        "GB",
+        "SG",
         "MY"
       ]
     },
     {
       "topic": "man utd vs sunderland",
       "slug": "man-utd-vs-sunderland",
-      "traffic": 15000,
+      "traffic": 12000,
       "geos": [
-        "US",
-        "IN",
-        "CA",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "newcastle vs nottm forest",
-      "slug": "newcastle-vs-nottm-forest",
-      "traffic": 5900,
+      "topic": "marcus rashford",
+      "slug": "marcus-rashford",
+      "traffic": 2800,
       "geos": [
         "US",
         "IN",
-        "CA",
-        "GB"
+        "GB",
+        "MY"
       ]
     },
     {
-      "topic": "coventry vs brentford",
-      "slug": "coventry-vs-brentford",
-      "traffic": 2400,
-      "geos": [
-        "US",
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "nhg health",
-      "slug": "nhg-health",
+      "topic": "epl",
+      "slug": "epl",
       "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "palace vs bournemouth",
-      "slug": "palace-vs-bournemouth",
-      "traffic": 1400,
-      "geos": [
-        "US",
-        "IN",
-        "GB"
-      ]
-    },
-    {
-      "topic": "mas flight power bank rules",
-      "slug": "mas-flight-power-bank-rules",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "ginny weasley",
-      "slug": "ginny-weasley",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cuba north korea",
-      "slug": "cuba-north-korea",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 1400,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "donald trump shield of the americas",
-      "slug": "donald-trump-shield-of-the-americas",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "diogenes santos",
-      "slug": "diogenes-santos",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "chattanooga basketball",
-      "slug": "chattanooga-basketball",
-      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "donation box theft sticky rod",
-      "slug": "donation-box-theft-sticky-rod",
-      "traffic": 1000,
+      "topic": "pl",
+      "slug": "pl",
+      "traffic": 3200,
+      "geos": [
+        "IN",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "newcastle vs nottm forest",
+      "slug": "newcastle-vs-nottm-forest",
+      "traffic": 3200,
+      "geos": [
+        "IN",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "2028 honda crv",
+      "slug": "2028-honda-crv",
+      "traffic": 2500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "new year's eve",
+      "slug": "new-year-s-eve",
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "zambry abdul kadir",
-      "slug": "zambry-abdul-kadir",
-      "traffic": 1000,
+      "topic": "premier league schedule",
+      "slug": "premier-league-schedule",
+      "traffic": 2000,
       "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "premier league",
+      "slug": "premier-league",
+      "traffic": 2200,
+      "geos": [
+        "CA",
         "SG"
       ]
     },
     {
-      "topic": "myles lewis-skelly",
-      "slug": "myles-lewis-skelly",
+      "topic": "beach",
+      "slug": "beach",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "man u",
+      "slug": "man-u",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fubo",
+      "slug": "fubo",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kilmarnock vs falkirk",
+      "slug": "kilmarnock-vs-falkirk",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "katie price",
-      "slug": "katie-price",
+      "topic": "united game",
+      "slug": "united-game",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "miguel díaz-canel",
-      "slug": "miguel-diaz-canel",
+      "topic": "elizabeth holmes",
+      "slug": "elizabeth-holmes",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "earth's magnetic field",
-      "slug": "earth-s-magnetic-field",
-      "traffic": 500,
+      "topic": "coventry vs brentford",
+      "slug": "coventry-vs-brentford",
+      "traffic": 400,
       "geos": [
-        "CA"
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "palace vs bournemouth",
+      "slug": "palace-vs-bournemouth",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "MY"
       ]
     },
     {
@@ -193,73 +193,72 @@
       ]
     },
     {
-      "topic": "diogenes",
-      "slug": "diogenes",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "the town",
-      "slug": "the-town",
+      "topic": "guantánamo",
+      "slug": "guantanamo",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "playoffs",
-      "slug": "playoffs",
+      "topic": "transfer portal 2027",
+      "slug": "transfer-portal-2027",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "lacey evans",
-      "slug": "lacey-evans",
+      "topic": "jonah jackson",
+      "slug": "jonah-jackson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alex golesh",
-      "slug": "alex-golesh",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "novak djokovic",
-      "slug": "novak-djokovic",
+      "topic": "fed minutes today",
+      "slug": "fed-minutes-today",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "viral video",
-      "slug": "viral-video",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "rupert grint",
-      "slug": "rupert-grint",
+      "topic": "calvin bassey",
+      "slug": "calvin-bassey",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ashley young",
-      "slug": "ashley-young",
+      "topic": "manu",
+      "slug": "manu",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "celtic game",
+      "slug": "celtic-game",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "man u game",
+      "slug": "man-u-game",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "newcastle fixtures",
+      "slug": "newcastle-fixtures",
       "traffic": 200,
       "geos": [
         "GB"
