@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-30T08:01:43+00:00",
+  "updated": "2026-12-30T09:02:05+00:00",
   "items": [
+    {
+      "topic": "littler dekker world darts championship",
+      "slug": "littler-dekker-world-darts-championship",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
+      "traffic": 10000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "lebron james",
+      "slug": "lebron-james",
+      "traffic": 5100,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
     {
       "topic": "wendy's",
       "slug": "wendy-s",
@@ -10,72 +35,48 @@
       ]
     },
     {
-      "topic": "nse sagar defence engineering",
-      "slug": "nse-sagar-defence-engineering",
+      "topic": "princess kate parenting christmas outing",
+      "slug": "princess-kate-parenting-christmas-outing",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "lebron james",
-      "slug": "lebron-james",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "patanjali share price",
-      "slug": "patanjali-share-price",
+      "topic": "shah rukh khan king box office",
+      "slug": "shah-rukh-khan-king-box-office",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "donnie walsh",
-      "slug": "donnie-walsh",
+      "topic": "martin lewis",
+      "slug": "martin-lewis",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "proton",
-      "slug": "proton",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bullets vs 36ers",
-      "slug": "bullets-vs-36ers",
+      "topic": "malcolm greenslade death",
+      "slug": "malcolm-greenslade-death",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jess wilson",
-      "slug": "jess-wilson",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "tax",
-      "slug": "tax",
+      "topic": "ashton turner",
+      "slug": "ashton-turner",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "nba scores",
-      "slug": "nba-scores",
+      "topic": "the chase death",
+      "slug": "the-chase-death",
       "traffic": 500,
       "geos": [
         "GB"
@@ -90,37 +91,93 @@
       ]
     },
     {
-      "topic": "thu vs sco",
-      "slug": "thu-vs-sco",
+      "topic": "north korea",
+      "slug": "north-korea",
       "traffic": 400,
       "geos": [
-        "IN",
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "emirates",
-      "slug": "emirates",
-      "traffic": 400,
+      "topic": "philly",
+      "slug": "philly",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "malin akerman",
-      "slug": "malin-akerman",
+      "topic": "aaron taylor johnson",
+      "slug": "aaron-taylor-johnson",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "brisbane roar vs perth glory",
+      "slug": "brisbane-roar-vs-perth-glory",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "bribery",
+      "slug": "bribery",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "bomb disposal",
+      "slug": "bomb-disposal",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "miles teller",
+      "slug": "miles-teller",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "smud power outage",
-      "slug": "smud-power-outage",
+      "topic": "stable ronaldo",
+      "slug": "stable-ronaldo",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "dr akmal saleh flag mistake",
+      "slug": "dr-akmal-saleh-flag-mistake",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "zambry thanks anwar zahid",
+      "slug": "zambry-thanks-anwar-zahid",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "mohd razlan rafii",
+      "slug": "mohd-razlan-rafii",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -140,107 +197,51 @@
       ]
     },
     {
-      "topic": "why market is down today",
-      "slug": "why-market-is-down-today",
+      "topic": "jumanji",
+      "slug": "jumanji",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jio finance share",
-      "slug": "jio-finance-share",
+      "topic": "bandhan bank",
+      "slug": "bandhan-bank",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "philly",
-      "slug": "philly",
+      "topic": "lok sabha 8th cpc pension",
+      "slug": "lok-sabha-8th-cpc-pension",
       "traffic": 200,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "jonathan massaquoi",
-      "slug": "jonathan-massaquoi",
+      "topic": "ivana",
+      "slug": "ivana",
       "traffic": 200,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "dominick barlow",
-      "slug": "dominick-barlow",
+      "topic": "mongolian buddhist leader",
+      "slug": "mongolian-buddhist-leader",
       "traffic": 200,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "north korea",
-      "slug": "north-korea",
+      "topic": "ukhsa cold weather alert",
+      "slug": "ukhsa-cold-weather-alert",
       "traffic": 200,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "dave ramsey",
-      "slug": "dave-ramsey",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "phoebe litchfield",
-      "slug": "phoebe-litchfield",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "premiair racing",
-      "slug": "premiair-racing",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "general dynamics f-16 fighting falcon",
-      "slug": "general-dynamics-f-16-fighting-falcon",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "miles teller",
-      "slug": "miles-teller",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stable ronaldo",
-      "slug": "stable-ronaldo",
-      "traffic": 100,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vin diesel",
-      "slug": "vin-diesel",
-      "traffic": 100,
-      "geos": [
-        "US"
+        "GB"
       ]
     }
   ]
