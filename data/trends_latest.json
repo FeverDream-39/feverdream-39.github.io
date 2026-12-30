@@ -1,59 +1,62 @@
 {
-  "updated": "2026-12-30T18:01:53+00:00",
+  "updated": "2026-12-30T19:01:42+00:00",
   "items": [
-    {
-      "topic": "india vs south africa",
-      "slug": "india-vs-south-africa",
-      "traffic": 503300,
-      "geos": [
-        "IN",
-        "AU",
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 32000,
+      "traffic": 45000,
       "geos": [
+        "IN",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "australian road rule changes",
-      "slug": "australian-road-rule-changes",
-      "traffic": 10000,
+      "topic": "fulham vs arsenal",
+      "slug": "fulham-vs-arsenal",
+      "traffic": 19700,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
-      "traffic": 10000,
-      "geos": [
-        "SG"
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "GB",
+        "MY"
       ]
     },
     {
       "topic": "man utd vs sunderland",
       "slug": "man-utd-vs-sunderland",
-      "traffic": 5000,
+      "traffic": 15000,
       "geos": [
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "newcastle vs nottm forest",
+      "slug": "newcastle-vs-nottm-forest",
+      "traffic": 5900,
+      "geos": [
+        "US",
+        "IN",
+        "CA",
         "GB"
       ]
     },
     {
-      "topic": "donald trump shield of the americas",
-      "slug": "donald-trump-shield-of-the-americas",
-      "traffic": 2500,
+      "topic": "coventry vs brentford",
+      "slug": "coventry-vs-brentford",
+      "traffic": 2400,
       "geos": [
         "US",
-        "CA"
+        "IN",
+        "GB"
       ]
     },
     {
@@ -65,60 +68,72 @@
       ]
     },
     {
-      "topic": "toledo vs michigan",
-      "slug": "toledo-vs-michigan",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "briggs cherry",
-      "slug": "briggs-cherry",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lily rose depp",
-      "slug": "lily-rose-depp",
-      "traffic": 1200,
+      "topic": "palace vs bournemouth",
+      "slug": "palace-vs-bournemouth",
+      "traffic": 1400,
       "geos": [
         "US",
+        "IN",
         "GB"
       ]
     },
     {
-      "topic": "deepti sharma",
-      "slug": "deepti-sharma",
+      "topic": "mas flight power bank rules",
+      "slug": "mas-flight-power-bank-rules",
+      "traffic": 5000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "ginny weasley",
+      "slug": "ginny-weasley",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "larry johnson ohio state",
-      "slug": "larry-johnson-ohio-state",
-      "traffic": 1000,
+      "topic": "cuba north korea",
+      "slug": "cuba-north-korea",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "kate middleton ring stack change",
-      "slug": "kate-middleton-ring-stack-change",
-      "traffic": 1000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 1400,
       "geos": [
-        "US"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "rockstar games gta vi",
-      "slug": "rockstar-games-gta-vi",
+      "topic": "donald trump shield of the americas",
+      "slug": "donald-trump-shield-of-the-americas",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "diogenes santos",
+      "slug": "diogenes-santos",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "chattanooga basketball",
+      "slug": "chattanooga-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -138,52 +153,35 @@
       ]
     },
     {
-      "topic": "ahmad zahid hamidi",
-      "slug": "ahmad-zahid-hamidi",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "bethlehem kudumba unit",
-      "slug": "bethlehem-kudumba-unit",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "diogenes vinicius",
-      "slug": "diogenes-vinicius",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jennifer grey",
-      "slug": "jennifer-grey",
+      "topic": "myles lewis-skelly",
+      "slug": "myles-lewis-skelly",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "six kings slam",
-      "slug": "six-kings-slam",
+      "topic": "katie price",
+      "slug": "katie-price",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "diogenes santos",
-      "slug": "diogenes-santos",
-      "traffic": 400,
+      "topic": "miguel díaz-canel",
+      "slug": "miguel-diaz-canel",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "CA"
+      ]
+    },
+    {
+      "topic": "earth's magnetic field",
+      "slug": "earth-s-magnetic-field",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -195,59 +193,76 @@
       ]
     },
     {
-      "topic": "eagles jalen hurts offseason future",
-      "slug": "eagles-jalen-hurts-offseason-future",
+      "topic": "diogenes",
+      "slug": "diogenes",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "the town",
+      "slug": "the-town",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dune 3 official release news",
-      "slug": "dune-3-official-release-news",
+      "topic": "playoffs",
+      "slug": "playoffs",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "carlos alcaraz",
-      "slug": "carlos-alcaraz",
+      "topic": "lacey evans",
+      "slug": "lacey-evans",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "sheryl lee ralph",
-      "slug": "sheryl-lee-ralph",
+      "topic": "alex golesh",
+      "slug": "alex-golesh",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mas flight power bank rules",
-      "slug": "mas-flight-power-bank-rules",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "project hail mary",
-      "slug": "project-hail-mary",
+      "topic": "novak djokovic",
+      "slug": "novak-djokovic",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "who",
-      "slug": "who",
+      "topic": "viral video",
+      "slug": "viral-video",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "rupert grint",
+      "slug": "rupert-grint",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ashley young",
+      "slug": "ashley-young",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
