@@ -1,118 +1,91 @@
 {
-  "updated": "2026-12-30T01:01:44+00:00",
+  "updated": "2026-12-30T02:02:09+00:00",
   "items": [
     {
-      "topic": "steve smith",
-      "slug": "steve-smith",
-      "traffic": 55000,
+      "topic": "pat cummins",
+      "slug": "pat-cummins",
+      "traffic": 50000,
       "geos": [
-        "IN",
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "australia vs new zealand",
-      "slug": "australia-vs-new-zealand",
-      "traffic": 21500,
+      "topic": "deportación",
+      "slug": "deportacion",
+      "traffic": 10000,
       "geos": [
-        "AU",
-        "SG",
-        "MY"
+        "US"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trump administration cuba attacks",
+      "slug": "trump-administration-cuba-attacks",
+      "traffic": 5000,
+      "geos": [
+        "CA"
       ]
     },
     {
       "topic": "everton vs man city standings",
       "slug": "everton-vs-man-city-standings",
-      "traffic": 25000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "brooklyn pawffice dog found",
-      "slug": "brooklyn-pawffice-dog-found",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "star wars: knights of the old republic remake",
-      "slug": "star-wars-knights-of-the-old-republic-remake",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hull city vs leeds united f.c. standings",
-      "slug": "hull-city-vs-leeds-united-f-c-standings",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "manny malhotra",
-      "slug": "manny-malhotra",
-      "traffic": 1000,
+      "topic": "kyrie irving",
+      "slug": "kyrie-irving",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "SG"
+      ]
+    },
+    {
+      "topic": "vancouver canucks",
+      "slug": "vancouver-canucks",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "canadien de montreal",
-      "slug": "canadien-de-montreal",
+      "topic": "woolworths cyber attack",
+      "slug": "woolworths-cyber-attack",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "south dakota vs iowa",
+      "slug": "south-dakota-vs-iowa",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ricky morton",
-      "slug": "ricky-morton",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "seth doege",
-      "slug": "seth-doege",
-      "traffic": 500,
-      "geos": [
         "US"
       ]
     },
     {
-      "topic": "iowa state basketball",
-      "slug": "iowa-state-basketball",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "college bowl games",
-      "slug": "college-bowl-games",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "joanna gaines family christmas celebration",
-      "slug": "joanna-gaines-family-christmas-celebration",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anthony davis",
-      "slug": "anthony-davis",
-      "traffic": 700,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 1500,
       "geos": [
         "SG",
         "MY"
@@ -121,9 +94,41 @@
     {
       "topic": "rhys ifans laura linney",
       "slug": "rhys-ifans-laura-linney",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "katy perry justin trudeau",
+      "slug": "katy-perry-justin-trudeau",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "beach",
+      "slug": "beach",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cooper flagg girlfriend",
+      "slug": "cooper-flagg-girlfriend",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vehicle",
+      "slug": "vehicle",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -135,115 +140,108 @@
       ]
     },
     {
-      "topic": "grizzlies vs spurs",
-      "slug": "grizzlies-vs-spurs",
+      "topic": "pacers vs clippers",
+      "slug": "pacers-vs-clippers",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "zendaya",
+      "slug": "zendaya",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cole caufield",
+      "slug": "cole-caufield",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "anne, princess royal",
+      "slug": "anne-princess-royal",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "transport industry",
-      "slug": "transport-industry",
+      "topic": "lottery",
+      "slug": "lottery",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "marketwatch",
-      "slug": "marketwatch",
+      "topic": "bobby kerr",
+      "slug": "bobby-kerr",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "morgan state vs auburn",
+      "slug": "morgan-state-vs-auburn",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "illinois basketball game",
-      "slug": "illinois-basketball-game",
+      "topic": "winter classic 2027",
+      "slug": "winter-classic-2027",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "desmond bane",
-      "slug": "desmond-bane",
+      "topic": "carole radziwill",
+      "slug": "carole-radziwill",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tyler austin",
-      "slug": "tyler-austin",
+      "topic": "goliath on netflix",
+      "slug": "goliath-on-netflix",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "klasemen everton vs man city",
-      "slug": "klasemen-everton-vs-man-city",
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "dustin hoffman",
-      "slug": "dustin-hoffman",
+      "topic": "weather rajkot",
+      "slug": "weather-rajkot",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "grizzlies vs spurs",
+      "slug": "grizzlies-vs-spurs",
       "traffic": 200,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "hornets vs magic",
-      "slug": "hornets-vs-magic",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chris rokos",
-      "slug": "chris-rokos",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "heat vs mavericks",
-      "slug": "heat-vs-mavericks",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "marc denis",
-      "slug": "marc-denis",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "pedestrian",
-      "slug": "pedestrian",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kia",
-      "slug": "kia",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]

@@ -11,6 +11,7 @@
     "sports news"
   ],
   "key_points": [
+    "Smith and New Zealand command attention as cricket coverage moves past the Perth stalemate to ongoing series action.",
     "Pat Cummins held firm alongside Carey as the Perth Test concluded in a stalemate.",
     "Australia and New Zealand both emerged from the Perth encounter bruised but unbeaten.",
     "Batting jitters are becoming a talking point following skittish moments on the pitch.",
@@ -34,6 +35,21 @@
   ],
   "traffic": 10000,
   "sources": [
+    {
+      "title": "Australia v New Zealand: third men’s Test, day five – live",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Smith weathers Kiwi heat to hold key to Aussie Test fortunes",
+      "url": "https://www.cricket.com.au/news/4628897/match-report-day-four-australia-v-new-zealand-test-series-mcg-stats-highlights-latest-news-head-smith-blundell",
+      "source": "cricket.com.au"
+    },
+    {
+      "title": "New Zealand remain on top in sizzling Melbourne Test",
+      "url": "https://www.icc-cricket.com/news/new-zealand-remain-on-top-in-sizzling-melbourne-test",
+      "source": "ICC"
+    },
     {
       "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
       "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
@@ -62,8 +78,13 @@
     "credit_url": "https://en.wikipedia.org/wiki/Pat_Cummins"
   },
   "published": "2026-12-14T02:01:51+00:00",
-  "modified": "2026-12-14T02:01:51+00:00",
+  "modified": "2026-12-30T02:02:10+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2026-12-30T02:02:10+00:00",
+      "html": "<p>The action shifts as live coverage of the third men’s Test on day five tracks new developments between Australia and New Zealand. Meanwhile, attention turns toward Smith, whose gritty performance against intense pressure from the Kiwi attack proves vital for the squad's upcoming red-ball prospects.</p><p>At the same time, the International Cricket Council notes that New Zealand maintains its leading position following a high-intensity matchup in Melbourne. Details are still emerging as supporters continue to closely monitor player statistics and squad strategies moving forward.</p>"
+    }
+  ]
 }
