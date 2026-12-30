@@ -1,38 +1,23 @@
 {
-  "updated": "2026-12-30T16:01:43+00:00",
+  "updated": "2026-12-30T17:01:47+00:00",
   "items": [
     {
-      "topic": "india women's national cricket team vs south africa women's national cricket team match scorecard",
-      "slug": "india-women-s-national-cricket-team-vs-south-africa-women-s-national-c",
-      "traffic": 57000,
+      "topic": "india vs south africa",
+      "slug": "india-vs-south-africa",
+      "traffic": 206200,
       "geos": [
         "US",
         "IN",
         "CA",
         "GB",
+        "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "beau greaves world championship exit",
-      "slug": "beau-greaves-world-championship-exit",
-      "traffic": 100000,
-      "geos": [
-        "GB"
       ]
     },
     {
       "topic": "louisville vs auburn",
       "slug": "louisville-vs-auburn",
-      "traffic": 20000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "singer",
-      "slug": "singer",
-      "traffic": 20000,
+      "traffic": 100000,
       "geos": [
         "US"
       ]
@@ -40,7 +25,33 @@
     {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
+      "traffic": 27000,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "indw vs sa-w",
+      "slug": "indw-vs-sa-w",
       "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "gary anderson",
+      "slug": "gary-anderson",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "australian road rule changes",
+      "slug": "australian-road-rule-changes",
+      "traffic": 10000,
       "geos": [
         "AU"
       ]
@@ -54,33 +65,17 @@
       ]
     },
     {
-      "topic": "ginny weasley harry potter series",
-      "slug": "ginny-weasley-harry-potter-series",
+      "topic": "ben roethlisberger",
+      "slug": "ben-roethlisberger",
       "traffic": 5000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jumanji open world",
-      "slug": "jumanji-open-world",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dwp new year payment changes",
-      "slug": "dwp-new-year-payment-changes",
-      "traffic": 2000,
-      "geos": [
-        "GB"
+        "US"
       ]
     },
     {
       "topic": "nhg health",
       "slug": "nhg-health",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
@@ -88,62 +83,30 @@
     {
       "topic": "association of banks singapore cybersecurity",
       "slug": "association-of-banks-singapore-cybersecurity",
-      "traffic": 2000,
+      "traffic": 5000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "bribery",
-      "slug": "bribery",
+      "topic": "daryl gurney",
+      "slug": "daryl-gurney",
       "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "mark labbett intensive care update",
-      "slug": "mark-labbett-intensive-care-update",
-      "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kuching city f.c. lwn penang f.c.",
-      "slug": "kuching-city-f-c-lwn-penang-f-c",
+      "topic": "mark labbett intensive care update",
+      "slug": "mark-labbett-intensive-care-update",
       "traffic": 2000,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "north korea cuba",
-      "slug": "north-korea-cuba",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "stat",
-      "slug": "stat",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "corey rocchiccioli",
-      "slug": "corey-rocchiccioli",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "nebraska football",
-      "slug": "nebraska-football",
+      "topic": "six kings slam",
+      "slug": "six-kings-slam",
       "traffic": 500,
       "geos": [
         "US"
@@ -174,43 +137,27 @@
       ]
     },
     {
-      "topic": "friday ott releases",
-      "slug": "friday-ott-releases",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "oates seth rogen appearance comments",
-      "slug": "oates-seth-rogen-appearance-comments",
+      "topic": "tess daly supports vernon kay",
+      "slug": "tess-daly-supports-vernon-kay",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "oxford mail",
-      "slug": "oxford-mail",
+      "topic": "gucci ceo",
+      "slug": "gucci-ceo",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "lindsay clancy",
-      "slug": "lindsay-clancy",
+      "topic": "prince harry, duke of sussex",
+      "slug": "prince-harry-duke-of-sussex",
       "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sandra bullock",
-      "slug": "sandra-bullock",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -231,19 +178,75 @@
       ]
     },
     {
-      "topic": "djt stock",
-      "slug": "djt-stock",
+      "topic": "michael schumacher",
+      "slug": "michael-schumacher",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "palantir stock",
-      "slug": "palantir-stock",
+      "topic": "meghan markle news",
+      "slug": "meghan-markle-news",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "vini jr",
+      "slug": "vini-jr",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "2027 mock draft dolphins",
+      "slug": "2027-mock-draft-dolphins",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "social security office",
+      "slug": "social-security-office",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vxus",
+      "slug": "vxus",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mas flight power bank rules",
+      "slug": "mas-flight-power-bank-rules",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "diogenes vinicius",
+      "slug": "diogenes-vinicius",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "baththa",
+      "slug": "baththa",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
