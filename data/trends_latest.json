@@ -1,83 +1,92 @@
 {
-  "updated": "2026-12-29T23:01:48+00:00",
+  "updated": "2026-12-30T00:01:43+00:00",
   "items": [
     {
-      "topic": "government",
-      "slug": "government",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "billy evans",
-      "slug": "billy-evans",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "hull city vs leeds united f.c. standings",
-      "slug": "hull-city-vs-leeds-united-f-c-standings",
-      "traffic": 7000,
+      "topic": "everton vs man city standings",
+      "slug": "everton-vs-man-city-standings",
+      "traffic": 25000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "pl",
-      "slug": "pl",
-      "traffic": 2100,
+      "topic": "australia vs new zealand",
+      "slug": "australia-vs-new-zealand",
+      "traffic": 10700,
       "geos": [
-        "IN",
+        "AU",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "blake miller",
-      "slug": "blake-miller",
-      "traffic": 2000,
+      "topic": "illini basketball",
+      "slug": "illini-basketball",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "luke littler",
-      "slug": "luke-littler",
-      "traffic": 2000,
+      "topic": "డిసెంబర్ 30",
+      "slug": "30",
+      "traffic": 10000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "delhi temperature",
-      "slug": "delhi-temperature",
+      "topic": "pl",
+      "slug": "pl",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "york city f.c. vs fleetwood town f.c. standings",
-      "slug": "york-city-f-c-vs-fleetwood-town-f-c-standings",
+      "topic": "wycombe wanderers f.c. vs stevenage f.c. standings",
+      "slug": "wycombe-wanderers-f-c-vs-stevenage-f-c-standings",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "tommy bleyl",
-      "slug": "tommy-bleyl",
+      "topic": "harry potter show actor replaced",
+      "slug": "harry-potter-show-actor-replaced",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "caleb desnoyers",
+      "slug": "caleb-desnoyers",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "everton fc contra manchester city",
-      "slug": "everton-fc-contra-manchester-city",
+      "topic": "elizabeth holmes documentary",
+      "slug": "elizabeth-holmes-documentary",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "is luka playing tonight",
+      "slug": "is-luka-playing-tonight",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joseph culp avengers doomsday cameo",
+      "slug": "joseph-culp-avengers-doomsday-cameo",
       "traffic": 1000,
       "geos": [
         "US"
@@ -92,60 +101,61 @@
       ]
     },
     {
-      "topic": "everton vs man city",
-      "slug": "everton-vs-man-city",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "spurs vs brighton",
-      "slug": "spurs-vs-brighton",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "benfica vs sporting",
       "slug": "benfica-vs-sporting",
-      "traffic": 600,
+      "traffic": 700,
       "geos": [
         "IN",
         "MY"
       ]
     },
     {
-      "topic": "where is the pop tart bowl",
-      "slug": "where-is-the-pop-tart-bowl",
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 700,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "iihf",
+      "slug": "iihf",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "woolworths online",
+      "slug": "woolworths-online",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "walker scobell",
+      "slug": "walker-scobell",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "is wemby playing tonight",
-      "slug": "is-wemby-playing-tonight",
+      "topic": "paul pierce",
+      "slug": "paul-pierce",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gamecube emulator ai coding backlash",
-      "slug": "gamecube-emulator-ai-coding-backlash",
-      "traffic": 500,
+      "topic": "hull city vs leeds united f.c. standings",
+      "slug": "hull-city-vs-leeds-united-f-c-standings",
+      "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "diddy",
-      "slug": "diddy",
-      "traffic": 500,
-      "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -157,40 +167,24 @@
       ]
     },
     {
-      "topic": "mcfc",
-      "slug": "mcfc",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "is it going to snow in toronto this year",
-      "slug": "is-it-going-to-snow-in-toronto-this-year",
+      "topic": "red wings vs rangers",
+      "slug": "red-wings-vs-rangers",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "classement everton – manchester city",
-      "slug": "classement-everton-manchester-city",
+      "topic": "justin trudeau",
+      "slug": "justin-trudeau",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "playstation 5",
-      "slug": "playstation-5",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "google gemini ai",
-      "slug": "google-gemini-ai",
+      "topic": "hawks vs bulls",
+      "slug": "hawks-vs-bulls",
       "traffic": 500,
       "geos": [
         "AU"
@@ -206,44 +200,52 @@
       ]
     },
     {
-      "topic": "osu football",
-      "slug": "osu-football",
+      "topic": "tennessee basketball",
+      "slug": "tennessee-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "liga portugal",
-      "slug": "liga-portugal",
+      "topic": "oregon vs ohio state",
+      "slug": "oregon-vs-ohio-state",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "southampton vs west ham",
-      "slug": "southampton-vs-west-ham",
+      "topic": "man on fire",
+      "slug": "man-on-fire",
       "traffic": 200,
       "geos": [
-        "IN",
+        "US"
+      ]
+    },
+    {
+      "topic": "luto",
+      "slug": "luto",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "klasemen everton vs man city",
+      "slug": "klasemen-everton-vs-man-city",
+      "traffic": 500,
+      "geos": [
         "MY"
       ]
     },
     {
-      "topic": "bobby george",
-      "slug": "bobby-george",
-      "traffic": 200,
+      "topic": "anthony davis",
+      "slug": "anthony-davis",
+      "traffic": 300,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "hogmanay",
-      "slug": "hogmanay",
-      "traffic": 200,
-      "geos": [
-        "GB"
+        "SG",
+        "MY"
       ]
     }
   ]
