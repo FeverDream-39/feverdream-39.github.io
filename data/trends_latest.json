@@ -1,252 +1,258 @@
 {
-  "updated": "2026-12-30T03:01:41+00:00",
+  "updated": "2026-12-30T04:02:02+00:00",
   "items": [
-    {
-      "topic": "rockets vs lakers",
-      "slug": "rockets-vs-lakers",
-      "traffic": 20500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
     {
       "topic": "grizzlies vs spurs",
       "slug": "grizzlies-vs-spurs",
       "traffic": 2200,
       "geos": [
         "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "cooper flagg stats",
-      "slug": "cooper-flagg-stats",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "charles david costanza",
-      "slug": "charles-david-costanza",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rhys ifans laura linney",
-      "slug": "rhys-ifans-laura-linney",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sports",
-      "slug": "sports",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "avión",
-      "slug": "avion",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "bulls game",
-      "slug": "bulls-game",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jon bernthal",
-      "slug": "jon-bernthal",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "baba miller",
-      "slug": "baba-miller",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lidom",
-      "slug": "lidom",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "benjamin netanyahu",
-      "slug": "benjamin-netanyahu",
-      "traffic": 600,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "lane hutson",
-      "slug": "lane-hutson",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "giannis antetokounmpo",
-      "slug": "giannis-antetokounmpo",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "canadien",
-      "slug": "canadien",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "eels sign bradman best",
-      "slug": "eels-sign-bradman-best",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cooper flagg",
-      "slug": "cooper-flagg",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "mavericks vs heat",
-      "slug": "mavericks-vs-heat",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "pacers vs clippers",
-      "slug": "pacers-vs-clippers",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "bobby kerr",
-      "slug": "bobby-kerr",
-      "traffic": 500,
-      "geos": [
         "SG"
-      ]
-    },
-    {
-      "topic": "southern il vs arizona state",
-      "slug": "southern-il-vs-arizona-state",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cooper flagg age",
-      "slug": "cooper-flagg-age",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "savings",
-      "slug": "savings",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "johor darul ta'zim f.c.",
-      "slug": "johor-darul-ta-zim-f-c",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kailum graves",
-      "slug": "kailum-graves",
-      "traffic": 300,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "thunder vs bucks",
-      "slug": "thunder-vs-bucks",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "nets vs trail blazers",
-      "slug": "nets-vs-trail-blazers",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "flyers vs kraken",
-      "slug": "flyers-vs-kraken",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     },
     {
       "topic": "lakers vs rockets",
       "slug": "lakers-vs-rockets",
-      "traffic": 200,
+      "traffic": 1600,
+      "geos": [
+        "AU",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "aus vs nz live",
+      "slug": "aus-vs-nz-live",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "haaland",
+      "slug": "haaland",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "san francisco weather",
+      "slug": "san-francisco-weather",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "samford vs alabama",
+      "slug": "samford-vs-alabama",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "tim hardaway jr",
+      "slug": "tim-hardaway-jr",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "marvel avengers doomsday",
+      "slug": "marvel-avengers-doomsday",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "mavericks vs heat",
+      "slug": "mavericks-vs-heat",
+      "traffic": 500,
+      "geos": [
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "carter bryant",
+      "slug": "carter-bryant",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "makhi hughes",
+      "slug": "makhi-hughes",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jared mccain",
+      "slug": "jared-mccain",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dave ramsey",
+      "slug": "dave-ramsey",
+      "traffic": 600,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "kailum graves",
+      "slug": "kailum-graves",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "alexandr wang",
+      "slug": "alexandr-wang",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "sindiket",
+      "slug": "sindiket",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "savings",
+      "slug": "savings",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "avengers doomsday ending",
+      "slug": "avengers-doomsday-ending",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "nathan smith",
+      "slug": "nathan-smith",
+      "traffic": 500,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "trail blazers vs nets",
+      "slug": "trail-blazers-vs-nets",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "sports",
+      "slug": "sports",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "thunder vs bucks",
+      "slug": "thunder-vs-bucks",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "seth rogen",
+      "slug": "seth-rogen",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ralph fiennes",
+      "slug": "ralph-fiennes",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "vanderbilt basketball",
+      "slug": "vanderbilt-basketball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "zambry pledge after cabinet departure",
+      "slug": "zambry-pledge-after-cabinet-departure",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "mumbai",
+      "slug": "mumbai",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "pacers vs clippers",
+      "slug": "pacers-vs-clippers",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
