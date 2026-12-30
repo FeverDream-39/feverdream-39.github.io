@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T05:01:44+00:00",
+  "updated": "2026-12-30T06:01:49+00:00",
   "items": [
     {
       "topic": "world darts championship darts results",
@@ -10,56 +10,37 @@
       ]
     },
     {
-      "topic": "australia national cricket team vs new zealand national cricket team",
-      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
-      "traffic": 23500,
+      "topic": "taiwan index",
+      "slug": "taiwan-index",
+      "traffic": 5000,
       "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
+        "IN"
       ]
     },
     {
-      "topic": "leafs",
-      "slug": "leafs",
+      "topic": "gavin mckenna",
+      "slug": "gavin-mckenna",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "josh hazlewood",
-      "slug": "josh-hazlewood",
-      "traffic": 2500,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "california storms flooding",
-      "slug": "california-storms-flooding",
+      "topic": "mar a lago",
+      "slug": "mar-a-lago",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "yes bank share price",
-      "slug": "yes-bank-share-price",
-      "traffic": 2000,
+      "topic": "lebron james",
+      "slug": "lebron-james",
+      "traffic": 1600,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "cupid share price",
-      "slug": "cupid-share-price",
-      "traffic": 2000,
-      "geos": [
-        "IN"
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
@@ -76,24 +57,23 @@
       "traffic": 1500,
       "geos": [
         "GB",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "fighter jets collide",
-      "slug": "fighter-jets-collide",
-      "traffic": 2000,
+      "topic": "lakers score",
+      "slug": "lakers-score",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "property",
-      "slug": "property",
-      "traffic": 2000,
+      "topic": "air force vs utah",
+      "slug": "air-force-vs-utah",
+      "traffic": 1000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
@@ -101,12 +81,12 @@
       "slug": "devon-conway",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "AU"
       ]
     },
     {
-      "topic": "mavericks vs heat",
-      "slug": "mavericks-vs-heat",
+      "topic": "kings vs 76ers",
+      "slug": "kings-vs-76ers",
       "traffic": 700,
       "geos": [
         "GB",
@@ -114,37 +94,76 @@
       ]
     },
     {
-      "topic": "paula bennett",
-      "slug": "paula-bennett",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "wayne gretzky",
-      "slug": "wayne-gretzky",
+      "topic": "philly",
+      "slug": "philly",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kings vs 76ers",
-      "slug": "kings-vs-76ers",
+      "topic": "anthony mackie",
+      "slug": "anthony-mackie",
       "traffic": 500,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "sagar defence share price",
-      "slug": "sagar-defence-share-price",
+      "topic": "travel",
+      "slug": "travel",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "meteor showers",
+      "slug": "meteor-showers",
       "traffic": 500,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "fast ds",
+      "slug": "fast-ds",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "cooper flagg",
+      "slug": "cooper-flagg",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jebtsundamba khutuktu",
+      "slug": "jebtsundamba-khutuktu",
+      "traffic": 400,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "rachin ravindra",
+      "slug": "rachin-ravindra",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "josh hazlewood",
+      "slug": "josh-hazlewood",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -156,101 +175,75 @@
       ]
     },
     {
-      "topic": "thunder vs bucks",
-      "slug": "thunder-vs-bucks",
-      "traffic": 300,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "travel",
-      "slug": "travel",
+      "topic": "australia national cricket team vs new zealand national cricket team",
+      "slug": "australia-national-cricket-team-vs-new-zealand-national-cricket-team",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "jebtsundamba khutuktu",
-      "slug": "jebtsundamba-khutuktu",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "brad keselowski",
-      "slug": "brad-keselowski",
+      "topic": "quentin grimes",
+      "slug": "quentin-grimes",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "zach lavine",
-      "slug": "zach-lavine",
+      "topic": "sandro mamukelashvili",
+      "slug": "sandro-mamukelashvili",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "fred vanvleet",
-      "slug": "fred-vanvleet",
+      "topic": "my tsa precheck id",
+      "slug": "my-tsa-precheck-id",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "darius acuff jr.",
-      "slug": "darius-acuff-jr",
+      "topic": "kobe bryant",
+      "slug": "kobe-bryant",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "san jose weather",
-      "slug": "san-jose-weather",
+      "topic": "austin simmons",
+      "slug": "austin-simmons",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "burt reynolds",
-      "slug": "burt-reynolds",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "diogenes vinicius",
-      "slug": "diogenes-vinicius",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sengun",
-      "slug": "sengun",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "simpanan",
-      "slug": "simpanan",
+      "topic": "lottery scam",
+      "slug": "lottery-scam",
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "proton",
+      "slug": "proton",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "srinagar",
+      "slug": "srinagar",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
