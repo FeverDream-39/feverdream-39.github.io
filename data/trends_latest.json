@@ -1,51 +1,26 @@
 {
-  "updated": "2026-12-30T17:01:47+00:00",
+  "updated": "2026-12-30T18:01:53+00:00",
   "items": [
     {
       "topic": "india vs south africa",
       "slug": "india-vs-south-africa",
-      "traffic": 206200,
+      "traffic": 503300,
       "geos": [
-        "US",
         "IN",
-        "CA",
+        "AU",
         "GB",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "louisville vs auburn",
-      "slug": "louisville-vs-auburn",
-      "traffic": 100000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
       "topic": "new year's eve",
       "slug": "new-year-s-eve",
-      "traffic": 27000,
+      "traffic": 32000,
       "geos": [
         "AU",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "indw vs sa-w",
-      "slug": "indw-vs-sa-w",
-      "traffic": 20000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "gary anderson",
-      "slug": "gary-anderson",
-      "traffic": 10000,
-      "geos": [
-        "GB"
       ]
     },
     {
@@ -57,19 +32,28 @@
       ]
     },
     {
-      "topic": "sydney thunder vs perth scorchers standings",
-      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "topic": "association of banks singapore cybersecurity",
+      "slug": "association-of-banks-singapore-cybersecurity",
       "traffic": 10000,
       "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
-      "topic": "ben roethlisberger",
-      "slug": "ben-roethlisberger",
+      "topic": "man utd vs sunderland",
+      "slug": "man-utd-vs-sunderland",
       "traffic": 5000,
       "geos": [
-        "US"
+        "GB"
+      ]
+    },
+    {
+      "topic": "donald trump shield of the americas",
+      "slug": "donald-trump-shield-of-the-americas",
+      "traffic": 2500,
+      "geos": [
+        "US",
+        "CA"
       ]
     },
     {
@@ -81,35 +65,60 @@
       ]
     },
     {
-      "topic": "association of banks singapore cybersecurity",
-      "slug": "association-of-banks-singapore-cybersecurity",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "daryl gurney",
-      "slug": "daryl-gurney",
+      "topic": "toledo vs michigan",
+      "slug": "toledo-vs-michigan",
       "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "mark labbett intensive care update",
-      "slug": "mark-labbett-intensive-care-update",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "six kings slam",
-      "slug": "six-kings-slam",
-      "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "briggs cherry",
+      "slug": "briggs-cherry",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lily rose depp",
+      "slug": "lily-rose-depp",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "deepti sharma",
+      "slug": "deepti-sharma",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "larry johnson ohio state",
+      "slug": "larry-johnson-ohio-state",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kate middleton ring stack change",
+      "slug": "kate-middleton-ring-stack-change",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "rockstar games gta vi",
+      "slug": "rockstar-games-gta-vi",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -137,27 +146,35 @@
       ]
     },
     {
-      "topic": "tess daly supports vernon kay",
-      "slug": "tess-daly-supports-vernon-kay",
+      "topic": "bethlehem kudumba unit",
+      "slug": "bethlehem-kudumba-unit",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "diogenes vinicius",
+      "slug": "diogenes-vinicius",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "jennifer grey",
+      "slug": "jennifer-grey",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "gucci ceo",
-      "slug": "gucci-ceo",
+      "topic": "six kings slam",
+      "slug": "six-kings-slam",
       "traffic": 500,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "prince harry, duke of sussex",
-      "slug": "prince-harry-duke-of-sussex",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
@@ -178,48 +195,32 @@
       ]
     },
     {
-      "topic": "michael schumacher",
-      "slug": "michael-schumacher",
+      "topic": "eagles jalen hurts offseason future",
+      "slug": "eagles-jalen-hurts-offseason-future",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "meghan markle news",
-      "slug": "meghan-markle-news",
+      "topic": "dune 3 official release news",
+      "slug": "dune-3-official-release-news",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vini jr",
-      "slug": "vini-jr",
+      "topic": "carlos alcaraz",
+      "slug": "carlos-alcaraz",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "2027 mock draft dolphins",
-      "slug": "2027-mock-draft-dolphins",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "social security office",
-      "slug": "social-security-office",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "vxus",
-      "slug": "vxus",
+      "topic": "sheryl lee ralph",
+      "slug": "sheryl-lee-ralph",
       "traffic": 200,
       "geos": [
         "US"
@@ -234,16 +235,16 @@
       ]
     },
     {
-      "topic": "diogenes vinicius",
-      "slug": "diogenes-vinicius",
+      "topic": "project hail mary",
+      "slug": "project-hail-mary",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "baththa",
-      "slug": "baththa",
+      "topic": "who",
+      "slug": "who",
       "traffic": 200,
       "geos": [
         "IN"
