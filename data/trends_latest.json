@@ -1,101 +1,90 @@
 {
-  "updated": "2026-12-31T16:01:37+00:00",
+  "updated": "2026-12-31T17:01:44+00:00",
   "items": [
     {
-      "topic": "the beast the chase",
-      "slug": "the-beast-the-chase",
+      "topic": "new year's day",
+      "slug": "new-year-s-day",
+      "traffic": 17000,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "trump cuba strikes",
+      "slug": "trump-cuba-strikes",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "ekitike",
+      "slug": "ekitike",
       "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "time",
-      "slug": "time",
-      "traffic": 3000,
+      "topic": "cook islands",
+      "slug": "cook-islands",
+      "traffic": 2100,
       "geos": [
-        "IN",
-        "MY"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "collision",
-      "slug": "collision",
+      "topic": "uber",
+      "slug": "uber",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl new years eve game",
-      "slug": "nfl-new-years-eve-game",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dear lottery result",
-      "slug": "dear-lottery-result",
+      "topic": "new movies",
+      "slug": "new-movies",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "new years count down",
-      "slug": "new-years-count-down",
+      "topic": "neet pg cut off percentile",
+      "slug": "neet-pg-cut-off-percentile",
       "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "新年快乐2027",
+      "slug": "2027",
+      "traffic": 1300,
+      "geos": [
+        "SG",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "al-ittihad vs al-taawoun",
+      "slug": "al-ittihad-vs-al-taawoun",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "IN"
+      ]
+    },
+    {
+      "topic": "brisbane fireworks tonight live",
+      "slug": "brisbane-fireworks-tonight-live",
+      "traffic": 1000,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "covid news today",
-      "slug": "covid-news-today",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "doctor doom",
-      "slug": "doctor-doom",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cdc voucher",
-      "slug": "cdc-voucher",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "reporter tv",
-      "slug": "reporter-tv",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bantuan sara 2027",
-      "slug": "bantuan-sara-2027",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "order of canada",
-      "slug": "order-of-canada",
-      "traffic": 1000,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -107,36 +96,27 @@
       ]
     },
     {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 700,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "upcoming green card changes 2027",
-      "slug": "upcoming-green-card-changes-2027",
+      "topic": "january social security payment schedule",
+      "slug": "january-social-security-payment-schedule",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jay leno",
-      "slug": "jay-leno",
+      "topic": "stock",
+      "slug": "stock",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miniseries",
-      "slug": "miniseries",
-      "traffic": 500,
+      "topic": "happy new year",
+      "slug": "happy-new-year",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
@@ -148,43 +128,51 @@
       ]
     },
     {
-      "topic": "singapore mobilizing against cyber attacks",
-      "slug": "singapore-mobilizing-against-cyber-attacks",
+      "topic": "new years eve film",
+      "slug": "new-years-eve-film",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "kate beckinsale",
+      "slug": "kate-beckinsale",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "playstation plus january 2027 games",
+      "slug": "playstation-plus-january-2027-games",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "hari tahun baharu",
+      "slug": "hari-tahun-baharu",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "black",
-      "slug": "black",
-      "traffic": 500,
+      "topic": "monarchy",
+      "slug": "monarchy",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "new",
-      "slug": "new",
+      "topic": "winter classic",
+      "slug": "winter-classic",
       "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "daniel farke",
-      "slug": "daniel-farke",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "sydney fireworks 2026",
-      "slug": "sydney-fireworks-2026",
-      "traffic": 500,
-      "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
@@ -196,8 +184,16 @@
       ]
     },
     {
-      "topic": "trump canada tariffs",
-      "slug": "trump-canada-tariffs",
+      "topic": "mustafa suleyman",
+      "slug": "mustafa-suleyman",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "horoscope 2027",
+      "slug": "horoscope-2027",
       "traffic": 500,
       "geos": [
         "CA"
@@ -220,24 +216,33 @@
       ]
     },
     {
-      "topic": "hdb",
-      "slug": "hdb",
+      "topic": "rain new year concert myanmar",
+      "slug": "rain-new-year-concert-myanmar",
+      "traffic": 400,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "time",
+      "slug": "time",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "al-kholood club - al-hazm",
-      "slug": "al-kholood-club-al-hazm",
-      "traffic": 200,
+      "topic": "12 grapes under the table",
+      "slug": "12-grapes-under-the-table",
+      "traffic": 500,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "chinese automakers",
-      "slug": "chinese-automakers",
+      "topic": "kaia gerber quinn hughes relationship",
+      "slug": "kaia-gerber-quinn-hughes-relationship",
       "traffic": 200,
       "geos": [
         "US"
