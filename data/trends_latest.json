@@ -1,50 +1,73 @@
 {
-  "updated": "2026-12-30T23:01:44+00:00",
+  "updated": "2026-12-31T00:01:45+00:00",
   "items": [
     {
       "topic": "aston villa vs liverpool f.c. standings",
       "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 9000,
+      "traffic": 35000,
       "geos": [
-        "US",
         "IN",
-        "SG"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 2200,
+      "topic": "wizards vs raptors",
+      "slug": "wizards-vs-raptors",
+      "traffic": 6000,
       "geos": [
-        "IN",
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "new years honours list",
-      "slug": "new-years-honours-list",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "chisnall darts",
-      "slug": "chisnall-darts",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs afc bournemouth standings",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
-      "traffic": 1100,
+      "topic": "aston villa vs liverpool f.c.",
+      "slug": "aston-villa-vs-liverpool-f-c",
+      "traffic": 7000,
       "geos": [
         "IN",
-        "CA",
-        "SG",
-        "MY"
+        "AU"
+      ]
+    },
+    {
+      "topic": "new year honours list 2027 full list pdf",
+      "slug": "new-year-honours-list-2027-full-list-pdf",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "lando norris",
+      "slug": "lando-norris",
+      "traffic": 5000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "oilers vs bruins",
+      "slug": "oilers-vs-bruins",
+      "traffic": 3000,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "penn state football coach",
+      "slug": "penn-state-football-coach",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "darts live",
+      "slug": "darts-live",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -56,68 +79,50 @@
       ]
     },
     {
-      "topic": "ipswich town vs chelsea",
-      "slug": "ipswich-town-vs-chelsea",
-      "traffic": 2000,
+      "topic": "judge allows trump golf vote",
+      "slug": "judge-allows-trump-golf-vote",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "florian wirtz",
-      "slug": "florian-wirtz",
-      "traffic": 700,
+      "topic": "flooding death valley",
+      "slug": "flooding-death-valley",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "IN"
+        "US"
       ]
     },
     {
-      "topic": "epl table",
-      "slug": "epl-table",
-      "traffic": 1500,
+      "topic": "umno",
+      "slug": "umno",
+      "traffic": 1200,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "new year honours list 2027",
-      "slug": "new-year-honours-list-2027",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
-      "traffic": 700,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 1000,
+      "topic": "newcastle united f.c. vs nottingham forest standings",
+      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "adenoviruses",
-      "slug": "adenoviruses",
-      "traffic": 500,
+      "topic": "anita anand",
+      "slug": "anita-anand",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "united states",
-      "slug": "united-states",
-      "traffic": 500,
+      "topic": "sabres vs panthers",
+      "slug": "sabres-vs-panthers",
+      "traffic": 1000,
       "geos": [
         "CA"
       ]
@@ -125,126 +130,120 @@
     {
       "topic": "gucci owner",
       "slug": "gucci-owner",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "2026 tesla model y sales",
-      "slug": "2026-tesla-model-y-sales",
+      "topic": "dow jones industrial average",
+      "slug": "dow-jones-industrial-average",
       "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "college football tonight",
-      "slug": "college-football-tonight",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "scarlett johansson new sci-fi film",
-      "slug": "scarlett-johansson-new-sci-fi-film",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "prince george unexpected dance move",
-      "slug": "prince-george-unexpected-dance-move",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ann lawani",
-      "slug": "ann-lawani",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cj rosser",
-      "slug": "cj-rosser",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "brett randle",
-      "slug": "brett-randle",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cboe volatility index",
-      "slug": "cboe-volatility-index",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "giovanni leoni",
-      "slug": "giovanni-leoni",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "klasemen manchester united f.c. vs sunderland",
-      "slug": "klasemen-manchester-united-f-c-vs-sunderland",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "liga perdana inggeris",
-      "slug": "liga-perdana-inggeris",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "pl matches",
-      "slug": "pl-matches",
-      "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "new year honours",
-      "slug": "new-year-honours",
+      "topic": "angelina jolie",
+      "slug": "angelina-jolie",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs afc bournemouth standings",
+      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "SG"
+      ]
+    },
+    {
+      "topic": "stick season 3",
+      "slug": "stick-season-3",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pelicans vs pistons",
+      "slug": "pelicans-vs-pistons",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pistons vs pelicans",
+      "slug": "pistons-vs-pelicans",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "florian wirtz",
+      "slug": "florian-wirtz",
+      "traffic": 300,
+      "geos": [
+        "IN",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jalen duren",
+      "slug": "jalen-duren",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hyundai kia 80 million settlement",
+      "slug": "hyundai-kia-80-million-settlement",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justin gaethje",
+      "slug": "justin-gaethje",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "la habana",
+      "slug": "la-habana",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "2 world trade center",
+      "slug": "2-world-trade-center",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "paul rudd",
+      "slug": "paul-rudd",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "lea seydoux",
-      "slug": "lea-seydoux",
+      "topic": "maggie oliver",
+      "slug": "maggie-oliver",
       "traffic": 200,
       "geos": [
         "GB"
