@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-31T07:01:49+00:00",
+  "updated": "2026-12-31T08:01:44+00:00",
   "items": [
     {
-      "topic": "houston rockets vs golden state warriors",
-      "slug": "houston-rockets-vs-golden-state-warriors",
-      "traffic": 20000,
+      "topic": "toronto maple leafs vs los angeles kings",
+      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "hotel",
+      "slug": "hotel",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 2000,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "icici bank",
-      "slug": "icici-bank",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "డిసెంబర్ 31",
-      "slug": "31",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "catherine, princess of wales",
-      "slug": "catherine-princess-of-wales",
+      "topic": "royal",
+      "slug": "royal",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "norwich city f.c.",
+      "slug": "norwich-city-f-c",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 1200,
+      "geos": [
+        "US",
+        "MY"
       ]
     },
     {
@@ -48,6 +48,15 @@
       "traffic": 2000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "central coast mariners vs melbourne city fc",
+      "slug": "central-coast-mariners-vs-melbourne-city-fc",
+      "traffic": 1200,
+      "geos": [
+        "IN",
+        "AU"
       ]
     },
     {
@@ -83,96 +92,44 @@
       ]
     },
     {
-      "topic": "yaxel lendeborg",
-      "slug": "yaxel-lendeborg",
-      "traffic": 1100,
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "topic": "musician",
-      "slug": "musician",
+      "topic": "dog",
+      "slug": "dog",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 600,
+      "topic": "str vs sta",
+      "slug": "str-vs-sta",
+      "traffic": 700,
       "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "commsec international trading security breach",
-      "slug": "commsec-international-trading-security-breach",
-      "traffic": 1000,
-      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "blake shinn",
-      "slug": "blake-shinn",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "adam driver",
-      "slug": "adam-driver",
+      "topic": "surgeon",
+      "slug": "surgeon",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "paul rudd",
-      "slug": "paul-rudd",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tia chan",
-      "slug": "tia-chan",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "what day is it",
-      "slug": "what-day-is-it",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malevy leons",
-      "slug": "malevy-leons",
-      "traffic": 500,
-      "geos": [
-        "CA",
-        "AU",
-        "MY"
-      ]
-    },
-    {
-      "topic": "golden state warriors vs houston rockets",
-      "slug": "golden-state-warriors-vs-houston-rockets",
+      "topic": "happy new year 2027 wishes greetings",
+      "slug": "happy-new-year-2027-wishes-greetings",
       "traffic": 500,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "umno walkout claims denied",
+      "slug": "umno-walkout-claims-denied",
+      "traffic": 1000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -200,19 +157,20 @@
       ]
     },
     {
-      "topic": "game",
-      "slug": "game",
+      "topic": "lotto",
+      "slug": "lotto",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "port lincoln races",
-      "slug": "port-lincoln-races",
-      "traffic": 500,
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 400,
       "geos": [
-        "AU"
+        "SG",
+        "MY"
       ]
     },
     {
@@ -224,27 +182,68 @@
       ]
     },
     {
-      "topic": "australian open",
-      "slug": "australian-open",
+      "topic": "cryptography",
+      "slug": "cryptography",
+      "traffic": 300,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "lake tahoe snow storm",
+      "slug": "lake-tahoe-snow-storm",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "the office",
-      "slug": "the-office",
+      "topic": "bar",
+      "slug": "bar",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hawaii women's basketball",
-      "slug": "hawaii-women-s-basketball",
+      "topic": "market",
+      "slug": "market",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "suspek",
+      "slug": "suspek",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "hassan abdul karim",
+      "slug": "hassan-abdul-karim",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "itv news inc new year bongs",
+      "slug": "itv-news-inc-new-year-bongs",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "ball drop",
+      "slug": "ball-drop",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
