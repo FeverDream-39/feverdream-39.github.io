@@ -1,93 +1,10 @@
 {
-  "updated": "2026-12-31T19:01:40+00:00",
+  "updated": "2026-12-31T20:01:52+00:00",
   "items": [
-    {
-      "topic": "adelaide strikers vs melbourne stars",
-      "slug": "adelaide-strikers-vs-melbourne-stars",
-      "traffic": 20000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "dave",
-      "slug": "dave",
-      "traffic": 20000,
-      "geos": [
-        "GB"
-      ]
-    },
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 25000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "canadiens – lightning",
-      "slug": "canadiens-lightning",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "powerball draw 1598 winners",
-      "slug": "powerball-draw-1598-winners",
-      "traffic": 10000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "penguins vs senators",
-      "slug": "penguins-vs-senators",
-      "traffic": 3000,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "hurricanes vs red wings",
-      "slug": "hurricanes-vs-red-wings",
-      "traffic": 2200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "canadiens vs lightning",
-      "slug": "canadiens-vs-lightning",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fireworks for new years near me",
-      "slug": "fireworks-for-new-years-near-me",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "happy new year",
-      "slug": "happy-new-year",
-      "traffic": 2000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
-      "traffic": 900,
+      "traffic": 125000,
       "geos": [
         "AU",
         "SG",
@@ -95,11 +12,70 @@
       ]
     },
     {
-      "topic": "aaj tak live",
-      "slug": "aaj-tak-live",
-      "traffic": 1000,
+      "topic": "bucks vs hawks",
+      "slug": "bucks-vs-hawks",
+      "traffic": 10200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "stock market futures",
+      "slug": "stock-market-futures",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "prince george christmas walkabout shuffle",
+      "slug": "prince-george-christmas-walkabout-shuffle",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "magic vs pacers",
+      "slug": "magic-vs-pacers",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 1700,
+      "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "spirit movie sandeep reddy vanga",
+      "slug": "spirit-movie-sandeep-reddy-vanga",
+      "traffic": 2000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "gta 6 new patch",
+      "slug": "gta-6-new-patch",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "terry smith",
+      "slug": "terry-smith",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -119,32 +95,40 @@
       ]
     },
     {
-      "topic": "james pearce jr",
-      "slug": "james-pearce-jr",
+      "topic": "david reinbacher",
+      "slug": "david-reinbacher",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "quinn hughes kaia gerber",
-      "slug": "quinn-hughes-kaia-gerber",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "prince",
-      "slug": "prince",
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "grand theft auto vi likeness lawsuit",
-      "slug": "grand-theft-auto-vi-likeness-lawsuit",
+      "topic": "latest news",
+      "slug": "latest-news",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "stony brook basketball",
+      "slug": "stony-brook-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texas vs georgia",
+      "slug": "texas-vs-georgia",
       "traffic": 500,
       "geos": [
         "US"
@@ -159,52 +143,35 @@
       ]
     },
     {
-      "topic": "bts",
-      "slug": "bts",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "uk housing market",
-      "slug": "uk-housing-market",
+      "topic": "sean penn",
+      "slug": "sean-penn",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "new york time",
-      "slug": "new-york-time",
-      "traffic": 300,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "capitals vs blue jackets",
-      "slug": "capitals-vs-blue-jackets",
+      "topic": "chez gérard fabreville",
+      "slug": "chez-gerard-fabreville",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "theft",
-      "slug": "theft",
+      "topic": "canadien de montreal",
+      "slug": "canadien-de-montreal",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "is it 2027",
-      "slug": "is-it-2027",
+      "topic": "clippers vs cavaliers",
+      "slug": "clippers-vs-cavaliers",
       "traffic": 500,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -232,19 +199,52 @@
       ]
     },
     {
-      "topic": "grayson allen",
-      "slug": "grayson-allen",
+      "topic": "sza",
+      "slug": "sza",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "trump reflecting pool",
-      "slug": "trump-reflecting-pool",
+      "topic": "john connolly fbi",
+      "slug": "john-connolly-fbi",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "chinese new year 2027",
+      "slug": "chinese-new-year-2027",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "新年快乐2027",
+      "slug": "2027",
+      "traffic": 300,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "uae time",
+      "slug": "uae-time",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "uber",
+      "slug": "uber",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
