@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T17:01:44+00:00",
+  "updated": "2026-12-31T18:01:38+00:00",
   "items": [
     {
       "topic": "new year's day",
       "slug": "new-year-s-day",
-      "traffic": 17000,
+      "traffic": 115000,
       "geos": [
         "AU",
         "SG",
@@ -12,52 +12,63 @@
       ]
     },
     {
-      "topic": "trump cuba strikes",
-      "slug": "trump-cuba-strikes",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "ekitike",
-      "slug": "ekitike",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cook islands",
-      "slug": "cook-islands",
-      "traffic": 2100,
+      "topic": "james pearce jr",
+      "slug": "james-pearce-jr",
+      "traffic": 10500,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "uber",
-      "slug": "uber",
+      "topic": "powerball draw 1598 winners",
+      "slug": "powerball-draw-1598-winners",
+      "traffic": 10000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "andy cohen engaged",
+      "slug": "andy-cohen-engaged",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "duke clark",
+      "slug": "duke-clark",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new movies",
-      "slug": "new-movies",
-      "traffic": 2000,
+      "topic": "rain new year concert myanmar",
+      "slug": "rain-new-year-concert-myanmar",
+      "traffic": 2500,
       "geos": [
-        "IN"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "neet pg cut off percentile",
-      "slug": "neet-pg-cut-off-percentile",
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 900,
+      "geos": [
+        "IN",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "spurs vs hornets",
+      "slug": "spurs-vs-hornets",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
@@ -71,20 +82,35 @@
       ]
     },
     {
-      "topic": "al-ittihad vs al-taawoun",
-      "slug": "al-ittihad-vs-al-taawoun",
-      "traffic": 700,
+      "topic": "gator game",
+      "slug": "gator-game",
+      "traffic": 1000,
       "geos": [
-        "US",
+        "US"
+      ]
+    },
+    {
+      "topic": "horror movies",
+      "slug": "horror-movies",
+      "traffic": 1000,
+      "geos": [
         "IN"
       ]
     },
     {
-      "topic": "brisbane fireworks tonight live",
-      "slug": "brisbane-fireworks-tonight-live",
+      "topic": "meg ryan",
+      "slug": "meg-ryan",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
+      ]
+    },
+    {
+      "topic": "hari tahun baharu",
+      "slug": "hari-tahun-baharu",
+      "traffic": 2000,
+      "geos": [
+        "MY"
       ]
     },
     {
@@ -96,27 +122,19 @@
       ]
     },
     {
-      "topic": "january social security payment schedule",
-      "slug": "january-social-security-payment-schedule",
+      "topic": "sandra bullock",
+      "slug": "sandra-bullock",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "stock",
-      "slug": "stock",
+      "topic": "anthony colandrea",
+      "slug": "anthony-colandrea",
       "traffic": 500,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "happy new year",
-      "slug": "happy-new-year",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -128,35 +146,27 @@
       ]
     },
     {
-      "topic": "new years eve film",
-      "slug": "new-years-eve-film",
+      "topic": "ftse 100 index",
+      "slug": "ftse-100-index",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kate beckinsale",
-      "slug": "kate-beckinsale",
+      "topic": "maggie smith",
+      "slug": "maggie-smith",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "playstation plus january 2027 games",
-      "slug": "playstation-plus-january-2027-games",
+      "topic": "jamal blackman",
+      "slug": "jamal-blackman",
       "traffic": 500,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "hari tahun baharu",
-      "slug": "hari-tahun-baharu",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -168,32 +178,16 @@
       ]
     },
     {
-      "topic": "winter classic",
-      "slug": "winter-classic",
+      "topic": "quinn hughes kaia gerber",
+      "slug": "quinn-hughes-kaia-gerber",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "7 jours",
-      "slug": "7-jours",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "mustafa suleyman",
-      "slug": "mustafa-suleyman",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "horoscope 2027",
-      "slug": "horoscope-2027",
+      "topic": "dima zhilkin",
+      "slug": "dima-zhilkin",
       "traffic": 500,
       "geos": [
         "CA"
@@ -216,17 +210,25 @@
       ]
     },
     {
-      "topic": "rain new year concert myanmar",
-      "slug": "rain-new-year-concert-myanmar",
-      "traffic": 400,
+      "topic": "al-ittihad vs al-taawoun",
+      "slug": "al-ittihad-vs-al-taawoun",
+      "traffic": 300,
       "geos": [
-        "SG",
+        "GB",
         "MY"
       ]
     },
     {
       "topic": "time",
       "slug": "time",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "countdown",
+      "slug": "countdown",
       "traffic": 500,
       "geos": [
         "SG"
@@ -241,8 +243,8 @@
       ]
     },
     {
-      "topic": "kaia gerber quinn hughes relationship",
-      "slug": "kaia-gerber-quinn-hughes-relationship",
+      "topic": "kaitlyn bristowe",
+      "slug": "kaitlyn-bristowe",
       "traffic": 200,
       "geos": [
         "US"
