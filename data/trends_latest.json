@@ -1,37 +1,20 @@
 {
-  "updated": "2026-12-31T01:01:41+00:00",
+  "updated": "2026-12-31T02:01:49+00:00",
   "items": [
     {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 25000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "oilers vs bruins",
-      "slug": "oilers-vs-bruins",
+      "topic": "bruins score",
+      "slug": "bruins-score",
       "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "youtube tv",
-      "slug": "youtube-tv",
-      "traffic": 5000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "wizards vs raptors",
-      "slug": "wizards-vs-raptors",
-      "traffic": 5000,
+      "topic": "kings honours list",
+      "slug": "kings-honours-list",
+      "traffic": 10000,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
@@ -43,44 +26,36 @@
       ]
     },
     {
-      "topic": "harry hamlin",
-      "slug": "harry-hamlin",
+      "topic": "aston villa vs liverpool f.c. standings",
+      "slug": "aston-villa-vs-liverpool-f-c-standings",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "kraken vs canucks",
+      "slug": "kraken-vs-canucks",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "catherine, princess of wales",
+      "slug": "catherine-princess-of-wales",
       "traffic": 2000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "tnt",
-      "slug": "tnt",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pistons vs pelicans",
-      "slug": "pistons-vs-pelicans",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "duke vs georgia tech",
-      "slug": "duke-vs-georgia-tech",
+      "topic": "31 december 2026",
+      "slug": "31-december-2026",
       "traffic": 1000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "anderson cooper",
-      "slug": "anderson-cooper",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -92,26 +67,16 @@
       ]
     },
     {
-      "topic": "bulls vs celtics",
-      "slug": "bulls-vs-celtics",
-      "traffic": 700,
+      "topic": "meg ryan",
+      "slug": "meg-ryan",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "raptors vs wizards",
-      "slug": "raptors-vs-wizards",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "michael porter jr",
-      "slug": "michael-porter-jr",
+      "topic": "vcu vs st bonaventure",
+      "slug": "vcu-vs-st-bonaventure",
       "traffic": 500,
       "geos": [
         "US"
@@ -126,6 +91,22 @@
       ]
     },
     {
+      "topic": "2026",
+      "slug": "2026",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "bulls vs celtics",
+      "slug": "bulls-vs-celtics",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "ball drop",
       "slug": "ball-drop",
       "traffic": 500,
@@ -134,64 +115,88 @@
       ]
     },
     {
-      "topic": "celtics vs bulls",
-      "slug": "celtics-vs-bulls",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nikita kucherov",
-      "slug": "nikita-kucherov",
+      "topic": "lottery",
+      "slug": "lottery",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "thomson medical centre",
-      "slug": "thomson-medical-centre",
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australia fourth test team news",
+      "slug": "australia-fourth-test-team-news",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "crystal palace f.c. vs afc bournemouth standings",
+      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "newcastle united f.c. vs nottingham forest standings",
-      "slug": "newcastle-united-f-c-vs-nottingham-forest-standings",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "joe rogan",
-      "slug": "joe-rogan",
+      "topic": "dsa",
+      "slug": "dsa",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "harry potter episode 3",
-      "slug": "harry-potter-episode-3",
+      "topic": "colorado",
+      "slug": "colorado",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ryan seacrest face",
-      "slug": "ryan-seacrest-face",
+      "topic": "halle berry",
+      "slug": "halle-berry",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kansas vs west virginia",
-      "slug": "kansas-vs-west-virginia",
+      "topic": "xavier vs georgetown",
+      "slug": "xavier-vs-georgetown",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nvidia stock outlook 2027",
+      "slug": "nvidia-stock-outlook-2027",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "christian elliss",
+      "slug": "christian-elliss",
       "traffic": 200,
       "geos": [
         "US"
@@ -214,35 +219,27 @@
       ]
     },
     {
-      "topic": "klasemen aston villa vs liverpool",
-      "slug": "klasemen-aston-villa-vs-liverpool",
-      "traffic": 500,
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "cyber attacks banks",
-      "slug": "cyber-attacks-banks",
+      "topic": "raptors vs wizards",
+      "slug": "raptors-vs-wizards",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "dow jones industrial average",
-      "slug": "dow-jones-industrial-average",
+      "topic": "pistons vs pelicans",
+      "slug": "pistons-vs-pelicans",
       "traffic": 200,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "fiesta bowl",
-      "slug": "fiesta-bowl",
-      "traffic": 200,
-      "geos": [
-        "CA"
+        "GB"
       ]
     }
   ]
