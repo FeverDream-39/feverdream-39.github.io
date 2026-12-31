@@ -1,54 +1,36 @@
 {
-  "updated": "2026-12-31T12:02:04+00:00",
+  "updated": "2026-12-31T13:01:42+00:00",
   "items": [
     {
-      "topic": "adelaide strikers vs melbourne stars standings",
-      "slug": "adelaide-strikers-vs-melbourne-stars-standings",
-      "traffic": 15000,
+      "topic": "supermarket chain",
+      "slug": "supermarket-chain",
+      "traffic": 5000,
       "geos": [
-        "IN",
+        "US"
+      ]
+    },
+    {
+      "topic": "powerball draw 1598",
+      "slug": "powerball-draw-1598",
+      "traffic": 5000,
+      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "veille du jour de l'an",
-      "slug": "veille-du-jour-de-l-an",
-      "traffic": 5000,
+      "topic": "william, prince of wales",
+      "slug": "william-prince-of-wales",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "seth rogen wife",
-      "slug": "seth-rogen-wife",
+      "topic": "adam forde",
+      "slug": "adam-forde",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "california storm flooding",
-      "slug": "california-storm-flooding",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "judgment",
-      "slug": "judgment",
-      "traffic": 1200,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "frontier airlines",
-      "slug": "frontier-airlines",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "AU"
       ]
     },
     {
@@ -60,59 +42,99 @@
       ]
     },
     {
-      "topic": "eamonn holmes",
-      "slug": "eamonn-holmes",
+      "topic": "max dowman",
+      "slug": "max-dowman",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mstar",
-      "slug": "mstar",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "umno walkout claims denied",
-      "slug": "umno-walkout-claims-denied",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
+      "topic": "sovereign trust guernsey pilot payout",
+      "slug": "sovereign-trust-guernsey-pilot-payout",
       "traffic": 1000,
       "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "haris rauf",
-      "slug": "haris-rauf",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
       "topic": "fitnah",
       "slug": "fitnah",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "yaxel lendeborg",
-      "slug": "yaxel-lendeborg",
-      "traffic": 500,
+      "topic": "2020 canada cyber breach payout",
+      "slug": "2020-canada-cyber-breach-payout",
+      "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "ryan seacrest",
+      "slug": "ryan-seacrest",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "plane crashed",
+      "slug": "plane-crashed",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "trump iran news",
+      "slug": "trump-iran-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "irish passport",
+      "slug": "irish-passport",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "minimum wage",
+      "slug": "minimum-wage",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "nye countdown",
+      "slug": "nye-countdown",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "new year's eve countdown",
+      "slug": "new-year-s-eve-countdown",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "judgment",
+      "slug": "judgment",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -124,11 +146,19 @@
       ]
     },
     {
-      "topic": "bbl table",
-      "slug": "bbl-table",
+      "topic": "singapore mobilizing against cyber attacks",
+      "slug": "singapore-mobilizing-against-cyber-attacks",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
+      ]
+    },
+    {
+      "topic": "countdown 2027",
+      "slug": "countdown-2027",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -140,8 +170,48 @@
       ]
     },
     {
+      "topic": "dylan dreyer",
+      "slug": "dylan-dreyer",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "wcco staff departures",
+      "slug": "wcco-staff-departures",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "togo",
+      "slug": "togo",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "power ball",
+      "slug": "power-ball",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
       "topic": "news",
       "slug": "news",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "selamat tahun baru 2027",
+      "slug": "selamat-tahun-baru-2027",
       "traffic": 500,
       "geos": [
         "MY"
@@ -156,92 +226,19 @@
       ]
     },
     {
-      "topic": "katherine schwarzenegger",
-      "slug": "katherine-schwarzenegger",
-      "traffic": 200,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "government of jammu and kashmir",
-      "slug": "government-of-jammu-and-kashmir",
+      "topic": "al-ettifaq vs al-fayha",
+      "slug": "al-ettifaq-vs-al-fayha",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "mcc",
-      "slug": "mcc",
+      "topic": "water supply",
+      "slug": "water-supply",
       "traffic": 200,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "irish passport",
-      "slug": "irish-passport",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "minimum wage",
-      "slug": "minimum-wage",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "robert eggers",
-      "slug": "robert-eggers",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fabio wardley",
-      "slug": "fabio-wardley",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "neige",
-      "slug": "neige",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "honduras",
-      "slug": "honduras",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "football scores",
-      "slug": "football-scores",
-      "traffic": 200,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bar",
-      "slug": "bar",
-      "traffic": 200,
-      "geos": [
-        "CA"
       ]
     }
   ]
