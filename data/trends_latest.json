@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-31T04:02:02+00:00",
+  "updated": "2026-12-31T05:01:39+00:00",
   "items": [
-    {
-      "topic": "washington wizards vs toronto raptors",
-      "slug": "washington-wizards-vs-toronto-raptors",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "yes bank share",
-      "slug": "yes-bank-share",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
     {
       "topic": "kings honours list",
       "slug": "kings-honours-list",
@@ -26,100 +10,92 @@
       ]
     },
     {
-      "topic": "ball tampering",
-      "slug": "ball-tampering",
+      "topic": "upcoming movies 2027",
+      "slug": "upcoming-movies-2027",
       "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "woolworths online ordering restoration timeline",
-      "slug": "woolworths-online-ordering-restoration-timeline",
-      "traffic": 2000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "warriors vs rockets",
-      "slug": "warriors-vs-rockets",
-      "traffic": 1400,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "kirk herbstreit",
-      "slug": "kirk-herbstreit",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nfl mock draft 2027",
-      "slug": "nfl-mock-draft-2027",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kitco metals inc.",
-      "slug": "kitco-metals-inc",
-      "traffic": 1000,
+      "topic": "samsung galaxy s27 pro",
+      "slug": "samsung-galaxy-s27-pro",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "ball drop",
-      "slug": "ball-drop",
-      "traffic": 1000,
+      "topic": "cfb",
+      "slug": "cfb",
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "bulls vs celtics",
-      "slug": "bulls-vs-celtics",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "tva",
-      "slug": "tva",
-      "traffic": 1000,
+      "topic": "leafs",
+      "slug": "leafs",
+      "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "nathan lyon india series selection",
-      "slug": "nathan-lyon-india-series-selection",
-      "traffic": 1000,
+      "topic": "dejounte murray",
+      "slug": "dejounte-murray",
+      "traffic": 2000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "miles bridges",
+      "slug": "miles-bridges",
+      "traffic": 1200,
+      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "topic": "mike brown",
-      "slug": "mike-brown",
-      "traffic": 500,
+      "topic": "devin booker",
+      "slug": "devin-booker",
+      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "samsung galaxy",
-      "slug": "samsung-galaxy",
-      "traffic": 500,
+      "topic": "jalen brunson",
+      "slug": "jalen-brunson",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "warriors vs rockets",
+      "slug": "warriors-vs-rockets",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
+      "traffic": 1000,
+      "geos": [
+        "GB",
+        "SG"
+      ]
+    },
+    {
+      "topic": "horoscope today",
+      "slug": "horoscope-today",
+      "traffic": 1000,
       "geos": [
         "IN"
       ]
@@ -127,26 +103,83 @@
     {
       "topic": "bayi",
       "slug": "bayi",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "bank",
-      "slug": "bank",
+      "topic": "mount washington",
+      "slug": "mount-washington",
       "traffic": 1000,
       "geos": [
-        "MY"
+        "CA"
       ]
     },
     {
-      "topic": "suns vs 76ers",
-      "slug": "suns-vs-76ers",
+      "topic": "ball tampering",
+      "slug": "ball-tampering",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "big 12",
+      "slug": "big-12",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ahmad zahid hamidi",
+      "slug": "ahmad-zahid-hamidi",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
       "traffic": 400,
       "geos": [
         "GB",
-        "SG"
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bulls vs celtics",
+      "slug": "bulls-vs-celtics",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "barry cutler",
+      "slug": "barry-cutler",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "david warner",
+      "slug": "david-warner",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -158,91 +191,59 @@
       ]
     },
     {
-      "topic": "ace bailey",
-      "slug": "ace-bailey",
+      "topic": "mikal bridges",
+      "slug": "mikal-bridges",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "amen thompson",
-      "slug": "amen-thompson",
+      "topic": "brandin podziemski",
+      "slug": "brandin-podziemski",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nate landman",
-      "slug": "nate-landman",
+      "topic": "amanda kohberger",
+      "slug": "amanda-kohberger",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "scarlett johansson franchise sequel update",
-      "slug": "scarlett-johansson-franchise-sequel-update",
+      "topic": "neeraj datta",
+      "slug": "neeraj-datta",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miles bridges",
-      "slug": "miles-bridges",
+      "topic": "memphis basketball",
+      "slug": "memphis-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "malevy leons",
-      "slug": "malevy-leons",
+      "topic": "powerball drawing",
+      "slug": "powerball-drawing",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nur jazlan denies meeting tension",
-      "slug": "nur-jazlan-denies-meeting-tension",
+      "topic": "leftenan kolonel",
+      "slug": "leftenan-kolonel",
       "traffic": 500,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "d. k. shivakumar",
-      "slug": "d-k-shivakumar",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new year's eve 2027",
-      "slug": "new-year-s-eve-2027",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "raptors vs wizards",
-      "slug": "raptors-vs-wizards",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
