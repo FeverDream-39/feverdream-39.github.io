@@ -1,75 +1,66 @@
 {
-  "updated": "2026-12-31T15:01:44+00:00",
+  "updated": "2026-12-31T16:01:37+00:00",
   "items": [
     {
-      "topic": "new year's countdown",
-      "slug": "new-year-s-countdown",
+      "topic": "the beast the chase",
+      "slug": "the-beast-the-chase",
       "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "str",
-      "slug": "str",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "uidai email update",
-      "slug": "uidai-email-update",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "alias rukmini ott release date",
-      "slug": "alias-rukmini-ott-release-date",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "post office",
-      "slug": "post-office",
-      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "florence pugh",
-      "slug": "florence-pugh",
-      "traffic": 1200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
       "topic": "time",
       "slug": "time",
-      "traffic": 1200,
+      "traffic": 3000,
       "geos": [
         "IN",
         "MY"
       ]
     },
     {
-      "topic": "the town",
-      "slug": "the-town",
+      "topic": "collision",
+      "slug": "collision",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nfl new years eve game",
+      "slug": "nfl-new-years-eve-game",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dear lottery result",
+      "slug": "dear-lottery-result",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "new years count down",
+      "slug": "new-years-count-down",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "covid news today",
+      "slug": "covid-news-today",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "crime",
-      "slug": "crime",
+      "topic": "doctor doom",
+      "slug": "doctor-doom",
       "traffic": 1000,
       "geos": [
         "US"
@@ -84,16 +75,24 @@
       ]
     },
     {
-      "topic": "trump iran news",
-      "slug": "trump-iran-news",
+      "topic": "reporter tv",
+      "slug": "reporter-tv",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "gucci kering executive comments backlash",
-      "slug": "gucci-kering-executive-comments-backlash",
+      "topic": "bantuan sara 2027",
+      "slug": "bantuan-sara-2027",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "order of canada",
+      "slug": "order-of-canada",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -108,25 +107,33 @@
       ]
     },
     {
-      "topic": "boeing",
-      "slug": "boeing",
-      "traffic": 600,
+      "topic": "2026",
+      "slug": "2026",
+      "traffic": 700,
       "geos": [
         "CA",
-        "GB"
+        "MY"
       ]
     },
     {
-      "topic": "bryant wesco",
-      "slug": "bryant-wesco",
+      "topic": "upcoming green card changes 2027",
+      "slug": "upcoming-green-card-changes-2027",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "soap opera",
-      "slug": "soap-opera",
+      "topic": "jay leno",
+      "slug": "jay-leno",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "miniseries",
+      "slug": "miniseries",
       "traffic": 500,
       "geos": [
         "US"
@@ -149,40 +156,56 @@
       ]
     },
     {
-      "topic": "railway calendar 2027",
-      "slug": "railway-calendar-2027",
+      "topic": "black",
+      "slug": "black",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "scotland",
-      "slug": "scotland",
+      "topic": "new",
+      "slug": "new",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "daniel farke",
+      "slug": "daniel-farke",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "ministry of finance",
-      "slug": "ministry-of-finance",
-      "traffic": 1000,
+      "topic": "sydney fireworks 2026",
+      "slug": "sydney-fireworks-2026",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "cuivre",
-      "slug": "cuivre",
+      "topic": "7 jours",
+      "slug": "7-jours",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "count down",
-      "slug": "count-down",
+      "topic": "trump canada tariffs",
+      "slug": "trump-canada-tariffs",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "theft",
+      "slug": "theft",
       "traffic": 500,
       "geos": [
         "AU"
@@ -197,49 +220,24 @@
       ]
     },
     {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 300,
+      "topic": "hdb",
+      "slug": "hdb",
+      "traffic": 500,
       "geos": [
-        "CA",
-        "MY"
+        "SG"
       ]
     },
     {
-      "topic": "cryptocurrency",
-      "slug": "cryptocurrency",
+      "topic": "al-kholood club - al-hazm",
+      "slug": "al-kholood-club-al-hazm",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "hong kong",
-      "slug": "hong-kong",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sovereign trust guernsey pilot payout",
-      "slug": "sovereign-trust-guernsey-pilot-payout",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kelly ripa",
-      "slug": "kelly-ripa",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "will compton",
-      "slug": "will-compton",
+      "topic": "chinese automakers",
+      "slug": "chinese-automakers",
       "traffic": 200,
       "geos": [
         "US"
