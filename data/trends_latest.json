@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-31T10:01:54+00:00",
+  "updated": "2026-12-31T11:01:49+00:00",
   "items": [
+    {
+      "topic": "toronto maple leafs vs los angeles kings",
+      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
     {
       "topic": "activesg",
       "slug": "activesg",
@@ -10,24 +18,48 @@
       ]
     },
     {
-      "topic": "veille du jour de l'an",
-      "slug": "veille-du-jour-de-l-an",
+      "topic": "california storm flooding",
+      "slug": "california-storm-flooding",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "mark chapman",
-      "slug": "mark-chapman",
+      "topic": "powerball",
+      "slug": "powerball",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cdc voucher",
+      "slug": "cdc-voucher",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "matthew spoors",
+      "slug": "matthew-spoors",
       "traffic": 1000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "hms glasgow",
-      "slug": "hms-glasgow",
+      "topic": "housing",
+      "slug": "housing",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "supermarket",
+      "slug": "supermarket",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -42,75 +74,52 @@
       ]
     },
     {
-      "topic": "umno walkout claims denied",
-      "slug": "umno-walkout-claims-denied",
-      "traffic": 2000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "toronto maple leafs vs los angeles kings",
-      "slug": "toronto-maple-leafs-vs-los-angeles-kings",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "brandin podziemski",
-      "slug": "brandin-podziemski",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tv guide",
-      "slug": "tv-guide",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "abc iview",
-      "slug": "abc-iview",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cdc voucher",
-      "slug": "cdc-voucher",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
       "topic": "abc",
       "slug": "abc",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "matthew spoors",
-      "slug": "matthew-spoors",
+      "topic": "frontier airlines",
+      "slug": "frontier-airlines",
       "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "kiribati",
-      "slug": "kiribati",
+      "topic": "china invades taiwan",
+      "slug": "china-invades-taiwan",
       "traffic": 500,
       "geos": [
-        "AU"
+        "US"
+      ]
+    },
+    {
+      "topic": "icc tournaments in 2027",
+      "slug": "icc-tournaments-in-2027",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "yaxel lendeborg",
+      "slug": "yaxel-lendeborg",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "réveillon du nouvel an",
+      "slug": "reveillon-du-nouvel-an",
+      "traffic": 200,
+      "geos": [
+        "US",
+        "GB"
       ]
     },
     {
@@ -122,43 +131,28 @@
       ]
     },
     {
-      "topic": "china invades taiwan",
-      "slug": "china-invades-taiwan",
+      "topic": "new year's eve 2027",
+      "slug": "new-year-s-eve-2027",
+      "traffic": 300,
+      "geos": [
+        "CA",
+        "SG"
+      ]
+    },
+    {
+      "topic": "new zealand breakers",
+      "slug": "new-zealand-breakers",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kids soccer",
-      "slug": "kids-soccer",
-      "traffic": 200,
+      "topic": "fitnah",
+      "slug": "fitnah",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "youth soccer",
-      "slug": "youth-soccer",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "blood donation",
-      "slug": "blood-donation",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gael garcia bernal",
-      "slug": "gael-garcia-bernal",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -170,59 +164,51 @@
       ]
     },
     {
-      "topic": "hassan abdul karim",
-      "slug": "hassan-abdul-karim",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "quadrantids meteor shower peak",
-      "slug": "quadrantids-meteor-shower-peak",
+      "topic": "kiribati time",
+      "slug": "kiribati-time",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "glenn maxwell",
-      "slug": "glenn-maxwell",
+      "topic": "haryana governor",
+      "slug": "haryana-governor",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "uk bank holidays 2027",
-      "slug": "uk-bank-holidays-2027",
+      "topic": "judgment",
+      "slug": "judgment",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "weather bristol",
-      "slug": "weather-bristol",
+      "topic": "chinese new year 2027",
+      "slug": "chinese-new-year-2027",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "minnie driver heist thriller review",
-      "slug": "minnie-driver-heist-thriller-review",
+      "topic": "rugby union",
+      "slug": "rugby-union",
       "traffic": 200,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "kashmir",
-      "slug": "kashmir",
+      "topic": "football scores",
+      "slug": "football-scores",
       "traffic": 200,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
@@ -234,11 +220,27 @@
       ]
     },
     {
-      "topic": "new year's eve 2027",
-      "slug": "new-year-s-eve-2027",
+      "topic": "houston rockets vs golden state warriors",
+      "slug": "houston-rockets-vs-golden-state-warriors",
       "traffic": 200,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "ball drop",
+      "slug": "ball-drop",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "primetime",
+      "slug": "primetime",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]

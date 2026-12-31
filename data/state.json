@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/toronto-maple-leafs-vs-los-angeles-kings/",
+    "https://feverdream-39.github.io/cdc-voucher/"
+  ],
   "daily": {
-    "2026-12-31": 9
+    "2026-12-31": 11
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }
