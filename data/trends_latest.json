@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-31T02:01:49+00:00",
+  "updated": "2026-12-31T03:01:47+00:00",
   "items": [
-    {
-      "topic": "bruins score",
-      "slug": "bruins-score",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
     {
       "topic": "kings honours list",
       "slug": "kings-honours-list",
@@ -26,20 +18,48 @@
       ]
     },
     {
-      "topic": "aston villa vs liverpool f.c. standings",
-      "slug": "aston-villa-vs-liverpool-f-c-standings",
-      "traffic": 5000,
+      "topic": "jack nicklaus",
+      "slug": "jack-nicklaus",
+      "traffic": 2000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "kraken vs canucks",
-      "slug": "kraken-vs-canucks",
+      "topic": "suns vs 76ers",
+      "slug": "suns-vs-76ers",
       "traffic": 1500,
       "geos": [
-        "US",
+        "AU",
+        "GB",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "warriors vs rockets",
+      "slug": "warriors-vs-rockets",
+      "traffic": 1400,
+      "geos": [
+        "IN",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "maple leafs vs kings",
+      "slug": "maple-leafs-vs-kings",
+      "traffic": 2000,
+      "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "lottery",
+      "slug": "lottery",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -51,11 +71,44 @@
       ]
     },
     {
-      "topic": "31 december 2026",
-      "slug": "31-december-2026",
+      "topic": "jon bernthal",
+      "slug": "jon-bernthal",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "2027 movies",
+      "slug": "2027-movies",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jazz vs knicks",
+      "slug": "jazz-vs-knicks",
+      "traffic": 1100,
+      "geos": [
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "kamal yojana website",
+      "slug": "kamal-yojana-website",
       "traffic": 1000,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "ball drop",
+      "slug": "ball-drop",
+      "traffic": 1000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -67,16 +120,57 @@
       ]
     },
     {
-      "topic": "meg ryan",
-      "slug": "meg-ryan",
+      "topic": "bulls vs celtics",
+      "slug": "bulls-vs-celtics",
+      "traffic": 600,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rockets vs warriors",
+      "slug": "rockets-vs-warriors",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "woolworths online ordering restoration timeline",
+      "slug": "woolworths-online-ordering-restoration-timeline",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "ferrari f1",
+      "slug": "ferrari-f1",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "australia fourth test team news",
+      "slug": "australia-fourth-test-team-news",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "jesse jackson",
+      "slug": "jesse-jackson",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "vcu vs st bonaventure",
-      "slug": "vcu-vs-st-bonaventure",
+      "topic": "xavier restrepo",
+      "slug": "xavier-restrepo",
       "traffic": 500,
       "geos": [
         "US"
@@ -91,155 +185,67 @@
       ]
     },
     {
-      "topic": "2026",
-      "slug": "2026",
-      "traffic": 500,
+      "topic": "bank",
+      "slug": "bank",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "bulls vs celtics",
-      "slug": "bulls-vs-celtics",
+      "topic": "supermarket",
+      "slug": "supermarket",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "ball drop",
-      "slug": "ball-drop",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lottery",
-      "slug": "lottery",
+      "topic": "ted lasso",
+      "slug": "ted-lasso",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "jazz vs knicks",
-      "slug": "jazz-vs-knicks",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "suns vs 76ers",
-      "slug": "suns-vs-76ers",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "australia fourth test team news",
-      "slug": "australia-fourth-test-team-news",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "crystal palace f.c. vs afc bournemouth standings",
-      "slug": "crystal-palace-f-c-vs-afc-bournemouth-standings",
+      "topic": "happy new year 2027",
+      "slug": "happy-new-year-2027",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "dsa",
-      "slug": "dsa",
+      "topic": "chicago med",
+      "slug": "chicago-med",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "colorado",
-      "slug": "colorado",
+      "topic": "norman powell",
+      "slug": "norman-powell",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "halle berry",
-      "slug": "halle-berry",
+      "topic": "france",
+      "slug": "france",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "xavier vs georgetown",
-      "slug": "xavier-vs-georgetown",
+      "topic": "matas buzelis",
+      "slug": "matas-buzelis",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "nvidia stock outlook 2027",
-      "slug": "nvidia-stock-outlook-2027",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "christian elliss",
-      "slug": "christian-elliss",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "2027",
-      "slug": "2027",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "new year's eve 2027",
-      "slug": "new-year-s-eve-2027",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "raptors vs wizards",
-      "slug": "raptors-vs-wizards",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pistons vs pelicans",
-      "slug": "pistons-vs-pelicans",
-      "traffic": 200,
-      "geos": [
-        "GB"
       ]
     }
   ]
