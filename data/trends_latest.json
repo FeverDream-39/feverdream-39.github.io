@@ -1,67 +1,67 @@
 {
-  "updated": "2027-01-01T05:01:43+00:00",
+  "updated": "2027-01-01T06:01:39+00:00",
   "items": [
     {
-      "topic": "nbc",
-      "slug": "nbc",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "commonwealth bank",
-      "slug": "commonwealth-bank",
-      "traffic": 10000,
+      "topic": "2027 australia",
+      "slug": "2027-australia",
+      "traffic": 100000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lainey wilson new song",
-      "slug": "lainey-wilson-new-song",
-      "traffic": 2000,
+      "topic": "alicia keys",
+      "slug": "alicia-keys",
+      "traffic": 20500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is taylor swift pregnant",
-      "slug": "is-taylor-swift-pregnant",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "ricky martin",
-      "slug": "ricky-martin",
-      "traffic": 2000,
-      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "nfl playoff bracket",
-      "slug": "nfl-playoff-bracket",
-      "traffic": 1000,
+      "topic": "bbl",
+      "slug": "bbl",
+      "traffic": 20000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sbi online banking",
+      "slug": "sbi-online-banking",
+      "traffic": 5000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "today",
+      "slug": "today",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "six vs ren",
-      "slug": "six-vs-ren",
-      "traffic": 1000,
+      "topic": "south australia new year's eve",
+      "slug": "south-australia-new-year-s-eve",
+      "traffic": 2000,
       "geos": [
-        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "cyclones qld",
+      "slug": "cyclones-qld",
+      "traffic": 2000,
+      "geos": [
         "AU"
       ]
     },
     {
       "topic": "suns vs knicks",
       "slug": "suns-vs-knicks",
-      "traffic": 800,
+      "traffic": 900,
       "geos": [
         "GB",
         "SG",
@@ -69,28 +69,35 @@
       ]
     },
     {
-      "topic": "yes bank share price",
-      "slug": "yes-bank-share-price",
+      "topic": "ryan seacrest julianne hough",
+      "slug": "ryan-seacrest-julianne-hough",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "where to watch chicago new years countdown",
+      "slug": "where-to-watch-chicago-new-years-countdown",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "phaedra parks",
+      "slug": "phaedra-parks",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "malabar gold price january 2027",
+      "slug": "malabar-gold-price-january-2027",
       "traffic": 1000,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
-      "traffic": 1000,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -102,32 +109,8 @@
       ]
     },
     {
-      "topic": "patanjali share price",
-      "slug": "patanjali-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "hindustan copper share price",
-      "slug": "hindustan-copper-share-price",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "bengals",
-      "slug": "bengals",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "glastonbury",
-      "slug": "glastonbury",
+      "topic": "marcin rozalski",
+      "slug": "marcin-rozalski",
       "traffic": 500,
       "geos": [
         "GB"
@@ -142,16 +125,25 @@
       ]
     },
     {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 1000,
+      "topic": "new york time",
+      "slug": "new-york-time",
+      "traffic": 600,
       "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "demidov",
-      "slug": "demidov",
+      "topic": "toronto countdown 2027",
+      "slug": "toronto-countdown-2027",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cbc",
+      "slug": "cbc",
       "traffic": 500,
       "geos": [
         "CA"
@@ -167,84 +159,91 @@
       ]
     },
     {
-      "topic": "trump emergency power grid orders",
-      "slug": "trump-emergency-power-grid-orders",
+      "topic": "plaud",
+      "slug": "plaud",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "tzuyu jyp entertainment departure",
+      "slug": "tzuyu-jyp-entertainment-departure",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "nicki minaj",
+      "slug": "nicki-minaj",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "joan rivers",
-      "slug": "joan-rivers",
+      "topic": "conan o'brien",
+      "slug": "conan-o-brien",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "countdown to midnight",
-      "slug": "countdown-to-midnight",
+      "topic": "dancing with the stars",
+      "slug": "dancing-with-the-stars",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bengals roster",
-      "slug": "bengals-roster",
+      "topic": "pamela anderson",
+      "slug": "pamela-anderson",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "california supreme court",
-      "slug": "california-supreme-court",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "adele",
-      "slug": "adele",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "central bank of malaysia",
-      "slug": "central-bank-of-malaysia",
+      "topic": "jpj luxury vehicle road tax",
+      "slug": "jpj-luxury-vehicle-road-tax",
       "traffic": 500,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "new york time",
-      "slug": "new-york-time",
-      "traffic": 300,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 500,
       "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "fide",
-      "slug": "fide",
+      "topic": "cag",
+      "slug": "cag",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jio finance share",
-      "slug": "jio-finance-share",
+      "topic": "iphone 17 price",
+      "slug": "iphone-17-price",
       "traffic": 200,
       "geos": [
         "IN"
+      ]
+    },
+    {
+      "topic": "anderson cooper",
+      "slug": "anderson-cooper",
+      "traffic": 200,
+      "geos": [
+        "GB"
       ]
     }
   ]
