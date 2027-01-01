@@ -1,30 +1,31 @@
 {
-  "updated": "2027-01-01T22:01:33+00:00",
+  "updated": "2027-01-01T23:01:42+00:00",
   "items": [
     {
-      "topic": "the fall",
-      "slug": "the-fall",
-      "traffic": 20000,
+      "topic": "fort lauderdale airport",
+      "slug": "fort-lauderdale-airport",
+      "traffic": 10000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
       "topic": "leeds vs everton",
       "slug": "leeds-vs-everton",
-      "traffic": 8000,
+      "traffic": 7000,
       "geos": [
-        "IN",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "mike bobo",
-      "slug": "mike-bobo",
-      "traffic": 5000,
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 3200,
       "geos": [
-        "US"
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
@@ -36,75 +37,60 @@
       ]
     },
     {
-      "topic": "mitchell starc",
-      "slug": "mitchell-starc",
+      "topic": "breakfast chain files chapter 11",
+      "slug": "breakfast-chain-files-chapter-11",
       "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "luke littler watch",
-      "slug": "luke-littler-watch",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "fall",
-      "slug": "fall",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "spurs vs wizards",
-      "slug": "spurs-vs-wizards",
-      "traffic": 2000,
-      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "tirage moitié moitié luc poirier gagnant",
-      "slug": "tirage-moitie-moitie-luc-poirier-gagnant",
-      "traffic": 2000,
+      "topic": "kristaps porzingis",
+      "slug": "kristaps-porzingis",
+      "traffic": 2200,
       "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "byu football roster",
-      "slug": "byu-football-roster",
-      "traffic": 1000,
+      "topic": "the are murders",
+      "slug": "the-are-murders",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "byu coach",
-      "slug": "byu-coach",
-      "traffic": 1000,
+      "topic": "tobacco ban",
+      "slug": "tobacco-ban",
+      "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "topic": "scout op kashvi breakup",
+      "slug": "scout-op-kashvi-breakup",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al-hilal",
+      "slug": "al-nassr-vs-al-hilal",
       "traffic": 2000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "modi",
-      "slug": "modi",
+      "topic": "christian horner",
+      "slug": "christian-horner",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
@@ -116,24 +102,24 @@
       ]
     },
     {
-      "topic": "st hubert",
-      "slug": "st-hubert",
+      "topic": "wild vs penguins",
+      "slug": "wild-vs-penguins",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "commonwealth bank scam warning 2027",
-      "slug": "commonwealth-bank-scam-warning-2027",
-      "traffic": 1000,
+      "topic": "trae young",
+      "slug": "trae-young",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "jemele hill",
-      "slug": "jemele-hill",
+      "topic": "how many episodes in p valley season 3",
+      "slug": "how-many-episodes-in-p-valley-season-3",
       "traffic": 500,
       "geos": [
         "US"
@@ -164,8 +150,8 @@
       ]
     },
     {
-      "topic": "charly alcaraz",
-      "slug": "charly-alcaraz",
+      "topic": "euromillions lottery results",
+      "slug": "euromillions-lottery-results",
       "traffic": 500,
       "geos": [
         "GB"
@@ -177,22 +163,6 @@
       "traffic": 1000,
       "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "infant",
-      "slug": "infant",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -212,35 +182,67 @@
       ]
     },
     {
-      "topic": "kevin knight",
-      "slug": "kevin-knight",
+      "topic": "john cena",
+      "slug": "john-cena",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "carson wentz giants",
-      "slug": "carson-wentz-giants",
+      "topic": "belmont basketball",
+      "slug": "belmont-basketball",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mike dunleavy",
-      "slug": "mike-dunleavy",
+      "topic": "kelly monaco",
+      "slug": "kelly-monaco",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jack smith",
-      "slug": "jack-smith",
+      "topic": "longwood basketball",
+      "slug": "longwood-basketball",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "b. j. habibie",
+      "slug": "b-j-habibie",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "burnley vs sheffield united",
+      "slug": "burnley-vs-sheffield-united",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "robinio vaz hull city",
+      "slug": "robinio-vaz-hull-city",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
