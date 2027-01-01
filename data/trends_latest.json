@@ -1,109 +1,42 @@
 {
-  "updated": "2027-01-01T06:01:39+00:00",
+  "updated": "2027-01-01T07:01:43+00:00",
   "items": [
     {
-      "topic": "2027 australia",
-      "slug": "2027-australia",
-      "traffic": 100000,
+      "topic": "midnight countdown",
+      "slug": "midnight-countdown",
+      "traffic": 10000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "alicia keys",
-      "slug": "alicia-keys",
-      "traffic": 20500,
-      "geos": [
-        "US",
         "CA"
       ]
     },
     {
-      "topic": "bbl",
-      "slug": "bbl",
-      "traffic": 20000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "sbi online banking",
-      "slug": "sbi-online-banking",
-      "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "today",
-      "slug": "today",
+      "topic": "dallas raines",
+      "slug": "dallas-raines",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "south australia new year's eve",
-      "slug": "south-australia-new-year-s-eve",
+      "topic": "new years countdown central time",
+      "slug": "new-years-countdown-central-time",
       "traffic": 2000,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "cyclones qld",
-      "slug": "cyclones-qld",
+      "topic": "chicago nye countdown",
+      "slug": "chicago-nye-countdown",
       "traffic": 2000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "suns vs knicks",
-      "slug": "suns-vs-knicks",
-      "traffic": 900,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "ryan seacrest julianne hough",
-      "slug": "ryan-seacrest-julianne-hough",
-      "traffic": 1000,
-      "geos": [
         "US"
       ]
     },
     {
-      "topic": "where to watch chicago new years countdown",
-      "slug": "where-to-watch-chicago-new-years-countdown",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "phaedra parks",
-      "slug": "phaedra-parks",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "malabar gold price january 2027",
-      "slug": "malabar-gold-price-january-2027",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "country",
-      "slug": "country",
-      "traffic": 1000,
+      "topic": "imda pick network cyberattack",
+      "slug": "imda-pick-network-cyberattack",
+      "traffic": 2000,
       "geos": [
         "SG"
       ]
@@ -111,7 +44,7 @@
     {
       "topic": "marcin rozalski",
       "slug": "marcin-rozalski",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "GB"
       ]
@@ -119,6 +52,30 @@
     {
       "topic": "fazley yaakob",
       "slug": "fazley-yaakob",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "stranger things",
+      "slug": "stranger-things",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "météo",
+      "slug": "meteo",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jpj luxury vehicle road tax",
+      "slug": "jpj-luxury-vehicle-road-tax",
       "traffic": 1000,
       "geos": [
         "MY"
@@ -134,24 +91,48 @@
       ]
     },
     {
-      "topic": "toronto countdown 2027",
-      "slug": "toronto-countdown-2027",
+      "topic": "edmonton weather",
+      "slug": "edmonton-weather",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "cbc",
-      "slug": "cbc",
+      "topic": "alicia keys",
+      "slug": "alicia-keys",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
+      "topic": "australian football league",
+      "slug": "australian-football-league",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "steve smith india tour",
+      "slug": "steve-smith-india-tour",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "putintseva",
+      "slug": "putintseva",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "suns vs knicks",
+      "slug": "suns-vs-knicks",
       "traffic": 400,
       "geos": [
         "SG",
@@ -167,80 +148,96 @@
       ]
     },
     {
-      "topic": "tzuyu jyp entertainment departure",
-      "slug": "tzuyu-jyp-entertainment-departure",
+      "topic": "anwar ibrahim",
+      "slug": "anwar-ibrahim",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nicki minaj",
-      "slug": "nicki-minaj",
+      "topic": "dog daycare",
+      "slug": "dog-daycare",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "conan o'brien",
-      "slug": "conan-o-brien",
+      "topic": "ethiopia",
+      "slug": "ethiopia",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "dancing with the stars",
-      "slug": "dancing-with-the-stars",
+      "topic": "miles teller",
+      "slug": "miles-teller",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "pamela anderson",
-      "slug": "pamela-anderson",
+      "topic": "doha qatar",
+      "slug": "doha-qatar",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jpj luxury vehicle road tax",
-      "slug": "jpj-luxury-vehicle-road-tax",
-      "traffic": 500,
+      "topic": "charlie kirk",
+      "slug": "charlie-kirk",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 500,
+      "topic": "why do people shoot guns on new years",
+      "slug": "why-do-people-shoot-guns-on-new-years",
+      "traffic": 200,
       "geos": [
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "cag",
-      "slug": "cag",
+      "topic": "sas",
+      "slug": "sas",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "iphone 17 price",
-      "slug": "iphone-17-price",
+      "topic": "vijayendra kumeria",
+      "slug": "vijayendra-kumeria",
       "traffic": 200,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "anderson cooper",
-      "slug": "anderson-cooper",
+      "topic": "veera manikanta",
+      "slug": "veera-manikanta",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "hindi news by dainik bhaskar",
+      "slug": "hindi-news-by-dainik-bhaskar",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "weather today",
+      "slug": "weather-today",
       "traffic": 200,
       "geos": [
         "GB"
