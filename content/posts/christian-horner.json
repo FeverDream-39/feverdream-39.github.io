@@ -12,6 +12,7 @@
     "f1 news"
   ],
   "key_points": [
+    "Internal division grows at Ferrari over Christian Horner's candidacy as Piero Ferrari backs the move despite opposition from CEO Benedetto Vigna.",
     "Christian Horner has emerged as a candidate to replace Fred Vasseur as Ferrari team boss.",
     "Fred Vasseur chose to walk away from Ferrari on his own terms.",
     "Former F1 supremo Bernie Ecclestone claimed Lewis Hamilton and Charles Leclerc 'got rid of' Vasseur.",
@@ -51,6 +52,21 @@
   "traffic": 1000,
   "sources": [
     {
+      "title": "F1: Christian Horner in the running to be Ferrari team boss",
+      "url": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
+      "source": "BBC"
+    },
+    {
+      "title": "Piero Ferrari has green-lit a Christian Horner deal despite CEO’s resignation threat",
+      "url": "https://www.f1oversteer.com/news/piero-ferrari-has-green-lit-a-christian-horner-deal-despite-ceos-resignation-threat/",
+      "source": "F1 Oversteer"
+    },
+    {
+      "title": "Charles Leclerc's Choice for Ferrari Team Principal Emerges, Team Split Into Three on Candidates",
+      "url": "https://sports.yahoo.com/f1/articles/charles-leclercs-choice-ferrari-team-182040865.html",
+      "source": "Yahoo Sports"
+    },
+    {
       "title": "Why Vasseur has walked away from Ferrari on his own terms",
       "url": "https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8",
       "source": "Formula 1"
@@ -78,8 +94,13 @@
     "credit_url": "https://www.flickr.com/photos/14306204@N00/1107560082"
   },
   "published": "2026-12-15T13:08:46+00:00",
-  "modified": "2026-12-15T13:08:46+00:00",
+  "modified": "2027-01-01T14:04:26+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
-  "updates": []
+  "updates": [
+    {
+      "date": "2027-01-01T14:04:26+00:00",
+      "html": "<p>Internal divisions have deepened at Maranello surrounding the potential appointment of Christian Horner. Reports indicate that Piero Ferrari has approved a move for the former Red Bull leader, even in the face of a resignation threat from CEO Benedetto Vigna.</p><p>Meanwhile, the driver lineup is far from unified. Star drivers Lewis Hamilton and Charles Leclerc find themselves divided on who should steer the team forward, with differing preferences coming to light as the candidate pool splinters into three distinct factions.</p><p>Competition for the top job is also heating up internally. Jérôme D’Ambrosio has surfaced as a primary rival to Horner for the prestigious role, while a prominent Ferrari legend has put forward a conditional proposal regarding Horner's candidacy. Details are still emerging as the historic Italian constructor weighs its next move.</p>"
+    }
+  ]
 }
