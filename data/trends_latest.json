@@ -1,87 +1,69 @@
 {
-  "updated": "2027-01-01T03:01:42+00:00",
+  "updated": "2027-01-01T04:01:38+00:00",
   "items": [
     {
-      "topic": "colman domingo",
-      "slug": "colman-domingo",
+      "topic": "cpf contribution updates 2027",
+      "slug": "cpf-contribution-updates-2027",
       "traffic": 10000,
       "geos": [
-        "US"
+        "SG"
       ]
     },
     {
-      "topic": "nelly",
-      "slug": "nelly",
-      "traffic": 2500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "tom holland",
-      "slug": "tom-holland",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "is market open today",
-      "slug": "is-market-open-today",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "the traitors",
-      "slug": "the-traitors",
-      "traffic": 2000,
+      "topic": "deaths this year",
+      "slug": "deaths-this-year",
+      "traffic": 5000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "uber",
-      "slug": "uber",
+      "topic": "sam hartman",
+      "slug": "sam-hartman",
       "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new york times",
-      "slug": "new-york-times",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "emily blunt",
-      "slug": "emily-blunt",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "zac taylor",
-      "slug": "zac-taylor",
-      "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "reserve bank of india updates",
-      "slug": "reserve-bank-of-india-updates",
-      "traffic": 1000,
+      "topic": "louise arbour",
+      "slug": "louise-arbour",
+      "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
+      ]
+    },
+    {
+      "topic": "chemist warehouse",
+      "slug": "chemist-warehouse",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "cna top stories 2026",
+      "slug": "cna-top-stories-2026",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "singaporeans entry malaysia digital card",
+      "slug": "singaporeans-entry-malaysia-digital-card",
+      "traffic": 2000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -93,62 +75,44 @@
       ]
     },
     {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "iran strikes",
-      "slug": "iran-strikes",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "australian woman jailed in singapore",
-      "slug": "australian-woman-jailed-in-singapore",
+      "topic": "auckland fc vs adelaide united",
+      "slug": "auckland-fc-vs-adelaide-united",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "alex ferguson",
-      "slug": "alex-ferguson",
-      "traffic": 600,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "landman season 3 release date",
-      "slug": "landman-season-3-release-date",
+      "topic": "greta gerwig",
+      "slug": "greta-gerwig",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "supermarket chain",
-      "slug": "supermarket-chain",
-      "traffic": 1000,
+      "topic": "luka dončić",
+      "slug": "luka-doncic",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "umno",
-      "slug": "umno",
-      "traffic": 1000,
+      "topic": "vince vaughn",
+      "slug": "vince-vaughn",
+      "traffic": 500,
       "geos": [
-        "SG"
+        "US"
+      ]
+    },
+    {
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 700,
+      "geos": [
+        "SG",
+        "MY"
       ]
     },
     {
@@ -160,11 +124,19 @@
       ]
     },
     {
-      "topic": "glastonbury",
-      "slug": "glastonbury",
+      "topic": "train",
+      "slug": "train",
       "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
+      ]
+    },
+    {
+      "topic": "william shatner",
+      "slug": "william-shatner",
+      "traffic": 500,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -172,25 +144,8 @@
       "slug": "elon-musk",
       "traffic": 400,
       "geos": [
-        "IN",
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "adam engstrom",
-      "slug": "adam-engstrom",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "parking",
-      "slug": "parking",
-      "traffic": 500,
-      "geos": [
-        "AU"
       ]
     },
     {
@@ -210,40 +165,81 @@
       ]
     },
     {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
+      "topic": "rondale moore",
+      "slug": "rondale-moore",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "chris hansen",
+      "slug": "chris-hansen",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cornerback returns to transfer portal",
+      "slug": "cornerback-returns-to-transfer-portal",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "daniel craig",
+      "slug": "daniel-craig",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "katy perry",
+      "slug": "katy-perry",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "punisher",
+      "slug": "punisher",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "fazley yaakob",
+      "slug": "fazley-yaakob",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "his and hers",
-      "slug": "his-and-hers",
-      "traffic": 200,
+      "topic": "central bank of malaysia",
+      "slug": "central-bank-of-malaysia",
+      "traffic": 500,
       "geos": [
-        "US"
+        "MY"
       ]
     },
     {
-      "topic": "bryan cook",
-      "slug": "bryan-cook",
-      "traffic": 200,
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 300,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "miami vice",
-      "slug": "miami-vice",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "stock market today",
-      "slug": "stock-market-today",
+      "topic": "hssc recruitment",
+      "slug": "hssc-recruitment",
       "traffic": 200,
       "geos": [
         "IN"
