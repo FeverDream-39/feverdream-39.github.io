@@ -1,123 +1,106 @@
 {
-  "updated": "2027-01-01T20:01:39+00:00",
+  "updated": "2027-01-01T21:01:36+00:00",
   "items": [
     {
-      "topic": "new gladiators 2027",
-      "slug": "new-gladiators-2027",
+      "topic": "leeds vs everton",
+      "slug": "leeds-vs-everton",
+      "traffic": 10000,
+      "geos": [
+        "IN",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "commonwealth bank scam warning 2027",
+      "slug": "commonwealth-bank-scam-warning-2027",
       "traffic": 20000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
-      "traffic": 13000,
+      "traffic": 11000,
       "geos": [
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "plaxico burress",
-      "slug": "plaxico-burress",
-      "traffic": 10000,
+      "topic": "dare nijaat drama episode 43",
+      "slug": "dare-nijaat-drama-episode-43",
+      "traffic": 5000,
       "geos": [
-        "US"
+        "IN"
       ]
     },
     {
-      "topic": "texas longhorns",
-      "slug": "texas-longhorns",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leeds vs everton",
-      "slug": "leeds-vs-everton",
-      "traffic": 5200,
-      "geos": [
-        "IN",
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "rose bowl",
-      "slug": "rose-bowl",
-      "traffic": 10000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bruins vs blackhawks",
-      "slug": "bruins-vs-blackhawks",
-      "traffic": 6000,
+      "topic": "flyers vs sharks",
+      "slug": "flyers-vs-sharks",
+      "traffic": 2500,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "restaurant chain",
-      "slug": "restaurant-chain",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "panthers vs predators",
-      "slug": "panthers-vs-predators",
-      "traffic": 5000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "iowa vs mi state",
-      "slug": "iowa-vs-mi-state",
+      "topic": "college football bracket",
+      "slug": "college-football-bracket",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "jeff bezos ai workweek predictions",
-      "slug": "jeff-bezos-ai-workweek-predictions",
+      "topic": "playoff bracket",
+      "slug": "playoff-bracket",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new ott releases movies",
-      "slug": "new-ott-releases-movies",
+      "topic": "devils vs ducks",
+      "slug": "devils-vs-ducks",
+      "traffic": 1500,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "indian cricket team",
+      "slug": "indian-cricket-team",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "when is the darts final",
-      "slug": "when-is-the-darts-final",
+      "topic": "college football",
+      "slug": "college-football",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "james garner",
-      "slug": "james-garner",
-      "traffic": 1000,
+      "topic": "tirage moitié moitié luc poirier gagnant",
+      "slug": "tirage-moitie-moitie-luc-poirier-gagnant",
+      "traffic": 2000,
       "geos": [
-        "US"
+        "CA"
+      ]
+    },
+    {
+      "topic": "anne dorval bye bye 2026",
+      "slug": "anne-dorval-bye-bye-2026",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -129,8 +112,16 @@
       ]
     },
     {
-      "topic": "nigella lawson",
-      "slug": "nigella-lawson",
+      "topic": "luke littler net worth",
+      "slug": "luke-littler-net-worth",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cher",
+      "slug": "cher",
       "traffic": 1000,
       "geos": [
         "GB"
@@ -145,16 +136,8 @@
       ]
     },
     {
-      "topic": "cfb",
-      "slug": "cfb",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "donald trump cuban",
-      "slug": "donald-trump-cuban",
+      "topic": "us cuba crisis castro response",
+      "slug": "us-cuba-crisis-castro-response",
       "traffic": 1000,
       "geos": [
         "CA"
@@ -169,25 +152,32 @@
       ]
     },
     {
-      "topic": "australian driving licence",
-      "slug": "australian-driving-licence",
-      "traffic": 1000,
+      "topic": "dean butler",
+      "slug": "dean-butler",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "championship",
-      "slug": "championship",
-      "traffic": 700,
+      "topic": "dick vitale",
+      "slug": "dick-vitale",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "the pitt season 3",
-      "slug": "the-pitt-season-3",
+      "topic": "siena basketball",
+      "slug": "siena-basketball",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "kyngstonn viliamu-asa",
+      "slug": "kyngstonn-viliamu-asa",
       "traffic": 500,
       "geos": [
         "US"
@@ -202,20 +192,19 @@
       ]
     },
     {
-      "topic": "notre dame football",
-      "slug": "notre-dame-football",
+      "topic": "vishnu vishal",
+      "slug": "vishnu-vishal",
       "traffic": 500,
       "geos": [
-        "GB"
+        "IN"
       ]
     },
     {
-      "topic": "burnley vs sheffield united",
-      "slug": "burnley-vs-sheffield-united",
-      "traffic": 600,
+      "topic": "james justin",
+      "slug": "james-justin",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "GB"
       ]
     },
     {
@@ -235,16 +224,24 @@
       ]
     },
     {
-      "topic": "ben white",
-      "slug": "ben-white",
+      "topic": "christian horner",
+      "slug": "christian-horner",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "nhl games today",
-      "slug": "nhl-games-today",
+      "topic": "deb haaland",
+      "slug": "deb-haaland",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "heisman trophy",
+      "slug": "heisman-trophy",
       "traffic": 200,
       "geos": [
         "US"
