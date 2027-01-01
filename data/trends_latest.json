@@ -1,72 +1,37 @@
 {
-  "updated": "2027-01-01T02:01:43+00:00",
+  "updated": "2027-01-01T03:01:42+00:00",
   "items": [
     {
-      "topic": "joe burrow",
-      "slug": "joe-burrow",
-      "traffic": 5200,
+      "topic": "colman domingo",
+      "slug": "colman-domingo",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nelly",
+      "slug": "nelly",
+      "traffic": 2500,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "vancouver canucks",
-      "slug": "vancouver-canucks",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
-      "traffic": 2900,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "woolworths online shopping restoration",
-      "slug": "woolworths-online-shopping-restoration",
-      "traffic": 5000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "cpf",
-      "slug": "cpf",
-      "traffic": 5000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "jeff traylor",
-      "slug": "jeff-traylor",
+      "topic": "tom holland",
+      "slug": "tom-holland",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ja'marr chase",
-      "slug": "ja-marr-chase",
+      "topic": "is market open today",
+      "slug": "is-market-open-today",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "nicole kidman",
-      "slug": "nicole-kidman",
-      "traffic": 2000,
-      "geos": [
-        "US"
+        "IN"
       ]
     },
     {
@@ -86,66 +51,85 @@
       ]
     },
     {
-      "topic": "country",
-      "slug": "country",
-      "traffic": 2000,
+      "topic": "new york times",
+      "slug": "new-york-times",
+      "traffic": 1100,
       "geos": [
-        "AU"
+        "US",
+        "CA"
       ]
     },
     {
-      "topic": "cher",
-      "slug": "cher",
+      "topic": "emily blunt",
+      "slug": "emily-blunt",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "zac taylor",
+      "slug": "zac-taylor",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "gucci",
-      "slug": "gucci",
-      "traffic": 1200,
+      "topic": "reserve bank of india updates",
+      "slug": "reserve-bank-of-india-updates",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "queen",
+      "slug": "queen",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 1000,
       "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "suns vs knicks",
-      "slug": "suns-vs-knicks",
-      "traffic": 700,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "canada cyberattack cash advice",
-      "slug": "canada-cyberattack-cash-advice",
+      "topic": "iran strikes",
+      "slug": "iran-strikes",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
+      "topic": "australian woman jailed in singapore",
+      "slug": "australian-woman-jailed-in-singapore",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "hayden christensen",
-      "slug": "hayden-christensen",
-      "traffic": 500,
+      "topic": "alex ferguson",
+      "slug": "alex-ferguson",
+      "traffic": 600,
       "geos": [
-        "US"
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "julianne hough",
-      "slug": "julianne-hough",
+      "topic": "landman season 3 release date",
+      "slug": "landman-season-3-release-date",
       "traffic": 500,
       "geos": [
         "US"
@@ -168,51 +152,61 @@
       ]
     },
     {
-      "topic": "kumpulan wang simpanan pekerja",
-      "slug": "kumpulan-wang-simpanan-pekerja",
-      "traffic": 1000,
+      "topic": "suns vs knicks",
+      "slug": "suns-vs-knicks",
+      "traffic": 500,
       "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "glastonbury",
+      "slug": "glastonbury",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "elon musk",
+      "slug": "elon-musk",
+      "traffic": 400,
+      "geos": [
+        "IN",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "polis",
-      "slug": "polis",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "usa vs sweden",
-      "slug": "usa-vs-sweden",
+      "topic": "adam engstrom",
+      "slug": "adam-engstrom",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "rangers vs stars",
-      "slug": "rangers-vs-stars",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cyclone",
-      "slug": "cyclone",
+      "topic": "parking",
+      "slug": "parking",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "bengals vs ravens",
-      "slug": "bengals-vs-ravens",
+      "topic": "lee min-ho",
+      "slug": "lee-min-ho",
       "traffic": 500,
       "geos": [
-        "AU"
+        "SG"
+      ]
+    },
+    {
+      "topic": "certificate of entitlement",
+      "slug": "certificate-of-entitlement",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -224,27 +218,35 @@
       ]
     },
     {
-      "topic": "iihf world juniors 2027",
-      "slug": "iihf-world-juniors-2027",
+      "topic": "his and hers",
+      "slug": "his-and-hers",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "north texas vs wichita state",
-      "slug": "north-texas-vs-wichita-state",
+      "topic": "bryan cook",
+      "slug": "bryan-cook",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "harry potter episode 3",
-      "slug": "harry-potter-episode-3",
+      "topic": "miami vice",
+      "slug": "miami-vice",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "stock market today",
+      "slug": "stock-market-today",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
