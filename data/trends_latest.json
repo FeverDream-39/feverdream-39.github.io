@@ -1,67 +1,35 @@
 {
-  "updated": "2027-01-01T16:01:35+00:00",
+  "updated": "2027-01-01T17:01:39+00:00",
   "items": [
     {
-      "topic": "football today",
-      "slug": "football-today",
-      "traffic": 5000,
+      "topic": "world junior hockey championships",
+      "slug": "world-junior-hockey-championships",
+      "traffic": 100000,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "pdc world championship 2027",
-      "slug": "pdc-world-championship-2027",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "football scores today",
-      "slug": "football-scores-today",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "kyiv reports attacks despite truce",
-      "slug": "kyiv-reports-attacks-despite-truce",
-      "traffic": 5000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al-hilal",
-      "slug": "al-nassr-vs-al-hilal",
-      "traffic": 2100,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "wake forest football",
-      "slug": "wake-forest-football",
-      "traffic": 2000,
+      "topic": "hobby lobby",
+      "slug": "hobby-lobby",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "neom vs al-ahli",
-      "slug": "neom-vs-al-ahli",
-      "traffic": 2200,
+      "topic": "al-nassr vs al-hilal",
+      "slug": "al-nassr-vs-al-hilal",
+      "traffic": 6000,
       "geos": [
+        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "hamilton police zebra",
-      "slug": "hamilton-police-zebra",
+      "topic": "zebra loose in flamborough",
+      "slug": "zebra-loose-in-flamborough",
       "traffic": 2000,
       "geos": [
         "CA"
@@ -70,25 +38,16 @@
     {
       "topic": "bristol city vs west ham",
       "slug": "bristol-city-vs-west-ham",
-      "traffic": 1100,
+      "traffic": 1200,
       "geos": [
-        "CA",
         "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "al-nassr - al hilal",
-      "slug": "al-nassr-al-hilal",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "democrats",
-      "slug": "democrats",
+      "topic": "winter olympics",
+      "slug": "winter-olympics",
       "traffic": 1000,
       "geos": [
         "US"
@@ -103,40 +62,32 @@
       ]
     },
     {
-      "topic": "saim ayub 264 scorecard",
-      "slug": "saim-ayub-264-scorecard",
+      "topic": "emma stone",
+      "slug": "emma-stone",
       "traffic": 1000,
       "geos": [
-        "IN"
+        "GB"
       ]
     },
     {
-      "topic": "jerome kym",
-      "slug": "jerome-kym",
+      "topic": "iowa vs notre dame",
+      "slug": "iowa-vs-notre-dame",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "topic": "pat mcafee",
-      "slug": "pat-mcafee",
+      "topic": "aaron taylor",
+      "slug": "aaron-taylor",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "la tornado warning",
-      "slug": "la-tornado-warning",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gio lopez",
-      "slug": "gio-lopez",
+      "topic": "jordan faison",
+      "slug": "jordan-faison",
       "traffic": 500,
       "geos": [
         "US"
@@ -159,65 +110,50 @@
       ]
     },
     {
-      "topic": "da hike",
-      "slug": "da-hike",
-      "traffic": 500,
+      "topic": "ben white",
+      "slug": "ben-white",
+      "traffic": 700,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "michael palin",
-      "slug": "michael-palin",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "ibu",
-      "slug": "ibu",
-      "traffic": 1000,
-      "geos": [
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "mahi vij",
-      "slug": "mahi-vij",
-      "traffic": 300,
+      "topic": "john gibson",
+      "slug": "john-gibson",
+      "traffic": 400,
       "geos": [
         "US",
         "CA"
       ]
     },
     {
-      "topic": "joe veleno",
-      "slug": "joe-veleno",
+      "topic": "burnley vs sheffield united",
+      "slug": "burnley-vs-sheffield-united",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "chine",
-      "slug": "chine",
+      "topic": "arthur sales",
+      "slug": "arthur-sales",
       "traffic": 500,
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "topic": "nhl today",
-      "slug": "nhl-today",
+      "topic": "australian driving licence",
+      "slug": "australian-driving-licence",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "millwall vs wolves",
-      "slug": "millwall-vs-wolves",
+      "topic": "british royal family 2027 challenges",
+      "slug": "british-royal-family-2027-challenges",
       "traffic": 500,
       "geos": [
         "AU"
@@ -232,19 +168,85 @@
       ]
     },
     {
-      "topic": "kourtney kardashian son rocky christmas",
-      "slug": "kourtney-kardashian-son-rocky-christmas",
+      "topic": "christian horner",
+      "slug": "christian-horner",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "neom vs al-ahli",
+      "slug": "neom-vs-al-ahli",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "weather san diego",
+      "slug": "weather-san-diego",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "birmingham vs portsmouth",
-      "slug": "birmingham-vs-portsmouth",
+      "topic": "winter olympics 2026",
+      "slug": "winter-olympics-2026",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "coinbase hack 86 million",
+      "slug": "coinbase-hack-86-million",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "flash flood warning orange county",
+      "slug": "flash-flood-warning-orange-county",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "falsificación",
+      "slug": "falsificacion",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "championship",
+      "slug": "championship",
+      "traffic": 300,
+      "geos": [
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "joão félix",
+      "slug": "joao-felix",
+      "traffic": 200,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "mohamed simakan",
+      "slug": "mohamed-simakan",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
