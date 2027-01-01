@@ -1,8 +1,5 @@
 {
-  "pending_ping": [
-    "https://feverdream-39.github.io/midnight-countdown/",
-    "https://feverdream-39.github.io/meteo/"
-  ],
+  "pending_ping": [],
   "daily": {
     "2027-01-01": 3
   },
