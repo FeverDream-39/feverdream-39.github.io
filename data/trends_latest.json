@@ -1,32 +1,30 @@
 {
-  "updated": "2027-01-01T21:01:36+00:00",
+  "updated": "2027-01-01T22:01:33+00:00",
   "items": [
+    {
+      "topic": "the fall",
+      "slug": "the-fall",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "leeds vs everton",
       "slug": "leeds-vs-everton",
-      "traffic": 10000,
+      "traffic": 8000,
       "geos": [
         "IN",
-        "AU",
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "commonwealth bank scam warning 2027",
-      "slug": "commonwealth-bank-scam-warning-2027",
-      "traffic": 20000,
+      "topic": "mike bobo",
+      "slug": "mike-bobo",
+      "traffic": 5000,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "al-nassr vs al-hilal",
-      "slug": "al-nassr-vs-al-hilal",
-      "traffic": 11000,
-      "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
@@ -38,53 +36,35 @@
       ]
     },
     {
-      "topic": "flyers vs sharks",
-      "slug": "flyers-vs-sharks",
-      "traffic": 2500,
+      "topic": "mitchell starc",
+      "slug": "mitchell-starc",
+      "traffic": 5000,
       "geos": [
-        "US",
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "college football bracket",
-      "slug": "college-football-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "playoff bracket",
-      "slug": "playoff-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "devils vs ducks",
-      "slug": "devils-vs-ducks",
-      "traffic": 1500,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "indian cricket team",
-      "slug": "indian-cricket-team",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "college football",
-      "slug": "college-football",
+      "topic": "luke littler watch",
+      "slug": "luke-littler-watch",
       "traffic": 2000,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "fall",
+      "slug": "fall",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "spurs vs wizards",
+      "slug": "spurs-vs-wizards",
+      "traffic": 2000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -96,11 +76,27 @@
       ]
     },
     {
-      "topic": "anne dorval bye bye 2026",
-      "slug": "anne-dorval-bye-bye-2026",
+      "topic": "byu football roster",
+      "slug": "byu-football-roster",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "byu coach",
+      "slug": "byu-coach",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "al-nassr vs al hilal sfc standings",
+      "slug": "al-nassr-vs-al-hilal-sfc-standings",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
@@ -112,22 +108,6 @@
       ]
     },
     {
-      "topic": "luke littler net worth",
-      "slug": "luke-littler-net-worth",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cher",
-      "slug": "cher",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "neom sc vs al-ahli saudi fc standings",
       "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
       "traffic": 2000,
@@ -136,48 +116,24 @@
       ]
     },
     {
-      "topic": "us cuba crisis castro response",
-      "slug": "us-cuba-crisis-castro-response",
+      "topic": "st hubert",
+      "slug": "st-hubert",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "lotto powerball winner",
-      "slug": "lotto-powerball-winner",
+      "topic": "commonwealth bank scam warning 2027",
+      "slug": "commonwealth-bank-scam-warning-2027",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "dean butler",
-      "slug": "dean-butler",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "dick vitale",
-      "slug": "dick-vitale",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "siena basketball",
-      "slug": "siena-basketball",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "kyngstonn viliamu-asa",
-      "slug": "kyngstonn-viliamu-asa",
+      "topic": "jemele hill",
+      "slug": "jemele-hill",
       "traffic": 500,
       "geos": [
         "US"
@@ -192,6 +148,14 @@
       ]
     },
     {
+      "topic": "indian cricket team",
+      "slug": "indian-cricket-team",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
       "topic": "vishnu vishal",
       "slug": "vishnu-vishal",
       "traffic": 500,
@@ -200,11 +164,35 @@
       ]
     },
     {
-      "topic": "james justin",
-      "slug": "james-justin",
+      "topic": "charly alcaraz",
+      "slug": "charly-alcaraz",
       "traffic": 500,
       "geos": [
         "GB"
+      ]
+    },
+    {
+      "topic": "bristol city vs west ham standings",
+      "slug": "bristol-city-vs-west-ham-standings",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "infant",
+      "slug": "infant",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -224,24 +212,32 @@
       ]
     },
     {
-      "topic": "christian horner",
-      "slug": "christian-horner",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "deb haaland",
-      "slug": "deb-haaland",
+      "topic": "kevin knight",
+      "slug": "kevin-knight",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "heisman trophy",
-      "slug": "heisman-trophy",
+      "topic": "carson wentz giants",
+      "slug": "carson-wentz-giants",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mike dunleavy",
+      "slug": "mike-dunleavy",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jack smith",
+      "slug": "jack-smith",
       "traffic": 200,
       "geos": [
         "US"
