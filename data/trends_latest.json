@@ -1,28 +1,78 @@
 {
-  "updated": "2027-01-01T08:01:40+00:00",
+  "updated": "2027-01-01T09:01:49+00:00",
   "items": [
     {
-      "topic": "cm kamal yojana application status",
-      "slug": "cm-kamal-yojana-application-status",
+      "topic": "world juniors hockey canada vs czechia",
+      "slug": "world-juniors-hockey-canada-vs-czechia",
+      "traffic": 50000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "kron4",
+      "slug": "kron4",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new year bank holidays",
+      "slug": "new-year-bank-holidays",
       "traffic": 10000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "malaysia digital arrival card rollout",
-      "slug": "malaysia-digital-arrival-card-rollout",
-      "traffic": 5000,
+      "topic": "2027 countdown timer",
+      "slug": "2027-countdown-timer",
+      "traffic": 10000,
       "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "western sydney wanderers fc vs macarthur",
+      "slug": "western-sydney-wanderers-fc-vs-macarthur",
+      "traffic": 2300,
+      "geos": [
+        "IN",
+        "AU",
         "SG"
       ]
     },
     {
-      "topic": "lotto set for life results",
-      "slug": "lotto-set-for-life-results",
+      "topic": "gold prices 1 january 2027",
+      "slug": "gold-prices-1-january-2027",
       "traffic": 2000,
       "geos": [
-        "GB"
+        "IN"
+      ]
+    },
+    {
+      "topic": "lottery sambad today",
+      "slug": "lottery-sambad-today",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "commonwealth bank data breach",
+      "slug": "commonwealth-bank-data-breach",
+      "traffic": 2000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hur vs hea",
+      "slug": "hur-vs-hea",
+      "traffic": 2000,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -34,6 +84,22 @@
       ]
     },
     {
+      "topic": "saving challenge 2027",
+      "slug": "saving-challenge-2027",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "jpj luxury vehicle road tax",
+      "slug": "jpj-luxury-vehicle-road-tax",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
       "topic": "fazley yaakob",
       "slug": "fazley-yaakob",
       "traffic": 2000,
@@ -42,32 +108,24 @@
       ]
     },
     {
-      "topic": "western sydney wanderers fc vs macarthur",
-      "slug": "western-sydney-wanderers-fc-vs-macarthur",
+      "topic": "jackjumpers vs wildcats",
+      "slug": "jackjumpers-vs-wildcats",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "mycar data breach card details",
-      "slug": "mycar-data-breach-card-details",
+      "topic": "big bash tonight",
+      "slug": "big-bash-tonight",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "ryan gosling",
-      "slug": "ryan-gosling",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "willem dafoe",
-      "slug": "willem-dafoe",
+      "topic": "fundraiser",
+      "slug": "fundraiser",
       "traffic": 500,
       "geos": [
         "US"
@@ -82,35 +140,28 @@
       ]
     },
     {
-      "topic": "jonny bairstow",
-      "slug": "jonny-bairstow",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "coronation street coronation street",
-      "slug": "coronation-street-coronation-street",
+      "topic": "kevin sobieski",
+      "slug": "kevin-sobieski",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "weather today",
-      "slug": "weather-today",
+      "topic": "matt richardson",
+      "slug": "matt-richardson",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "jpj luxury vehicle road tax",
-      "slug": "jpj-luxury-vehicle-road-tax",
-      "traffic": 1000,
+      "topic": "the walking dead",
+      "slug": "the-walking-dead",
+      "traffic": 300,
       "geos": [
-        "MY"
+        "US",
+        "GB"
       ]
     },
     {
@@ -120,14 +171,6 @@
       "geos": [
         "SG",
         "MY"
-      ]
-    },
-    {
-      "topic": "ttc",
-      "slug": "ttc",
-      "traffic": 500,
-      "geos": [
-        "CA"
       ]
     },
     {
@@ -147,80 +190,40 @@
       ]
     },
     {
-      "topic": "alicia keys",
-      "slug": "alicia-keys",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "what day is it",
-      "slug": "what-day-is-it",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tom sherry improper riding charge",
-      "slug": "tom-sherry-improper-riding-charge",
+      "topic": "fine",
+      "slug": "fine",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "anwar ibrahim",
-      "slug": "anwar-ibrahim",
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
       "traffic": 500,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "west coast new years countdown",
-      "slug": "west-coast-new-years-countdown",
+      "topic": "waymo",
+      "slug": "waymo",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "california new years countdown live",
-      "slug": "california-new-years-countdown-live",
+      "topic": "adam sandler",
+      "slug": "adam-sandler",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "margot robbie",
-      "slug": "margot-robbie",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "elle fanning",
-      "slug": "elle-fanning",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "star wars starfighter",
-      "slug": "star-wars-starfighter",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lindsay lohan",
-      "slug": "lindsay-lohan",
+      "topic": "new home",
+      "slug": "new-home",
       "traffic": 200,
       "geos": [
         "US"
@@ -235,11 +238,12 @@
       ]
     },
     {
-      "topic": "max",
-      "slug": "max",
-      "traffic": 200,
+      "topic": "kashima antlers vs gamba osaka",
+      "slug": "kashima-antlers-vs-gamba-osaka",
+      "traffic": 300,
       "geos": [
-        "IN"
+        "SG",
+        "MY"
       ]
     }
   ]
