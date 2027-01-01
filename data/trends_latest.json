@@ -1,34 +1,9 @@
 {
-  "updated": "2027-01-01T00:01:44+00:00",
+  "updated": "2027-01-01T01:01:35+00:00",
   "items": [
     {
-      "topic": "christian mccaffrey",
-      "slug": "christian-mccaffrey",
-      "traffic": 10200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "cfb games today",
-      "slug": "cfb-games-today",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "new year's day",
-      "slug": "new-year-s-day",
-      "traffic": 10000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "peter walker",
-      "slug": "peter-walker",
+      "topic": "woolworths online shopping restoration",
+      "slug": "woolworths-online-shopping-restoration",
       "traffic": 5000,
       "geos": [
         "AU"
@@ -43,117 +18,108 @@
       ]
     },
     {
-      "topic": "bbc",
-      "slug": "bbc",
+      "topic": "iran",
+      "slug": "iran",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "what is hogmanay",
-      "slug": "what-is-hogmanay",
+      "topic": "michael caine",
+      "slug": "michael-caine",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "john roberts",
-      "slug": "john-roberts",
+      "topic": "lamar jackson",
+      "slug": "lamar-jackson",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "new movies to stream",
-      "slug": "new-movies-to-stream",
+      "topic": "gucci stock",
+      "slug": "gucci-stock",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "publix hours",
-      "slug": "publix-hours",
+      "topic": "from season 5",
+      "slug": "from-season-5",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "london new years eve",
-      "slug": "london-new-years-eve",
+      "topic": "druski",
+      "slug": "druski",
       "traffic": 1000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "conceptia technologies ipo allotment",
-      "slug": "conceptia-technologies-ipo-allotment",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "paul whitehouse",
-      "slug": "paul-whitehouse",
+      "topic": "uber",
+      "slug": "uber",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "five",
-      "slug": "five",
+      "topic": "king charles stripped honours list",
+      "slug": "king-charles-stripped-honours-list",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rylan clark",
-      "slug": "rylan-clark",
+      "topic": "power cuts",
+      "slug": "power-cuts",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "rylan",
-      "slug": "rylan",
-      "traffic": 1000,
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 700,
       "geos": [
+        "AU",
         "GB"
       ]
     },
     {
-      "topic": "hornets vs spurs",
-      "slug": "hornets-vs-spurs",
-      "traffic": 1000,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "timberwolves vs nuggets",
-      "slug": "timberwolves-vs-nuggets",
-      "traffic": 600,
-      "geos": [
-        "IN",
-        "MY"
-      ]
-    },
-    {
-      "topic": "radio canada",
-      "slug": "radio-canada",
+      "topic": "ravens vs bengals",
+      "slug": "ravens-vs-bengals",
       "traffic": 1000,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "matt zollers",
+      "slug": "matt-zollers",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justice hill",
+      "slug": "justice-hill",
+      "traffic": 500,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -173,75 +139,108 @@
       ]
     },
     {
-      "topic": "itv",
-      "slug": "itv",
-      "traffic": 500,
+      "topic": "gucci",
+      "slug": "gucci",
+      "traffic": 700,
       "geos": [
-        "GB"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "stv player",
-      "slug": "stv-player",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "world junior scores",
-      "slug": "world-junior-scores",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "iihf",
-      "slug": "iihf",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cole reschny",
-      "slug": "cole-reschny",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "gta vi game",
-      "slug": "gta-vi-game",
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "kings vs nets",
-      "slug": "kings-vs-nets",
+      "topic": "singapore changi airport",
+      "slug": "singapore-changi-airport",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "submarine",
-      "slug": "submarine",
+      "topic": "costco",
+      "slug": "costco",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "supermarket chain",
+      "slug": "supermarket-chain",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "hornets vs spurs",
+      "slug": "hornets-vs-spurs",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "george clooney",
+      "slug": "george-clooney",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bobby flay",
-      "slug": "bobby-flay",
+      "topic": "whos performing at the ball drop",
+      "slug": "whos-performing-at-the-ball-drop",
       "traffic": 200,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "zay flowers",
+      "slug": "zay-flowers",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "julius randle",
+      "slug": "julius-randle",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lhdn",
+      "slug": "lhdn",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "kumpulan wang simpanan pekerja",
+      "slug": "kumpulan-wang-simpanan-pekerja",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "polis",
+      "slug": "polis",
+      "traffic": 500,
+      "geos": [
+        "MY"
       ]
     }
   ]
