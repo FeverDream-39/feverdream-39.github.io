@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T19:01:44+00:00",
+  "updated": "2027-01-01T20:01:39+00:00",
   "items": [
+    {
+      "topic": "new gladiators 2027",
+      "slug": "new-gladiators-2027",
+      "traffic": 20000,
+      "geos": [
+        "GB"
+      ]
+    },
     {
       "topic": "al-nassr vs al-hilal",
       "slug": "al-nassr-vs-al-hilal",
@@ -12,8 +20,44 @@
       ]
     },
     {
-      "topic": "panthers vs predators",
-      "slug": "panthers-vs-predators",
+      "topic": "plaxico burress",
+      "slug": "plaxico-burress",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "texas longhorns",
+      "slug": "texas-longhorns",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "leeds vs everton",
+      "slug": "leeds-vs-everton",
+      "traffic": 5200,
+      "geos": [
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rose bowl",
+      "slug": "rose-bowl",
+      "traffic": 10000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bruins vs blackhawks",
+      "slug": "bruins-vs-blackhawks",
       "traffic": 6000,
       "geos": [
         "US",
@@ -21,85 +65,107 @@
       ]
     },
     {
-      "topic": "donald trump cuban",
-      "slug": "donald-trump-cuban",
-      "traffic": 10000,
+      "topic": "restaurant chain",
+      "slug": "restaurant-chain",
+      "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pakistan cricket saim ayub",
-      "slug": "pakistan-cricket-saim-ayub",
+      "topic": "panthers vs predators",
+      "slug": "panthers-vs-predators",
       "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "iowa vs mi state",
+      "slug": "iowa-vs-mi-state",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jeff bezos ai workweek predictions",
+      "slug": "jeff-bezos-ai-workweek-predictions",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "new ott releases movies",
+      "slug": "new-ott-releases-movies",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
-      "traffic": 2500,
+      "topic": "when is the darts final",
+      "slug": "when-is-the-darts-final",
+      "traffic": 2000,
       "geos": [
-        "US",
+        "GB"
+      ]
+    },
+    {
+      "topic": "james garner",
+      "slug": "james-garner",
+      "traffic": 1000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "modi",
+      "slug": "modi",
+      "traffic": 1000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "nigella lawson",
+      "slug": "nigella-lawson",
+      "traffic": 1000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "neom sc vs al-ahli saudi fc standings",
+      "slug": "neom-sc-vs-al-ahli-saudi-fc-standings",
+      "traffic": 2000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "cfb",
+      "slug": "cfb",
+      "traffic": 1000,
+      "geos": [
         "CA"
       ]
     },
     {
-      "topic": "jensen huang nvidia stock donation",
-      "slug": "jensen-huang-nvidia-stock-donation",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "live darts tonight",
-      "slug": "live-darts-tonight",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "generational tobacco ban",
-      "slug": "generational-tobacco-ban",
+      "topic": "donald trump cuban",
+      "slug": "donald-trump-cuban",
       "traffic": 1000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "aj odudu",
-      "slug": "aj-odudu",
+      "topic": "lotto powerball winner",
+      "slug": "lotto-powerball-winner",
       "traffic": 1000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "m1",
-      "slug": "m1",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "daily russian troop losses ukraine",
-      "slug": "daily-russian-troop-losses-ukraine",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bristol city vs west ham",
-      "slug": "bristol-city-vs-west-ham",
-      "traffic": 1000,
-      "geos": [
-        "AU",
-        "SG"
+        "AU"
       ]
     },
     {
@@ -111,16 +177,17 @@
       ]
     },
     {
-      "topic": "mcu r-rated film avengers doomsday",
-      "slug": "mcu-r-rated-film-avengers-doomsday",
-      "traffic": 500,
+      "topic": "championship",
+      "slug": "championship",
+      "traffic": 700,
       "geos": [
-        "US"
+        "AU",
+        "MY"
       ]
     },
     {
-      "topic": "tony diaz",
-      "slug": "tony-diaz",
+      "topic": "the pitt season 3",
+      "slug": "the-pitt-season-3",
       "traffic": 500,
       "geos": [
         "US"
@@ -135,53 +202,28 @@
       ]
     },
     {
-      "topic": "singapore traffic police operation",
-      "slug": "singapore-traffic-police-operation",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "love gill",
-      "slug": "love-gill",
+      "topic": "notre dame football",
+      "slug": "notre-dame-football",
       "traffic": 500,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "samsung galaxy s27 ultra price",
-      "slug": "samsung-galaxy-s27-ultra-price",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "british royal family 2027 challenges",
-      "slug": "british-royal-family-2027-challenges",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
       "topic": "burnley vs sheffield united",
       "slug": "burnley-vs-sheffield-united",
-      "traffic": 400,
+      "traffic": 600,
       "geos": [
-        "CA",
+        "AU",
         "MY"
       ]
     },
     {
-      "topic": "championship",
-      "slug": "championship",
-      "traffic": 400,
+      "topic": "bristol city vs west ham",
+      "slug": "bristol-city-vs-west-ham",
+      "traffic": 500,
       "geos": [
-        "AU",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -201,52 +243,11 @@
       ]
     },
     {
-      "topic": "neom vs al-ahli",
-      "slug": "neom-vs-al-ahli",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "gary patterson",
-      "slug": "gary-patterson",
+      "topic": "nhl games today",
+      "slug": "nhl-games-today",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "victor evans iii",
-      "slug": "victor-evans-iii",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "tony diaz iowa",
-      "slug": "tony-diaz-iowa",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "adria arjona",
-      "slug": "adria-arjona",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "project hail mary",
-      "slug": "project-hail-mary",
-      "traffic": 200,
-      "geos": [
-        "IN"
       ]
     }
   ]
