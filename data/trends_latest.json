@@ -1,6 +1,34 @@
 {
-  "updated": "2027-01-01T01:01:35+00:00",
+  "updated": "2027-01-01T02:01:43+00:00",
   "items": [
+    {
+      "topic": "joe burrow",
+      "slug": "joe-burrow",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "vancouver canucks",
+      "slug": "vancouver-canucks",
+      "traffic": 10000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "pelicans vs lakers",
+      "slug": "pelicans-vs-lakers",
+      "traffic": 2900,
+      "geos": [
+        "IN",
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
     {
       "topic": "woolworths online shopping restoration",
       "slug": "woolworths-online-shopping-restoration",
@@ -18,80 +46,73 @@
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
+      "topic": "jeff traylor",
+      "slug": "jeff-traylor",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "ja'marr chase",
+      "slug": "ja-marr-chase",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "nicole kidman",
+      "slug": "nicole-kidman",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "the traitors",
+      "slug": "the-traitors",
       "traffic": 2000,
       "geos": [
         "GB"
-      ]
-    },
-    {
-      "topic": "michael caine",
-      "slug": "michael-caine",
-      "traffic": 2000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "lamar jackson",
-      "slug": "lamar-jackson",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "gucci stock",
-      "slug": "gucci-stock",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "from season 5",
-      "slug": "from-season-5",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "druski",
-      "slug": "druski",
-      "traffic": 1000,
-      "geos": [
-        "US"
       ]
     },
     {
       "topic": "uber",
       "slug": "uber",
-      "traffic": 1000,
+      "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "king charles stripped honours list",
-      "slug": "king-charles-stripped-honours-list",
-      "traffic": 1000,
+      "topic": "country",
+      "slug": "country",
+      "traffic": 2000,
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "topic": "power cuts",
-      "slug": "power-cuts",
+      "topic": "cher",
+      "slug": "cher",
       "traffic": 1000,
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "topic": "thunder vs heat",
-      "slug": "thunder-vs-heat",
+      "topic": "gucci",
+      "slug": "gucci",
+      "traffic": 1200,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "suns vs knicks",
+      "slug": "suns-vs-knicks",
       "traffic": 700,
       "geos": [
         "AU",
@@ -99,27 +120,43 @@
       ]
     },
     {
-      "topic": "ravens vs bengals",
-      "slug": "ravens-vs-bengals",
+      "topic": "canada cyberattack cash advice",
+      "slug": "canada-cyberattack-cash-advice",
       "traffic": 1000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "matt zollers",
-      "slug": "matt-zollers",
+      "topic": "thunder vs heat",
+      "slug": "thunder-vs-heat",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "hayden christensen",
+      "slug": "hayden-christensen",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "justice hill",
-      "slug": "justice-hill",
+      "topic": "julianne hough",
+      "slug": "julianne-hough",
       "traffic": 500,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "supermarket chain",
+      "slug": "supermarket-chain",
+      "traffic": 1000,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -131,52 +168,51 @@
       ]
     },
     {
-      "topic": "singapore cybersecurity breach",
-      "slug": "singapore-cybersecurity-breach",
+      "topic": "kumpulan wang simpanan pekerja",
+      "slug": "kumpulan-wang-simpanan-pekerja",
       "traffic": 1000,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "gucci",
-      "slug": "gucci",
-      "traffic": 700,
-      "geos": [
-        "SG",
         "MY"
       ]
     },
     {
-      "topic": "pelicans vs lakers",
-      "slug": "pelicans-vs-lakers",
+      "topic": "polis",
+      "slug": "polis",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "usa vs sweden",
+      "slug": "usa-vs-sweden",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "rangers vs stars",
+      "slug": "rangers-vs-stars",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cyclone",
+      "slug": "cyclone",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "singapore changi airport",
-      "slug": "singapore-changi-airport",
+      "topic": "bengals vs ravens",
+      "slug": "bengals-vs-ravens",
       "traffic": 500,
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "topic": "costco",
-      "slug": "costco",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "supermarket chain",
-      "slug": "supermarket-chain",
-      "traffic": 500,
-      "geos": [
-        "SG"
       ]
     },
     {
@@ -188,59 +224,27 @@
       ]
     },
     {
-      "topic": "george clooney",
-      "slug": "george-clooney",
+      "topic": "iihf world juniors 2027",
+      "slug": "iihf-world-juniors-2027",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "whos performing at the ball drop",
-      "slug": "whos-performing-at-the-ball-drop",
+      "topic": "north texas vs wichita state",
+      "slug": "north-texas-vs-wichita-state",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "zay flowers",
-      "slug": "zay-flowers",
+      "topic": "harry potter episode 3",
+      "slug": "harry-potter-episode-3",
       "traffic": 200,
       "geos": [
         "US"
-      ]
-    },
-    {
-      "topic": "julius randle",
-      "slug": "julius-randle",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lhdn",
-      "slug": "lhdn",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "kumpulan wang simpanan pekerja",
-      "slug": "kumpulan-wang-simpanan-pekerja",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "polis",
-      "slug": "polis",
-      "traffic": 500,
-      "geos": [
-        "MY"
       ]
     }
   ]
