@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T10:01:36+00:00",
+  "updated": "2027-01-02T11:01:37+00:00",
   "items": [
     {
       "topic": "jetblue plane crash fort lauderdale",
@@ -10,28 +10,60 @@
       ]
     },
     {
-      "topic": "paul george",
-      "slug": "paul-george",
+      "topic": "chuck schumer",
+      "slug": "chuck-schumer",
+      "traffic": 5000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "party",
+      "slug": "party",
+      "traffic": 5500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
       "traffic": 5000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "sarfaraz khan",
-      "slug": "sarfaraz-khan",
+      "topic": "middle east",
+      "slug": "middle-east",
+      "traffic": 5000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "aaj tak live",
+      "slug": "aaj-tak-live",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "party",
-      "slug": "party",
-      "traffic": 2200,
+      "topic": "infosys",
+      "slug": "infosys",
+      "traffic": 2000,
       "geos": [
-        "SG",
-        "MY"
+        "IN"
+      ]
+    },
+    {
+      "topic": "mbr acres break in",
+      "slug": "mbr-acres-break-in",
+      "traffic": 2000,
+      "geos": [
+        "GB"
       ]
     },
     {
@@ -51,124 +83,100 @@
       ]
     },
     {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
+      "topic": "ex husband",
+      "slug": "ex-husband",
       "traffic": 2000,
       "geos": [
-        "CA"
+        "SG"
       ]
     },
     {
-      "topic": "otf jam",
-      "slug": "otf-jam",
-      "traffic": 1200,
+      "topic": "will malajczuk",
+      "slug": "will-malajczuk",
+      "traffic": 1000,
       "geos": [
-        "CA",
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "fans angry over postponed match",
-      "slug": "fans-angry-over-postponed-match",
+      "topic": "uk bank closures 2027 list",
+      "slug": "uk-bank-closures-2027-list",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "primetime",
-      "slug": "primetime",
+      "topic": "coco gauff",
+      "slug": "coco-gauff",
+      "traffic": 700,
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "topic": "otf jam",
+      "slug": "otf-jam",
+      "traffic": 1000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "de minaur and cruz hewitt",
+      "slug": "de-minaur-and-cruz-hewitt",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "lehecka",
-      "slug": "lehecka",
+      "topic": "lotto results",
+      "slug": "lotto-results",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "saturday lotto",
-      "slug": "saturday-lotto",
+      "topic": "australia national cricket team",
+      "slug": "australia-national-cricket-team",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "tsitsipas",
-      "slug": "tsitsipas",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "karbala",
-      "slug": "karbala",
+      "topic": "ai chat",
+      "slug": "ai-chat",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "ex husband",
-      "slug": "ex-husband",
+      "topic": "us embassy",
+      "slug": "us-embassy",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lawrence wong",
+      "slug": "lawrence-wong",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "little professors learning centre pte. ltd.",
-      "slug": "little-professors-learning-centre-pte-ltd",
-      "traffic": 1000,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cricket virat kohli",
-      "slug": "cricket-virat-kohli",
+      "topic": "vikram misri",
+      "slug": "vikram-misri",
       "traffic": 500,
       "geos": [
         "IN"
-      ]
-    },
-    {
-      "topic": "ipswich town f.c.",
-      "slug": "ipswich-town-f-c",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "cyprus news",
-      "slug": "cyprus-news",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "safwan mazlan",
-      "slug": "safwan-mazlan",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "penerbangan",
-      "slug": "penerbangan",
-      "traffic": 1000,
-      "geos": [
-        "MY"
       ]
     },
     {
@@ -180,11 +188,27 @@
       ]
     },
     {
-      "topic": "qatar airways",
-      "slug": "qatar-airways",
+      "topic": "asia barat",
+      "slug": "asia-barat",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "singapore airlines",
+      "slug": "singapore-airlines",
       "traffic": 500,
       "geos": [
-        "CA"
+        "AU"
+      ]
+    },
+    {
+      "topic": "aneurin donald",
+      "slug": "aneurin-donald",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -196,35 +220,19 @@
       ]
     },
     {
-      "topic": "lawrence wong",
-      "slug": "lawrence-wong",
+      "topic": "newark liberty international airport",
+      "slug": "newark-liberty-international-airport",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "konflik",
+      "slug": "konflik",
       "traffic": 500,
       "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "us embassy",
-      "slug": "us-embassy",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "coco gauff",
-      "slug": "coco-gauff",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "justin bieber",
-      "slug": "justin-bieber",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "MY"
       ]
     },
     {
@@ -232,15 +240,6 @@
       "slug": "qatar",
       "traffic": 500,
       "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "wellington phoenix vs newcastle jets",
-      "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 300,
-      "geos": [
-        "SG",
         "MY"
       ]
     }
