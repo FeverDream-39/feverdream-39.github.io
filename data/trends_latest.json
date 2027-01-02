@@ -1,35 +1,18 @@
 {
-  "updated": "2027-01-02T14:01:55+00:00",
+  "updated": "2027-01-02T15:01:56+00:00",
   "items": [
     {
-      "topic": "brighton vs man utd",
-      "slug": "brighton-vs-man-utd",
-      "traffic": 40000,
-      "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "sydney thunder vs perth scorchers standings",
-      "slug": "sydney-thunder-vs-perth-scorchers-standings",
-      "traffic": 20000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "bankruptcy",
-      "slug": "bankruptcy",
+      "topic": "what time does texas play today",
+      "slug": "what-time-does-texas-play-today",
       "traffic": 10000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "rafa benitez",
-      "slug": "rafa-benitez",
-      "traffic": 1500,
+      "topic": "liverpool vs coventry",
+      "slug": "liverpool-vs-coventry",
+      "traffic": 9000,
       "geos": [
         "CA",
         "AU",
@@ -38,32 +21,77 @@
       ]
     },
     {
-      "topic": "flash flooding california",
-      "slug": "flash-flooding-california",
-      "traffic": 2000,
+      "topic": "arsenal vs ipswich town",
+      "slug": "arsenal-vs-ipswich-town",
+      "traffic": 5000,
       "geos": [
+        "CA",
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "marco rubio",
+      "slug": "marco-rubio",
+      "traffic": 2700,
+      "geos": [
+        "US",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "topic": "sunderland vs hull",
+      "slug": "sunderland-vs-hull",
+      "traffic": 2200,
+      "geos": [
+        "US",
+        "IN",
+        "AU",
+        "MY"
+      ]
+    },
+    {
+      "topic": "brentford vs palace",
+      "slug": "brentford-vs-palace",
+      "traffic": 1900,
+      "geos": [
+        "US",
+        "CA",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "nottm forest vs fulham",
+      "slug": "nottm-forest-vs-fulham",
+      "traffic": 1700,
+      "geos": [
+        "US",
+        "CA",
+        "MY"
+      ]
+    },
+    {
+      "topic": "jd vance",
+      "slug": "jd-vance",
+      "traffic": 1100,
+      "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "topic": "van gogh paintings starry night",
-      "slug": "van-gogh-paintings-starry-night",
-      "traffic": 2000,
+      "topic": "star trek actress eve brenner",
+      "slug": "star-trek-actress-eve-brenner",
+      "traffic": 1000,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "winter storm warning",
-      "slug": "winter-storm-warning",
-      "traffic": 2000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "jerry jones",
-      "slug": "jerry-jones",
+      "topic": "premier league table",
+      "slug": "premier-league-table",
       "traffic": 1000,
       "geos": [
         "US"
@@ -74,9 +102,9 @@
       "slug": "fiorentina-vs-lazio",
       "traffic": 600,
       "geos": [
-        "US",
-        "IN",
-        "GB"
+        "CA",
+        "AU",
+        "SG"
       ]
     },
     {
@@ -84,171 +112,153 @@
       "slug": "rayo-vs-atletico",
       "traffic": 1000,
       "geos": [
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "manchester united f.c. standings",
-      "slug": "manchester-united-f-c-standings",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "MY"
-      ]
-    },
-    {
-      "topic": "pub st hubert christine frechette",
-      "slug": "pub-st-hubert-christine-frechette",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "shevchenko tennis",
-      "slug": "shevchenko-tennis",
-      "traffic": 1000,
-      "geos": [
         "AU"
       ]
     },
     {
-      "topic": "mark harmon ncis return update",
-      "slug": "mark-harmon-ncis-return-update",
-      "traffic": 500,
+      "topic": "levante vs valencia",
+      "slug": "levante-vs-valencia",
+      "traffic": 400,
       "geos": [
-        "US"
+        "US",
+        "IN"
       ]
     },
     {
-      "topic": "arthur sales mamelodi sundowns",
-      "slug": "arthur-sales-mamelodi-sundowns",
+      "topic": "the twin netflix",
+      "slug": "the-twin-netflix",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "bryan mbeumo",
-      "slug": "bryan-mbeumo",
+      "topic": "lazio",
+      "slug": "lazio",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "united game",
-      "slug": "united-game",
+      "topic": "northampton town vs bristol rovers",
+      "slug": "northampton-town-vs-bristol-rovers",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "mu",
-      "slug": "mu",
-      "traffic": 1000,
+      "topic": "marcus rashford",
+      "slug": "marcus-rashford",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "selangor f.c. lwn kelantan red warrior f.c.",
-      "slug": "selangor-f-c-lwn-kelantan-red-warrior-f-c",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "doug ford",
-      "slug": "doug-ford",
+      "topic": "premier league standings",
+      "slug": "premier-league-standings",
       "traffic": 500,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "2027 lotto max jackpot",
-      "slug": "2027-lotto-max-jackpot",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cross island line tunnel construction",
-      "slug": "cross-island-line-tunnel-construction",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "david moyes",
-      "slug": "david-moyes",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cathay pacific",
-      "slug": "cathay-pacific",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "cagliari vs genoa",
-      "slug": "cagliari-vs-genoa",
+      "topic": "cyprus",
+      "slug": "cyprus",
       "traffic": 300,
       "geos": [
-        "AU",
-        "SG"
+        "CA",
+        "AU"
       ]
     },
     {
-      "topic": "manchester united standings",
-      "slug": "manchester-united-standings",
+      "topic": "janeese lewis george",
+      "slug": "janeese-lewis-george",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "submarine",
-      "slug": "submarine",
-      "traffic": 200,
+      "topic": "klasemen brighton & hove albion f.c. vs man utd",
+      "slug": "klasemen-brighton-hove-albion-f-c-vs-man-utd",
+      "traffic": 500,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cait conley",
-      "slug": "cait-conley",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "abc high potential character departure",
-      "slug": "abc-high-potential-character-departure",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jack hinshelwood",
-      "slug": "jack-hinshelwood",
-      "traffic": 200,
-      "geos": [
-        "US",
         "MY"
+      ]
+    },
+    {
+      "topic": "selangor fc",
+      "slug": "selangor-fc",
+      "traffic": 500,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "newcastle united january transfer move",
+      "slug": "newcastle-united-january-transfer-move",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "gillingham vs exeter city",
+      "slug": "gillingham-vs-exeter-city",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "scarlets vs dragons",
+      "slug": "scarlets-vs-dragons",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "woking vs scunthorpe",
+      "slug": "woking-vs-scunthorpe",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "pete hegseth",
+      "slug": "pete-hegseth",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "torino vs venezia",
+      "slug": "torino-vs-venezia",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 200,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "muhamad akmal saleh",
+      "slug": "muhamad-akmal-saleh",
+      "traffic": 200,
+      "geos": [
+        "SG"
       ]
     }
   ]
