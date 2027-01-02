@@ -1,69 +1,78 @@
 {
-  "updated": "2027-01-02T04:01:34+00:00",
+  "updated": "2027-01-02T05:01:39+00:00",
   "items": [
     {
-      "topic": "ban cigarettes",
-      "slug": "ban-cigarettes",
+      "topic": "celtics",
+      "slug": "celtics",
+      "traffic": 10000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "jetblue plane crash fort lauderdale",
+      "slug": "jetblue-plane-crash-fort-lauderdale",
       "traffic": 5000,
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "topic": "megan fox",
-      "slug": "megan-fox",
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "justin timberlake",
+      "slug": "justin-timberlake",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "las vegas weather",
-      "slug": "las-vegas-weather",
+      "topic": "landman season 3",
+      "slug": "landman-season-3",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "tom holland",
-      "slug": "tom-holland",
-      "traffic": 2000,
+      "topic": "qatar",
+      "slug": "qatar",
+      "traffic": 800,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "park bo young",
-      "slug": "park-bo-young",
-      "traffic": 1600,
-      "geos": [
+        "US",
         "IN",
-        "SG",
-        "MY"
+        "CA",
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "rinku singh",
-      "slug": "rinku-singh",
-      "traffic": 1000,
+      "topic": "whatsapp sim binding",
+      "slug": "whatsapp-sim-binding",
+      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "jaylen brown",
-      "slug": "jaylen-brown",
-      "traffic": 600,
+      "topic": "is bank open today",
+      "slug": "is-bank-open-today",
+      "traffic": 2000,
       "geos": [
-        "US",
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "rockets vs mavericks",
-      "slug": "rockets-vs-mavericks",
-      "traffic": 600,
+      "topic": "jazz vs celtics",
+      "slug": "jazz-vs-celtics",
+      "traffic": 500,
       "geos": [
         "GB",
         "SG",
@@ -71,76 +80,60 @@
       ]
     },
     {
-      "topic": "arrest",
-      "slug": "arrest",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "nba standings",
-      "slug": "nba-standings",
-      "traffic": 1000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "wellington phoenix vs newcastle jets",
-      "slug": "wellington-phoenix-vs-newcastle-jets",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "perth weather",
-      "slug": "perth-weather",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "paul george",
-      "slug": "paul-george",
+      "topic": "payton pritchard",
+      "slug": "payton-pritchard",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "kit harington",
-      "slug": "kit-harington",
+      "topic": "newsmax",
+      "slug": "newsmax",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "alperen sengun",
-      "slug": "alperen-sengun",
+      "topic": "ana gabriela amato cause of death",
+      "slug": "ana-gabriela-amato-cause-of-death",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "miles teller",
-      "slug": "miles-teller",
+      "topic": "mike lawler",
+      "slug": "mike-lawler",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bucks vs 76ers",
-      "slug": "bucks-vs-76ers",
+      "topic": "park bo young",
+      "slug": "park-bo-young",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
       "traffic": 700,
       "geos": [
         "SG",
         "MY"
+      ]
+    },
+    {
+      "topic": "cbi bribery case union bank",
+      "slug": "cbi-bribery-case-union-bank",
+      "traffic": 500,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -152,17 +145,33 @@
       ]
     },
     {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 300,
+      "topic": "bola sepak",
+      "slug": "bola-sepak",
+      "traffic": 1000,
       "geos": [
-        "GB",
         "MY"
       ]
     },
     {
-      "topic": "tyler herro",
-      "slug": "tyler-herro",
+      "topic": "paul george",
+      "slug": "paul-george",
+      "traffic": 400,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "harry and meghan",
+      "slug": "harry-and-meghan",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
       "traffic": 300,
       "geos": [
         "CA",
@@ -170,32 +179,16 @@
       ]
     },
     {
-      "topic": "jaren jackson jr",
-      "slug": "jaren-jackson-jr",
+      "topic": "bears vs lions",
+      "slug": "bears-vs-lions",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "bola sepak",
-      "slug": "bola-sepak",
-      "traffic": 500,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "rrb ntpc ug admit card",
-      "slug": "rrb-ntpc-ug-admit-card",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "the hindu",
-      "slug": "the-hindu",
+      "topic": "cm किसान सम्मान निधि",
+      "slug": "cm",
       "traffic": 200,
       "geos": [
         "IN"
@@ -210,44 +203,51 @@
       ]
     },
     {
-      "topic": "dubai",
-      "slug": "dubai",
-      "traffic": 200,
-      "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "santi aldama",
-      "slug": "santi-aldama",
+      "topic": "yellowjackets",
+      "slug": "yellowjackets",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "leafs lines",
-      "slug": "leafs-lines",
+      "topic": "vincent van gogh",
+      "slug": "vincent-van-gogh",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "the pitt",
-      "slug": "the-pitt",
+      "topic": "marcus sasser",
+      "slug": "marcus-sasser",
       "traffic": 200,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "wellington weather",
-      "slug": "wellington-weather",
+      "topic": "tyler herro",
+      "slug": "tyler-herro",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "sony playstation",
+      "slug": "sony-playstation",
       "traffic": 200,
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "topic": "ex-husband",
+      "slug": "ex-husband",
+      "traffic": 200,
+      "geos": [
+        "SG"
       ]
     }
   ]
