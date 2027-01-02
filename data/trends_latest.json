@@ -1,35 +1,10 @@
 {
-  "updated": "2027-01-02T09:01:34+00:00",
+  "updated": "2027-01-02T10:01:36+00:00",
   "items": [
     {
       "topic": "jetblue plane crash fort lauderdale",
       "slug": "jetblue-plane-crash-fort-lauderdale",
       "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "tobacco",
-      "slug": "tobacco",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "thu vs sco",
-      "slug": "thu-vs-sco",
-      "traffic": 4000,
-      "geos": [
-        "IN",
-        "AU"
-      ]
-    },
-    {
-      "topic": "nikita kucherov hockey",
-      "slug": "nikita-kucherov-hockey",
-      "traffic": 5000,
       "geos": [
         "CA"
       ]
@@ -43,20 +18,11 @@
       ]
     },
     {
-      "topic": "insurance",
-      "slug": "insurance",
+      "topic": "sarfaraz khan",
+      "slug": "sarfaraz-khan",
       "traffic": 2000,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sydney fc vs brisbane roar",
-      "slug": "sydney-fc-vs-brisbane-roar",
-      "traffic": 2200,
-      "geos": [
-        "IN",
-        "AU"
+        "IN"
       ]
     },
     {
@@ -85,16 +51,41 @@
       ]
     },
     {
-      "topic": "bbc news uk",
-      "slug": "bbc-news-uk",
+      "topic": "nikita kucherov hockey",
+      "slug": "nikita-kucherov-hockey",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "otf jam",
+      "slug": "otf-jam",
+      "traffic": 1200,
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "topic": "fans angry over postponed match",
+      "slug": "fans-angry-over-postponed-match",
       "traffic": 1000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "qatar airways news",
-      "slug": "qatar-airways-news",
+      "topic": "primetime",
+      "slug": "primetime",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "lehecka",
+      "slug": "lehecka",
       "traffic": 1000,
       "geos": [
         "AU"
@@ -109,16 +100,16 @@
       ]
     },
     {
-      "topic": "floyd mayweather",
-      "slug": "floyd-mayweather",
-      "traffic": 500,
+      "topic": "tsitsipas",
+      "slug": "tsitsipas",
+      "traffic": 1000,
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "topic": "joseph baena",
-      "slug": "joseph-baena",
+      "topic": "karbala",
+      "slug": "karbala",
       "traffic": 500,
       "geos": [
         "US"
@@ -141,43 +132,51 @@
       ]
     },
     {
-      "topic": "emirates",
-      "slug": "emirates",
+      "topic": "cricket virat kohli",
+      "slug": "cricket-virat-kohli",
+      "traffic": 500,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "ipswich town f.c.",
+      "slug": "ipswich-town-f-c",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "cyprus news",
+      "slug": "cyprus-news",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "safwan mazlan",
+      "slug": "safwan-mazlan",
       "traffic": 1000,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "mahli beardman",
-      "slug": "mahli-beardman",
-      "traffic": 500,
+      "topic": "penerbangan",
+      "slug": "penerbangan",
+      "traffic": 1000,
       "geos": [
-        "IN"
+        "MY"
       ]
     },
     {
-      "topic": "david warner",
-      "slug": "david-warner",
-      "traffic": 500,
+      "topic": "james selvaraj",
+      "slug": "james-selvaraj",
+      "traffic": 1000,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "21वें रोजगार मेले में 16.6 लाख युवाओं को 3,900 करोड़ रुपये की प्रोत्साहन राशि भी मिली",
-      "slug": "21-16-6-3-900",
-      "traffic": 500,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "white",
-      "slug": "white",
-      "traffic": 500,
-      "geos": [
-        "CA"
+        "MY"
       ]
     },
     {
@@ -189,19 +188,11 @@
       ]
     },
     {
-      "topic": "tsitsipas",
-      "slug": "tsitsipas",
+      "topic": "singapore ministry of foreign affairs",
+      "slug": "singapore-ministry-of-foreign-affairs",
       "traffic": 500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "big bash tonight",
-      "slug": "big-bash-tonight",
-      "traffic": 500,
-      "geos": [
-        "AU"
+        "SG"
       ]
     },
     {
@@ -213,35 +204,44 @@
       ]
     },
     {
-      "topic": "upcoming 2027 cars singapore",
-      "slug": "upcoming-2027-cars-singapore",
+      "topic": "us embassy",
+      "slug": "us-embassy",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "coco gauff",
+      "slug": "coco-gauff",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "justin bieber",
+      "slug": "justin-bieber",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "qatar",
+      "slug": "qatar",
       "traffic": 500,
       "geos": [
-        "SG"
+        "MY"
       ]
     },
     {
-      "topic": "karbala",
-      "slug": "karbala",
-      "traffic": 200,
+      "topic": "wellington phoenix vs newcastle jets",
+      "slug": "wellington-phoenix-vs-newcastle-jets",
+      "traffic": 300,
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lil durk",
-      "slug": "lil-durk",
-      "traffic": 200,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "cairns taipans",
-      "slug": "cairns-taipans",
-      "traffic": 200,
-      "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     }
   ]
