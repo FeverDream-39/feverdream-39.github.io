@@ -1,15 +1,13 @@
 {
-  "updated": "2027-01-02T13:01:35+00:00",
+  "updated": "2027-01-02T14:01:55+00:00",
   "items": [
     {
       "topic": "brighton vs man utd",
       "slug": "brighton-vs-man-utd",
-      "traffic": 75000,
+      "traffic": 40000,
       "geos": [
-        "CA",
         "AU",
-        "SG",
-        "MY"
+        "SG"
       ]
     },
     {
@@ -21,11 +19,18 @@
       ]
     },
     {
-      "topic": "rayo vs atlético",
-      "slug": "rayo-vs-atletico",
-      "traffic": 3900,
+      "topic": "bankruptcy",
+      "slug": "bankruptcy",
+      "traffic": 10000,
       "geos": [
-        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "rafa benitez",
+      "slug": "rafa-benitez",
+      "traffic": 1500,
+      "geos": [
         "CA",
         "AU",
         "SG",
@@ -33,71 +38,71 @@
       ]
     },
     {
-      "topic": "fort lauderdale jetblue plane crash",
-      "slug": "fort-lauderdale-jetblue-plane-crash",
-      "traffic": 10000,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "haaretz",
-      "slug": "haaretz",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "sling",
-      "slug": "sling",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rayo vallecano - atlético madrid",
-      "slug": "rayo-vallecano-atletico-madrid",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "rafa benitez",
-      "slug": "rafa-benitez",
-      "traffic": 1300,
-      "geos": [
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "david moyes",
-      "slug": "david-moyes",
-      "traffic": 1200,
-      "geos": [
-        "GB",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "otf jam",
-      "slug": "otf-jam",
+      "topic": "flash flooding california",
+      "slug": "flash-flooding-california",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "pentagon no-bid contract spacex",
-      "slug": "pentagon-no-bid-contract-spacex",
+      "topic": "van gogh paintings starry night",
+      "slug": "van-gogh-paintings-starry-night",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "winter storm warning",
+      "slug": "winter-storm-warning",
+      "traffic": 2000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "jerry jones",
+      "slug": "jerry-jones",
       "traffic": 1000,
       "geos": [
         "US"
+      ]
+    },
+    {
+      "topic": "fiorentina vs lazio",
+      "slug": "fiorentina-vs-lazio",
+      "traffic": 600,
+      "geos": [
+        "US",
+        "IN",
+        "GB"
+      ]
+    },
+    {
+      "topic": "rayo vs atlético",
+      "slug": "rayo-vs-atletico",
+      "traffic": 1000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "manchester united f.c. standings",
+      "slug": "manchester-united-f-c-standings",
+      "traffic": 700,
+      "geos": [
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "pub st hubert christine frechette",
+      "slug": "pub-st-hubert-christine-frechette",
+      "traffic": 1000,
+      "geos": [
+        "CA"
       ]
     },
     {
@@ -109,52 +114,83 @@
       ]
     },
     {
-      "topic": "bbl ladder",
-      "slug": "bbl-ladder",
-      "traffic": 1000,
+      "topic": "mark harmon ncis return update",
+      "slug": "mark-harmon-ncis-return-update",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "topic": "ben shelton",
-      "slug": "ben-shelton",
-      "traffic": 1000,
+      "topic": "arthur sales mamelodi sundowns",
+      "slug": "arthur-sales-mamelodi-sundowns",
+      "traffic": 500,
       "geos": [
-        "AU"
+        "IN"
       ]
     },
     {
-      "topic": "cesc fàbregas",
-      "slug": "cesc-fabregas",
+      "topic": "bryan mbeumo",
+      "slug": "bryan-mbeumo",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "arsenal news",
-      "slug": "arsenal-news",
+      "topic": "united game",
+      "slug": "united-game",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "maxim de cuyper",
-      "slug": "maxim-de-cuyper",
-      "traffic": 400,
+      "topic": "mu",
+      "slug": "mu",
+      "traffic": 1000,
       "geos": [
-        "US",
         "MY"
       ]
     },
     {
-      "topic": "intelligence artificielle",
-      "slug": "intelligence-artificielle",
+      "topic": "selangor f.c. lwn kelantan red warrior f.c.",
+      "slug": "selangor-f-c-lwn-kelantan-red-warrior-f-c",
+      "traffic": 1000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "doug ford",
+      "slug": "doug-ford",
       "traffic": 500,
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "topic": "2027 lotto max jackpot",
+      "slug": "2027-lotto-max-jackpot",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "cross island line tunnel construction",
+      "slug": "cross-island-line-tunnel-construction",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "david moyes",
+      "slug": "david-moyes",
+      "traffic": 500,
+      "geos": [
+        "SG"
       ]
     },
     {
@@ -166,68 +202,20 @@
       ]
     },
     {
-      "topic": "microsoft ai work exit offer",
-      "slug": "microsoft-ai-work-exit-offer",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "luka vušković",
-      "slug": "luka-vuskovic",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "lisandro martínez",
-      "slug": "lisandro-martinez",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "patrick dorgu",
-      "slug": "patrick-dorgu",
-      "traffic": 200,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "tnt",
-      "slug": "tnt",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "the starry night",
-      "slug": "the-starry-night",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "liverpool vs coventry",
-      "slug": "liverpool-vs-coventry",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
       "topic": "cagliari vs genoa",
       "slug": "cagliari-vs-genoa",
-      "traffic": 200,
+      "traffic": 300,
       "geos": [
         "AU",
         "SG"
+      ]
+    },
+    {
+      "topic": "manchester united standings",
+      "slug": "manchester-united-standings",
+      "traffic": 200,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -235,23 +223,32 @@
       "slug": "submarine",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "le journal de montréal",
-      "slug": "le-journal-de-montreal",
+      "topic": "cait conley",
+      "slug": "cait-conley",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "martin st-louis",
-      "slug": "martin-st-louis",
+      "topic": "abc high potential character departure",
+      "slug": "abc-high-potential-character-departure",
       "traffic": 200,
       "geos": [
-        "CA"
+        "US"
+      ]
+    },
+    {
+      "topic": "jack hinshelwood",
+      "slug": "jack-hinshelwood",
+      "traffic": 200,
+      "geos": [
+        "US",
+        "MY"
       ]
     }
   ]
