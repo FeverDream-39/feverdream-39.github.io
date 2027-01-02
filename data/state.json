@@ -1,7 +1,10 @@
 {
-  "pending_ping": [],
+  "pending_ping": [
+    "https://feverdream-39.github.io/news/",
+    "https://feverdream-39.github.io/kat-dennings/"
+  ],
   "daily": {
-    "2027-01-02": 1
+    "2027-01-02": 3
   },
   "indexnow_key": "34ea6b3740c13a7bd37149a0c91cc7e3"
 }

@@ -11,6 +11,7 @@
     "world news"
   ],
   "key_points": [
+    "UK withdraws diplomats from Iran and urges Trump to avoid military strikes amid escalating tensions.",
     "The U.S. carried out a military strike against Cuba following security concerns raised by Donald Trump, prompting swift condemnation from Havana.",
     "The BBC has officially filed an appeal with the United Nations regarding Iran.",
     "The action comes after Iranian authorities designated the public broadcaster as a military target.",
@@ -39,6 +40,21 @@
   ],
   "traffic": 2000,
   "sources": [
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+      "source": "BBC"
+    },
+    {
+      "title": "UK staff in Iran temporarily withdrawn, Foreign Office says",
+      "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
+      "source": "Sky News"
+    },
+    {
+      "title": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+      "source": "Financial Times"
+    },
     {
       "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
       "url": "https://www.bbc.com/news/articles/c6d99q3lgje4o",
@@ -77,10 +93,14 @@
     "credit_url": ""
   },
   "published": "2026-12-24T08:02:17+00:00",
-  "modified": "2026-12-29T08:01:47+00:00",
+  "modified": "2027-01-02T02:02:31+00:00",
   "author": "TheBuzzTrend Desk",
   "draft": false,
   "updates": [
+    {
+      "date": "2027-01-02T02:02:31+00:00",
+      "html": "<p>Diplomatic tensions continue to escalate following Tehran's hostile stance toward the British broadcaster. Downing Street revealed that Andy Burnham pressed for a diplomatic alternative during a conversation with Donald Trump, urging restraint regarding potential military actions.</p><p>Meanwhile, the Foreign Office confirmed that UK diplomatic personnel have been temporarily pulled out of Iran. Officials made the decision amid growing apprehension over expected U.S. military strikes in the region, while details are still emerging regarding the broader security landscape.</p>"
+    },
     {
       "date": "2026-12-29T08:01:47+00:00",
       "html": "<p>Recent reporting shifts focus toward a dramatic military strike involving the United States and Cuba. Washington executed an operation striking Cuban territory following assertions from Donald Trump that Havana's weaponry and unmanned aerial vehicles posed a significant danger. Security analysts have weighed in on the threat level, while the Wall Street Journal detailed the fast-moving timeline of the mission, noting just thirty-two minutes passed between the initial order and the resulting impact.</p><p>In response to the action, officials in Havana condemned the offensive as imperial aggression. The Cuban government issued a strong defiance, vowing that authorities will make no concessions to Washington. Meanwhile, international observers continue to track the broader geopolitical fallout.</p>"

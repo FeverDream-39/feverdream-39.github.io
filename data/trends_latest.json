@@ -1,59 +1,26 @@
 {
-  "updated": "2027-01-02T01:01:34+00:00",
+  "updated": "2027-01-02T02:01:37+00:00",
   "items": [
     {
-      "topic": "cfp bracket",
-      "slug": "cfp-bracket",
-      "traffic": 50000,
+      "topic": "times square",
+      "slug": "times-square",
+      "traffic": 200000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "california weather flooding",
-      "slug": "california-weather-flooding",
+      "topic": "flood",
+      "slug": "flood",
       "traffic": 20000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "mavericks vs rockets",
-      "slug": "mavericks-vs-rockets",
-      "traffic": 5200,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "mathrubhumi",
-      "slug": "mathrubhumi",
+      "topic": "celtics vs jazz",
+      "slug": "celtics-vs-jazz",
       "traffic": 5000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "leeds united f.c. vs everton f.c. standings",
-      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
-      "traffic": 10000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "cfb bracket",
-      "slug": "cfb-bracket",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "michael j fox",
-      "slug": "michael-j-fox",
-      "traffic": 2000,
       "geos": [
         "US"
       ]
@@ -67,36 +34,61 @@
       ]
     },
     {
-      "topic": "fort lauderdale-hollywood international airport",
-      "slug": "fort-lauderdale-hollywood-international-airport",
+      "topic": "john gibson red wings",
+      "slug": "john-gibson-red-wings",
       "traffic": 2000,
       "geos": [
         "CA"
       ]
     },
     {
-      "topic": "al-nassr vs al hilal sfc standings",
-      "slug": "al-nassr-vs-al-hilal-sfc-standings",
+      "topic": "bewdley ontario",
+      "slug": "bewdley-ontario",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "CA"
       ]
     },
     {
-      "topic": "leeds vs everton",
-      "slug": "leeds-vs-everton",
-      "traffic": 2000,
+      "topic": "kat dennings",
+      "slug": "kat-dennings",
+      "traffic": 1000,
       "geos": [
-        "SG"
+        "US"
       ]
     },
     {
-      "topic": "uae",
-      "slug": "uae",
-      "traffic": 700,
+      "topic": "pickaxe mountain",
+      "slug": "pickaxe-mountain",
+      "traffic": 1000,
       "geos": [
-        "US",
+        "US"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 1500,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "rockets vs mavericks",
+      "slug": "rockets-vs-mavericks",
+      "traffic": 1100,
+      "geos": [
+        "AU",
         "GB"
+      ]
+    },
+    {
+      "topic": "latest news",
+      "slug": "latest-news",
+      "traffic": 1000,
+      "geos": [
+        "IN"
       ]
     },
     {
@@ -104,141 +96,98 @@
       "slug": "bucks-vs-76ers",
       "traffic": 700,
       "geos": [
-        "AU",
+        "IN",
         "GB"
       ]
     },
     {
-      "topic": "emma raducanu",
-      "slug": "emma-raducanu",
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 1000,
+      "geos": [
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "united cup schedule",
+      "slug": "united-cup-schedule",
       "traffic": 1000,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "mayor of kingstown",
-      "slug": "mayor-of-kingstown",
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
+      "traffic": 1000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "josh hartnett",
+      "slug": "josh-hartnett",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "college basketball games today",
-      "slug": "college-basketball-games-today",
+      "topic": "chris hansen",
+      "slug": "chris-hansen",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "oscar nominations 2027",
-      "slug": "oscar-nominations-2027",
+      "topic": "christie brinkley",
+      "slug": "christie-brinkley",
       "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "andys",
-      "slug": "andys",
-      "traffic": 500,
+      "topic": "wizards vs spurs",
+      "slug": "wizards-vs-spurs",
+      "traffic": 700,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 600,
+      "topic": "nicole kidman",
+      "slug": "nicole-kidman",
+      "traffic": 500,
       "geos": [
-        "AU",
+        "CA"
+      ]
+    },
+    {
+      "topic": "cna seniors screen time",
+      "slug": "cna-seniors-screen-time",
+      "traffic": 500,
+      "geos": [
         "SG"
       ]
     },
     {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 700,
+      "topic": "january 2 2027 astrology forecast",
+      "slug": "january-2-2027-astrology-forecast",
+      "traffic": 200,
       "geos": [
-        "SG",
-        "MY"
+        "US"
       ]
     },
     {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
-      "traffic": 700,
+      "topic": "drew mcintyre",
+      "slug": "drew-mcintyre",
+      "traffic": 200,
       "geos": [
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "dubai news",
-      "slug": "dubai-news",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "b. j. habibie",
-      "slug": "b-j-habibie",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "bristol city vs west ham standings",
-      "slug": "bristol-city-vs-west-ham-standings",
-      "traffic": 1000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "jerusalem post",
-      "slug": "jerusalem-post",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "bbc",
-      "slug": "bbc",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "76ers vs bucks",
-      "slug": "76ers-vs-bucks",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "raptors vs clippers",
-      "slug": "raptors-vs-clippers",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "oil price",
-      "slug": "oil-price",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "GB"
+        "US"
       ]
     },
     {
@@ -247,6 +196,54 @@
       "traffic": 500,
       "geos": [
         "MY"
+      ]
+    },
+    {
+      "topic": "claude ai",
+      "slug": "claude-ai",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "raptors vs clippers",
+      "slug": "raptors-vs-clippers",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "flightradar24",
+      "slug": "flightradar24",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "rj barrett",
+      "slug": "rj-barrett",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "collin murray-boyles",
+      "slug": "collin-murray-boyles",
+      "traffic": 200,
+      "geos": [
+        "CA"
       ]
     }
   ]
