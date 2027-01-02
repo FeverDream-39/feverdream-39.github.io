@@ -1,96 +1,77 @@
 {
-  "updated": "2027-01-02T00:01:42+00:00",
+  "updated": "2027-01-02T01:01:34+00:00",
   "items": [
     {
-      "topic": "magic vs pistons",
-      "slug": "magic-vs-pistons",
+      "topic": "cfp bracket",
+      "slug": "cfp-bracket",
+      "traffic": 50000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "california weather flooding",
+      "slug": "california-weather-flooding",
+      "traffic": 20000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mavericks vs rockets",
+      "slug": "mavericks-vs-rockets",
+      "traffic": 5200,
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "topic": "mathrubhumi",
+      "slug": "mathrubhumi",
       "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "steve sarkisian rose bowl delay",
-      "slug": "steve-sarkisian-rose-bowl-delay",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "best movies to stream right now",
-      "slug": "best-movies-to-stream-right-now",
-      "traffic": 5000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "iran",
-      "slug": "iran",
-      "traffic": 2700,
-      "geos": [
-        "IN",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "sam leavitt",
-      "slug": "sam-leavitt",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "pittsburgh penguins",
-      "slug": "pittsburgh-penguins",
-      "traffic": 2000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "leeds united f.c. vs everton f.c. standings",
-      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
-      "traffic": 5000,
-      "geos": [
-        "MY"
-      ]
-    },
-    {
-      "topic": "scout op kashvi breakup",
-      "slug": "scout-op-kashvi-breakup",
-      "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "sky news",
-      "slug": "sky-news",
+      "topic": "leeds united f.c. vs everton f.c. standings",
+      "slug": "leeds-united-f-c-vs-everton-f-c-standings",
+      "traffic": 10000,
+      "geos": [
+        "MY"
+      ]
+    },
+    {
+      "topic": "cfb bracket",
+      "slug": "cfb-bracket",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "michael j fox",
+      "slug": "michael-j-fox",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "news",
+      "slug": "news",
       "traffic": 2000,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "cnn",
-      "slug": "cnn",
-      "traffic": 1200,
+      "topic": "fort lauderdale-hollywood international airport",
+      "slug": "fort-lauderdale-hollywood-international-airport",
+      "traffic": 2000,
       "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
-      "topic": "new movies to stream",
-      "slug": "new-movies-to-stream",
-      "traffic": 1000,
-      "geos": [
-        "US"
+        "CA"
       ]
     },
     {
@@ -110,86 +91,104 @@
       ]
     },
     {
-      "topic": "tamil",
-      "slug": "tamil",
-      "traffic": 1000,
+      "topic": "uae",
+      "slug": "uae",
+      "traffic": 700,
       "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "byu football",
-      "slug": "byu-football",
-      "traffic": 1000,
-      "geos": [
+        "US",
         "GB"
       ]
     },
     {
-      "topic": "trump truth social",
-      "slug": "trump-truth-social",
-      "traffic": 600,
+      "topic": "bucks vs 76ers",
+      "slug": "bucks-vs-76ers",
+      "traffic": 700,
       "geos": [
-        "US",
-        "CA"
+        "AU",
+        "GB"
       ]
     },
     {
-      "topic": "clippers vs raptors",
-      "slug": "clippers-vs-raptors",
+      "topic": "emma raducanu",
+      "slug": "emma-raducanu",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "topic": "lightning de tampa bay",
-      "slug": "lightning-de-tampa-bay",
-      "traffic": 1000,
+      "topic": "mayor of kingstown",
+      "slug": "mayor-of-kingstown",
+      "traffic": 500,
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "topic": "darwin núñez",
-      "slug": "darwin-nunez",
+      "topic": "college basketball games today",
+      "slug": "college-basketball-games-today",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "oscar nominations 2027",
+      "slug": "oscar-nominations-2027",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "andys",
+      "slug": "andys",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cnn",
+      "slug": "cnn",
       "traffic": 600,
       "geos": [
         "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "iran",
+      "slug": "iran",
+      "traffic": 700,
+      "geos": [
         "SG",
         "MY"
       ]
     },
     {
-      "topic": "elijah griffin",
-      "slug": "elijah-griffin",
-      "traffic": 500,
+      "topic": "darwin núñez",
+      "slug": "darwin-nunez",
+      "traffic": 700,
       "geos": [
-        "US"
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "tobias harris",
-      "slug": "tobias-harris",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "skynews",
-      "slug": "skynews",
+      "topic": "dubai news",
+      "slug": "dubai-news",
       "traffic": 500,
       "geos": [
         "GB"
       ]
     },
     {
-      "topic": "department for work and pensions",
-      "slug": "department-for-work-and-pensions",
-      "traffic": 500,
+      "topic": "b. j. habibie",
+      "slug": "b-j-habibie",
+      "traffic": 1000,
       "geos": [
-        "GB"
+        "MY"
       ]
     },
     {
@@ -201,53 +200,53 @@
       ]
     },
     {
-      "topic": "emma raducanu",
-      "slug": "emma-raducanu",
-      "traffic": 400,
+      "topic": "jerusalem post",
+      "slug": "jerusalem-post",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "bbc",
+      "slug": "bbc",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "76ers vs bucks",
+      "slug": "76ers-vs-bucks",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "raptors vs clippers",
+      "slug": "raptors-vs-clippers",
+      "traffic": 300,
       "geos": [
         "AU",
         "GB"
       ]
     },
     {
-      "topic": "byu",
-      "slug": "byu",
-      "traffic": 500,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "wizards vs spurs",
-      "slug": "wizards-vs-spurs",
+      "topic": "oil price",
+      "slug": "oil-price",
       "traffic": 300,
       "geos": [
-        "IN",
+        "AU",
+        "GB"
+      ]
+    },
+    {
+      "topic": "pengantin",
+      "slug": "pengantin",
+      "traffic": 500,
+      "geos": [
         "MY"
-      ]
-    },
-    {
-      "topic": "bristol city vs west ham",
-      "slug": "bristol-city-vs-west-ham",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "celine dion",
-      "slug": "celine-dion",
-      "traffic": 500,
-      "geos": [
-        "SG"
-      ]
-    },
-    {
-      "topic": "free streaming scarlett johansson thriller",
-      "slug": "free-streaming-scarlett-johansson-thriller",
-      "traffic": 200,
-      "geos": [
-        "US"
       ]
     }
   ]
