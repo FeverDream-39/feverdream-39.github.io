@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T07:01:59+00:00",
+  "updated": "2027-01-02T08:01:35+00:00",
   "items": [
     {
       "topic": "how many episodes in season 3 of p valley",
@@ -34,35 +34,43 @@
       ]
     },
     {
-      "topic": "rosario dawson",
-      "slug": "rosario-dawson",
+      "topic": "paul george",
+      "slug": "paul-george",
+      "traffic": 5000,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "new south wales police",
+      "slug": "new-south-wales-police",
+      "traffic": 5000,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "mortgage loan rates today",
+      "slug": "mortgage-loan-rates-today",
       "traffic": 2000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "nakhrewaalii",
-      "slug": "nakhrewaalii",
+      "topic": "van gogh starry night painting",
+      "slug": "van-gogh-starry-night-painting",
       "traffic": 2000,
       "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
-      "topic": "itv news",
-      "slug": "itv-news",
+      "topic": "samsung galaxy s27 ultra",
+      "slug": "samsung-galaxy-s27-ultra",
       "traffic": 2000,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "new south wales police",
-      "slug": "new-south-wales-police",
-      "traffic": 2000,
-      "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
@@ -74,91 +82,33 @@
       ]
     },
     {
-      "topic": "tasmania jackjumpers",
-      "slug": "tasmania-jackjumpers",
-      "traffic": 2000,
+      "topic": "emirates",
+      "slug": "emirates",
+      "traffic": 1500,
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "superbad",
-      "slug": "superbad",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "in a world full of zombies i'm the only one who doesn't get attacked",
-      "slug": "in-a-world-full-of-zombies-i-m-the-only-one-who-doesn-t-get-attacked",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "chris evans",
-      "slug": "chris-evans",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "jazz vs celtics",
-      "slug": "jazz-vs-celtics",
-      "traffic": 700,
-      "geos": [
-        "GB",
-        "SG"
-      ]
-    },
-    {
-      "topic": "qatar",
-      "slug": "qatar",
-      "traffic": 600,
-      "geos": [
-        "CA",
-        "GB",
+        "SG",
         "MY"
       ]
     },
     {
-      "topic": "van gogh starry night painting",
-      "slug": "van-gogh-starry-night-painting",
+      "topic": "icici bank near me",
+      "slug": "icici-bank-near-me",
       "traffic": 1000,
       "geos": [
-        "CA"
+        "IN"
       ]
     },
     {
-      "topic": "michelle randolph",
-      "slug": "michelle-randolph",
+      "topic": "itv news",
+      "slug": "itv-news",
       "traffic": 1000,
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "topic": "bushfire perth",
-      "slug": "bushfire-perth",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "volkanovski joe lopez split",
-      "slug": "volkanovski-joe-lopez-split",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "hayden christensen",
-      "slug": "hayden-christensen",
+      "topic": "iphone 20",
+      "slug": "iphone-20",
       "traffic": 500,
       "geos": [
         "US"
@@ -173,29 +123,35 @@
       ]
     },
     {
-      "topic": "qatar airways",
-      "slug": "qatar-airways",
-      "traffic": 400,
-      "geos": [
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "park bo young",
-      "slug": "park-bo-young",
-      "traffic": 300,
-      "geos": [
-        "AU",
-        "GB"
-      ]
-    },
-    {
       "topic": "little professors learning centre pte. ltd.",
       "slug": "little-professors-learning-centre-pte-ltd",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "qatar airways",
+      "slug": "qatar-airways",
+      "traffic": 500,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "thu vs sco",
+      "slug": "thu-vs-sco",
+      "traffic": 500,
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "topic": "dyson daniels",
+      "slug": "dyson-daniels",
+      "traffic": 500,
+      "geos": [
+        "AU"
       ]
     },
     {
@@ -207,24 +163,32 @@
       ]
     },
     {
-      "topic": "emirates",
-      "slug": "emirates",
+      "topic": "dubai",
+      "slug": "dubai",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "mortgage loan rates today",
-      "slug": "mortgage-loan-rates-today",
+      "topic": "cairns taipans",
+      "slug": "cairns-taipans",
       "traffic": 200,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "iphone 20",
-      "slug": "iphone-20",
+      "topic": "lil durk",
+      "slug": "lil-durk",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "joseph baena",
+      "slug": "joseph-baena",
       "traffic": 200,
       "geos": [
         "US"
@@ -240,11 +204,43 @@
       ]
     },
     {
-      "topic": "sbi internet banking",
-      "slug": "sbi-internet-banking",
+      "topic": "the guardian",
+      "slug": "the-guardian",
       "traffic": 200,
       "geos": [
-        "IN"
+        "GB"
+      ]
+    },
+    {
+      "topic": "suffolk police new year calls",
+      "slug": "suffolk-police-new-year-calls",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "bbc nees",
+      "slug": "bbc-nees",
+      "traffic": 200,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "yellowjackets",
+      "slug": "yellowjackets",
+      "traffic": 200,
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "topic": "sakkari",
+      "slug": "sakkari",
+      "traffic": 200,
+      "geos": [
+        "AU"
       ]
     }
   ]
