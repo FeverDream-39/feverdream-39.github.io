@@ -1,29 +1,42 @@
 {
-  "updated": "2027-01-02T11:01:37+00:00",
+  "updated": "2027-01-02T12:01:35+00:00",
   "items": [
     {
-      "topic": "jetblue plane crash fort lauderdale",
-      "slug": "jetblue-plane-crash-fort-lauderdale",
-      "traffic": 10000,
+      "topic": "brighton vs man utd",
+      "slug": "brighton-vs-man-utd",
+      "traffic": 26500,
       "geos": [
-        "CA"
+        "US",
+        "IN",
+        "CA",
+        "AU",
+        "SG",
+        "MY"
       ]
     },
     {
-      "topic": "chuck schumer",
-      "slug": "chuck-schumer",
-      "traffic": 5000,
+      "topic": "sydney thunder vs perth scorchers standings",
+      "slug": "sydney-thunder-vs-perth-scorchers-standings",
+      "traffic": 30000,
+      "geos": [
+        "IN",
+        "AU"
+      ]
+    },
+    {
+      "topic": "brow",
+      "slug": "brow",
+      "traffic": 10000,
       "geos": [
         "US"
       ]
     },
     {
-      "topic": "party",
-      "slug": "party",
-      "traffic": 5500,
+      "topic": "fort lauderdale jetblue plane crash",
+      "slug": "fort-lauderdale-jetblue-plane-crash",
+      "traffic": 10000,
       "geos": [
-        "SG",
-        "MY"
+        "CA"
       ]
     },
     {
@@ -43,24 +56,35 @@
       ]
     },
     {
-      "topic": "aaj tak live",
-      "slug": "aaj-tak-live",
+      "topic": "pittsburgh",
+      "slug": "pittsburgh",
+      "traffic": 2000,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cagliari vs genoa",
+      "slug": "cagliari-vs-genoa",
+      "traffic": 1100,
+      "geos": [
+        "US",
+        "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "oman",
+      "slug": "oman",
       "traffic": 2000,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "infosys",
-      "slug": "infosys",
-      "traffic": 2000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "mbr acres break in",
-      "slug": "mbr-acres-break-in",
+      "topic": "luke shaw",
+      "slug": "luke-shaw",
       "traffic": 2000,
       "geos": [
         "GB"
@@ -83,36 +107,28 @@
       ]
     },
     {
-      "topic": "ex husband",
-      "slug": "ex-husband",
+      "topic": "bbl ladder",
+      "slug": "bbl-ladder",
       "traffic": 2000,
       "geos": [
-        "SG"
+        "AU"
       ]
     },
     {
-      "topic": "will malajczuk",
-      "slug": "will-malajczuk",
-      "traffic": 1000,
-      "geos": [
-        "IN"
-      ]
-    },
-    {
-      "topic": "uk bank closures 2027 list",
-      "slug": "uk-bank-closures-2027-list",
-      "traffic": 1000,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "coco gauff",
-      "slug": "coco-gauff",
-      "traffic": 700,
+      "topic": "ben shelton",
+      "slug": "ben-shelton",
+      "traffic": 1200,
       "geos": [
         "US",
         "AU"
+      ]
+    },
+    {
+      "topic": "bbc news",
+      "slug": "bbc-news",
+      "traffic": 1000,
+      "geos": [
+        "US"
       ]
     },
     {
@@ -124,104 +140,96 @@
       ]
     },
     {
-      "topic": "de minaur and cruz hewitt",
-      "slug": "de-minaur-and-cruz-hewitt",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "lotto results",
-      "slug": "lotto-results",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "australia national cricket team",
-      "slug": "australia-national-cricket-team",
-      "traffic": 1000,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "ai chat",
-      "slug": "ai-chat",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "us embassy",
-      "slug": "us-embassy",
-      "traffic": 500,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "lawrence wong",
-      "slug": "lawrence-wong",
+      "topic": "singapore ministry of foreign affairs",
+      "slug": "singapore-ministry-of-foreign-affairs",
       "traffic": 1000,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "vikram misri",
-      "slug": "vikram-misri",
+      "topic": "party",
+      "slug": "party",
+      "traffic": 1000,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "love and war",
+      "slug": "love-and-war",
       "traffic": 500,
       "geos": [
         "IN"
       ]
     },
     {
-      "topic": "james selvaraj",
-      "slug": "james-selvaraj",
-      "traffic": 1000,
+      "topic": "ayr races inspection",
+      "slug": "ayr-races-inspection",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "asia barat",
-      "slug": "asia-barat",
-      "traffic": 1000,
+      "topic": "raul cimas",
+      "slug": "raul-cimas",
+      "traffic": 500,
       "geos": [
-        "MY"
+        "GB"
       ]
     },
     {
-      "topic": "singapore airlines",
-      "slug": "singapore-airlines",
+      "topic": "itfc",
+      "slug": "itfc",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "rafa benitez",
+      "slug": "rafa-benitez",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "aneurin donald",
-      "slug": "aneurin-donald",
+      "topic": "gerry harvey australia recession warning",
+      "slug": "gerry-harvey-australia-recession-warning",
       "traffic": 500,
       "geos": [
         "AU"
       ]
     },
     {
-      "topic": "singapore ministry of foreign affairs",
-      "slug": "singapore-ministry-of-foreign-affairs",
+      "topic": "mimi chu buying houses hobby",
+      "slug": "mimi-chu-buying-houses-hobby",
       "traffic": 500,
       "geos": [
         "SG"
       ]
     },
     {
-      "topic": "newark liberty international airport",
-      "slug": "newark-liberty-international-airport",
+      "topic": "cagliari - genoa",
+      "slug": "cagliari-genoa",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "xbox games",
+      "slug": "xbox-games",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "reuters",
+      "slug": "reuters",
       "traffic": 200,
       "geos": [
         "US"
@@ -236,10 +244,11 @@
       ]
     },
     {
-      "topic": "qatar",
-      "slug": "qatar",
-      "traffic": 500,
+      "topic": "david moyes",
+      "slug": "david-moyes",
+      "traffic": 300,
       "geos": [
+        "SG",
         "MY"
       ]
     }
