@@ -1,39 +1,10 @@
 {
-  "updated": "2027-01-02T15:01:56+00:00",
+  "updated": "2027-01-02T16:01:35+00:00",
   "items": [
     {
-      "topic": "what time does texas play today",
-      "slug": "what-time-does-texas-play-today",
-      "traffic": 10000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "liverpool vs coventry",
-      "slug": "liverpool-vs-coventry",
-      "traffic": 9000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "arsenal vs ipswich town",
-      "slug": "arsenal-vs-ipswich-town",
-      "traffic": 5000,
-      "geos": [
-        "CA",
-        "AU",
-        "SG"
-      ]
-    },
-    {
-      "topic": "marco rubio",
-      "slug": "marco-rubio",
-      "traffic": 2700,
+      "topic": "mike waltz",
+      "slug": "mike-waltz",
+      "traffic": 11500,
       "geos": [
         "US",
         "CA",
@@ -41,95 +12,94 @@
       ]
     },
     {
-      "topic": "sunderland vs hull",
-      "slug": "sunderland-vs-hull",
-      "traffic": 2200,
+      "topic": "al wasl vs al nasr",
+      "slug": "al-wasl-vs-al-nasr",
+      "traffic": 5900,
       "geos": [
         "US",
         "IN",
+        "GB",
+        "MY"
+      ]
+    },
+    {
+      "topic": "liverpool vs coventry",
+      "slug": "liverpool-vs-coventry",
+      "traffic": 7000,
+      "geos": [
         "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "arsenal vs ipswich town",
+      "slug": "arsenal-vs-ipswich-town",
+      "traffic": 4000,
+      "geos": [
+        "AU",
+        "SG"
+      ]
+    },
+    {
+      "topic": "ispl",
+      "slug": "ispl",
+      "traffic": 2000,
+      "geos": [
+        "IN"
+      ]
+    },
+    {
+      "topic": "sunderland score",
+      "slug": "sunderland-score",
+      "traffic": 2000,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "sunderland vs hull",
+      "slug": "sunderland-vs-hull",
+      "traffic": 1400,
+      "geos": [
+        "AU",
+        "SG",
         "MY"
       ]
     },
     {
       "topic": "brentford vs palace",
       "slug": "brentford-vs-palace",
-      "traffic": 1900,
+      "traffic": 1200,
       "geos": [
-        "US",
-        "CA",
-        "SG",
-        "MY"
-      ]
-    },
-    {
-      "topic": "nottm forest vs fulham",
-      "slug": "nottm-forest-vs-fulham",
-      "traffic": 1700,
-      "geos": [
-        "US",
-        "CA",
-        "MY"
-      ]
-    },
-    {
-      "topic": "jd vance",
-      "slug": "jd-vance",
-      "traffic": 1100,
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "topic": "star trek actress eve brenner",
-      "slug": "star-trek-actress-eve-brenner",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "premier league table",
-      "slug": "premier-league-table",
-      "traffic": 1000,
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "topic": "fiorentina vs lazio",
-      "slug": "fiorentina-vs-lazio",
-      "traffic": 600,
-      "geos": [
-        "CA",
         "AU",
         "SG"
       ]
     },
     {
-      "topic": "rayo vs atlético",
-      "slug": "rayo-vs-atletico",
-      "traffic": 1000,
+      "topic": "nottm forest vs fulham",
+      "slug": "nottm-forest-vs-fulham",
+      "traffic": 900,
       "geos": [
+        "AU",
+        "SG",
+        "MY"
+      ]
+    },
+    {
+      "topic": "gracie abrams",
+      "slug": "gracie-abrams",
+      "traffic": 700,
+      "geos": [
+        "IN",
         "AU"
       ]
     },
     {
-      "topic": "levante vs valencia",
-      "slug": "levante-vs-valencia",
-      "traffic": 400,
+      "topic": "world juniors schedule today",
+      "slug": "world-juniors-schedule-today",
+      "traffic": 1000,
       "geos": [
-        "US",
-        "IN"
-      ]
-    },
-    {
-      "topic": "the twin netflix",
-      "slug": "the-twin-netflix",
-      "traffic": 500,
-      "geos": [
-        "IN"
+        "CA"
       ]
     },
     {
@@ -137,54 +107,55 @@
       "slug": "lazio",
       "traffic": 500,
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "northampton town vs bristol rovers",
-      "slug": "northampton-town-vs-bristol-rovers",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "marcus rashford",
-      "slug": "marcus-rashford",
-      "traffic": 500,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "premier league standings",
-      "slug": "premier-league-standings",
-      "traffic": 500,
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "topic": "cyprus",
-      "slug": "cyprus",
-      "traffic": 300,
-      "geos": [
+        "IN",
         "CA",
-        "AU"
+        "MY"
       ]
     },
     {
-      "topic": "janeese lewis george",
-      "slug": "janeese-lewis-george",
-      "traffic": 200,
+      "topic": "nicolás maduro",
+      "slug": "nicolas-maduro",
+      "traffic": 500,
       "geos": [
         "US"
       ]
     },
     {
+      "topic": "federal employees pay raise 2027",
+      "slug": "federal-employees-pay-raise-2027",
+      "traffic": 500,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "arsenal game",
+      "slug": "arsenal-game",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "wu o'sullivan snooker match withdrawal",
+      "slug": "wu-o-sullivan-snooker-match-withdrawal",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "topic": "harlan coben",
+      "slug": "harlan-coben",
+      "traffic": 500,
+      "geos": [
+        "GB"
+      ]
+    },
+    {
       "topic": "klasemen brighton & hove albion f.c. vs man utd",
       "slug": "klasemen-brighton-hove-albion-f-c-vs-man-utd",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "MY"
       ]
@@ -192,73 +163,98 @@
     {
       "topic": "selangor fc",
       "slug": "selangor-fc",
-      "traffic": 500,
+      "traffic": 1000,
       "geos": [
         "MY"
       ]
     },
     {
-      "topic": "newcastle united january transfer move",
-      "slug": "newcastle-united-january-transfer-move",
-      "traffic": 200,
+      "topic": "fiorentina vs lazio",
+      "slug": "fiorentina-vs-lazio",
+      "traffic": 400,
       "geos": [
-        "GB"
+        "AU",
+        "SG"
       ]
     },
     {
-      "topic": "gillingham vs exeter city",
-      "slug": "gillingham-vs-exeter-city",
-      "traffic": 200,
+      "topic": "pewdiepie",
+      "slug": "pewdiepie",
+      "traffic": 500,
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "topic": "scarlets vs dragons",
-      "slug": "scarlets-vs-dragons",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "woking vs scunthorpe",
-      "slug": "woking-vs-scunthorpe",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "pete hegseth",
-      "slug": "pete-hegseth",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "torino vs venezia",
-      "slug": "torino-vs-venezia",
-      "traffic": 200,
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "topic": "bbc news",
-      "slug": "bbc-news",
-      "traffic": 200,
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "topic": "muhamad akmal saleh",
-      "slug": "muhamad-akmal-saleh",
-      "traffic": 200,
+      "topic": "thomson-east coast line train disruption",
+      "slug": "thomson-east-coast-line-train-disruption",
+      "traffic": 500,
       "geos": [
         "SG"
+      ]
+    },
+    {
+      "topic": "qatar",
+      "slug": "qatar",
+      "traffic": 500,
+      "geos": [
+        "SG"
+      ]
+    },
+    {
+      "topic": "jags game today",
+      "slug": "jags-game-today",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "pokemon winds waves",
+      "slug": "pokemon-winds-waves",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "dawn staley",
+      "slug": "dawn-staley",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "bears game sunday",
+      "slug": "bears-game-sunday",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "cia director",
+      "slug": "cia-director",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "lfc",
+      "slug": "lfc",
+      "traffic": 200,
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "topic": "mateo pellegrino",
+      "slug": "mateo-pellegrino",
+      "traffic": 200,
+      "geos": [
+        "IN"
       ]
     }
   ]
